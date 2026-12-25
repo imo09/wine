@@ -1,0 +1,466 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "L'ambiente pedoclimatico",
+ "riga": "Il Sommelier, vol. 1 - Cap. 2 La vigna - Parte 2 di 4 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "2.2",
+   "titolo": "L'ambiente pedoclimatico",
+   "pagine": "pp. 36-44",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria i numeri; da capire come ogni fattore cambia l'uva.",
+   "ricordare": "Freddo: la V. vinifera resiste bene fino a -18 °C in inverno; in primavera la resistenza arriva fino a -10 °C con la gemma cotonosa e scende rapidamente a -2 °C a germogliamento avviato, con 1-2 foglie aperte. Fasce migliori: tra il 30° e il 50° parallelo nell'emisfero boreale, tra il 25° e il 40° in quello australe; in termini di temperatura media annua, indicazione più corretta, la viticoltura di qualità va dalle aree con 10 °C a quelle con 20 °C. Altitudine: la temperatura diminuisce di circa 1 °C ogni 170 m. La vite svolge l'attività vegetativa tra i 10 e i 35 °C, con optimum di attività fotosintetica tra 24-28 °C. Tessitura: scheletro > 2 mm, sabbia 0,02-2 mm, limo 0,002-0,02 mm, argilla 0,0002-0,002 mm; i terreni migliori sono a medio impasto, o franchi. Per le produzioni di qualità la vite predilige terreni piuttosto poveri, che inducono un parziale stress idrico nella fase di maturazione."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "L'Italia rientra nella zona viticola B dell'Unione europea.",
+   "a": false,
+   "e": "È nella zona C, con Spagna, Francia meridionale e tutta l'Europa viticola mediterranea. La zona A comprende le aree più fresche, fino a Regno Unito e Danimarca; la B gran parte dell'Europa centrale.",
+   "w": "2.2.1, Le zone viticole europee",
+   "u": [
+    "V1.2.2.1-023",
+    "V1.2.2.1-024",
+    "V1.2.2.1-025",
+    "V1.2.2.1-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Italia la viticoltura di pianura è il 32% del totale.",
+   "a": true,
+   "e": "La collina arriva al 60% circa e la montagna, dove coltivare è più difficile, si ferma all'8%. I molti terreni vocati per vini di qualità si trovano soprattutto in collina e in montagna.",
+   "w": "2.2.2, La posizione dell'Italia; Collina, pianura e montagna",
+   "u": [
+    "V1.2.2.2-001",
+    "V1.2.2.2-002",
+    "V1.2.2.2-003",
+    "V1.2.2.2-004",
+    "V1.2.2.2-005",
+    "V1.2.2.2-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La fotosintesi della vite si ferma quando la temperatura supera i 35 °C.",
+   "a": true,
+   "e": "L'attività fotosintetica è al massimo tra 24 e 28 °C, poi si riduce fino a fermarsi. Anche l'attività vegetativa si svolge tra i 10 e i 35 °C: per limitare l'effetto del riscaldamento la viticoltura si è spostata verso zone più fresche.",
+   "w": "2.2.2, Luce e calore - 2.2.4, L'aumento delle temperature; Gli intervalli di temperatura",
+   "u": [
+    "V1.2.2.2-014",
+    "V1.2.2.2-015",
+    "V1.2.2.2-016",
+    "V1.2.2.4-005",
+    "V1.2.2.4-006",
+    "V1.2.2.4-007",
+    "V1.2.2.4-008",
+    "V1.2.2.4-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se l'acqua è insufficiente le foglie chiudono gli stomi e la produzione di zucchero si blocca.",
+   "a": true,
+   "e": "La chiusura trattiene l'acqua ma ferma gli scambi gassosi e quindi la fotosintesi. Nel caso opposto, con troppa acqua, funghi e batteri trovano un habitat ideale e possono danneggiare qualità e quantità.",
+   "w": "2.2.3, Troppa acqua; Poca acqua",
+   "u": [
+    "V1.2.2.3-002",
+    "V1.2.2.3-003",
+    "V1.2.2.3-004",
+    "V1.2.2.3-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un lago di una certa dimensione vicino al vigneto accentua gli sbalzi di temperatura tra giorno e notte.",
+   "a": false,
+   "e": "Li attutisce: l'acqua immagazzina calore di giorno e di notte lo cede lentamente, come un volano termico. Spesso i vigneti si trovano proprio lungo i fiumi o attorno ai laghi.",
+   "w": "2.2.3, L'equilibrio idrico; Il volano termico",
+   "u": [
+    "V1.2.2.3-012",
+    "V1.2.2.3-013",
+    "V1.2.2.3-014",
+    "V1.2.2.3-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una buona dose di sostanza organica nel terreno del vigneto è pari al 5-6%.",
+   "a": false,
+   "e": "È pari al 2-3%. Le sue grandi molecole, con quelle dell'argilla, determinano la capacità di scambio di elementi minerali tra terreno e radici, e su di essa si sviluppa la microflora.",
+   "w": "2.2.5, La sostanza organica",
+   "u": [
+    "V1.2.2.5-036",
+    "V1.2.2.5-037",
+    "V1.2.2.5-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale quadro delle zone adatte alla viticoltura è corretto?",
+   "o": [
+    "Emisfero boreale 25°-40°, australe 30°-50°, qualità con media annua di 10-20 °C",
+    "Emisfero boreale 30°-50°, australe 25°-40°, qualità con media annua di 24-28 °C",
+    "Emisfero boreale 30°-50°, australe 25°-40°, qualità con media annua di 10-20 °C",
+    "Emisfero boreale 25°-40°, australe 30°-50°, qualità con media annua di 10-35 °C"
+   ],
+   "a": 2,
+   "e": "Le grandi correnti marine e atmosferiche possono spostare i confini, quindi è più corretto riferirsi alla temperatura media annua: 10 °C in Champagne e Rheingau, 20 °C in Sicilia, penisola iberica meridionale e California.",
+   "w": "2.2.1, La fascia dell'emisfero boreale; I confini secondo la temperatura media; La fascia dell'emisfero australe",
+   "u": [
+    "V1.2.2.1-012",
+    "V1.2.2.1-013",
+    "V1.2.2.1-014",
+    "V1.2.2.1-015",
+    "V1.2.2.1-016",
+    "V1.2.2.1-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nelle Graves, nel Médoc e nelle Grave del Friuli si ottengono grandi vini anche in pianura. Per quale ragione?",
+   "o": [
+    "La piovosità elevata dà il giusto apporto idrico a terreni molto ricchi di scheletro",
+    "I decisi sbalzi termici tra giorno e notte accompagnano la maturazione dell'uva",
+    "I terreni molto ricchi di argilla trattengono a lungo nel suolo la poca acqua piovana disponibile",
+    "L'abbondante sostanza organica assorbe tutta l'acqua in eccesso nel suolo"
+   ],
+   "a": 0,
+   "e": "Gli sbalzi termici tra giorno e notte sono invece decisivi nella Napa Valley, in California, soprattutto quando l'uva è in maturazione.",
+   "w": "2.2.2, I grandi vini di pianura",
+   "u": [
+    "V1.2.2.2-024",
+    "V1.2.2.2-025",
+    "V1.2.2.2-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vigneti della stessa zona hanno 340 m di differenza di quota. Che cosa ci si aspetta, in genere, in quello più alto?",
+   "o": [
+    "Circa 2 °C in meno, acidità meno protetta, minore escursione termica, meno acqua",
+    "Circa 3,4 °C in meno, acidità più protetta, maggiore escursione termica, meno acqua",
+    "Circa 2 °C in meno, acidità più protetta, maggiore escursione termica, più acqua",
+    "Circa 2 °C in meno, acidità più protetta, maggiore escursione termica, meno acqua"
+   ],
+   "a": 3,
+   "e": "La temperatura scende di circa 1 °C ogni 170 m. Le quote più basse hanno più disponibilità idrica, ma anche più ristagno di umidità e più rischio di gelate tardive.",
+   "w": "2.2.2, Di quanto si raffredda l'aria - 2.2.4, La scelta della quota",
+   "u": [
+    "V1.2.2.2-019",
+    "V1.2.2.4-024",
+    "V1.2.2.4-025",
+    "V1.2.2.4-026",
+    "V1.2.2.4-027",
+    "V1.2.2.4-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sulla zonazione è corretta?",
+   "o": [
+    "Valuta la vocazione di un territorio, le MGA che ne nascono compaiono in etichetta come UGA",
+    "Valuta la vocazione di un territorio, le UGA che ne nascono possono comparire in etichetta come MGA",
+    "Valuta l'andamento di una singola annata, da cui dipendono le UGA e le MGA",
+    "Valuta la resa di ogni vitigno, qualunque siano l'ambiente e gli obiettivi enologici"
+   ],
+   "a": 1,
+   "e": "È una serie di analisi territoriali sull'interazione tra vitigno e ambiente, in funzione degli obiettivi enologici. Esempi di queste unità geografiche sono in Piemonte Barolo e Barbaresco, in Veneto il Soave, in Toscana il Chianti Classico.",
+   "w": "2.2.4, La zonazione; UGA e MGA",
+   "u": [
+    "V1.2.2.4-032",
+    "V1.2.2.4-033",
+    "V1.2.2.4-034",
+    "V1.2.2.4-035",
+    "V1.2.2.4-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, per le produzioni di qualità, la vite predilige terreni piuttosto poveri?",
+   "o": [
+    "Fanno produrre germogli e foglie fino alla vendemmia",
+    "Lasciano le radici senza aria e fermano la maturazione, così l'uva conserva tutti gli acidi",
+    "Danno un parziale stress idrico che favorisce l'accumulo di sostanze utili nell'acino",
+    "Aumentano la chioma, che con la sua ombra protegge tutti i grappoli"
+   ],
+   "a": 2,
+   "e": "A parità di clima è il terreno a fare la differenza. Su quelli poveri, a fine luglio - inizio agosto, la vite smette di produrre germogli e foglie e accumula nutrienti nei tralci e nell'acino.",
+   "w": "2.2.2, Perché collina e montagna - 2.2.5, Il clima e il terreno; Perché terreni poveri",
+   "u": [
+    "V1.2.2.2-008",
+    "V1.2.2.2-009",
+    "V1.2.2.2-010",
+    "V1.2.2.2-011",
+    "V1.2.2.5-002",
+    "V1.2.2.5-003",
+    "V1.2.2.5-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale componente del terreno trattiene l'acqua ma in eccesso può causare asfissia radicale, e quale diametro hanno le sue particelle?",
+   "o": [
+    "Argilla, 0,0002-0,002 mm",
+    "Limo, 0,002-0,02 mm",
+    "Sabbia, 0,02-2 mm",
+    "Argilla, 0,002-0,02 mm"
+   ],
+   "a": 0,
+   "e": "Va mitigata con limo (0,002-0,02 mm) e sabbia (0,02-2 mm), che favoriscono drenaggio e aerazione; sopra i 2 mm c'è lo scheletro. I terreni migliori sono quelli a medio impasto, o franchi.",
+   "w": "2.2.5, La tessitura e l'argilla; I terreni franchi; Le particelle del terreno",
+   "u": [
+    "V1.2.2.5-006",
+    "V1.2.2.5-007",
+    "V1.2.2.5-008",
+    "V1.2.2.5-009",
+    "V1.2.2.5-010",
+    "V1.2.2.5-012",
+    "V1.2.2.5-013",
+    "V1.2.2.5-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni stadio della vite alla soglia di freddo indicata.",
+   "p": [
+    [
+     "Inverno",
+     "-18 °C (alcune varietà -20 °C)"
+    ],
+    [
+     "Gemma cotonosa",
+     "-10 °C"
+    ],
+    [
+     "Germogliamento avviato, 1-2 foglie aperte",
+     "-2 °C"
+    ],
+    [
+     "Germogli di 20-30 cm, 3-4 foglie aperte",
+     "Sotto -2,5 °C, danni a oltre il 90%"
+    ]
+   ],
+   "e": "Evoluta lungo le coste del Mediterraneo, la V. vinifera è piuttosto esigente: teme il freddo eccessivo in inverno e le gelate tardive in primavera, come quelle del 2017 e del 2021.",
+   "w": "2.2.1, Una pianta mediterranea; Il freddo e il caldo; La resistenza al freddo invernale; La resistenza alle gelate primaverili",
+   "u": [
+    "V1.2.2.1-001",
+    "V1.2.2.1-002",
+    "V1.2.2.1-003",
+    "V1.2.2.1-005",
+    "V1.2.2.1-006",
+    "V1.2.2.1-007",
+    "V1.2.2.1-008",
+    "V1.2.2.1-009",
+    "V1.2.2.1-010",
+    "V1.2.2.1-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni leva di gestione del microclima al suo effetto.",
+   "p": [
+    [
+     "Gestione della chioma",
+     "Può ombreggiare i grappoli o favorirne la ventilazione"
+    ],
+    [
+     "Copertura erbosa",
+     "Rinfresca il suolo o riduce l'eccesso d'acqua, secondo le specie"
+    ],
+    [
+     "Portainnesto",
+     "Determina il vigore e incide sullo sviluppo della chioma"
+    ],
+    [
+     "Versante e orientamento dei filari",
+     "Modificano l'ombra sul suolo e sulla chioma"
+    ]
+   ],
+   "e": "Sui grappoli troppo caldi la sintesi degli antociani è disturbata e l'acidità cala più in fretta; il ristagno di umidità può invece favorire la Botrytis cinerea.",
+   "w": "2.2.4, La temperatura dei grappoli; La temperatura del suolo; Le annate e le aree umide; Il portainnesto; Il versante e i filari",
+   "u": [
+    "V1.2.2.4-012",
+    "V1.2.2.4-013",
+    "V1.2.2.4-014",
+    "V1.2.2.4-015",
+    "V1.2.2.4-016",
+    "V1.2.2.4-017",
+    "V1.2.2.4-018",
+    "V1.2.2.4-019",
+    "V1.2.2.4-020",
+    "V1.2.2.4-021",
+    "V1.2.2.4-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni tipo di terreno alla sua descrizione.",
+   "p": [
+    [
+     "Marnoso-calcarei",
+     "Calcare e argilla: Champagne e grandi cru di Borgogna"
+    ],
+    [
+     "Calcareo-arenacei",
+     "Calcare e sabbia: moscato nella zona di Asti e Canelli"
+    ],
+    [
+     "Marne del Kimmeridgiano",
+     "Conchiglie fossili: aree di Sancerre e Chablis"
+    ],
+    [
+     "Silicei del Nord Piemonte",
+     "Da porfidi e graniti, quasi del tutto privi di calcare"
+    ]
+   ],
+   "e": "Il calcare è importante per la qualità, ma grandi vini nascono anche da terreni che ne sono quasi del tutto privi, come quelli vulcanici dell'Etna. Nello Chablis il fossile caratteristico è l'Exogyra virgula.",
+   "w": "2.2.5, Il calcare; I suoli marnoso-calcarei; I terreni calcareo-arenacei; I suoli con conchiglie fossili; Con e senza calcare",
+   "u": [
+    "V1.2.2.5-019",
+    "V1.2.2.5-020",
+    "V1.2.2.5-021",
+    "V1.2.2.5-022",
+    "V1.2.2.5-023",
+    "V1.2.2.5-026",
+    "V1.2.2.5-027",
+    "V1.2.2.5-029",
+    "V1.2.2.5-030",
+    "V1.2.2.5-031",
+    "V1.2.2.5-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali elementi formano l'ambiente pedoclimatico di un vigneto?",
+   "o": [
+    "Vitigno, portainnesto, cloni e densità d'impianto",
+    "Clima della zona, terreno, esposizione e pendenza dei versanti",
+    "Potatura, irrigazione, fertilizzazione e scelta della data di vendemmia",
+    "Latitudine, disciplinare, vitigno e temperatura di cantina"
+   ],
+   "a": 1,
+   "e": "Da questi elementi dipendono i tratti peculiari di ogni vino e le differenze tra vigneti. Una varietà esprime tutte le sue peculiarità solo se si combinano nel modo giusto, soprattutto se è esigente come pinot nero e nebbiolo.",
+   "w": "2.2, Lo stesso vitigno, risultati diversi; L'ambiente pedoclimatico; La giusta combinazione",
+   "u": [
+    "V1.2.2-001",
+    "V1.2.2-002",
+    "V1.2.2-003",
+    "V1.2.2-004",
+    "V1.2.2-005",
+    "V1.2.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa nascono le differenze tra un'annata e l'altra, e che cosa può fare l'uomo?",
+   "o": [
+    "Dal terreno, che l'uomo può modificare con le arature",
+    "Dai cloni, che l'uomo può sostituire ogni anno",
+    "Dal clima generale della zona, che l'uomo può modificare del tutto con l'irrigazione",
+    "Dall'andamento meteorologico: l'uomo può agire solo in parte, sul microclima"
+   ],
+   "a": 3,
+   "e": "Pioggia, siccità, temperatura e grandinate cambiano ogni anno. L'andamento generale non si modifica, ma sul microclima, cioè le caratteristiche climatiche proprie del vigneto, si può intervenire in modo limitato.",
+   "w": "2.2.4, L'andamento meteorologico; Intervenire sul microclima",
+   "u": [
+    "V1.2.2.4-001",
+    "V1.2.2.4-002",
+    "V1.2.2.4-010",
+    "V1.2.2.4-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni elemento del terreno a ciò che lo caratterizza.",
+   "p": [
+    [
+     "Ferro ossidato",
+     "Dà il colore tipico delle terre rosse"
+    ],
+    [
+     "Calcare di origine evaporitica",
+     "Deriva da carbonati in soluzione nelle acque marine"
+    ],
+    [
+     "Calcare di origine organica",
+     "È fissato nei gusci di organismi e microrganismi"
+    ],
+    [
+     "Microflora del suolo",
+     "Compete con funghi e batteri patogeni"
+    ]
+   ],
+   "e": "I terreni si distinguono per tessitura, composizione chimica e dotazione di sostanza organica. La microflora induce nelle piante anche una particolare resistenza alle malattie; sulle terre rosse si hanno in genere vini di ottima qualità.",
+   "w": "2.2.5, Che cosa distingue i terreni; Le terre rosse; L'origine del calcare; La microflora del suolo",
+   "u": [
+    "V1.2.2.5-005",
+    "V1.2.2.5-015",
+    "V1.2.2.5-016",
+    "V1.2.2.5-017",
+    "V1.2.2.5-024",
+    "V1.2.2.5-025",
+    "V1.2.2.5-039",
+    "V1.2.2.5-040"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni zona all'altitudine dei suoi vigneti.",
+   "p": [
+    [
+     "Regioni settentrionali, in genere",
+     "Tra 100 e 600 m"
+    ],
+    [
+     "Alto Adige, casi particolari",
+     "Fino a 700-800 m"
+    ],
+    [
+     "Valle d'Aosta, casi particolari",
+     "Fino a 1000-1200 m"
+    ],
+    [
+     "Sila",
+     "Quote ancora superiori"
+    ]
+   ],
+   "e": "L'altitudine condiziona la temperatura, perciò nelle regioni settentrionali la vite si coltiva più in basso. Sui pendii montani, inoltre, quasi tutte le operazioni si fanno a mano.",
+   "w": "2.2.2, Le condizioni dei pendii montani; A quali altitudini si coltiva la vite",
+   "u": [
+    "V1.2.2.2-017",
+    "V1.2.2.2-018",
+    "V1.2.2.2-020",
+    "V1.2.2.2-021",
+    "V1.2.2.2-022",
+    "V1.2.2.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'irrigazione può aiutare la qualità, ma non va diffusa in modo indiscriminato?",
+   "o": [
+    "Evita gli stress eccessivi, ma troppa acqua può dare molta uva, di qualità più bassa",
+    "Aumenta gli zuccheri dell'uva, ma fa chiudere gli stomi e blocca la fotosintesi nelle foglie",
+    "Riscalda il suolo durante la notte, ma accentua gli sbalzi termici",
+    "Elimina i patogeni, ma impoverisce il terreno di argilla"
+   ],
+   "a": 0,
+   "e": "L'uva in eccesso è anche più sensibile alle malattie, e in molte aree italiane l'acqua disponibile è scarsa. Pure nella nutrizione idrica la vite ha bisogno soprattutto di equilibrio.",
+   "w": "2.2.3, Un'altra esigenza della vite; L'irrigazione da ripensare; I limiti dell'irrigazione; L'equilibrio idrico",
+   "u": [
+    "V1.2.2.3-001",
+    "V1.2.2.3-006",
+    "V1.2.2.3-007",
+    "V1.2.2.3-008",
+    "V1.2.2.3-009",
+    "V1.2.2.3-010",
+    "V1.2.2.3-011"
+   ]
+  }
+ ]
+}

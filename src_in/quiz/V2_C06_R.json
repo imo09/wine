@@ -1,0 +1,609 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - La scheda a punti",
+ "riga": "La Degustazione - Cap. 6 La scheda a punti - Parti P1-P2 - Lezione L16 Degustazione",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: due schede, due scopi",
+   "pagine": "pp. 145-146",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria i pesi delle fasi.",
+   "ricordare": "La scheda analitico-descrittiva racconta il vino, la scheda a punti ne definisce il valore oggettivo in centesimi, su una scala da 70 a 100. Le valutazioni sono dieci e il valore del vino è la somma dei valori espressi per ogni voce. Pesi: fase visiva al massimo 10%, olfattiva 30%, gusto-olfattiva 40%, considerazioni finali 20%. In ogni passaggio è necessario il riferimento alla categoria di appartenenza del campione."
+  },
+  {
+   "ref": "6.1",
+   "titolo": "Esame visivo",
+   "pagine": "pp. 146-147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'aspetto sintetizza tutto ciò che è stato individuato visivamente. Nel vino fermo considera limpidezza/luminosità, colore e consistenza; nel frizzante o spumante spuma, corona, numero delle catenelle, velocità di ascesa, grana delle bollicine e loro persistenza, limpidezza/luminosità e colore. Si valuta soprattutto l'insieme degli elementi visivi, che devono risultare attrattivi nell'ambito della categoria del vino."
+  },
+  {
+   "ref": "6.2",
+   "titolo": "Esame olfattivo",
+   "pagine": "p. 147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le voci sono tre: intensità (potenza del profumo), purezza/eleganza (integrità e raffinatezza olfattiva), complessità/attrattiva (varietà dei riconoscimenti e capacità di attrarre il degustatore). Il punteggio massimo non è uniforme: ci sono voci di maggior valore."
+  },
+  {
+   "ref": "6.3",
+   "titolo": "Esame gusto-olfattivo",
+   "pagine": "p. 147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le voci sono quattro: intensità e struttura (energia e solidità tattile), equilibrio (piacevolezza del sorso, frutto del rapporto tra tutti gli elementi gustativi), espressività/eleganza (raffinatezza e capacità del vino di esprimersi in maniera distintiva, sottolineandone la tipicità), persistenza/attrattiva (durata delle sensazioni dopo la deglutizione, che in modo significativo contribuisce a definire anche l'attrattiva del sorso). I passaggi incidono in maniera ineguale nel valore complessivo."
+  },
+  {
+   "ref": "6.4",
+   "titolo": "Considerazioni finali",
+   "pagine": "pp. 148-149",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria le voci e la compilazione.",
+   "ricordare": "Le voci sono due: armonia (coerenza tra le varie fasi della degustazione, sempre nell'ottica della categoria del vino) e qualità e carattere complessivo (valutazione riassuntiva del valore finale del vino, unitamente a tutte le voci che contribuiscono a definirne la personalità). Per ogni voce si sceglie un valore da 7 a 10, in relazione alla categoria del vino, e si mette una crocetta nella colonna corrispondente. I numeri delle caselle sono il contributo della voce al punteggio finale e si considerano solo dopo la compilazione. Valore a colonna piena, solo per il calcolo rapido: 100, 90, 80, 70."
+  },
+  {
+   "ref": "6.5",
+   "titolo": "Calcolo rapido",
+   "pagine": "p. 151",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria gli scarti; da capire il metodo.",
+   "ricordare": "Si parte dal totale della colonna con il maggior numero di crocette e si aggiungono o si sottraggono gli scostamenti delle voci che stanno nelle altre colonne. Scostamento di 0,5 punti: intensità olfattiva, intensità gusto-olfattiva/struttura, armonia complessiva. Scostamento di 1 punto: aspetto, purezza/eleganza, equilibrio, espressività/eleganza. Scostamento di 1,5 punti: complessità/attrattiva, persistenza/attrattiva, qualità/carattere complessivo."
+  },
+  {
+   "ref": "6.6",
+   "titolo": "Coerenza delle due schede",
+   "pagine": "p. 151",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il valore definito dal punteggio totale, in centesimi, deve corrispondere alla fascia di valore indicata nella scheda descrittiva. In riferimento alla categoria di appartenenza: accettabile 70-79,9, buono 80-84,9, distinto 85-89,9, ottimo 90-93,9, eccellente 94-100."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "La scheda analitico-descrittiva può far comprendere un vino anche a chi non lo ha assaggiato.",
+   "a": true,
+   "e": "Funziona come una telefonata: chi ascolta deve però conoscere la terminologia.",
+   "w": "Intro, La scheda che descrive",
+   "u": [
+    "V2.6.0-001",
+    "V2.6.0-002"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La scala della scheda a punti va da 0 a 100 centesimi.",
+   "a": false,
+   "e": "Va da 70 a 100. Infatti con tutte le crocette nella colonna del 7, la più bassa, il totale è 70.",
+   "w": "Intro, La scheda a punti - 6.4, I totali di colonna",
+   "u": [
+    "V2.6.0-014",
+    "V2.6.4-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La fase gusto-olfattiva pesa più di quella olfattiva.",
+   "a": true,
+   "e": "Incide per il 40%, l'olfattiva per il 30%.",
+   "w": "Intro, Dieci valutazioni, pesi diversi",
+   "u": [
+    "V2.6.0-018",
+    "V2.6.0-020",
+    "V2.6.0-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le voci che valgono al massimo 5 punti hanno uno scostamento di 0,5 tra una colonna e l'altra.",
+   "a": true,
+   "e": "Sono intensità olfattiva, intensità/struttura e armonia complessiva.",
+   "w": "6.4, Quanto pesa ogni voce - 6.5, Quanto vale lo scostamento",
+   "u": [
+    "V2.6.4-022",
+    "V2.6.4-025",
+    "V2.6.4-029",
+    "V2.6.5-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino ottimo nella scheda descrittiva e con 88 punti in quella a punti è valutato in modo coerente.",
+   "a": false,
+   "e": "Con 88 punti il vino risulta distinto. L'ottimo va da 90 a 93,9 e i due giudizi devono corrispondersi.",
+   "w": "6.6, Due giudizi che devono corrispondersi; Le fasce di punteggio",
+   "u": [
+    "V2.6.6-002",
+    "V2.6.6-006",
+    "V2.6.6-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I numeri nelle caselle servono solo a scheda compilata, per calcolare il punteggio.",
+   "a": true,
+   "e": "Durante la compilazione si guardano i valori da 7 a 10 in cima alle colonne. I numeri delle caselle sono il contributo di ogni voce al punteggio finale.",
+   "w": "6.4, Gli altri numeri della scheda; Come si compila",
+   "u": [
+    "V2.6.4-010",
+    "V2.6.4-014",
+    "V2.6.4-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali voci hanno il punteggio massimo più alto, 15?",
+   "o": [
+    "Aspetto, equilibrio e armonia complessiva, una per fase",
+    "Complessità/attrattiva, persistenza/attrattiva, qualità/carattere complessivo",
+    "Intensità olfattiva, intensità/struttura, armonia complessiva",
+    "Purezza/eleganza, espressività/eleganza, qualità/carattere complessivo"
+   ],
+   "a": 1,
+   "e": "Sono una per la fase olfattiva, una per la gusto-olfattiva e una per le considerazioni finali. Hanno anche lo scostamento maggiore, 1,5 punti.",
+   "w": "6.4, Quanto pesa ogni voce - 6.5, Quanto vale lo scostamento",
+   "u": [
+    "V2.6.4-024",
+    "V2.6.4-028",
+    "V2.6.4-030",
+    "V2.6.5-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tutte le voci a 9, tranne complessità/attrattiva a 10: qual è il punteggio?",
+   "o": [
+    "90",
+    "91",
+    "92",
+    "91,5"
+   ],
+   "a": 3,
+   "e": "La colonna del 9 vale 90. La complessità/attrattiva ha uno scostamento di 1,5, che si aggiunge.",
+   "w": "6.5, Il metodo; Quanto vale lo scostamento - 6.4, I totali di colonna",
+   "u": [
+    "V2.6.5-002",
+    "V2.6.5-003",
+    "V2.6.5-006",
+    "V2.6.4-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tutte le voci a 8, tranne aspetto a 7 ed equilibrio a 9: qual è il punteggio?",
+   "o": [
+    "80",
+    "78",
+    "79",
+    "81"
+   ],
+   "a": 0,
+   "e": "Le due voci hanno lo stesso scostamento, 1 punto. Uno si toglie e uno si aggiunge, quindi resta il totale della colonna dell'8.",
+   "w": "6.5, Il metodo; Quanto vale lo scostamento - 6.4, I totali di colonna",
+   "u": [
+    "V2.6.5-003",
+    "V2.6.5-005",
+    "V2.6.4-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tutte le voci a 9, tranne qualità/carattere complessivo a 10 e intensità olfattiva a 8: che punteggio e che fascia?",
+   "o": [
+    "90,5, ottimo",
+    "89, distinto",
+    "91, ottimo",
+    "92, ottimo"
+   ],
+   "a": 2,
+   "e": "90 + 1,5 - 0,5 = 91. L'ottimo va da 90 a 93,9 punti.",
+   "w": "6.5, Quanto vale lo scostamento - 6.6, Le fasce di punteggio",
+   "u": [
+    "V2.6.5-004",
+    "V2.6.5-006",
+    "V2.6.6-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quali vini ci si riferisce per dare un valore a un bianco frizzante secco?",
+   "o": [
+    "A tutti i vini bianchi degustati, fermi e frizzanti",
+    "A tutti i bianchi frizzanti secchi degustati",
+    "A tutti i vini frizzanti degustati, di ogni colore",
+    "Al miglior vino del concorso"
+   ],
+   "a": 1,
+   "e": "Il valore di ogni passaggio si determina in riferimento alla categoria del vino. Vale per l'aspetto e per tutte le altre voci.",
+   "w": "6.4, Il riferimento alla categoria",
+   "u": [
+    "V2.6.4-008",
+    "V2.6.4-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quante valutazioni comprende la scheda a punti AIS?",
+   "o": [
+    "Quattro",
+    "Otto",
+    "Dodici",
+    "Dieci"
+   ],
+   "a": 3,
+   "e": "Quattro sono le fasi, dieci le voci da valutare. Il valore del vino è la somma dei valori espressi per ogni voce.",
+   "w": "Intro, Dieci valutazioni, pesi diversi; L'obiettivo e il calcolo",
+   "u": [
+    "V2.6.0-017",
+    "V2.6.0-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale limite della scheda descrittiva supera la scheda a punti?",
+   "o": [
+    "I giudizi di qualità per fasce ampie",
+    "L'assenza di riferimenti all'evoluzione",
+    "L'impossibilità di descrivere le sfumature",
+    "L'uso di una terminologia specifica"
+   ],
+   "a": 0,
+   "e": "Dentro ogni fascia possono esserci sfumature diverse. In un concorso tra vini simili tutti sarebbero probabilmente ottimi, senza un vincitore.",
+   "w": "Intro, Il limite della descrizione; L'esempio del concorso",
+   "u": [
+    "V2.6.0-007",
+    "V2.6.0-008",
+    "V2.6.0-009",
+    "V2.6.0-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno spumante ha un'effervescenza affascinante, ma le bollicine risalgono poco velocemente. Come si valuta l'aspetto?",
+   "o": [
+    "Si toglie un punto per la velocità di risalita",
+    "Si sceglie la colonna più bassa",
+    "Si giudica l'insieme dell'effervescenza",
+    "Si valuta solo il colore"
+   ],
+   "a": 2,
+   "e": "Per l'aspetto conta soprattutto l'insieme degli elementi visivi. Deve risultare attrattivo nell'ambito della categoria del vino.",
+   "w": "6.1, Conta soprattutto l'insieme",
+   "u": [
+    "V2.6.1-007",
+    "V2.6.1-008",
+    "V2.6.1-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanti punti vale al massimo l'esame olfattivo nel suo insieme?",
+   "o": [
+    "10",
+    "30",
+    "20",
+    "40"
+   ],
+   "a": 1,
+   "e": "È la somma dei massimi delle tre voci: 5 per l'intensità, 10 per purezza/eleganza, 15 per complessità/attrattiva. Corrisponde al peso del 30%.",
+   "w": "6.4, Quanto pesa ogni voce - Intro, Dieci valutazioni, pesi diversi",
+   "u": [
+    "V2.6.4-022",
+    "V2.6.4-023",
+    "V2.6.4-024",
+    "V2.6.0-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa considera la voce persistenza/attrattiva?",
+   "o": [
+    "La potenza del profumo e la capacità di attrarre",
+    "La coerenza tra le varie fasi della degustazione",
+    "L'energia del sorso e la solidità tattile all'assaggio",
+    "La durata delle sensazioni dopo la deglutizione"
+   ],
+   "a": 3,
+   "e": "Questa durata contribuisce in modo significativo a definire anche l'attrattiva del sorso.",
+   "w": "6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.3-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fascia di qualità al punteggio.",
+   "p": [
+    [
+     "Accettabile",
+     "70-79,9"
+    ],
+    [
+     "Buono",
+     "80-84,9"
+    ],
+    [
+     "Ottimo",
+     "90-93,9"
+    ],
+    [
+     "Eccellente",
+     "94-100"
+    ]
+   ],
+   "e": "Tra buono e ottimo c'è distinto, da 85 a 89,9 punti.",
+   "w": "6.6, Le fasce di punteggio",
+   "u": [
+    "V2.6.6-004",
+    "V2.6.6-005",
+    "V2.6.6-006",
+    "V2.6.6-007",
+    "V2.6.6-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce al suo valore nella colonna del 9.",
+   "p": [
+    [
+     "Aspetto",
+     "9"
+    ],
+    [
+     "Intensità olfattiva",
+     "4,5"
+    ],
+    [
+     "Complessità/attrattiva",
+     "13,5"
+    ]
+   ],
+   "e": "Rispetto al massimo di 10, 5 e 15 si perde uno scostamento: 1, 0,5 e 1,5 punti.",
+   "w": "6.4, La scheda a punti; Quanto pesa ogni voce",
+   "u": [
+    "V2.6.4-021",
+    "V2.6.4-022",
+    "V2.6.4-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce a ciò che valuta.",
+   "p": [
+    [
+     "Purezza/eleganza",
+     "Integrità e raffinatezza olfattiva"
+    ],
+    [
+     "Equilibrio",
+     "Piacevolezza del sorso"
+    ],
+    [
+     "Espressività/eleganza",
+     "Raffinatezza e capacità di esprimersi in maniera distintiva"
+    ],
+    [
+     "Armonia",
+     "Coerenza tra le varie fasi"
+    ]
+   ],
+   "e": "Le voci appartengono a tre momenti diversi: esame olfattivo, esame gusto-olfattivo e considerazioni finali.",
+   "w": "6.2, Le voci dell'esame olfattivo - 6.3, Le voci dell'esame gusto-olfattivo - 6.4, Le voci delle considerazioni finali",
+   "u": [
+    "V2.6.2-002",
+    "V2.6.3-002",
+    "V2.6.3-004",
+    "V2.6.4-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un colore accattivante può non meritare un punteggio alto?",
+   "o": [
+    "Perché può non essere coerente con la categoria del vino",
+    "Perché la limpidezza conta sempre più del colore",
+    "Perché la fase visiva incide poco sul totale",
+    "Perché il colore non rientra nell'aspetto"
+   ],
+   "a": 0,
+   "e": "È il caso di un Barolo dalle tonalità rubino-violacee. Il nebbiolo non cede molte sostanze pigmentanti, e in riferimento alla categoria manca la coerenza.",
+   "w": "6.4, L'esempio del Barolo",
+   "u": [
+    "V2.6.4-003",
+    "V2.6.4-004",
+    "V2.6.4-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nella scheda a punti ogni passaggio va riferito alla categoria del campione?",
+   "o": [
+    "Per rendere più veloce il calcolo del punteggio",
+    "Per poter confrontare vini di categorie diverse",
+    "Per essere imparziali e credibili",
+    "Per ridurre il numero delle valutazioni"
+   ],
+   "a": 2,
+   "e": "È una sostanziale differenza tra le due schede. Quella descrittiva considera il riferimento alla categoria solo in cinque definizioni.",
+   "w": "Intro, Il riferimento alla categoria",
+   "u": [
+    "V2.6.0-026",
+    "V2.6.0-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché salire di una colonna in complessità/attrattiva conta più che salire in intensità olfattiva?",
+   "o": [
+    "Perché la complessità si valuta per prima e orienta le altre voci",
+    "Perché vale 1,5 punti invece di 0,5",
+    "Perché l'intensità non entra nel punteggio finale",
+    "Perché appartiene a una fase con un peso maggiore"
+   ],
+   "a": 1,
+   "e": "Le voci sono della stessa fase, ma hanno incidenza diversa. Il punteggio massimo non è uniforme: 15 per la prima, 5 per la seconda.",
+   "w": "Intro, Pesi diversi anche dentro le fasi - 6.2, Punteggi non uniformi - 6.5, Quanto vale lo scostamento",
+   "u": [
+    "V2.6.0-023",
+    "V2.6.2-005",
+    "V2.6.2-006",
+    "V2.6.5-004",
+    "V2.6.5-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vini hanno tutte le voci a 8. Il primo ha però 9 in equilibrio, il secondo 9 in armonia complessiva. Chi vince?",
+   "o": [
+    "Il primo, 81 a 80,5",
+    "Il secondo, 81 a 80,5",
+    "Nessuno, 81 pari",
+    "Il primo, 81,5 a 80,5"
+   ],
+   "a": 0,
+   "e": "L'equilibrio aggiunge 1 punto, l'armonia complessiva 0,5. Nella scheda a punti anche mezzo punto basta a premiare un vino.",
+   "w": "6.5, Quanto vale lo scostamento; Il metodo - Intro, La scheda a punti",
+   "u": [
+    "V2.6.5-003",
+    "V2.6.5-004",
+    "V2.6.5-005",
+    "V2.6.0-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tutte le voci a 8, tranne qualità/carattere complessivo a 10: che punteggio e che fascia?",
+   "o": [
+    "81,5, buono",
+    "82, buono",
+    "85, distinto",
+    "83, buono"
+   ],
+   "a": 3,
+   "e": "Tra la colonna dell'8 e quella del 10 ci sono due scostamenti da 1,5, cioè 3 punti. Il buono va da 80 a 84,9.",
+   "w": "6.5, Quanto vale lo scostamento - 6.6, Le fasce di punteggio",
+   "u": [
+    "V2.6.5-006",
+    "V2.6.6-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'aspetto di uno spumante contano spuma e bollicine, ma non il colore del vino.",
+   "a": false,
+   "e": "L'aspetto comprende anche limpidezza/luminosità e colore. Si aggiungono spuma, corona, catenelle, velocità di ascesa, grana e persistenza delle bollicine.",
+   "w": "6.1, Nel vino frizzante o spumante",
+   "u": [
+    "V2.6.1-004",
+    "V2.6.1-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vini fermi sono ugualmente limpidi e consistenti. Quale elemento può distinguerne di più l'aspetto?",
+   "o": [
+    "Il numero delle catenelle",
+    "La permanenza della spuma",
+    "La vivacità di una particolare tonalità",
+    "La grana delle bollicine"
+   ],
+   "a": 2,
+   "e": "Con la quantità di materia colorante, è un elemento più distintivo di limpidezza e consistenza. Le altre tre voci riguardano frizzanti e spumanti.",
+   "w": "6.1, Le voci più incisive; Nel vino frizzante o spumante",
+   "u": [
+    "V2.6.1-004",
+    "V2.6.1-005",
+    "V2.6.1-010",
+    "V2.6.1-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'eleganza si valuta sia nell'esame olfattivo sia in quello gusto-olfattivo.",
+   "a": true,
+   "e": "All'olfatto si unisce alla purezza, al gusto all'espressività. In entrambi i casi indica la raffinatezza.",
+   "w": "6.2, Le voci dell'esame olfattivo - 6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.2-002",
+    "V2.6.3-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce alla sua definizione.",
+   "p": [
+    [
+     "Intensità olfattiva",
+     "Potenza del profumo"
+    ],
+    [
+     "Intensità e struttura",
+     "Energia e solidità tattile del sorso"
+    ],
+    [
+     "Complessità/attrattiva",
+     "Varietà dei riconoscimenti e capacità di attrarre"
+    ],
+    [
+     "Qualità e carattere complessivo",
+     "Valutazione riassuntiva del valore finale"
+    ]
+   ],
+   "e": "L'intensità compare in due fasi con significati diversi: prima riguarda il profumo, poi il gusto-olfatto.",
+   "w": "6.2, Le voci dell'esame olfattivo - 6.3, Le voci dell'esame gusto-olfattivo - 6.4, Le voci delle considerazioni finali",
+   "u": [
+    "V2.6.2-001",
+    "V2.6.2-003",
+    "V2.6.3-001",
+    "V2.6.4-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è l'ordine corretto per usare la scheda a punti?",
+   "o": [
+    "Stimare il totale, poi distribuire le crocette tra le voci",
+    "Scegliere il valore di ogni voce, segnarlo con una crocetta, calcolare il totale",
+    "Segnare le crocette, scegliere la categoria, calcolare il totale",
+    "Leggere i numeri delle caselle, scegliere la colonna, segnare la crocetta"
+   ],
+   "a": 1,
+   "e": "Il valore si sceglie tra 7, 8, 9 e 10 in relazione alla categoria del vino. Il totale si calcola solo a scheda compilata.",
+   "w": "6.4, Come si compila; Gli altri numeri della scheda",
+   "u": [
+    "V2.6.4-011",
+    "V2.6.4-012",
+    "V2.6.4-013",
+    "V2.6.4-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I totali in basso nelle colonne sono indispensabili per ottenere il punteggio finale.",
+   "a": false,
+   "e": "Il punteggio si può ottenere anche sommando i numeri delle caselle prescelte. I totali servono, eventualmente, a velocizzare il calcolo.",
+   "w": "6.4, Due modi per arrivare al totale",
+   "u": [
+    "V2.6.4-016",
+    "V2.6.4-018"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,412 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Degustazione, servizio e abbinamento della birra",
+ "riga": "Il Sommelier - Cap. 9 La birra - Parte 3 di 3 - Lezione L11 Birra",
+ "argomenti": [
+  {
+   "ref": "9.8",
+   "titolo": "La degustazione",
+   "pagine": "pp. 301-308",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e i difetti principali; le tabelle dei profumi si consultano.",
+   "ricordare": "La sequenza è esame visivo (schiuma, colore, limpidezza), olfattivo (intensità, complessità, qualità) e gusto-olfattivo, sempre tenendo conto dello stile. La schiuma fa da strato isolante verso l'ossigeno; a grana fine e di grande persistenza è indice di qualità nella maggior parte dei casi. All'olfatto si inspira a bicchiere fermo appena versata la birra, senza rotazioni del calice. Difetti principali: cartone (nonenale, per pastorizzazione o invecchiamento in bottiglia eccessivi), cavolo cotto o mais (dimetil solfuro), burro (diacetile), aglio, cipolla e uova marce (composti solforati, soprattutto nella birra esposta alla luce). Dimetil solfuro ai livelli più delicati nelle Lager più semplici e diacetile a bassi livelli percettivi in Lager molto delicate e molto giovani sono tollerati. L'amaro è dovuto soprattutto ai prodotti di trasformazione delle resine amare del luppolo, il dolce ai cereali impiegati e agli zuccheri residui del malto non fermentati."
+  },
+  {
+   "ref": "9.9",
+   "titolo": "Il servizio",
+   "pagine": "p. 310",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria le due spillature e le temperature.",
+   "ricordare": "Spillatura belga: bicchiere inclinato di 45°, riempito in fretta e raddrizzato man mano che il livello sale; l'eccesso di schiuma si toglie con la spatola. Spillatura tedesca: circa 7 minuti a calice, in tre tempi (un terzo, due terzi, riempimento perfetto), con attese di 2-3 minuti affinché la schiuma si compatti. Temperature: Weizen 5-6 °C, American Lager 5-7 °C, Pilsner 7-8 °C, Lambic e derivate e Ale 8-10 °C, Bock e Stout 9-10 °C, Belgian Strong Ale 10-11 °C."
+  },
+  {
+   "ref": "9.10",
+   "titolo": "A ogni birra il suo bicchiere",
+   "pagine": "p. 311",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Calice stretto e alto: ideale per birre con aromi tenui e limitata struttura, con una colonna di schiuma stabile. Forma troncoconica, stretta verso l'alto: canalizza gli aromi; con un'apertura maggiore e le giuste dimensioni permette di degustare ogni tipologia. Tronco di cono rovesciato (pinta americana o inglese): provoca la dispersione degli aromi, ma quelli dei luppoli di un'American IPA si apprezzano comunque appieno. Per l'Associazione Italiana Sommelier il calice ufficiale per la degustazione delle birre è l'italiano TeKu®."
+  },
+  {
+   "ref": "9.11",
+   "titolo": "Birra e cibo",
+   "pagine": "p. 313",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "fuori programma ma utile; da capire i tre principi.",
+   "ricordare": "Gli abbinamenti si osservano secondo tre principi: contrapposizione, concordanza e valorizzazione. Struttura, intensità e persistenza del piatto devono concordare con quelle della birra. In genere le durezze della birra si bilanciano per contrapposizione con componenti morbide e avvolgenti del piatto; la dolcezza si abbina per concordanza con la dolcezza. La valorizzazione è un fenomeno di solito estraneo alle logiche cibo-vino; in rari casi alcune componenti amaricanti delle birre possono essere valorizzate da abbinamenti coraggiosi, in cui prevalgono le stesse sensazioni erbacee o amarognole."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Qual è per l'Associazione Italiana Sommelier il bicchiere migliore per la degustazione tecnica della birra?",
+   "o": [
+    "La pinta Boston",
+    "Il TeKu®",
+    "Il boccale tedesco",
+    "Il calice stretto e alto"
+   ],
+   "a": 1,
+   "e": "La sua svasatura fa durare più a lungo la schiuma nel calice: la birra è protetta da ossidazioni precoci e si osserva meglio.",
+   "w": "9.8, Il bicchiere per la degustazione",
+   "u": [
+    "V1.9.8-005",
+    "V1.9.8-006",
+    "V1.9.8-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La schiuma fa da strato isolante verso l'ossigeno dell'aria e preserva gli aromi della birra.",
+   "a": true,
+   "e": "L'effetto non è soltanto estetico. Una schiuma a grana fine e molto persistente è indice di qualità nella maggior parte dei casi.",
+   "w": "9.8.1, La schiuma: a che cosa serve; La schiuma: quantità e persistenza",
+   "u": [
+    "V1.9.8.1-006",
+    "V1.9.8.1-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il colore della birra dipende soprattutto dal lievito.",
+   "a": false,
+   "e": "Dipende quasi soltanto dal tipo di malto usato, da cui nascono birre chiare, ambrate e scure.",
+   "w": "9.8.1, Il colore",
+   "u": [
+    "V1.9.8.1-013",
+    "V1.9.8.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'esame olfattivo della birra si fa roteare il calice prima di annusare.",
+   "a": false,
+   "e": "Si fanno diverse inspirazioni appena versata la birra, a bicchiere fermo, per cogliere gli aromi più volatili. Il bouquet si valuta senza rotazioni.",
+   "w": "9.8.2, Come si esegue",
+   "u": [
+    "V1.9.8.2-001",
+    "V1.9.8.2-002",
+    "V1.9.8.2-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sostanza all'odore del difetto.",
+   "p": [
+    [
+     "Nonenale",
+     "Cartone"
+    ],
+    [
+     "Dimetil solfuro",
+     "Cavolo cotto o mais"
+    ],
+    [
+     "Diacetile",
+     "Burro"
+    ],
+    [
+     "3-Metil-2-buten-1-tiolo",
+     "Gusto di luce"
+    ]
+   ],
+   "e": "Gli off-flavour vengono da ossidazioni o da errori di produzione: per esempio pastorizzazione eccessiva per il nonenale, stagionatura troppo breve per il diacetile. Il gusto di luce colpisce le birre esposte alla luce.",
+   "w": "9.8.2, I sentori sgraditi (off-flavour); Cartone; Cavolo cotto o mais; Burro (diacetile); La tabella dei profumi e degli odori",
+   "u": [
+    "V1.9.8.2-038",
+    "V1.9.8.2-039",
+    "V1.9.8.2-044",
+    "V1.9.8.2-045",
+    "V1.9.8.2-048",
+    "V1.9.8.2-066",
+    "V1.9.8.2-075",
+    "V1.9.8.2-111"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per quale birra è famosa Dublino, con la sua acqua ricca di carbonato di calcio?",
+   "o": [
+    "IPA",
+    "Pilsner",
+    "Bitter",
+    "Stout"
+   ],
+   "a": 3,
+   "e": "Quell'acqua è perfetta per birre poco amaricate con il luppolo e con malti scuri acidificanti. La Pilsner boema nasce invece da un'acqua molto morbida.",
+   "w": "9.8.3, La sapidità e l'acqua",
+   "u": [
+    "V1.9.8.3-029",
+    "V1.9.8.3-030",
+    "V1.9.8.3-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa sono legati in particolare il corpo e la pienezza di una birra?",
+   "o": [
+    "All'estratto secco",
+    "All'anidride carbonica",
+    "Agli alcoli superiori",
+    "Agli oli essenziali del luppolo"
+   ],
+   "a": 0,
+   "e": "L'estratto secco è tutto ciò che rimane nel bicchiere una volta eliminati acqua e alcol.",
+   "w": "9.8.3, Corpo, pienezza e struttura",
+   "u": [
+    "V1.9.8.3-034",
+    "V1.9.8.3-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'effervescenza è più abbondante nelle Weizen che nelle Ale anglosassoni.",
+   "a": true,
+   "e": "Dipende dallo stile: è più abbondante nelle Weizen, media nelle Pilsner e più bassa nelle Ale anglosassoni.",
+   "w": "9.8.3, L'effervescenza",
+   "u": [
+    "V1.9.8.3-042",
+    "V1.9.8.3-043"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella spillatura belga l'eccesso di schiuma si toglie con una spatola.",
+   "a": true,
+   "e": "La spatola allontana le bolle grossolane in superficie e lascia vedere quelle più fini e compatte che stanno sotto.",
+   "w": "9.9, La spillatura belga",
+   "u": [
+    "V1.9.9-008",
+    "V1.9.9-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto tempo richiede circa la spillatura tedesca di un calice?",
+   "o": [
+    "45 secondi",
+    "2-3 minuti",
+    "7 minuti",
+    "15 minuti"
+   ],
+   "a": 2,
+   "e": "Più lunga della belga, l'altra tecnica tra le più famose, si divide in tre tempi. I 2-3 minuti sono la durata di una singola attesa, che serve a compattare la schiuma.",
+   "w": "9.9, La spillatura tedesca; Le due spillature",
+   "u": [
+    "V1.9.9-004",
+    "V1.9.9-010",
+    "V1.9.9-011",
+    "V1.9.9-012",
+    "V1.9.9-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di queste birre si serve più fredda?",
+   "o": [
+    "Stout",
+    "Weizen",
+    "Bock",
+    "Belgian Strong Ale"
+   ],
+   "a": 1,
+   "e": "La Weizen si serve a 5-6 °C. Stout e Bock stanno a 9-10 °C, la Belgian Strong Ale a 10-11 °C.",
+   "w": "9.9, Le temperature",
+   "u": [
+    "V1.9.9-022",
+    "V1.9.9-023",
+    "V1.9.9-025",
+    "V1.9.9-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La forma a tronco di cono rovesciato della pinta concentra gli aromi della birra.",
+   "a": false,
+   "e": "La massima apertura sta in alto e quindi gli aromi si disperdono. Quelli dei luppoli di un'American IPA sono però così forti da apprezzarsi comunque.",
+   "w": "9.10, Il tronco di cono rovesciato",
+   "u": [
+    "V1.9.10-012",
+    "V1.9.10-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il principio di abbinamento all'esempio.",
+   "p": [
+    [
+     "Concordanza",
+     "Birra dolce con un piatto dolce"
+    ],
+    [
+     "Contrapposizione",
+     "Durezze della birra con le componenti morbide del piatto"
+    ],
+    [
+     "Valorizzazione",
+     "Gueuze molto acida con insalata di patate e sottaceti"
+    ]
+   ],
+   "e": "La valorizzazione è di solito estranea alle logiche dell'abbinamento cibo-vino: mette insieme sensazioni dello stesso tipo, come acidità e gusto acidulo.",
+   "w": "9.11, La concordanza; La contrapposizione; La valorizzazione",
+   "u": [
+    "V1.9.11-004",
+    "V1.9.11-005",
+    "V1.9.11-006",
+    "V1.9.11-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il bicchiere alla sua caratteristica.",
+   "p": [
+    [
+     "Calice stretto e alto",
+     "Colonna di schiuma stabile, per birre con aromi tenui"
+    ],
+    [
+     "Bicchiere stretto verso l'alto",
+     "Canalizza gli aromi, come il calice ISO per il vino"
+    ],
+    [
+     "Pinta americana",
+     "Facile da afferrare, resistente e impilabile"
+    ],
+    [
+     "Boccale tedesco",
+     "Nato per i brindisi più vigorosi e le grandi sorsate"
+    ]
+   ],
+   "e": "Le forme si sono orientate via via in funzione degli stili. La pinta è diffusa per la sua praticità, il boccale è il tipico bicchiere dell'Oktoberfest.",
+   "w": "9.10, Dai corni alle forme ragionate; Il calice stretto e alto; I bicchieri di forma troncoconica; La pinta americana; Il boccale tedesco",
+   "u": [
+    "V1.9.10-002",
+    "V1.9.10-006",
+    "V1.9.10-007",
+    "V1.9.10-009",
+    "V1.9.10-015",
+    "V1.9.10-016",
+    "V1.9.10-017",
+    "V1.9.10-019",
+    "V1.9.10-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa dipende spesso l'aroma di frutta, più frequente nelle birre ad alta fermentazione?",
+   "o": [
+    "Dal malto torrefatto",
+    "Dai tannini del luppolo",
+    "Dai sali minerali dell'acqua",
+    "Dagli esteri"
+   ],
+   "a": 3,
+   "e": "Gli esteri si formano durante la fermentazione e la maturazione. In molte Lager l'aroma di frutta è più delicato.",
+   "w": "9.8.2, L'aroma di frutta",
+   "u": [
+    "V1.9.8.2-017",
+    "V1.9.8.2-018",
+    "V1.9.8.2-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può rendere prevalente l'astringenza in una birra?",
+   "o": [
+    "Luppoli di seconda scelta o acque troppo ricche di carbonati",
+    "Malti acidificanti o pause a temperature molto basse",
+    "Un'alta percentuale di frumento o l'aggiunta di frutta",
+    "Una stagionatura a freddo troppo breve o contaminazioni batteriche"
+   ],
+   "a": 0,
+   "e": "I sali carbonati favoriscono l'estrazione dei tannini dalle scorze del malto. L'astringenza moderata è una leggera secchezza gradita, quella eccessiva affatica il palato.",
+   "w": "9.8.3, L'astringenza",
+   "u": [
+    "V1.9.8.3-010",
+    "V1.9.8.3-011",
+    "V1.9.8.3-012",
+    "V1.9.8.3-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la famiglia di molecole ai sentori che dà.",
+   "p": [
+    [
+     "Lattoni",
+     "Noce di cocco"
+    ],
+    [
+     "Fenoli",
+     "Spezie, piante aromatiche e affumicato"
+    ],
+    [
+     "Pirazine",
+     "Cacao, cioccolato e rhum"
+    ],
+    [
+     "Metossipirazine",
+     "Profumi vegetali-erbacei penetranti"
+    ]
+   ],
+   "e": "I lattoni derivano dagli esteri. Pirazine e metossipirazine hanno nomi simili ma sentori diversi: cacao e cioccolato le prime, erba e vegetali le seconde.",
+   "w": "9.8.2, Le molecole degli odori",
+   "u": [
+    "V1.9.8.2-026",
+    "V1.9.8.2-027",
+    "V1.9.8.2-028",
+    "V1.9.8.2-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Berliner Weisse e Lambic l'acidità sostenuta viene dall'acido lattico prodotto da batteri.",
+   "a": true,
+   "e": "I batteri lattici possono essere aggiunti o svilupparsi naturalmente nel mosto. L'acidità è il carattere distintivo di queste due birre.",
+   "w": "9.8.3, Berliner Weisse e Lambic",
+   "u": [
+    "V1.9.8.3-019",
+    "V1.9.8.3-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una Barley Wine si degusta intorno ai 5 °C.",
+   "a": false,
+   "e": "Si degusta a 13-15 °C. I 5 °C sono la temperatura di una Blanche: il valore dipende sempre dallo stile.",
+   "w": "9.8, La temperatura",
+   "u": [
+    "V1.9.8-008",
+    "V1.9.8-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali birre indica lo schema degli abbinamenti per ostriche e crudità di mare senza aceto?",
+   "o": [
+    "Rauchbier e Brown Ale",
+    "Framboise, Kriek e Oud Bruin",
+    "Blanche, Porter e Stout",
+    "Dubbel, Tripel e Scotch Ale"
+   ],
+   "a": 2,
+   "e": "Rauchbier e Brown Ale sono indicate per il pesce affumicato, Framboise, Kriek e Oud Bruin per crostate e dolci alla frutta.",
+   "w": "9.11, Per approfondire",
+   "u": [
+    "V1.9.11-010",
+    "V1.9.11-011",
+    "V1.9.11-012",
+    "V1.9.11-026"
+   ]
+  }
+ ]
+}

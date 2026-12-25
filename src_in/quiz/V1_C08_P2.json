@@ -1,0 +1,436 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Disciplinari, DOP e IGP e le menzioni",
+ "riga": "Il Sommelier, vol. 1 - Cap. 8 Il vino e le sue leggi - Parte 2 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "8.4",
+   "titolo": "I disciplinari di produzione",
+   "pagine": "p. 250",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria gli elementi obbligatori.",
+   "ricordare": "Il disciplinare è l'insieme di norme che caratterizzano DOP e IGP e descrivono il vino, dal territorio di produzione alle caratteristiche che deve avere all'immissione sul mercato. Si propone insieme alla domanda di protezione, inoltrata in genere da un Consorzio di Tutela. Tra le altre cose deve stabilire: denominazione o indicazione geografica, zona, caratteristiche del vino con i titoli alcolometrici minimi, resa massima a ettaro, varietà di uve, forme di allevamento, potatura e pratiche colturali ammesse, condizioni di produzione, legame con il territorio, ente di certificazione. Può inoltre prevedere elementi secondari, seppure importanti: irrigazione di soccorso, deroghe per vinificare ed elaborare nelle immediate vicinanze della zona delimitata, periodo minimo d'invecchiamento e di affinamento, imbottigliamento in zona delimitata, capacità e chiusure dei recipienti."
+  },
+  {
+   "ref": "8.5",
+   "titolo": "DOP e IGP",
+   "pagine": "pp. 251-257",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.5.1",
+   "titolo": "Definizioni",
+   "pagine": "pp. 251-252",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "DOP: qualità dovuta esclusivamente all'ambiente geografico e ai suoi fattori naturali e umani, uve esclusivamente della zona, produzione, trasformazione ed elaborazione nell'area; IGP: uve della zona per almeno l'85%, produzione e/o trasformazione e/o elaborazione nell'area. Le DOP si dividono in DOCG e DOC, le IGP in Italia si chiamano IGT; soltanto le Denominazioni di Origine possono avere Sottozone."
+  },
+  {
+   "ref": "8.5.2",
+   "titolo": "La delimitazione delle zone di origine",
+   "pagine": "p. 252",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.5.3",
+   "titolo": "Il riconoscimento delle DOP e delle IGP",
+   "pagine": "pp. 253-254",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Riconoscimento: per la DOCG vini di particolare pregio, almeno 7 anni di DOC e rivendicazione nell'ultimo biennio da almeno il 51% dei soggetti, con almeno il 51% della superficie idonea; per la DOC zone già riconosciute, anche con denominazione diversa, o zona a IGT da almeno 5 anni e rivendicazione nell'ultimo biennio da almeno il 35% dei viticoltori, con almeno il 35% della produzione, mentre le nuove denominazioni sono ammesse soltanto con parere favorevole del Comitato Nazionale; per la IGT almeno il 20% dei viticoltori e il 20% della superficie con dichiarazione produttiva nell'ultimo biennio."
+  },
+  {
+   "ref": "8.5.4",
+   "titolo": "Analisi e certificazione",
+   "pagine": "pp. 254-255",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La certificazione positiva, condizione per usare DOCG e DOC, vale 180 giorni per le DOCG, 2 anni per le DOC, 3 anni per le DOC Liquorosi."
+  },
+  {
+   "ref": "8.5.5",
+   "titolo": "Classico, Riserva, Superiore, Gran Selezione, Novello e Passito (l. 238/2016)",
+   "pagine": "pp. 256-257",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Riserva, compreso l'eventuale affinamento: almeno 2 anni i rossi, 1 anno i bianchi, 1 anno gli spumanti in autoclave, 3 anni gli spumanti rifermentati in bottiglia; Superiore: resa inferiore di almeno il 10% e almeno 0,5% in volume di alcol in più, nelle uve e nel vino al consumo. Novello: in vendita al consumatore non prima delle ore 0,01 del 30 ottobre, con almeno il 30% di vino da macerazione carbonica di uva intera."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Chi presenta di solito il disciplinare di produzione?",
+   "o": [
+    "Il ministero",
+    "Un Consorzio di Tutela",
+    "La Commissione Europea",
+    "L'ente di certificazione"
+   ],
+   "a": 1,
+   "e": "Il disciplinare accompagna la domanda di protezione, inoltrata dal soggetto legittimato. È la raccolta di norme che caratterizza DOP e IGP e descrive il vino.",
+   "w": "8.4, Chi lo propone; Che cos'è",
+   "u": [
+    "V1.8.4-001",
+    "V1.8.4-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'irrigazione di soccorso è un elemento che ogni disciplinare deve stabilire.",
+   "a": false,
+   "e": "È solo un elemento secondario possibile, come l'invecchiamento minimo o l'imbottigliamento in zona. Vanno invece stabiliti, tra l'altro, nome, zona, resa massima, varietà di uve e legame con il territorio.",
+   "w": "8.4, Gli elementi secondari; Gli elementi da stabilire",
+   "u": [
+    "V1.8.4-004",
+    "V1.8.4-005",
+    "V1.8.4-008",
+    "V1.8.4-009",
+    "V1.8.4-012",
+    "V1.8.4-014",
+    "V1.8.4-015",
+    "V1.8.4-017",
+    "V1.8.4-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quante uve devono venire dalla zona geografica per un vino IGP?",
+   "o": [
+    "Il 100%",
+    "Almeno il 51%",
+    "Almeno l'85%",
+    "Almeno il 35%"
+   ],
+   "a": 2,
+   "e": "Nei vini DOP, invece, le uve devono venire esclusivamente dalla zona.",
+   "w": "8.5.1, L'Indicazione Geografica Protetta; La Denominazione di Origine Protetta",
+   "u": [
+    "V1.8.5.1-003",
+    "V1.8.5.1-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le Sottozone si possono indicare sia per le Denominazioni di Origine sia per le IGT.",
+   "a": false,
+   "e": "Comune, Frazione, Fattoria, Podere o Vigna sono possibili soltanto nelle Denominazioni di Origine. La Sottozona ha un nome specifico, è prevista espressamente nel disciplinare e ha una disciplina più rigida.",
+   "w": "8.5.2, Le Sottozone - 8.5.1, Vitigno e Sottozona",
+   "u": [
+    "V1.8.5.1-008",
+    "V1.8.5.2-003",
+    "V1.8.5.2-005",
+    "V1.8.5.2-006",
+    "V1.8.5.2-007"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la menzione in lingua al vino e al territorio.",
+   "p": [
+    [
+     "Landwein",
+     "IGP della provincia di Bolzano"
+    ],
+    [
+     "Kontrollierte und garantierte Ursprungsbezeichnung",
+     "DOCG della provincia di Bolzano"
+    ],
+    [
+     "Appellation d'origine contrôlée",
+     "DOC della Valle d'Aosta"
+    ],
+    [
+     "Kontrolirano poreklo",
+     "DOC di Trieste, Gorizia e Udine"
+    ]
+   ],
+   "e": "Bolzano usa menzioni in tedesco, la Valle d'Aosta in francese; Trieste, Gorizia e Udine hanno menzioni proprie.",
+   "w": "8.5.1, Le menzioni di singoli territori",
+   "u": [
+    "V1.8.5.1-018",
+    "V1.8.5.1-019",
+    "V1.8.5.1-020",
+    "V1.8.5.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da quanti anni un vino deve essere DOC per poter diventare DOCG?",
+   "o": [
+    "Almeno 3 anni",
+    "Almeno 5 anni",
+    "Almeno 10 anni",
+    "Almeno 7 anni"
+   ],
+   "a": 3,
+   "e": "Il vino deve essere giudicato di particolare pregio. Nell'ultimo biennio deve averlo rivendicato almeno il 51% di chi conduce i vigneti, e deve rappresentare almeno il 51% della superficie idonea.",
+   "w": "8.5.3, Come si diventa DOCG",
+   "u": [
+    "V1.8.5.3-005",
+    "V1.8.5.3-006",
+    "V1.8.5.3-007",
+    "V1.8.5.3-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la menzione alla quota di superficie rivendicata sotto la quale il ministero chiede la cancellazione.",
+   "p": [
+    [
+     "DOCG",
+     "35%"
+    ],
+    [
+     "DOC",
+     "20%"
+    ],
+    [
+     "IGT",
+     "10%"
+    ]
+   ],
+   "e": "Le percentuali si calcolano sulla media degli ultimi tre anni. La protezione si perde anche dopo tre anni consecutivi senza rivendicazioni.",
+   "w": "8.5.3, La cancellazione della protezione",
+   "u": [
+    "V1.8.5.3-022",
+    "V1.8.5.3-023",
+    "V1.8.5.3-024",
+    "V1.8.5.3-025",
+    "V1.8.5.3-026",
+    "V1.8.5.3-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto vale la certificazione di un vino DOCG?",
+   "o": [
+    "180 giorni",
+    "1 anno",
+    "2 anni",
+    "3 anni"
+   ],
+   "a": 0,
+   "e": "Per i vini DOC vale 2 anni e per i DOC Liquorosi 3 anni. Senza certificazione positiva la denominazione non si può usare.",
+   "w": "8.5.4, Quanto vale la certificazione",
+   "u": [
+    "V1.8.5.4-005",
+    "V1.8.5.4-006",
+    "V1.8.5.4-007",
+    "V1.8.5.4-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per DOCG e DOC i vini sottoposti a invecchiamento hanno un secondo controllo prima dell'imbottigliamento.",
+   "a": true,
+   "e": "L'analisi chimico-fisica e organolettica si fa al termine della vinificazione. Per i vini rifermentati o invecchiati si ripete alla fine della maturazione o dell'affinamento.",
+   "w": "8.5.4, L'analisi obbligatoria; Quando si fa il controllo",
+   "u": [
+    "V1.8.5.4-001",
+    "V1.8.5.4-003",
+    "V1.8.5.4-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina i vini all'invecchiamento minimo per la menzione Riserva.",
+   "p": [
+    [
+     "Rossi",
+     "2 anni"
+    ],
+    [
+     "Bianchi e spumanti in autoclave",
+     "1 anno"
+    ],
+    [
+     "Spumanti rifermentati in bottiglia",
+     "3 anni"
+    ]
+   ],
+   "e": "Nel periodo è compreso l'eventuale affinamento. Con un taglio di annate diverse si vende solo quando tutta la partita ha finito l'invecchiamento minimo.",
+   "w": "8.5.5, Riserva; Riserva e taglio di annate",
+   "u": [
+    "V1.8.5.5-008",
+    "V1.8.5.5-009",
+    "V1.8.5.5-010",
+    "V1.8.5.5-011",
+    "V1.8.5.5-012",
+    "V1.8.5.5-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa richiede la menzione Superiore?",
+   "o": [
+    "Solo uve dell'azienda imbottigliatrice",
+    "Resa più bassa di almeno il 10% e almeno 0,5% di alcol in più",
+    "Almeno 2 anni di invecchiamento, affinamento compreso",
+    "Uve della zona di origine più antica"
+   ],
+   "a": 1,
+   "e": "L'aumento del titolo riguarda sia le uve sia il vino al consumo. Superiore non si può abbinare a Novello né a Riserva.",
+   "w": "8.5.5, Superiore; Con che cosa non si abbina",
+   "u": [
+    "V1.8.5.5-014",
+    "V1.8.5.5-015",
+    "V1.8.5.5-016",
+    "V1.8.5.5-017",
+    "V1.8.5.5-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la Gran Selezione si usano solo uve di vigneti condotti dall'azienda imbottigliatrice.",
+   "a": true,
+   "e": "L'imbottigliamento può invece essere affidato a terzi. Se le uve vanno a una cooperativa, devono essere vinificate e imbottigliate separatamente.",
+   "w": "8.5.5, Gran Selezione",
+   "u": [
+    "V1.8.5.5-019",
+    "V1.8.5.5-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica la menzione Classico?",
+   "o": [
+    "Un vino invecchiato almeno 2 anni",
+    "Un metodo di spumantizzazione",
+    "La zona di origine più antica",
+    "Un vino da vigna singola"
+   ],
+   "a": 2,
+   "e": "Vale per i DOP non spumanti; per gli spumanti si usa Storico. La zona storica del Chianti Classico fu delimitata il 31 luglio 1932.",
+   "w": "8.5.5, Classico e Storico; Il caso del Chianti Classico",
+   "u": [
+    "V1.8.5.5-002",
+    "V1.8.5.5-003",
+    "V1.8.5.5-004",
+    "V1.8.5.5-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da quale data i vini Novelli possono essere venduti al consumatore?",
+   "o": [
+    "21 ottobre",
+    "30 ottobre",
+    "11 novembre",
+    "31 dicembre"
+   ],
+   "a": 1,
+   "e": "La vendita parte dalle ore 0,01 del giorno. Le spedizioni all'estero sono possibili già dal 21 ottobre, mentre l'imbottigliamento va chiuso entro il 31 dicembre dello stesso anno.",
+   "w": "8.5.5, Novello",
+   "u": [
+    "V1.8.5.5-031",
+    "V1.8.5.5-033",
+    "V1.8.5.5-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un Novello almeno l'85% del vino deve venire dalla macerazione carbonica di uva intera.",
+   "a": false,
+   "e": "La quota minima è del 30%. Il titolo alcolometrico minimo è dell'11%, il residuo zuccherino arriva al massimo a 10 g/l e l'annata va scritta in etichetta.",
+   "w": "8.5.5, La composizione del Novello",
+   "u": [
+    "V1.8.5.5-035",
+    "V1.8.5.5-036",
+    "V1.8.5.5-037",
+    "V1.8.5.5-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una zona senza alcun riconoscimento precedente chiede la DOC. Che cosa le serve in più?",
+   "o": [
+    "Almeno 5 anni di prova come vino generico",
+    "L'assenso dei Consorzi delle zone vicine",
+    "Il parere favorevole del Comitato Nazionale delle DOP e IGP",
+    "Il 51% della superficie iscritta allo schedario"
+   ],
+   "a": 2,
+   "e": "Di norma la DOC è riservata a zone già riconosciute o a IGT da almeno 5 anni. Per le nuove denominazioni serve prima il parere di questo organo del ministero delle Politiche Agricole.",
+   "w": "8.5.3, Le nuove denominazioni; Come si diventa DOC",
+   "u": [
+    "V1.8.5.3-010",
+    "V1.8.5.3-013",
+    "V1.8.5.3-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La menzione Vigna si può usare soltanto per i vini DOP.",
+   "a": true,
+   "e": "Le uve vengono dalla superficie che corrisponde al toponimo o al nome tradizionale. La menzione si rivendica nella denuncia annuale delle uve e richiede resa ridotta e vinificazione separata.",
+   "w": "8.5.5, Vigna",
+   "u": [
+    "V1.8.5.5-042",
+    "V1.8.5.5-043",
+    "V1.8.5.5-044",
+    "V1.8.5.5-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La menzione Passito è ammessa solo se le uve sono appassite in modo naturale.",
+   "a": false,
+   "e": "L'appassimento può avvenire anche in ambiente condizionato. La menzione Passito, o Vino passito, spetta ai vini DOP e IGP tranquilli.",
+   "w": "8.5.5, Passito e Vino passito",
+   "u": [
+    "V1.8.5.5-039",
+    "V1.8.5.5-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale compito spetta ai Consorzi di Tutela?",
+   "o": [
+    "Rilasciare il parere di conformità",
+    "Fissare le norme europee sulle DOP",
+    "Autorizzare gli organismi di controllo",
+    "Valorizzare, tutelare e promuovere il prodotto"
+   ],
+   "a": 3,
+   "e": "Sono riconosciuti dal ministero e hanno compiti consultivi e collaborativi; difendono anche le denominazioni dagli usi impropri. Il parere di conformità lo dà l'organismo incaricato dei controlli.",
+   "w": "8.5.4, Le altre disposizioni; Il parere di conformità",
+   "u": [
+    "V1.8.5.4-009",
+    "V1.8.5.4-015",
+    "V1.8.5.4-016",
+    "V1.8.5.4-017",
+    "V1.8.5.4-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella DOP qualità e caratteristiche del prodotto dipendono esclusivamente da un particolare ambiente geografico.",
+   "a": true,
+   "e": "Nell'ambiente rientrano i fattori naturali e quelli umani. Per la IGP basta che qualità, notorietà o altre caratteristiche siano attribuibili all'origine geografica.",
+   "w": "8.5.1, La Denominazione di Origine Protetta; L'Indicazione Geografica Protetta",
+   "u": [
+    "V1.8.5.1-002",
+    "V1.8.5.1-011"
+   ]
+  }
+ ]
+}

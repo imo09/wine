@@ -1,0 +1,795 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - I distillati",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parti P1-P6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 317",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La distillazione è un procedimento fisico che separa le componenti di un fermentato sfruttando, con il calore, i diversi punti di ebollizione; la fermentazione è invece un processo biochimico dovuto ai lieviti. Acquaviti è un termine usato correttamente per indicare in modo generico i distillati."
+  },
+  {
+   "ref": "10.1",
+   "titolo": "Storia della distillazione",
+   "pagine": "pp. 318-320",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Distillazione viene dal latino stilla, goccia; alambicco dall'arabo al-ambiq, alcol dall'arabo al-kohol. Le prime tracce della distillazione sono tra il VII e il VI secolo a.C. La Scuola Salernitana è la prima vera istituzione medica universitaria del mondo occidentale. Arnaldo da Villanova studiò la possibilità di ricavare medicamenti dal vino. Il primo sistema a colonna, primordiale, è l'Idra a Sette Teste di Giovanni Battista Della Porta; nel mondo anglosassone la colonna continua si chiama Coffey still, e la macchina fu messa a punto dall'irlandese Aeneas Coffey."
+  },
+  {
+   "ref": "10.2",
+   "titolo": "Le basi della distillazione",
+   "pagine": "pp. 320-321",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il metanolo bolle a circa 64 °C e va eliminato prima; l'alcol etilico evapora a 78,4 °C e l'acqua a 100 °C. In questo intervallo, in cui devono entrare in gioco tutte le componenti aromatiche, è possibile ottenere il prodotto di migliore qualità. Maggiore è l'altitudine, minore è il punto di ebollizione; il sottovuoto funziona sullo stesso principio."
+  },
+  {
+   "ref": "10.3",
+   "titolo": "Le fasi della produzione di un distillato",
+   "pagine": "pp. 321-322",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Le fasi sono la preparazione del mosto, la fermentazione e la distillazione. Dalla frutta si ottiene subito un succo ricco di zuccheri semplici; cereali e patate, ricchissimi di amido, richiedono prima l'azione di enzimi. In un range di temperatura determinato i lieviti trasformano gli zuccheri in alcol etilico e numerose altre sostanze. La distillazione concentra l'alcol dal 5-15% al 60-94%."
+  },
+  {
+   "ref": "10.4",
+   "titolo": "Le principali tecniche di distillazione",
+   "pagine": "pp. 325-329",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La distillazione può essere discontinua, con l'alambicco, e continua, con due colonne di acciaio: analizzatore e rettificatore. L'alambicco discontinuo ha caldaia (di solito in rame), bruciatore, capitello, collo di cigno e serpentina. Si scalda a fuoco diretto (fermentato liquido), a bagnomaria (zuccheri residui) o a vapore (componenti solide). Il mastro distillatore separa le teste, preleva il cuore e scarta le code. La discontinua dà un carattere personale e non replicabile; la continua è più veloce e dà un distillato senza difetti, ma appiattito e privo di carattere. Una settimana di continua equivale ad almeno un mese di discontinua."
+  },
+  {
+   "ref": "10.5",
+   "titolo": "La stabilizzazione",
+   "pagine": "pp. 329-331",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire; da sapere i numeri.",
+   "ricordare": "Il grado alcolico si riduce soltanto con una dose giusta e misurata di acqua demineralizzata oppure deionizzata e povera di sali minerali. L'alcolometro funziona per differenza di peso tra acqua e alcol e le misurazioni dovrebbero essere fatte a 15 °C. Per stabilizzare un distillato lo si può raffreddare fino a -20 °C e poi filtrare. Prima della messa in commercio le leggi consentono l'aggiunta di zucchero e, per correggere il colore, di caramello o zucchero bruciato. La part des anges è la naturale dispersione dell'alcol verso il cielo; full proof è un distillato che non ha subito la riduzione di alcol. Dal legno vengono, tra l'altro, tannini, caratteristiche amaricanti (cumarine), note dolci (vanillina, lattoni) e complessi aromatici speziati (fenoli)."
+  },
+  {
+   "ref": "10.6",
+   "titolo": "La degustazione",
+   "pagine": "pp. 332-335",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria la tecnica e le temperature.",
+   "ricordare": "Avvicinare subito il naso è la prima cosa da non fare con un distillato. Con l'esame visivo si valutano trasparenza, limpidezza, intensità, vivezza e tonalità del colore; il colore può derivare soltanto dall'invecchiamento o dall'aggiunta, consentita, di caramello o zucchero bruciato. Il calice si può avvicinare per fasi: all'altezza del cuore, in molti casi, sentori vegetali; al mento, in genere, sentori più dolci e maturi, con componenti fruttate che possono diventare dominanti; all'orlo la complessità, fino al goût de rancio. In bocca le tecniche citate sono la diluizione progressiva con acqua privata di minerali e la piccolissima porzione «masticata», che provoca una copiosa salivazione. Le temperature di servizio vanno da 0-4 °C per la vodka a 18-20 °C per brandy importanti, cognac, armagnac e alcuni rum molto invecchiati."
+  },
+  {
+   "ref": "10.7",
+   "titolo": "Le materie di origine",
+   "pagine": "pp. 337-339",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "fuori programma ma utile; la tabella si consulta.",
+   "ricordare": "La distillazione può esistere dovunque ci siano zucchero e acqua; i distillati si suddividono per origine: vegetale, vinicola, cerealicola, frutticola o animale. Dal vino vengono Armagnac, Brandy, Cognac e Pisco; dalle vinacce Grappa, Bagaceira, Marc, Orujo e molti altri. La vodka si realizza soprattutto con cereali, ma dal 2008 può partire da qualsiasi prodotto di origine agricola. Lo Jenever, dall'Olanda, è il padre del moderno gin. Dall'agave si ottengono, tra gli altri, Tequila e Mezcal (Messico); dalla canna da zucchero Rum-Rhum-Ron (area caraibica) e Cachaça/Pinga (Brasile)."
+  },
+  {
+   "ref": "10.8",
+   "titolo": "Distillati di vino",
+   "pagine": "pp. 341-357",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria Cognac e Armagnac; il resto da capire.",
+   "ricordare": "Il Cognac nasce tra la Charente e la Charente Marittime, da vigneti coltivati per il 98% a ugni blanc, e si distilla solo in alambicco charentais, in due fasi: première chauffe e bonne chauffe. Il distillato può avere al massimo il 72,4% di alcol e diventa Cognac dopo 24 mesi d'invecchiamento, a partire dal 1° aprile dell'anno successivo alla vendemmia. Il Fine Champagne unisce acqueviti di Grande e Petite Champagne, con un minimo del 50% dalla Grande Champagne. Le categorie del Cognac guardano sempre alla botte più giovane: VS almeno 2 anni, VSOP almeno 4, XO almeno 10 dal 2018 in poi, XXO almeno 14. L'Armagnac nasce in Guascogna, nelle zone Bas-Armagnac (considerata la migliore), Ténarèze e Haut-Armagnac; la quasi totalità si distilla con l'armagnaçais, continuo a colonna, il 5% con l'ancestral, discontinuo. Le sue categorie, sempre riferite alla botte più giovane: Tre Stelle o VS almeno 24 mesi, VSOP almeno 4 anni, XO 10 anni dal 2018, Hors d'Age più di 10 anni. Il Cognac è sempre un assemblaggio di più botti, l'Armagnac è spesso millesimato. Brandy è la dizione generica del distillato di vino; in Spagna ha due IG, Jerez e Penedès, e nessun disciplinare, spagnolo o italiano, limita i vitigni. Le sigle spagnole: Reserva, invecchiamento medio superiore a 1 anno; Gran Reserva, superiore a 3 anni; Extra Or, superiore ai 5 anni. Nel metodo Solera, usato per alcuni brandy spagnoli, il distillato entra nella sobretala, in alto, scende per le criadera e si preleva dalla solera, a terra. Il limite degli zuccheri è di 35 g/l a Jerez, 20 g/l nel Penedès e in Italia. Il brandy italiano è stato sancito dal punto di vista legislativo solo nel 1951 e può venire anche solo da distillazione continua, con un massimo del 94,8% in alcol. Il Pisco, prodotto in Perù e in Cile, nasce dal vino o dal mosto verde; quello peruviano è soltanto da distillazione discontinua, quello cileno anche in colonna."
+  },
+  {
+   "ref": "10.9",
+   "titolo": "Distillati di origine vitivinicola: dalle vinacce e dall'uva",
+   "pagine": "pp. 358-362",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La grappa è un distillato di vinacce da uve prodotte e vinificate in Italia, e si può distillare solo in Italia e nel Canton Ticino. Le vinacce sono vergini (vinificazione in bianco), semifermentate o semivergini (come in rosato), fermentate (vinificazioni in rosso). Per invecchiamento: giovane o bianca, di solito 3-6 mesi in acciaio; vecchia o invecchiata, minimo 12 mesi in legno; stravecchia, minimo 18 mesi. È monovitigno con almeno l'85% del vitigno nominato; lo zucchero invertito o saccarosio ha un massimo di 20 g/l, mentre il 2% in volume di caramello o altre sostanze autorizzate vale solo per grappe con invecchiamento dichiarato di almeno 1 anno. Si serve nel calice a tulipano stretto: più è giovane, più bassa può essere la temperatura, comunque non inferiore agli 8-10 °C per un prodotto di buona qualità; si arriva a 16-18 °C per grappe molto evolute, da distillazione attenta e destinata a prodotti di alta gamma. L'acquavite d'uva sta esattamente a metà tra brandy e grappa: viene da mosti fermentati o parzialmente fermentati, con il concorso della buccia degli acini. Il d.m. 20 ottobre 1984 parla di mosto fermentato di uve fresche in presenza delle parti solide dei grappoli e la classifica nei distillati di frutta."
+  },
+  {
+   "ref": "10.10",
+   "titolo": "Distillati di origine cerealicola",
+   "pagine": "pp. 362-386",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria le regole; le regioni e i marchi sono fuori programma ma utili.",
+   "ricordare": "Il whisky viene da mosto di cereali maltati, con o senza altri cereali anche non maltati, si distilla a meno di 94,8% di alcol e invecchia almeno 3 anni in fusti di legno di capacità inferiore ai 700 litri; edulcorarlo è vietato. Si scrive whiskey per Irlanda e Stati Uniti, whisky per tutte le altre aree. Il Single Malt scozzese è fatto solo con acqua e malto d'orzo, in una singola distilleria e soltanto in alambicco discontinuo di rame; gli anni in etichetta, se indicati, sono sempre quelli della botte più giovane. La torba dà ben poco calore ma molto fumo, che usato al posto dell'aria calda per essiccare l'orzo dopo il germogliamento dà la fumosità torbata. Nell'Irish Whiskey la tripla distillazione è molto diffusa, soprattutto negli anni passati, e in Scozia è quasi del tutto assente. Il Bourbon ha almeno il 51% di mais, Corn e Rye Whiskey l'80% rispettivamente di mais e di segale. La vodka è un distillato neutro e incolore, qualunque ne siano l'origine e la materia prima, con titolo alcolometrico minimo di 37,5%; edulcorarla è possibile soltanto dal 2019. Il gin non è un distillato di ginepro, ma un'acquavite di base pressoché neutra, aromatizzata con bacche di ginepro e altri botanicals. Nella macerazione gli aromatizzanti stanno nell'alcol, direttamente o in sacchetti di cotone; nell'infusione stanno in sacchetti sospesi sopra l'alcol o su piani forati sovrastanti la caldaia, e i vapori idroalcolici ne liberano le parti aromatiche. Il Compound G è il solo caso in cui, per realizzare il gin, la ridistillazione non è necessaria. Il London Gin è un distilled gin senza aromatizzanti o coloranti di origine artificiale, con edulcorazione fino a 5 g/l al massimo. Lo Sloe Gin è un liquore, con almeno il 25% di alcol e almeno 100 g/l di edulcorazione."
+  },
+  {
+   "ref": "10.11",
+   "titolo": "Distillati di altre materie prime",
+   "pagine": "pp. 387-401",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria le categorie; la storia è fuori programma ma utile.",
+   "ricordare": "Il Calvados è un'acquavite di mele e in parte anche di pere, della Normandia, con tre classificazioni AOC: Pays d'Auge, con doppia distillazione obbligatoria in alambicco discontinuo e almeno 2 anni in botti di rovere; Calvados, con il 100% di mele e almeno 2 anni; Domfrontais, con almeno il 30% di pere da sidro nel prodotto base, secondo la tradizione della zona, e almeno 3 anni in botti di rovere. Secondo la regolamentazione europea la prima distinzione tra i rum è tra agricolo, fatto proprio con la pianta della canna da zucchero, e industriale, fatto con la melassa. L'invecchiamento del rum è normato soltanto nelle produzioni di estrazione francese: in Martinica e in Guadalupe serve almeno 1 anno per dirsi invecchiato e almeno 3 anni in botti per la definizione Vieux. Il tequila si produce soltanto nella regione messicana di Jalisco, con almeno il 51% di Agave azul tequilera Weber e nessun'altra varietà di agave; se l'agave blu è usata in modo esclusivo si scrive tequila 100% de Agave o Puro Agave. Il mezcal si produce in più stati del Messico da una o più delle oltre 250 specie di agave presenti nell'area, e il disciplinare lo divide in Mezcal, Mezcal Artesanal e Mezcal Ancestral, con restrizioni progressive. Tutti i tequila potrebbero essere mezcal, ma non il contrario."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Perché il metanolo si elimina all'inizio della distillazione, con le teste?",
+   "o": [
+    "Perché è più pesante dell'acqua",
+    "Perché è più volatile dell'alcol etilico",
+    "Perché si forma soltanto nelle code",
+    "Perché lo trattiene il rame della caldaia"
+   ],
+   "a": 1,
+   "e": "Bolle a circa 64 °C, prima dei 78,4 °C dell'alcol etilico. Una parte finisce così nelle frazioni più volatili, che vanno all'industria.",
+   "w": "10.2, Il metanolo; L'intervallo utile - 10.4.1, La testa",
+   "u": [
+    "V1.10.2-002",
+    "V1.10.2-008",
+    "V1.10.2-009",
+    "V1.10.4.1-031",
+    "V1.10.4.1-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale materia prima richiede l'azione di enzimi prima di poter fermentare?",
+   "o": [
+    "Uva",
+    "Mele",
+    "Pere",
+    "Patate"
+   ],
+   "a": 3,
+   "e": "Patate e cereali sono ricchissimi di amido, un polisaccaride complesso. La frutta dà invece subito un succo con zuccheri semplici.",
+   "w": "10.3, La preparazione da cereali e patate; La preparazione dalla frutta",
+   "u": [
+    "V1.10.3-002",
+    "V1.10.3-003",
+    "V1.10.3-004",
+    "V1.10.3-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per i distillati di grande pregio si ricorre spesso alla doppia distillazione?",
+   "o": [
+    "Prima si disalcola il fermentato, poi si concentra l'alcol",
+    "Prima si toglie il colore, poi si aggiungono gli aromi",
+    "Prima si eliminano gli zuccheri residui, poi si scarta il cuore",
+    "Prima si riduce il grado, poi si filtra a freddo"
+   ],
+   "a": 0,
+   "e": "Il vino ha in genere il 12-15% di alcol e il resto della componente acquosa ne alza molto il punto di evaporazione. Per alcuni whiskey irlandesi la distillazione è addirittura tripla.",
+   "w": "10.4.1, Perché isolare l'alcol è difficile; La doppia distillazione",
+   "u": [
+    "V1.10.4.1-019",
+    "V1.10.4.1-020",
+    "V1.10.4.1-021",
+    "V1.10.4.1-022",
+    "V1.10.4.1-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un distillato da colonna continua è senza difetti, ma ha meno carattere di uno da alambicco discontinuo.",
+   "a": true,
+   "e": "La discontinua lascia una firma esclusiva, legata al contatto con il rame di quell'alambicco. La continua appiattisce il distillato.",
+   "w": "10.4, Una scelta che resta - 10.4.2, Perché si usa ancora la discontinua; I limiti e gli usi della continua",
+   "u": [
+    "V1.10.4-002",
+    "V1.10.4.2-024",
+    "V1.10.4.2-026",
+    "V1.10.4.2-027",
+    "V1.10.4.2-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica l'espressione «full proof»?",
+   "o": [
+    "Un distillato invecchiato oltre 10 anni",
+    "Un distillato stabilizzato a -20 °C",
+    "Un distillato senza riduzione di alcol",
+    "Un distillato edulcorato"
+   ],
+   "a": 2,
+   "e": "L'espressione si sente o si legge in rare occasioni. Tra i rum i prodotti a tutto alcol si chiamano overproof.",
+   "w": "10.5, Proof e full proof - 10.11.2, Gli overproof",
+   "u": [
+    "V1.10.5-015",
+    "V1.10.11.2-113"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In ambiente tropicale il rum invecchia spesso in molto meno tempo di uno Scotch Whisky.",
+   "a": true,
+   "e": "Clima, temperatura e umidità incidono sul tempo che serve a un distillato. In alcuni ambienti estremi del rum evapora però anche il 6-8% ogni anno.",
+   "w": "10.5, Il luogo di invecchiamento - 10.11.2, Gli ambienti estremi",
+   "u": [
+    "V1.10.5-033",
+    "V1.10.5-034",
+    "V1.10.11.2-083"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un distillato mai passato in legno è ambrato: da dove viene il colore?",
+   "o": [
+    "Dal rame dell'alambicco",
+    "Dal caramello aggiunto",
+    "Dalla refrigerazione",
+    "Dall'acqua di riduzione"
+   ],
+   "a": 1,
+   "e": "Alla produzione tutti i distillati sono trasparenti: senza invecchiamento il colore può venire solo da caramello o zucchero bruciato. È il caso del tequila Joven o Oro.",
+   "w": "10.6, Esame visivo: la trasparenza di partenza; Esame visivo: il colore - 10.11.3, Le categorie del tequila",
+   "u": [
+    "V1.10.6-003",
+    "V1.10.6-009",
+    "V1.10.11.3-041"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il goût de rancio si coglie tenendo il calice all'altezza del cuore.",
+   "a": false,
+   "e": "A quella distanza si colgono l'essenza aromatica e spesso sentori vegetali. Il goût de rancio, massimo grado di complessità nell'evoluzione, emerge con il naso all'orlo.",
+   "w": "10.6, Esame olfattivo: la tecnica a fasi; Il goût de rancio",
+   "u": [
+    "V1.10.6-023",
+    "V1.10.6-024",
+    "V1.10.6-027",
+    "V1.10.6-028",
+    "V1.10.6-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il servizio adatto a un Cognac XO?",
+   "o": [
+    "Calice a tulipano stretto a 6-8 °C",
+    "Balloon riscaldato sulla fiamma a 16-18 °C",
+    "Balloon a stelo lungo a 10-12 °C",
+    "Balloon a stelo corto sul palmo, a 18-20 °C"
+   ],
+   "a": 3,
+   "e": "Lo stelo corto fa adagiare il bevante sul palmo della mano. Il riscaldamento artificiale farebbe evaporare in pochi secondi alcol e aromi.",
+   "w": "10.6, tabella delle temperature di servizio - 10.8.3, La degustazione; Il riscaldamento artificiale e violento",
+   "u": [
+    "V1.10.6-058",
+    "V1.10.8.3-072",
+    "V1.10.8.3-073",
+    "V1.10.8.3-075",
+    "V1.10.8.3-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale differenza c'è tra la distillazione del Cognac e quella dell'Armagnac?",
+   "o": [
+    "Il Cognac è discontinuo in due fasi, l'Armagnac quasi tutto a colonna",
+    "Il Cognac è quasi tutto a colonna, l'Armagnac soltanto discontinuo in due fasi",
+    "Il Cognac è a colonna, l'Armagnac in tre passaggi",
+    "Nessuna: entrambi usano soltanto lo charentais"
+   ],
+   "a": 0,
+   "e": "Per il Cognac lo charentais è d'obbligo. L'Armagnac fa il 95% con l'armagnaçais, in un'unica distillazione, e il 5% con l'ancestral, discontinuo.",
+   "w": "10.8.1, L'alambicco charentais; elenco delle due fasi di distillazione - 10.8.2, elenco dei due alambicchi",
+   "u": [
+    "V1.10.8.1-079",
+    "V1.10.8.1-085",
+    "V1.10.8.2-040",
+    "V1.10.8.2-041",
+    "V1.10.8.2-042",
+    "V1.10.8.2-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Cognac e nello Scotch l'età dichiarata si riferisce alla botte più giovane dell'assemblaggio.",
+   "a": true,
+   "e": "Vale anche per l'Armagnac e l'Irish Whiskey. Per lo Scotch è perfino vietato menzionare le botti di gran lunga più vecchie.",
+   "w": "10.8.1, La botte più «giovane» - 10.8.2, La classificazione dell'Armagnac - 10.10.1, L'età in etichetta; Blend ed età",
+   "u": [
+    "V1.10.8.1-115",
+    "V1.10.8.2-064",
+    "V1.10.10.1-069",
+    "V1.10.10.1-070",
+    "V1.10.10.1-179"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia condivide il metodo Solera?",
+   "o": [
+    "Cognac e Calvados",
+    "Grappa e acquavite d'uva",
+    "Brandy spagnolo e marsala",
+    "Bourbon e Scotch"
+   ],
+   "a": 2,
+   "e": "È l'invecchiamento continuo su file di botti a piramide. Vi rimandano anche i termini Reserva e Gran Reserva dei ron di scuola spagnola.",
+   "w": "10.8.3, Il metodo Solera; La piramide di botti - 10.11.2, I ron di scuola spagnola",
+   "u": [
+    "V1.10.8.3-029",
+    "V1.10.8.3-030",
+    "V1.10.8.3-032",
+    "V1.10.11.2-097"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Pisco nasce da un vino, ma non si può assimilare ai brandy.",
+   "a": true,
+   "e": "Gli manca il periodo di affinamento. In Cile può essere previsto l'invecchiamento in botte, che in genere non supera i 2 anni.",
+   "w": "10.8.4, Che cos'è; Il Pisco cileno",
+   "u": [
+    "V1.10.8.4-005",
+    "V1.10.8.4-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa ci si deve aspettare dalle vinacce vergini di un vitigno aromatico?",
+   "o": [
+    "Molti tannini verdi e molto alcol",
+    "Molti aromi varietali e poco alcol",
+    "Note di vaniglia e molto zucchero",
+    "Pochi aromi e fermentazione già avvenuta"
+   ],
+   "a": 1,
+   "e": "Le vergini non hanno fermentato, perché vengono dalla vinificazione in bianco. Gli zuccheri stavano soprattutto nella polpa, quindi ai lieviti resta poco da trasformare.",
+   "w": "10.9.1, Le vinacce da vinificazione in bianco; I tre tipi di vinacce",
+   "u": [
+    "V1.10.9.1-024",
+    "V1.10.9.1-025",
+    "V1.10.9.1-026",
+    "V1.10.9.1-028",
+    "V1.10.9.1-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per scaldare le vinacce della grappa il fuoco diretto è il metodo più adatto.",
+   "a": false,
+   "e": "La vinaccia è solida e si brucerebbe: servono caldaie a vapore o il bagnomaria. Il fuoco diretto è possibile solo sommergendola in acqua.",
+   "w": "10.9.1, Evitare le bruciature - 10.4.1, elenco dei tre modi di riscaldare",
+   "u": [
+    "V1.10.9.1-039",
+    "V1.10.9.1-040",
+    "V1.10.9.1-041",
+    "V1.10.4.1-013",
+    "V1.10.4.1-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue soprattutto grappa, acquavite d'uva e brandy?",
+   "o": [
+    "Il tempo di invecchiamento",
+    "Il paese di produzione",
+    "Il tipo di alambicco",
+    "La materia da cui si parte"
+   ],
+   "a": 3,
+   "e": "La grappa viene da vinacce, il brandy dal vino. L'acquavite d'uva sta a metà: parte da mosti fermentati, anche solo in parte, con la buccia degli acini.",
+   "w": "10.8.3, Che cos'è - 10.9.1, Che cos'è - 10.9.2, A metà tra brandy e grappa; La definizione",
+   "u": [
+    "V1.10.8.3-001",
+    "V1.10.9.1-001",
+    "V1.10.9.2-001",
+    "V1.10.9.2-004",
+    "V1.10.9.2-006",
+    "V1.10.9.2-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno Scotch sa di fumo, con evidenti tratti iodati e salmastri: quale torba suggerisce?",
+   "o": [
+    "Quella delle isole, ricca di alghe e salsedine",
+    "Quella dell'entroterra, vegetale e legnosa",
+    "Quella irlandese, usata per i whiskey",
+    "Quella delle Lowlands, intensa in tutti i whisky"
+   ],
+   "a": 0,
+   "e": "Le torbe dell'entroterra danno sensazioni vegetali, legnose e terragne. L'Irlanda ha torba ma non produce whiskey torbati, e nelle Lowlands i torbati sono pochi.",
+   "w": "10.10.1, Le torbe non sono tutte uguali; Dove si trova; Le regioni dello Scotch",
+   "u": [
+    "V1.10.10.1-108",
+    "V1.10.10.1-119",
+    "V1.10.10.1-126",
+    "V1.10.10.1-127"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto deve invecchiare almeno un prodotto venduto in Europa come Bourbon Whiskey?",
+   "o": [
+    "3 mesi",
+    "24 mesi",
+    "36 mesi",
+    "48 mesi"
+   ],
+   "a": 2,
+   "e": "Vale la normativa comunitaria, più severa del minimo generale di 3 mesi. Superati i 48 mesi il Bourbon può scrivere Bottle in bond.",
+   "w": "10.10.1, Il Bourbon in Europa; I tempi di invecchiamento; Bottle in bond",
+   "u": [
+    "V1.10.10.1-197",
+    "V1.10.10.1-202",
+    "V1.10.10.1-204"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nessun disciplinare impone o vieta l'invecchiamento della vodka.",
+   "a": true,
+   "e": "Sul mercato oggi compare come azione di marketing. Ha però radici storiche: in Polonia si metteva da parte un barile alla nascita di un figlio.",
+   "w": "10.10.2, L'invecchiamento",
+   "u": [
+    "V1.10.10.2-018",
+    "V1.10.10.2-024",
+    "V1.10.10.2-026",
+    "V1.10.10.2-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa caratterizza un Compound Gin?",
+   "o": [
+    "La doppia distillazione in pot still",
+    "La miscelazione senza ridistillare",
+    "Il passaggio dei vapori sui botanicals",
+    "L'invecchiamento da 1 a 3 anni in rovere"
+   ],
+   "a": 1,
+   "e": "All'alcol neutro si uniscono concentrati di aromi o essenze artificiali. È il solo caso in cui il gin non ha bisogno di ridistillazione.",
+   "w": "10.10.3, Il Compound G; Blended Gin",
+   "u": [
+    "V1.10.10.3-061",
+    "V1.10.10.3-063",
+    "V1.10.10.3-086"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo Sloe Gin è un gin a pieno titolo alcolico usato sulle navi inglesi.",
+   "a": false,
+   "e": "Quello è il Navy Strenght. Lo Sloe Gin è un liquore di prugne selvatiche in infusione nel gin, con almeno il 25% di alcol e 100 g/l di edulcorazione.",
+   "w": "10.10.3, Sloe Gin; Navy Strenght",
+   "u": [
+    "V1.10.10.3-081",
+    "V1.10.10.3-101",
+    "V1.10.10.3-103",
+    "V1.10.10.3-104"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue il rum industriale da quello agricolo?",
+   "o": [
+    "Il colore più scuro",
+    "L'invecchiamento sempre più lungo",
+    "L'origine fuori dai Caraibi",
+    "La melassa al posto della pianta"
+   ],
+   "a": 3,
+   "e": "L'agricolo parte dalla pianta ammostata, da cui il vesou, e di solito è distillato in discontinuo. L'industriale fa fermentare la melassa e va in colonna.",
+   "w": "10.11.2, Rum agricolo e rum industriale; La lavorazione del rum agricolo; La lavorazione del rum industriale",
+   "u": [
+    "V1.10.11.2-052",
+    "V1.10.11.2-054",
+    "V1.10.11.2-055",
+    "V1.10.11.2-056",
+    "V1.10.11.2-058",
+    "V1.10.11.2-061"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa garantisce in etichetta un tequila «100% de Agave»?",
+   "o": [
+    "L'uso esclusivo dell'agave blu",
+    "Almeno 12 mesi in botte",
+    "La cottura in forni sotterranei",
+    "L'uso di più varietà di agave"
+   ],
+   "a": 0,
+   "e": "Senza questa dicitura basta il 51% di agave blu. Il resto viene da altre materie fermentescibili, soprattutto canna da zucchero.",
+   "w": "10.11.3, La base del tequila",
+   "u": [
+    "V1.10.11.3-009",
+    "V1.10.11.3-010",
+    "V1.10.11.3-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché tutti i tequila potrebbero essere mezcal, ma non il contrario?",
+   "o": [
+    "Il mezcal è sempre invecchiato, il tequila mai",
+    "Il mezcal ammette solo l'agave blu",
+    "Il tequila è vincolato a una zona e a un'agave",
+    "Il tequila non si distilla, il mezcal sì"
+   ],
+   "a": 2,
+   "e": "Il tequila si fa solo a Jalisco con l'agave blu, il mezcal in più stati con oltre 250 specie possibili. È un rapporto simile a quello tra Cognac e brandy.",
+   "w": "10.11.3, Due nomi, due prodotti; Il tequila; Il mezcal; Mezcal e tequila",
+   "u": [
+    "V1.10.11.3-001",
+    "V1.10.11.3-002",
+    "V1.10.11.3-004",
+    "V1.10.11.3-005",
+    "V1.10.11.3-006",
+    "V1.10.11.3-007",
+    "V1.10.11.3-054"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il personaggio al suo contributo alla distillazione.",
+   "p": [
+    [
+     "Zosimo di Panopoli",
+     "Distillazione per purificare i metalli vili"
+    ],
+    [
+     "Arnaldo da Villanova",
+     "Fortificazione del vino contro acescenza e muffe"
+    ],
+    [
+     "Giovanni Battista Della Porta",
+     "Idra a Sette Teste, primo sistema a colonna"
+    ],
+    [
+     "Aeneas Coffey",
+     "Macchina efficiente per la distillazione continua"
+    ]
+   ],
+   "e": "Si va dal forse primo alchimista della storia fino all'irlandese che dà il nome alla Coffey still. Della Porta era scienziato e alchimista napoletano.",
+   "w": "10.1, Zosimo di Panopoli e l'alchimia; Arnaldo da Villanova; Verso la colonna; La Coffey still",
+   "u": [
+    "V1.10.1-019",
+    "V1.10.1-020",
+    "V1.10.1-032",
+    "V1.10.1-053",
+    "V1.10.1-054",
+    "V1.10.1-055",
+    "V1.10.1-056"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il distillato alla materia di origine.",
+   "p": [
+    [
+     "Chacha",
+     "Vinacce"
+    ],
+    [
+     "Shōchū",
+     "Riso"
+    ],
+    [
+     "Kirsch",
+     "Ciliegie"
+    ],
+    [
+     "Cachaça",
+     "Canna da zucchero"
+    ]
+   ],
+   "e": "Si può distillare dovunque ci siano zucchero e acqua. L'origine può essere vegetale, vinicola, cerealicola, frutticola o animale: basta che gli zuccheri possano fermentare.",
+   "w": "10.7, La suddivisione per origine; Origine vitivinicola; Origine da cereali; Origine da materie prime frutticole; Origine da materie prime vegetali e animali - 10.11, Da che cosa si può distillare",
+   "u": [
+    "V1.10.11-001",
+    "V1.10.7-004",
+    "V1.10.7-005",
+    "V1.10.7-015",
+    "V1.10.7-023",
+    "V1.10.7-040",
+    "V1.10.7-053"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il prodotto al suo grado alcolico in distillazione.",
+   "p": [
+    [
+     "Eau-de-vie del Cognac",
+     "65-70%"
+    ],
+    [
+     "Pisco peruviano",
+     "Circa 48-50%"
+    ],
+    [
+     "Grappa da colonna",
+     "Di solito 86%"
+    ],
+    [
+     "Blended Scotch",
+     "Al massimo 94,8%"
+    ]
+   ],
+   "e": "I due valori più bassi vengono da alambicchi discontinui. Grappa in continuo e blended passano invece per la colonna.",
+   "w": "10.8.1, elenco delle due fasi di distillazione - 10.8.4, Il Pisco peruviano - 10.9.1, Le tecniche di distillazione - 10.10.1, La distillazione dei blended",
+   "u": [
+    "V1.10.8.1-090",
+    "V1.10.8.4-017",
+    "V1.10.8.4-022",
+    "V1.10.9.1-037",
+    "V1.10.10.1-140",
+    "V1.10.10.1-141"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il prodotto al suo invecchiamento minimo.",
+   "p": [
+    [
+     "Cognac",
+     "24 mesi dal 1° aprile dopo la vendemmia"
+    ],
+    [
+     "Scotch Whisky",
+     "3 anni, in Scozia"
+    ],
+    [
+     "Grappa stravecchia",
+     "18 mesi"
+    ],
+    [
+     "Mezcal Añejo",
+     "12 mesi, in botti di massimo 200 litri"
+    ]
+   ],
+   "e": "Ogni prodotto ha tempi e recipienti propri. Per il whisky i fusti di legno devono avere capacità inferiore ai 700 litri.",
+   "w": "10.8.1, Quando si può chiamare Cognac - 10.9.1, La classificazione per invecchiamento - 10.10.1, La definizione; Scotch Whisky: che cos'è - 10.11.3, L'invecchiamento del mezcal",
+   "u": [
+    "V1.10.8.1-093",
+    "V1.10.9.1-051",
+    "V1.10.10.1-008",
+    "V1.10.10.1-033",
+    "V1.10.11.3-077",
+    "V1.10.11.3-078"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei secoli del suo sviluppo la distillazione ebbe sempre il favore delle religioni.",
+   "a": false,
+   "e": "Spesso ne suscitò l'opposizione: non ammettevano che il sapere fosse degli esseri viventi e non di entità sovrannaturali. Attorno a questa tecnica c'è sempre stato mistero.",
+   "w": "Intro, Il mistero della distillazione",
+   "u": [
+    "V1.10.0-013",
+    "V1.10.0-014",
+    "V1.10.0-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per quale Calvados è obbligatoria la doppia distillazione discontinua, come per il Cognac?",
+   "o": [
+    "Calvados generico",
+    "Calvados Domfrontais",
+    "Calvados Pays d'Auge",
+    "Per nessuno dei tre"
+   ],
+   "a": 2,
+   "e": "Il Calvados generico non ha un metodo obbligatorio e usa soprattutto la colonna. Il Domfrontais può essere distillato una sola volta in continuo oppure due.",
+   "w": "10.8.1, L'alambicco charentais; elenco delle due fasi di distillazione - 10.11.1, La AOC",
+   "u": [
+    "V1.10.8.1-079",
+    "V1.10.8.1-085",
+    "V1.10.11.1-014",
+    "V1.10.11.1-020",
+    "V1.10.11.1-021",
+    "V1.10.11.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune lo scaldavino dello charentais e i tubi di fermentato nel rettificatore?",
+   "o": [
+    "Separano le teste dalle code",
+    "Scaldano il fermentato e raffreddano i vapori",
+    "Tolgono i sali minerali all'acqua",
+    "Aggiungono componenti aromatiche ai vapori in salita"
+   ],
+   "a": 1,
+   "e": "Il fermentato assorbe il calore dei vapori, che così si condensano. Arriva poi già riscaldato in caldaia o nell'analizzatore.",
+   "w": "10.4.2, Il doppio uso del fermentato - 10.8.1, Lo scaldavino",
+   "u": [
+    "V1.10.4.2-017",
+    "V1.10.4.2-018",
+    "V1.10.4.2-019",
+    "V1.10.8.1-083",
+    "V1.10.8.1-084"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i whisky delle Lowlands ricordano spesso gli irlandesi?",
+   "o": [
+    "Per la torba delle isole",
+    "Per l'avena aggiunta all'orzo",
+    "Per l'affinamento in riva al mare",
+    "Per la tripla distillazione"
+   ],
+   "a": 3,
+   "e": "La morbidezza del gusto viene da una modalità produttiva spesso assimilabile a quella irlandese. Inoltre nelle Lowlands i whisky con leggeri sentori di torba sono davvero pochi.",
+   "w": "10.10.1, Le regioni dello Scotch; La tripla distillazione",
+   "u": [
+    "V1.10.10.1-106",
+    "V1.10.10.1-107",
+    "V1.10.10.1-108",
+    "V1.10.10.1-145"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si intende per rum tradizionale nella classificazione per distillazione?",
+   "o": [
+    "Un blend di rum distillati a colonna",
+    "Un rum distillato soltanto in batch still",
+    "Un blend di rum discontinui e continui",
+    "Un rum di multicolonna senza carattere"
+   ],
+   "a": 0,
+   "e": "È il terzo dei quattro livelli. Prima vengono i rum solo discontinui, perlopiù agricoli, e i blend misti, per ultimi i prodotti di bassa qualità a multicolonna.",
+   "w": "10.11.2, I quattro livelli",
+   "u": [
+    "V1.10.11.2-064",
+    "V1.10.11.2-065",
+    "V1.10.11.2-067",
+    "V1.10.11.2-068",
+    "V1.10.11.2-069",
+    "V1.10.11.2-070",
+    "V1.10.11.2-071"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Anche il whisky, come il Cognac, si può edulcorare fino a 20 g di zucchero per litro.",
+   "a": false,
+   "e": "Per whisky e whiskey l'edulcorazione è vietata. Il limite di 20 g per litro vale per Cognac, Armagnac e brandy italiano, mentre Jerez arriva a 35 g/l.",
+   "w": "10.8.1, Che cosa è vietato e che cosa è consentito - 10.8.2, Le correzioni - 10.8.3, Caramello e zuccheri in Spagna; Caramello e zuccheri in Italia - 10.10.1, Zuccheri e colore",
+   "u": [
+    "V1.10.8.1-136",
+    "V1.10.8.2-058",
+    "V1.10.8.3-042",
+    "V1.10.8.3-063",
+    "V1.10.10.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un luogo freddo e umido dalla botte di whisky evapora in percentuale più alcol che in uno caldo e secco.",
+   "a": true,
+   "e": "L'alcol è più volatile dell'acqua. In un luogo caldo e secco si ha invece una grande evaporazione di acqua.",
+   "w": "10.10.1, L'effetto dell'ambiente",
+   "u": [
+    "V1.10.10.1-053",
+    "V1.10.10.1-054"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Il metodo classico",
+ "riga": "Il Sommelier, vol. 1 - Cap. 5 I vini spumanti - Parte 2 di 3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "5.4",
+   "titolo": "Il metodo classico",
+   "pagine": "pp. 155-162",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza, i termini francesi, i numeri e la scala del dosaggio; da capire il ruolo dei lieviti.",
+   "ricordare": "Sequenza: vino base e cuvée, tiraggio e imbottigliamento, presa di spuma sur lattes, remuage, sboccatura, dosaggio, tappatura. Cuvée di testa: mosto fiore, in genere circa il 60% del totale. Zucchero e pressione: 4 grammi di saccarosio danno 1 bar; intorno a 24 g/l per 6 atmosfere; Satèn 18 g/l. Presa di spuma: circa 1,5% in volume di alcol in più; sosta al buio, a temperature non superiori a 12 °C. Contatto con le spoglie dei lieviti prima della sboccatura: da un minimo di 18 mesi a oltre 10 anni, in funzione delle categorie merceologiche. Scala del dosaggio (g/l): pas dosé 0-3, extra brut 0-6, brut meno di 12, extra dry 12-17, dry 17-32, demi sec 32-50, dolce più di 50."
+  },
+  {
+   "ref": "5.4.1",
+   "titolo": "Produzione del vino base, assemblaggio e preparazione della cuvée",
+   "pagine": "pp. 155-156",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.2",
+   "titolo": "Il tiraggio",
+   "pagine": "pp. 156-158",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.3",
+   "titolo": "La rifermentazione",
+   "pagine": "p. 158",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.4",
+   "titolo": "Il remuage",
+   "pagine": "pp. 158-160",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.5",
+   "titolo": "La sboccatura",
+   "pagine": "pp. 160-161",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.6",
+   "titolo": "Tappatura e confezionamento",
+   "pagine": "p. 161",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i nomi.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quali caratteri nel bicchiere appartengono in via esclusiva agli spumanti rifermentati in bottiglia?",
+   "o": [
+    "Bollicine grossolane e poco persistenti, con profumi e gusto semplici",
+    "Bollicine dal movimento ordinato, richiami di pane e biscotti, palato cremoso",
+    "Colore verdolino, note floreali e fruttate, corpo medio",
+    "Velature naturali date dai lieviti, dolcezza accennata e profumi floreali e di frutta fresca"
+   ],
+   "a": 1,
+   "e": "Le bollicine si allungano seguendo la silhouette del bicchiere e rendono il vino più luminoso. All'olfatto pungono lievemente, al palato sono un solletico delicato.",
+   "w": "5.4, Le bollicine in degustazione",
+   "u": [
+    "V1.5.4-001",
+    "V1.5.4-002",
+    "V1.5.4-003",
+    "V1.5.4-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può succedere quando al mosto fiore si unisce la cuvée di coda?",
+   "o": [
+    "Il mosto diventa troppo ricco di zuccheri",
+    "La fermentazione parte da sola e senza controllo",
+    "Il vino base prende colore dalle bucce e perde del tutto i profumi del vitigno",
+    "Si diffondono sostanze fenoliche e si perde buona parte dell'acidità"
+   ],
+   "a": 3,
+   "e": "Il potassio è capace di salificare con l'acido tartarico. La cuvée di coda esce dal secondo e dal terzo ciclo di pressatura e si usa in sporadici casi, mentre il mosto fiore, in genere circa il 60% del totale, va tal quale ai vini base.",
+   "w": "5.4.1, La pressatura soffice e la cuvée di testa; La cuvée di coda",
+   "u": [
+    "V1.5.4.1-016",
+    "V1.5.4.1-017",
+    "V1.5.4.1-018",
+    "V1.5.4.1-019",
+    "V1.5.4.1-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nelle basi del metodo classico la fermentazione malolattica serve ad aumentare l'acidità.",
+   "a": false,
+   "e": "Serve a stemperare l'acidità marcata delle basi. Segue solo talora, in modo spontaneo o con un'aggiunta di pied de cuve.",
+   "w": "5.4.1, La fermentazione malolattica",
+   "u": [
+    "V1.5.4.1-027",
+    "V1.5.4.1-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi cerca la ricetta della cuvée e con quale obiettivo?",
+   "o": [
+    "Lo chef de cave, per il pieno equilibrio tra anidride carbonica e finezza dei profumi",
+    "L'enologo del consorzio, perché il vino rispetti in ogni punto il disciplinare",
+    "Il viticoltore, per usare soltanto le uve di un unico appezzamento e di una sola varietà",
+    "Chi esegue il remuage, per far scendere i sedimenti nella bidule"
+   ],
+   "a": 0,
+   "e": "Si affida alla propria memoria olfattiva e può usare soltanto vini dell'anno oppure anche riserve delle annate precedenti. Il taglio è la fase che più condiziona le tappe successive: la cuvée deve esaltare i pregi di ogni singola base.",
+   "w": "5.4.1, Il taglio; L'assemblaggio e la cuvée; Gli chef de cave",
+   "u": [
+    "V1.5.4.1-012",
+    "V1.5.4.1-030",
+    "V1.5.4.1-031",
+    "V1.5.4.1-032",
+    "V1.5.4.1-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine al suo significato.",
+   "p": [
+    [
+     "Blanc de blancs",
+     "vini base ottenuti solo da uve a bacca bianca"
+    ],
+    [
+     "Blanc de noirs",
+     "vini base in cui entrano solo uve a bacca nera"
+    ],
+    [
+     "Millesimato",
+     "vini assemblati tutti di un'unica annata"
+    ],
+    [
+     "Sans année",
+     "aggiunta di vini di riserva, anno di vendemmia non indicato"
+    ]
+   ],
+   "e": "I primi due termini riguardano il colore delle uve, che possono venire da un unico appezzamento o da zone diverse. Gli altri due riguardano le annate. La menzione millesimato può comparire in etichetta.",
+   "w": "5.4.1, Le uve; Blanc de blancs, blanc de noirs, rosé; Millesimato e sans année",
+   "u": [
+    "V1.5.4.1-006",
+    "V1.5.4.1-008",
+    "V1.5.4.1-009",
+    "V1.5.4.1-034",
+    "V1.5.4.1-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per ogni 4 grammi di saccarosio consumati dai lieviti si sviluppa 1 bar. Quanto zucchero si aggiunge al tiraggio per una pressione totale di 6 atmosfere?",
+   "o": [
+    "Circa 12 g/l",
+    "Circa 18 g/l",
+    "Circa 24 g/l",
+    "Circa 32 g/l"
+   ],
+   "a": 2,
+   "e": "La dose si aggira intorno a 24 g/l. Nel Satèn, categoria di Franciacorta, scende a 18 g/l, per avere meno pressione e sensazioni più setose e cremose.",
+   "w": "5.4.2, Quanto zucchero, quanta pressione; Il caso del Satèn",
+   "u": [
+    "V1.5.4.2-007",
+    "V1.5.4.2-008",
+    "V1.5.4.2-009",
+    "V1.5.4.2-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale qualità si chiede a un lievito scelto per la rifermentazione in bottiglia?",
+   "o": [
+    "Produrre molti acidi organici volatili",
+    "Lavorare soltanto ad alte temperature e senza zucchero",
+    "Essere sensibile all'anidride solforosa",
+    "Far depositare in fretta le fecce in grandi flocculi"
+   ],
+   "a": 3,
+   "e": "Così le parti solide si raccolgono con facilità. Il lievito deve anche resistere alle basse temperature e all'anidride solforosa e avere buona purezza fermentativa, per evitare acidi volatili sgradevoli.",
+   "w": "5.4.2, I lieviti adatti",
+   "u": [
+    "V1.5.4.2-011",
+    "V1.5.4.2-012",
+    "V1.5.4.2-013",
+    "V1.5.4.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La bidule è un piccolo cilindro di plastica sotto il tappo, in cui si depositano lieviti esausti e sedimenti.",
+   "a": true,
+   "e": "I sedimenti vi finiscono con la rotazione della bottiglia, al momento della «messa in punta». La loro espulsione, al dégorgement, risulta così più semplice.",
+   "w": "5.4.2, La bidule",
+   "u": [
+    "V1.5.4.2-026",
+    "V1.5.4.2-027",
+    "V1.5.4.2-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Durante la sosta sur lattes le bottiglie stanno a temperature non superiori a 12 °C.",
+   "a": true,
+   "e": "Restano coricate e accatastate, al buio. La presa di spuma è lentissima, può protrarsi per qualche mese e fa crescere l'alcol di circa 1,5% in volume.",
+   "w": "5.4.3, La presa di spuma; La sosta sur lattes",
+   "u": [
+    "V1.5.4.3-002",
+    "V1.5.4.3-003",
+    "V1.5.4.3-006",
+    "V1.5.4.3-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con la morte dei lieviti le cellule si disgregano e il vino riceve delle molecole.",
+   "a": true,
+   "e": "È l'autolisi: l'effetto sulla struttura è considerevole e il vino diventa più opulento e variegato. La maturazione sulle fecce si chiama vieillissement sur lies.",
+   "w": "5.4.3, Il ruolo dei lieviti dopo la morte; La sosta sur lattes",
+   "u": [
+    "V1.5.4.3-004",
+    "V1.5.4.3-005",
+    "V1.5.4.3-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine al suo significato.",
+   "p": [
+    [
+     "Pupitre",
+     "doppia rastrelliera che tiene 60 bottiglie per lato"
+    ],
+    [
+     "Sur pointe",
+     "posizione sulla punta, a cui porta la rotazione"
+    ],
+    [
+     "Gyropalette",
+     "sistema meccanizzato, fino a 40.000 pezzi al giorno"
+    ],
+    [
+     "Coup de poignet",
+     "scossa garbata che riporta in sospensione i lieviti"
+    ]
+   ],
+   "e": "Il remuage, manuale o meccanizzato, porta la bottiglia da orizzontale a quasi verticale e fa scendere i sedimenti verso la bidule. Il coup de poignet appartiene invece alla sosta sulle fecce.",
+   "w": "5.4.3, Il coup de poignet - 5.4.4, Le pupitre; Che cosa è il remuage; Verso la verticale; Le gyropalette",
+   "u": [
+    "V1.5.4.3-009",
+    "V1.5.4.4-001",
+    "V1.5.4.4-002",
+    "V1.5.4.4-003",
+    "V1.5.4.4-004",
+    "V1.5.4.4-005",
+    "V1.5.4.4-012",
+    "V1.5.4.4-018",
+    "V1.5.4.4-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella sboccatura à la volée il collo della bottiglia viene prima congelato.",
+   "a": false,
+   "e": "Il congelamento del collo è proprio della sboccatura à la glace, inventata nel 1884. À la volée è l'operazione tradizionale: si apre con la clé e la pressione interna favorisce l'uscita dei lieviti.",
+   "w": "5.4.5, La sboccatura à la glace; La sboccatura à la volée",
+   "u": [
+    "V1.5.4.5-002",
+    "V1.5.4.5-004",
+    "V1.5.4.5-005",
+    "V1.5.4.5-006",
+    "V1.5.4.5-007",
+    "V1.5.4.5-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni categoria al suo dosaggio.",
+   "p": [
+    [
+     "Pas dosé",
+     "0-3 g/l"
+    ],
+    [
+     "Brut",
+     "meno di 12 g/l"
+    ],
+    [
+     "Extra dry",
+     "12-17 g/l"
+    ],
+    [
+     "Dry",
+     "17-32 g/l"
+    ]
+   ],
+   "e": "Dry, o sec, indica quindi più zucchero di brut ed extra dry. Completano la scala extra brut (0-6 g/l), demi sec (32-50 g/l) e dolce (oltre 50 g/l).",
+   "w": "5.4.5, La scala del dosaggio",
+   "u": [
+    "V1.5.4.5-023",
+    "V1.5.4.5-024",
+    "V1.5.4.5-025",
+    "V1.5.4.5-026",
+    "V1.5.4.5-027",
+    "V1.5.4.5-028",
+    "V1.5.4.5-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Indicare la data di sboccatura in retroetichetta è obbligatorio per legge.",
+   "a": false,
+   "e": "È buona norma, ma non ancora un obbligo. All'utente finale dà un'indicazione sul tempo di conservazione e sull'epoca ottimale di consumo.",
+   "w": "5.4.5, La data di sboccatura",
+   "u": [
+    "V1.5.4.5-019",
+    "V1.5.4.5-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Com'è fatto, in genere, il tappo definitivo del metodo classico?",
+   "o": [
+    "Tappo a corona con guarnizione plastica",
+    "Sughero monopezzo uguale a quello dei vini fermi",
+    "Rondella di sughero monopezzo a contatto con il vino e parte superiore agglomerata",
+    "Sughero di un solo pezzo, aggraffato al collo della bottiglia con appositi ganci metallici"
+   ],
+   "a": 2,
+   "e": "Il diametro è lievemente superiore a quello del collo, per una chiusura ermetica, e la pressione dello spumante gli dà la forma a fungo. Il sughero con ganci metallici era invece la chiusura originaria al tiraggio, oggi pressoché abbandonata.",
+   "w": "5.4.2, Dal sughero al tappo a corona - 5.4.6, La tappatura; Come è fatto il tappo",
+   "u": [
+    "V1.5.4.2-020",
+    "V1.5.4.2-021",
+    "V1.5.4.6-002",
+    "V1.5.4.6-003",
+    "V1.5.4.6-004",
+    "V1.5.4.6-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale sequenza rispetta l'ordine delle fasi dopo l'imbottigliamento con i lieviti?",
+   "o": [
+    "Presa di spuma, remuage, sboccatura, dosaggio e tappatura finale",
+    "Remuage, presa di spuma, dosaggio, sboccatura e tappatura finale",
+    "Presa di spuma, sboccatura, remuage, dosaggio e tappatura finale",
+    "Dosaggio, presa di spuma, remuage, sboccatura e tappatura finale"
+   ],
+   "a": 0,
+   "e": "Tra remuage e sboccatura la bottiglia viene verticalizzata, con i sedimenti che si depositano nella bidule, e nella tecnica à la glace si congela il collo. Il dosaggio arriva solo dopo la rimozione dei sedimenti.",
+   "w": "5.4, Le nove fasi",
+   "u": [
+    "V1.5.4-008",
+    "V1.5.4-009",
+    "V1.5.4-010",
+    "V1.5.4-011",
+    "V1.5.4-012",
+    "V1.5.4-013",
+    "V1.5.4-014",
+    "V1.5.4-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni elemento del tiraggio alla sua funzione.",
+   "p": [
+    [
+     "Sostanze minerali",
+     "favoriscono la nutrizione del lievito"
+    ],
+    [
+     "Colore scuro della bottiglia",
+     "riduce il rischio di ossidazioni"
+    ],
+    [
+     "Fondo concavo della bottiglia",
+     "distribuisce meglio la pressione interna"
+    ],
+    [
+     "Guarnizione del tappo a corona",
+     "regola la permeabilità all'ossigeno"
+    ]
+   ],
+   "e": "Il lievito lavora in un ambiente ostile, per via dell'alcol e dell'anidride solforosa. I tappi a corona non sono del tutto ermetici e danno al vino un'ossigenazione controllata.",
+   "w": "5.4.2, Il nutrimento del lievito; La bottiglia; Il tappo a corona e l'ossigeno",
+   "u": [
+    "V1.5.4.2-003",
+    "V1.5.4.2-004",
+    "V1.5.4.2-017",
+    "V1.5.4.2-019",
+    "V1.5.4.2-022",
+    "V1.5.4.2-023",
+    "V1.5.4.2-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La liqueur d'expédition è la miscela di lievito e zucchero che si aggiunge al vino base.",
+   "a": false,
+   "e": "Quella è la liqueur de tirage, con zucchero di canna o barbabietola e, sempre più spesso, zucchero d'uva. La liqueur d'expédition, o sciroppo di dosaggio, si aggiunge dopo la sboccatura e un piccolo rincalzo: contiene zucchero, vino di invecchiamento e affinamento variabile e, in alcuni casi, distillato.",
+   "w": "5.4.2, Che cosa è; Lo zucchero - 5.4.5, Il rincalzo; La liqueur d'expédition",
+   "u": [
+    "V1.5.4.2-001",
+    "V1.5.4.2-002",
+    "V1.5.4.2-005",
+    "V1.5.4.2-006",
+    "V1.5.4.5-009",
+    "V1.5.4.5-010",
+    "V1.5.4.5-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto dura, prima della sboccatura, il contatto del vino con le spoglie dei lieviti?",
+   "o": [
+    "Da 20 a 30 giorni, in ogni categoria",
+    "Da un minimo di 18 mesi a oltre 10 anni",
+    "Circa 90 giorni, salvo i vini millesimati",
+    "Da un minimo di 9 mesi a un massimo di 3 anni"
+   ],
+   "a": 1,
+   "e": "La durata cambia in funzione delle categorie merceologiche. Il lungo contatto arricchisce il vino di profumi, aromi e componenti come le mannoproteine, a cui si deve una sensazione di avvolgenza e morbidezza.",
+   "w": "5.4.4, Il tempo sui lieviti",
+   "u": [
+    "V1.5.4.4-014",
+    "V1.5.4.4-015",
+    "V1.5.4.4-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine della chiusura e del confezionamento al suo significato.",
+   "p": [
+    [
+     "Muselet",
+     "gabbietta di filo di ferro intrecciato"
+    ],
+    [
+     "Plaquette",
+     "dischetto metallico che ripara il sughero"
+    ],
+    [
+     "Habillage",
+     "vestizione del collo con un rivestimento in alluminio"
+    ],
+    [
+     "Collarette",
+     "elemento incollato che porta il marchio aziendale"
+    ]
+   ],
+   "e": "La gabbietta blocca il tappo, che la sovrapressione interna spingerebbe fuori, e la plaquette sta sotto di essa. La vestizione arriva dopo il lavaggio e l'asciugatura.",
+   "w": "5.4.6, La gabbietta; Dopo la chiusura; L'habillage; I termini francesi",
+   "u": [
+    "V1.5.4.6-006",
+    "V1.5.4.6-007",
+    "V1.5.4.6-008",
+    "V1.5.4.6-010",
+    "V1.5.4.6-011",
+    "V1.5.4.6-012"
+   ]
+  }
+ ]
+}

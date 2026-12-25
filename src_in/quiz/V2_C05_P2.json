@@ -1,0 +1,342 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Armonia e qualità complessiva",
+ "riga": "La Degustazione - Cap. 5 Considerazioni finali - Parte 2 di 2 - Lezione L16 Degustazione",
+ "argomenti": [
+  {
+   "ref": "5.2",
+   "titolo": "Armonia",
+   "pagine": "p. 139",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria la scala; da capire il riferimento alla categoria.",
+   "ricordare": "L'armonia è una proporzionata concordanza, espressione di tutte le fasi della degustazione, senza dissonanze. Va rapportata alla categoria di appartenenza del vino e richiede un'adeguata esperienza. La scala ha tre termini: poco armonico, mediamente armonico, armonico. Nel vino da maturazione filmogena le ricche tonalità giallo oro o ambra chiaro non sono seguite da presenza zuccherina al gusto: rapportate alla tipologia, queste discordanze sono una peculiarità fondamentale. In alcuni vini a maturazione ossidativa, come un Marsala Vergine, colori e sfumature olfattive fanno aspettare una dolcezza che poi non si rileva. Senza un significativo equilibrio in riferimento alla categoria, un vino difficilmente potrà essere definito armonico."
+  },
+  {
+   "ref": "5.3",
+   "titolo": "Qualità complessiva",
+   "pagine": "pp. 140-141",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria la scala; da capire la logica della media tra le fasi.",
+   "ricordare": "La qualità complessiva è il valore complessivo del vino: si valuta sull'insieme delle fasi visiva, olfattiva e gusto-olfattiva. Si stabilisce riferendosi alla tipologia, al modello e alla categoria di appartenenza. La scala ha cinque termini: accettabile, buono, distinto, ottimo, eccellente. Per arrivare all'eccellenza è necessario che le fasi precedenti siano espresse ai massimi livelli. Per definire la pregevolezza finale del vino una valutazione estremamente positiva, da sola, non basta: serve un uguale valore negli altri passaggi. Ogni categoria ha un suo massimo livello, che può non allinearsi a quello di una categoria differente."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa si intende per armonia?",
+   "o": [
+    "La piacevolezza della sola fase olfattiva",
+    "La concordanza proporzionata di tutte le fasi, senza dissonanze",
+    "L'equilibrio tra le sole sensazioni gustative, a ogni assaggio",
+    "La durata delle sensazioni gusto-olfattive dopo il sorso"
+   ],
+   "a": 1,
+   "e": "Le fasi della degustazione devono fondersi ed esaltarsi l'una con l'altra. Ne nasce un quadro univoco e attrattivo, che crea piacevolezza sensoriale.",
+   "w": "5.2, Che cos'è",
+   "u": [
+    "V2.5.2-001",
+    "V2.5.2-002"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un vino a maturazione filmogena il giallo oro senza dolcezza al gusto è una discordanza da penalizzare.",
+   "a": false,
+   "e": "Rapportata alla tipologia, la discordanza esprime una peculiarità fondamentale. In alcune categorie, infatti, le fasi successive non confermano ciò che vista o olfatto fanno prevedere.",
+   "w": "5.2, L'esempio della maturazione filmogena; Quando le fasi non si confermano",
+   "u": [
+    "V2.5.2-005",
+    "V2.5.2-006",
+    "V2.5.2-009",
+    "V2.5.2-010",
+    "V2.5.2-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il grado di armonia alla sua descrizione.",
+   "p": [
+    [
+     "Poco armonico",
+     "Minima gradevolezza in una o più fasi, chiara mancanza di coerenza"
+    ],
+    [
+     "Mediamente armonico",
+     "Adeguata coerenza, ma senza una spiccata distinzione"
+    ],
+    [
+     "Armonico",
+     "Perfetta corrispondenza tra i passaggi e particolare piacevolezza"
+    ]
+   ],
+   "e": "La scala descrive quanto le fasi sono coerenti tra loro e quanto l'insieme è gradevole. Nel mediamente armonico la gradevolezza è discreta o buona.",
+   "w": "5.2, La scala",
+   "u": [
+    "V2.5.2-017",
+    "V2.5.2-018",
+    "V2.5.2-019",
+    "V2.5.2-020",
+    "V2.5.2-021",
+    "V2.5.2-022",
+    "V2.5.2-023",
+    "V2.5.2-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La qualità complessiva tiene conto anche dell'aspetto visivo.",
+   "a": true,
+   "e": "Serve una valutazione d'insieme, che considera e media tutti i passaggi. L'aspetto del vino e la sua attrattiva alla vista non si escludono.",
+   "w": "5.3, Una valutazione d'insieme",
+   "u": [
+    "V2.5.3-006",
+    "V2.5.3-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa insegna l'esempio dello studente che punta alla media del 10?",
+   "o": [
+    "Basta un punto forte per arrivare all'eccellenza",
+    "La persistenza conta più delle altre valutazioni",
+    "La vista non incide sul giudizio finale",
+    "L'eccellenza richiede tutte le fasi ai massimi livelli"
+   ],
+   "a": 3,
+   "e": "Voti inferiori in alcune materie compromettono l'obiettivo. Allo stesso modo un solo pregio, come una grande persistenza, non basta se gli altri passaggi non hanno uguale valore.",
+   "w": "5.3, L'esempio dello studente; Un solo pregio non basta",
+   "u": [
+    "V2.5.3-010",
+    "V2.5.3-011",
+    "V2.5.3-012",
+    "V2.5.3-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il giudizio di qualità complessiva alla descrizione.",
+   "p": [
+    [
+     "Accettabile",
+     "Tecnicamente corretto, ma banale"
+    ],
+    [
+     "Buono",
+     "Rappresenta pienamente la tipologia"
+    ],
+    [
+     "Distinto",
+     "Si distingue dai precedenti per ricchezza ed eleganza"
+    ],
+    [
+     "Eccellente",
+     "Massimi livelli nella categoria, con ricchezza e persistenza gusto-olfattiva"
+    ]
+   ],
+   "e": "La scala ha cinque termini. Tra distinto ed eccellente c'è ottimo, e l'eccellente incide nella memoria del degustatore.",
+   "w": "5.3, La scala",
+   "u": [
+    "V2.5.3-016",
+    "V2.5.3-017",
+    "V2.5.3-018",
+    "V2.5.3-019",
+    "V2.5.3-021",
+    "V2.5.3-022",
+    "V2.5.3-025",
+    "V2.5.3-028",
+    "V2.5.3-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa comporta definire il pregio in riferimento alla categoria di appartenenza?",
+   "o": [
+    "Ogni categoria ha un suo massimo, che può non allinearsi a quello di un'altra",
+    "Il livello massimo è lo stesso per tutte le categorie, anche molto diverse tra loro",
+    "Solo alcune categorie possono arrivare al livello massimo",
+    "Il vino va confrontato con i migliori di ogni altra categoria"
+   ],
+   "a": 0,
+   "e": "Il valore si giudica dentro la categoria. Per questo il livello più alto di una può non coincidere con quello di una categoria differente.",
+   "w": "5.3, Ogni categoria ha il suo massimo",
+   "u": [
+    "V2.5.3-014",
+    "V2.5.3-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Ottimo indica tutti i parametri delle fasi sensoriali a livello elevato, con spiccata personalità.",
+   "a": true,
+   "e": "Alla personalità si unisce una spiccata espressività. Più in alto c'è solo eccellente.",
+   "w": "5.3, La scala",
+   "u": [
+    "V2.5.3-016",
+    "V2.5.3-023",
+    "V2.5.3-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un Marsala Vergine il gusto conferma la dolcezza che colori e sfumature olfattive fanno attendere.",
+   "a": false,
+   "e": "La dolcezza attesa non si rileva. Accade in alcuni vini a maturazione ossidativa, in modo analogo a quelli da maturazione filmogena.",
+   "w": "5.2, L'esempio della maturazione ossidativa",
+   "u": [
+    "V2.5.2-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In altre tipologie, quali profumi seguono le tonalità giallo oro o ambra chiaro dei vini a maturazione filmogena?",
+   "o": [
+    "Agrumi, mela verde ed erba",
+    "Fiori bianchi, frutta fresca, erba aromatica e agrumi",
+    "Frutta sciroppata e candita, caramello e miele",
+    "Pepe, liquirizia e tabacco"
+   ],
+   "a": 2,
+   "e": "A questi profumi segue poi una netta sensazione di dolcezza. Nel vino da maturazione filmogena, invece, i descrittori olfattivi sono molto diversi.",
+   "w": "5.2, L'esempio della maturazione filmogena",
+   "u": [
+    "V2.5.2-006",
+    "V2.5.2-007",
+    "V2.5.2-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'armonia si giudica senza tenere conto della categoria di appartenenza del vino.",
+   "a": false,
+   "e": "Il giudizio va sempre rapportato alla categoria. Serve anche un'adeguata esperienza, che nelle tipologie particolari evita errori di valutazione.",
+   "w": "5.2, Come si valuta; Il ruolo dell'esperienza",
+   "u": [
+    "V2.5.2-003",
+    "V2.5.2-004",
+    "V2.5.2-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se manca la piacevolezza olfattiva, l'insieme può comunque risultare pienamente piacevole.",
+   "a": false,
+   "e": "Senza piacevolezza olfattiva o gusto-olfattiva non si può trovare una piena piacevolezza nell'insieme.",
+   "w": "5.2, Il peso della piacevolezza",
+   "u": [
+    "V2.5.2-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa manca a un vino senza un significativo equilibrio in riferimento alla categoria?",
+   "o": [
+    "Un'ampia varietà di descrittori olfattivi",
+    "Una decisa piacevolezza gustativa",
+    "Una tonalità di colore ricca",
+    "Una lunga evoluzione in bottiglia"
+   ],
+   "a": 1,
+   "e": "Un vino così difficilmente potrà essere definito armonico.",
+   "w": "5.2, Il peso dell'equilibrio",
+   "u": [
+    "V2.5.2-015",
+    "V2.5.2-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il giudizio a ciò che esprime.",
+   "p": [
+    [
+     "Qualità olfattiva",
+     "Il valore dell'esame olfattivo"
+    ],
+    [
+     "Qualità gusto-olfattiva",
+     "La sintesi di ciò che si percepisce nel sorso"
+    ],
+    [
+     "Qualità complessiva",
+     "Il valore dell'insieme delle fasi"
+    ]
+   ],
+   "e": "Le prime due riguardano ciascuna una sola fase. La qualità complessiva le considera tutte: visiva, olfattiva e gusto-olfattiva.",
+   "w": "5.3, Che cos'è; Le qualità già definite",
+   "u": [
+    "V2.5.3-001",
+    "V2.5.3-002",
+    "V2.5.3-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Uno stesso vino può mostrare al gusto una qualità superiore a quella dell'olfatto.",
+   "a": true,
+   "e": "Olfazione e assaggio possono rivelare qualità differenti. Può accadere anche il contrario: ottimo all'olfatto e solo buono nel sorso.",
+   "w": "5.3, Quando le due qualità non coincidono",
+   "u": [
+    "V2.5.3-004",
+    "V2.5.3-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quali elementi ci si riferisce per stabilire la qualità complessiva?",
+   "o": [
+    "Vitigno, annata e zona di produzione delle uve",
+    "Colore, intensità del profumo e persistenza",
+    "Età, longevità e conservazione",
+    "Tipologia, modello e categoria di appartenenza"
+   ],
+   "a": 3,
+   "e": "Sono gli stessi riferimenti usati per la qualità olfattiva e per quella gusto-olfattiva. I termini della scala hanno un significato immediato e si interpretano facilmente.",
+   "w": "5.3, I riferimenti e i termini",
+   "u": [
+    "V2.5.3-008",
+    "V2.5.3-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove si valuta il vino in un ambito più ristretto e dettagliato, anche riferito al millesimo?",
+   "o": [
+    "Nei panel di degustazione per le guide",
+    "Nelle visite in cantina ai vini in lavorazione",
+    "Nei corsi per chi inizia a degustare",
+    "Nel servizio del vino al ristorante"
+   ],
+   "a": 0,
+   "e": "Lo può fare chi è particolarmente esperto di una denominazione di origine. Ne conosce sfaccettature, annate e differenze organolettiche tra i vini dei diversi vigneti.",
+   "w": "5.3, Il degustatore particolarmente esperto",
+   "u": [
+    "V2.5.3-030",
+    "V2.5.3-031",
+    "V2.5.3-032",
+    "V2.5.3-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa caratterizza all'olfatto un vino eccellente?",
+   "o": [
+    "Gradevolezza, carattere e identificabilità",
+    "Correttezza tecnica e semplicità",
+    "Personalità, raffinatezza e varietà di descrittori",
+    "Rappresentatività ed espressione ben definita"
+   ],
+   "a": 2,
+   "e": "Il vino eccellente è anche visivamente attraente. Gradevolezza, carattere e identificabilità sono invece le buone espressioni del vino buono.",
+   "w": "5.3, La scala",
+   "u": [
+    "V2.5.3-020",
+    "V2.5.3-026",
+    "V2.5.3-027"
+   ]
+  }
+ ]
+}

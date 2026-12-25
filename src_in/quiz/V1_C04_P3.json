@@ -1,0 +1,431 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Le fermentazioni e la vinificazione in rosso",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 3 di 6 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "4.5",
+   "titolo": "La fermentazione alcolica",
+   "pagine": "p. 100",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Con la fermentazione il lievito recupera l'energia necessaria al proprio funzionamento vitale. Lo zucchero (glucosio) dà alcol etilico, anidride carbonica ed energia. L'alcol svolto è quello ottenuto dalla fermentazione e riportato in etichetta; il potenziale è quello che darebbe la fermentazione totale di tutti gli zuccheri del mosto e si stima moltiplicando i grammi/litro di zuccheri per 0,6. Tra i prodotti secondari ci sono glicerolo, alcoli superiori, acetaldeide e composti aromatici. I batteri acetici, dei generi Gluconobacter e Acetobacter, producono acido acetico; i loro principali substrati di partenza sono zuccheri e alcol etilico e lo sviluppo dipende dalla presenza di ossigeno."
+  },
+  {
+   "ref": "4.6",
+   "titolo": "La fermentazione malolattica",
+   "pagine": "pp. 101-102",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nella fermentazione malolattica i batteri lattici trasformano l'acido malico in acido lattico e anidride carbonica, grazie all'enzima malolattico: da 1 g di malico si hanno 0,67 g di lattico e 0,33 g di anidride carbonica. La fonte più normale di energia per i batteri lattici sono gli zuccheri; se sono poco disponibili, o in caso di pH basso con inibizione del loro metabolismo, l'energia viene dalla degradazione dell'acido malico. L'acidità cala in modo significativo, in proporzione al malico iniziale, e il vino risulta più morbido e gradevole. Si ottiene anche una certa stabilità microbiologica. Se i batteri lattici attaccano glucosio e fruttosio possono formarsi mannitolo e acido acetico, che in quantità abbastanza elevata possono causare l'agrodolce."
+  },
+  {
+   "ref": "4.7",
+   "titolo": "La vinificazione in rosso",
+   "pagine": "pp. 102-108",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e le tecniche.",
+   "ricordare": "La vinificazione in rosso si distingue per la macerazione, cioè il contatto tra bucce e mosto durante la fermentazione alcolica, prolungabile anche oltre. La fermentazione dura alcune settimane, in genere a 22-30 °C; oltre i 30 °C si danneggiano le strutture cellulari del lievito e cresce molto il rischio di arresti. Il cappello di vinaccia va mantenuto sempre umido con rimontaggi (mosto pompato dal basso sul cappello) oppure follature (rottura del cappello, affondato nel mosto). Gli antociani si estraggono con maggior facilità nei primi giorni, mentre l'aumento del contenuto alcolico, e anche della temperatura, favorisce i tannini. La svinatura separa le parti solide dal vino; dalla pressatura si ottengono prima il «fiore», poi, a pressioni più elevate, il «torchiato», in genere tenuto da parte."
+  },
+  {
+   "ref": "4.8",
+   "titolo": "MPF: la macerazione prefermentativa a freddo",
+   "pagine": "p. 109",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Per le uve a bacca nera si può impiegare la MPF, con il fine di estrarre più antociani e di avere nel mosto una maggiore concentrazione di sostanze aromatiche. Di solito si raffredda rapidamente il pigiato con scambiatori termici o ghiaccio secco (CO2). Le temperature sono in genere tra 5 e 15 °C, i tempi da poche ore ad alcuni giorni. In bianco si chiama criomacerazione e di solito dura solo alcune ore."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "L'alcol potenziale si stima moltiplicando la concentrazione di zuccheri in grammi/litro per 0,6.",
+   "a": true,
+   "e": "È l'alcol che darebbe una fermentazione totale degli zuccheri e aiuta l'enologo a valutare l'epoca di vendemmia. In etichetta va invece l'alcol svolto, prodotto davvero dalla fermentazione.",
+   "w": "4.5, L'alcol potenziale; L'alcol svolto",
+   "u": [
+    "V1.4.5-005",
+    "V1.4.5-006",
+    "V1.4.5-007",
+    "V1.4.5-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi è un prodotto secondario della fermentazione alcolica?",
+   "o": [
+    "Acido malico",
+    "Acido tartarico",
+    "Glicerolo",
+    "Mannitolo"
+   ],
+   "a": 2,
+   "e": "Lo sono anche alcoli superiori, acetaldeide e composti aromatici. Il mannitolo si può formare invece quando i batteri lattici attaccano glucosio e fruttosio.",
+   "w": "4.5, I prodotti secondari - 4.6, La malattia dell'agrodolce",
+   "u": [
+    "V1.4.5-009",
+    "V1.4.6-015",
+    "V1.4.6-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa cede al vino il lievito con l'autolisi?",
+   "o": [
+    "Acido acetico, da zuccheri e alcol etilico",
+    "Mannoproteine della parete cellulare",
+    "Glucosio e fruttosio non fermentati",
+    "Precursori di aromi del tutto inodori"
+   ],
+   "a": 1,
+   "e": "Questa cessione migliora le qualità sensoriali. Il lievito partecipa anche alla liberazione degli aromi varietali dai precursori e alla formazione dei tioli volatili del sauvignon blanc.",
+   "w": "4.5, Le altre azioni del lievito",
+   "u": [
+    "V1.4.5-011",
+    "V1.4.5-012",
+    "V1.4.5-014",
+    "V1.4.5-015",
+    "V1.4.5-016",
+    "V1.4.5-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I batteri acetici si sviluppano in assenza di ossigeno.",
+   "a": false,
+   "e": "Il loro sviluppo dipende proprio dalla presenza di ossigeno. Appartengono ai generi Gluconobacter e Acetobacter e producono acido acetico, a partire soprattutto da zuccheri e alcol etilico.",
+   "w": "4.5, I batteri acetici",
+   "u": [
+    "V1.4.5-019",
+    "V1.4.5-020",
+    "V1.4.5-021",
+    "V1.4.5-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale trasformazione avviene nella fermentazione malolattica?",
+   "o": [
+    "Decarbossilazione dell'acido malico in acido lattico",
+    "Ossidazione dell'acido lattico in acido acetico",
+    "Precipitazione dell'acido tartarico in forma di sale sul fondo",
+    "Scissione del saccarosio in glucosio e fruttosio"
+   ],
+   "a": 0,
+   "e": "La compiono i batteri lattici con l'enzima malolattico e si forma anche anidride carbonica. L'acidità del vino si riduce in proporzione all'acido malico iniziale.",
+   "w": "4.6, L'enzima malolattico; La reazione; Gli effetti sul vino",
+   "u": [
+    "V1.4.6-002",
+    "V1.4.6-009",
+    "V1.4.6-010",
+    "V1.4.6-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella malolattica 1 g di acido malico dà 0,33 g di acido lattico.",
+   "a": false,
+   "e": "L'acido lattico prodotto è 0,67 g. I restanti 0,33 g sono anidride carbonica.",
+   "w": "4.6, La reazione",
+   "u": [
+    "V1.4.6-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'agrodolce può nascere quando i batteri lattici attaccano glucosio e fruttosio.",
+   "a": true,
+   "e": "Parte degli zuccheri, in generale soprattutto il fruttosio, può diventare mannitolo e acido acetico. Se la quantità prodotta è abbastanza elevata, può comparire la malattia.",
+   "w": "4.6, La malattia dell'agrodolce",
+   "u": [
+    "V1.4.6-015",
+    "V1.4.6-016",
+    "V1.4.6-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i rossi fermentano in serbatoi termocondizionati, in genere tra 22 e 30 °C?",
+   "o": [
+    "Sotto i 30 °C gli antociani non si estraggono",
+    "Sopra i 22 °C i tannini restano nelle bucce",
+    "Sotto i 22 °C comincia la macerazione carbonica",
+    "Oltre i 30 °C il lievito si danneggia"
+   ],
+   "a": 3,
+   "e": "Una temperatura troppo alta colpisce le strutture cellulari del lievito e fa crescere molto il rischio di arresti di fermentazione. La fermentazione dura alcune settimane, fino al completo esaurimento degli zuccheri.",
+   "w": "4.7, Il controllo della temperatura; L'inizio della fermentazione",
+   "u": [
+    "V1.4.7-026",
+    "V1.4.7-027",
+    "V1.4.7-028",
+    "V1.4.7-029",
+    "V1.4.7-030",
+    "V1.4.7-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tecnica di gestione del cappello al suo funzionamento.",
+   "p": [
+    [
+     "Rimontaggio",
+     "Mosto spillato dal basso e pompato sul cappello"
+    ],
+    [
+     "Follatura",
+     "Cappello rotto e affondato nel mosto"
+    ],
+    [
+     "Délestage",
+     "Mosto pompato in un altro serbatoio e poi riunito alla vinaccia"
+    ],
+    [
+     "Cappello sommerso",
+     "Stecche di legno che bloccano le bucce sotto il vino"
+    ]
+   ],
+   "e": "Il cappello va mantenuto sempre umido, e questo aiuta a modulare l'estrazione di antociani e tannini. Il cappello sommerso si adotta talvolta per il nebbiolo da lungo invecchiamento.",
+   "w": "4.7, Il rimontaggio; La follatura; Il délestage; Il cappello sommerso; Il cappello di vinaccia",
+   "u": [
+    "V1.4.7-033",
+    "V1.4.7-034",
+    "V1.4.7-035",
+    "V1.4.7-041",
+    "V1.4.7-042",
+    "V1.4.7-047",
+    "V1.4.7-048",
+    "V1.4.7-065",
+    "V1.4.7-066",
+    "V1.4.7-067"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Durante la macerazione l'estrazione degli antociani è favorita soprattutto dall'aumento dell'alcol.",
+   "a": false,
+   "e": "Gli antociani sono solubili nel mosto e passano più facilmente nei primi giorni. Sono i tannini a essere favoriti dalla crescita dell'alcol, e anche da un aumento di temperatura.",
+   "w": "4.7, Quando si estraggono antociani e tannini",
+   "u": [
+    "V1.4.7-056",
+    "V1.4.7-057",
+    "V1.4.7-058",
+    "V1.4.7-059"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fase o il prodotto al suo significato.",
+   "p": [
+    [
+     "Svinatura",
+     "Separa dal vino le parti solide"
+    ],
+    [
+     "Fiore",
+     "Vino delle prime fasi di pressatura, unito alla massa"
+    ],
+    [
+     "Torchiato",
+     "Vino delle pressioni più elevate, in genere tenuto da parte"
+    ],
+    [
+     "Vinaccia esaurita",
+     "Va in distilleria o in vigneto come ammendante"
+    ]
+   ],
+   "e": "La svinatura si fa con una pressa pneumatica o un torchio verticale, quando la macerazione è durata abbastanza. Il torchiato ha una qualità inferiore a quella delle prime frazioni.",
+   "w": "4.7, La svinatura; Fiore e torchiato; Dove va la vinaccia",
+   "u": [
+    "V1.4.7-076",
+    "V1.4.7-077",
+    "V1.4.7-079",
+    "V1.4.7-080",
+    "V1.4.7-081",
+    "V1.4.7-082",
+    "V1.4.7-083",
+    "V1.4.7-084"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa serve la MPF sulle uve a bacca nera?",
+   "o": [
+    "A evitare le precipitazioni tartariche in bottiglia",
+    "A estrarre più antociani e più sostanze aromatiche",
+    "A ridurre l'acidità prima della fermentazione",
+    "A eliminare i tannini dei vinaccioli immaturi"
+   ],
+   "a": 1,
+   "e": "È la Macerazione Prefermentativa a Freddo. Di solito il pigiato si raffredda rapidamente, con scambiatori o ghiaccio secco, e resta in genere a 5-15 °C da poche ore ad alcuni giorni.",
+   "w": "4.8, Che cos'è e a che cosa serve; Come si attua; Temperature e tempi",
+   "u": [
+    "V1.4.8-001",
+    "V1.4.8-002",
+    "V1.4.8-003",
+    "V1.4.8-004",
+    "V1.4.8-005",
+    "V1.4.8-006",
+    "V1.4.8-009",
+    "V1.4.8-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In bianco la macerazione prefermentativa a freddo si chiama criomacerazione e di solito dura alcune ore.",
+   "a": true,
+   "e": "Soprattutto per alcuni vitigni è molto efficace nell'aumentare l'estrazione delle sostanze aromatiche.",
+   "w": "4.8, La criomacerazione",
+   "u": [
+    "V1.4.8-012",
+    "V1.4.8-013",
+    "V1.4.8-014",
+    "V1.4.8-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il lievito fermenta gli zuccheri?",
+   "o": [
+    "Per procurarsi l'ossigeno che gli manca nel mosto",
+    "Per abbassare il pH e fermare i batteri",
+    "Per recuperare l'energia necessaria alla sua vita",
+    "Per liberarsi dell'alcol etilico in eccesso"
+   ],
+   "a": 2,
+   "e": "Dallo zucchero ottiene alcol etilico, anidride carbonica ed energia. Nell'equazione generale l'energia è indicata con 33 calorie.",
+   "w": "4.5, Che cos'è la fermentazione; L'equazione chimica generale",
+   "u": [
+    "V1.4.5-001",
+    "V1.4.5-002",
+    "V1.4.5-003",
+    "V1.4.5-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando i batteri lattici ricavano dall'acido malico l'energia per vivere?",
+   "o": [
+    "Quando gli zuccheri disponibili sono pochi",
+    "Quando la temperatura supera i 30 °C",
+    "Quando il vino è ricco di ossigeno",
+    "Quando il pH è alto e gli zuccheri abbondano"
+   ],
+   "a": 0,
+   "e": "Vale anche con pH basso, che inibisce il metabolismo degli zuccheri. Di norma infatti gli zuccheri sono la fonte più normale di energia per questi batteri.",
+   "w": "4.6, Da dove viene l'energia",
+   "u": [
+    "V1.4.6-006",
+    "V1.4.6-007",
+    "V1.4.6-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché prima della pigiatura si fa la diraspatura?",
+   "o": [
+    "Per trattenere le bucce fuori dalla vasca",
+    "Per eliminare i vinaccioli più amari",
+    "Per abbassare la temperatura del pigiato",
+    "Per evitare sentori erbacei nel vino"
+   ],
+   "a": 3,
+   "e": "Quando si raccoglie l'uva, il raspo in genere è ancora immaturo e verde e comprometterebbe il risultato finale. Le moderne diraspa-pigiatrici lo staccano dagli acini.",
+   "w": "4.7, Perché si diraspa; Diraspatura e pigiatura",
+   "u": [
+    "V1.4.7-011",
+    "V1.4.7-012",
+    "V1.4.7-013",
+    "V1.4.7-018",
+    "V1.4.7-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la scelta tecnica al suo effetto.",
+   "p": [
+    [
+     "Vinificatori rotativi",
+     "Estrazione più veloce e massima omogeneizzazione"
+    ],
+    [
+     "Ghiaccio secco nella MPF",
+     "Raffredda e protegge dalle ossidazioni"
+    ],
+    [
+     "Grappolo o acino intero",
+     "Più aromi di frutta fresca"
+    ],
+    [
+     "Rimozione dei vinaccioli",
+     "Vini più eleganti al naso e meno aggressivi al palato"
+    ]
+   ],
+   "e": "Il ghiaccio secco facilita anche la rottura delle cellule, mentre parte degli acini interi va in macerazione carbonica. I vinaccioli si possono togliere dopo pochi giorni nelle varietà in cui pesano sulla tannicità finale.",
+   "w": "4.7, I vinificatori rotativi; Grappolo intero e acino intero; Togliere i vinaccioli - 4.8, I vantaggi del ghiaccio secco",
+   "u": [
+    "V1.4.7-020",
+    "V1.4.7-023",
+    "V1.4.7-024",
+    "V1.4.7-052",
+    "V1.4.7-053",
+    "V1.4.7-060",
+    "V1.4.7-061",
+    "V1.4.7-062",
+    "V1.4.8-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale ordine si succedono le fasi della vinificazione in rosso?",
+   "o": [
+    "Svinatura, fermentazione con macerazione, malolattica, torchiatura",
+    "Fermentazione con macerazione, svinatura, torchiatura, malolattica",
+    "Malolattica, svinatura, fermentazione con macerazione, torchiatura",
+    "Torchiatura, fermentazione con macerazione, malolattica, svinatura"
+   ],
+   "a": 1,
+   "e": "La malolattica nello schema è eventuale. Seguono maturazione in acciaio e/o botte, travasi, correzioni e stabilizzazione, imbottigliamento e affinamento.",
+   "w": "4.7, La sequenza nello schema del libro; Dalla malolattica all'imbottigliamento",
+   "u": [
+    "V1.4.7-069",
+    "V1.4.7-070",
+    "V1.4.7-073",
+    "V1.4.7-085"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pinot nero si presta bene sia ai vini spumanti sia ai grandi rossi da invecchiamento.",
+   "a": true,
+   "e": "Dallo stesso vitigno si possono avere vini del tutto diversi secondo la vinificazione scelta. In funzione di questa cambia anche il grado di maturazione alla raccolta.",
+   "w": "4.7, Un vitigno, vini diversi",
+   "u": [
+    "V1.4.7-004",
+    "V1.4.7-005",
+    "V1.4.7-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella vinificazione in rosso i vinaccioli non partecipano alla macerazione.",
+   "a": false,
+   "e": "Partecipano insieme alle bucce, tanto che si parla spesso di vinificazione con le parti solide. La macerazione si svolge durante la fermentazione alcolica e si può prolungare anche oltre.",
+   "w": "4.7, La macerazione",
+   "u": [
+    "V1.4.7-008",
+    "V1.4.7-009",
+    "V1.4.7-010"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "v1-c03-s4": [
+  {"k": "Varietà coltivate", "da": 0, "a": 288, "etichetta": false},
+  {"k": "Composizione", "da": 289, "a": 499, "etichetta": false}
+ ],
+ "v1-p3-1": [
+  {"k": "Grappolo", "da": 0, "a": 116, "etichetta": false},
+  {"k": "Fioritura", "da": 117, "a": 232, "etichetta": false},
+  {"k": "Raspo", "da": 233, "a": 681, "etichetta": false}
+ ],
+ "v1-p3-2-1-2": [
+  {"k": "Peso", "da": 0, "a": 73, "etichetta": false},
+  {"k": "Pruina", "da": 74, "a": 200, "etichetta": false},
+  {"k": "Antociani", "da": 201, "a": 380, "etichetta": false},
+  {"k": "Tannini", "da": 381, "a": 543, "etichetta": false},
+  {"k": "Concentrazione", "da": 544, "a": 674, "etichetta": false},
+  {"k": "Aromi varietali", "da": 675, "a": 879, "etichetta": false},
+  {"k": "Famiglie e molecole", "da": 880, "a": 1002, "etichetta": false}
+ ],
+ "v1-p3-2-2": [
+  {"k": "Vitigni aromatici", "da": 0, "a": 188, "etichetta": false},
+  {"k": "Riesling e sauvignon", "da": 189, "a": 428, "etichetta": false},
+  {"k": "Cabernet e syrah", "da": 429, "a": 564, "etichetta": false},
+  {"k": "Pinot nero", "da": 565, "a": 666, "etichetta": false},
+  {"k": "Müller-thurgau", "da": 667, "a": 736, "etichetta": false},
+  {"k": "Altre varietà", "da": 737, "a": 920, "etichetta": false}
+ ],
+ "v1-p3-2-3-3": [
+  {"k": "Polpa", "da": 0, "a": 71, "etichetta": false},
+  {"k": "Zuccheri", "da": 72, "a": 305, "etichetta": false},
+  {"k": "Formula dell'alcol", "da": 306, "a": 487, "etichetta": true},
+  {"k": "Acidi", "da": 488, "a": 673, "etichetta": true},
+  {"k": "Zone della polpa", "da": 674, "a": 935, "etichetta": true}
+ ],
+ "v1-p3-3": [
+  {"k": "Vitis vinifera", "da": 0, "a": 214, "etichetta": false},
+  {"k": "Varietà resistenti", "da": 215, "a": 532, "etichetta": false},
+  {"k": "Sigle", "da": 533, "a": 611, "etichetta": false},
+  {"k": "Norma", "da": 612, "a": 835, "etichetta": false}
+ ]
+}

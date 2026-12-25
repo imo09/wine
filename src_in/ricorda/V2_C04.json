@@ -1,0 +1,98 @@
+{
+ "v2-c04-s4": [
+  {"k": "Percezioni saporifere", "da": 0, "a": 197, "etichetta": false},
+  {"k": "Lingua", "da": 198, "a": 274, "etichetta": false},
+  {"k": "Tempi di latenza", "da": 275, "a": 342, "etichetta": true},
+  {"k": "Percorso dello stimolo", "da": 343, "a": 459, "etichetta": true}
+ ],
+ "v2-p4-1": [
+  {"k": "Percezioni gustative", "da": 0, "a": 203, "etichetta": false},
+  {"k": "Morbidezze e durezze", "da": 204, "a": 343, "etichetta": false},
+  {"k": "Interazioni", "da": 344, "a": 432, "etichetta": false},
+  {"k": "Temperature di servizio", "da": 433, "a": 648, "etichetta": false},
+  {"k": "Pause", "da": 649, "a": 727, "etichetta": false},
+  {"k": "Quantità ottimale", "da": 728, "a": 786, "etichetta": true}
+ ],
+ "v2-p4-2": [
+  {"k": "Zuccheri", "da": 0, "a": 171, "etichetta": false},
+  {"k": "Qualche grammo", "da": 172, "a": 300, "etichetta": false},
+  {"k": "Scala", "da": 301, "a": 548, "etichetta": true},
+  {"k": "Stucchevole", "da": 549, "a": 617, "etichetta": false}
+ ],
+ "v2-p4-3": [
+  {"k": "Pseudocalore", "da": 0, "a": 132, "etichetta": false},
+  {"k": "Influenza degli acidi", "da": 133, "a": 261, "etichetta": false},
+  {"k": "Valutazione", "da": 262, "a": 366, "etichetta": false},
+  {"k": "Scala", "da": 367, "a": 436, "etichetta": true},
+  {"k": "Alcolico", "da": 437, "a": 571, "etichetta": false}
+ ],
+ "v2-p4-4": [
+  {"k": "Rotondità", "da": 0, "a": 141, "etichetta": false},
+  {"k": "Struttura e sostanze", "da": 142, "a": 403, "etichetta": false},
+  {"k": "Uva matura", "da": 404, "a": 486, "etichetta": false},
+  {"k": "Scala", "da": 487, "a": 559, "etichetta": true},
+  {"k": "Pastoso", "da": 560, "a": 665, "etichetta": false}
+ ],
+ "v2-p4-5": [
+  {"k": "Acidità", "da": 0, "a": 187, "etichetta": false},
+  {"k": "Acidi", "da": 188, "a": 290, "etichetta": false},
+  {"k": "Temperatura", "da": 291, "a": 447, "etichetta": false},
+  {"k": "Importanza", "da": 448, "a": 571, "etichetta": false},
+  {"k": "Scala", "da": 572, "a": 640, "etichetta": true}
+ ],
+ "v2-p4-6": [
+  {"k": "Tannicità", "da": 0, "a": 130, "etichetta": false},
+  {"k": "Quantità", "da": 131, "a": 294, "etichetta": true},
+  {"k": "Tipi di tannini", "da": 295, "a": 429, "etichetta": false},
+  {"k": "Astringenza", "da": 430, "a": 513, "etichetta": false},
+  {"k": "Fattori", "da": 514, "a": 768, "etichetta": false},
+  {"k": "Pausa", "da": 769, "a": 850, "etichetta": false},
+  {"k": "Scala", "da": 851, "a": 924, "etichetta": true}
+ ],
+ "v2-p4-7": [
+  {"k": "Sapidità", "da": 0, "a": 182, "etichetta": false},
+  {"k": "Microsensazione", "da": 183, "a": 323, "etichetta": false},
+  {"k": "Scala", "da": 324, "a": 406, "etichetta": true},
+  {"k": "Macrosensazioni e microsensazioni", "da": 407, "a": 526, "etichetta": false},
+  {"k": "Amaro", "da": 527, "a": 648, "etichetta": false},
+  {"k": "Eccesso", "da": 649, "a": 745, "etichetta": false}
+ ],
+ "v2-p4-8": [
+  {"k": "Anidride carbonica", "da": 0, "a": 178, "etichetta": false},
+  {"k": "Durezze", "da": 179, "a": 411, "etichetta": false},
+  {"k": "Scala", "da": 412, "a": 468, "etichetta": true},
+  {"k": "Incisiva", "da": 469, "a": 713, "etichetta": false}
+ ],
+ "v2-p4-9": [
+  {"k": "Intensità gusto-olfattiva", "da": 0, "a": 150, "etichetta": false},
+  {"k": "Valutazione", "da": 151, "a": 361, "etichetta": false},
+  {"k": "Scala", "da": 362, "a": 479, "etichetta": false}
+ ],
+ "v2-p4-10": [
+  {"k": "Struttura", "da": 0, "a": 196, "etichetta": false},
+  {"k": "Estratto secco", "da": 197, "a": 447, "etichetta": false},
+  {"k": "Valutazione", "da": 448, "a": 543, "etichetta": false},
+  {"k": "Scala", "da": 544, "a": 591, "etichetta": true}
+ ],
+ "v2-p4-11": [
+  {"k": "Equilibrio", "da": 0, "a": 114, "etichetta": false},
+  {"k": "Riferimento", "da": 115, "a": 260, "etichetta": false},
+  {"k": "Contributo", "da": 261, "a": 339, "etichetta": false},
+  {"k": "Evoluzione", "da": 340, "a": 454, "etichetta": false},
+  {"k": "Scala", "da": 455, "a": 516, "etichetta": true}
+ ],
+ "v2-p4-12": [
+  {"k": "Persistenza", "da": 0, "a": 192, "etichetta": false},
+  {"k": "Misura", "da": 193, "a": 241, "etichetta": false},
+  {"k": "Insieme dei riconoscimenti", "da": 242, "a": 325, "etichetta": false},
+  {"k": "Ritorno aromatico", "da": 326, "a": 362, "etichetta": false},
+  {"k": "Scala", "da": 363, "a": 493, "etichetta": true}
+ ],
+ "v2-p4-13": [
+  {"k": "Definizione", "da": 0, "a": 91, "etichetta": false},
+  {"k": "Parametri oggettivi", "da": 92, "a": 159, "etichetta": true},
+  {"k": "Parametri soggettivi", "da": 160, "a": 377, "etichetta": true},
+  {"k": "Valore e categoria", "da": 378, "a": 609, "etichetta": false},
+  {"k": "Scala", "da": 610, "a": 666, "etichetta": true}
+ ]
+}

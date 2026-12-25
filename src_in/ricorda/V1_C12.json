@@ -1,0 +1,68 @@
+{
+ "v1-p12-1": [
+  {"k": "Sommelier", "da": 0, "a": 159, "etichetta": false},
+  {"k": "In sala", "da": 160, "a": 334, "etichetta": true},
+  {"k": "AIS", "da": 335, "a": 603, "etichetta": true}
+ ],
+ "v1-p12-2": [
+  {"k": "Requisiti personali", "da": 0, "a": 319, "etichetta": true},
+  {"k": "Requisiti professionali", "da": 320, "a": 624, "etichetta": true},
+  {"k": "Regola aurea", "da": 625, "a": 703, "etichetta": true},
+  {"k": "Linguaggio", "da": 704, "a": 832, "etichetta": false}
+ ],
+ "v1-p12-3": [
+  {"k": "Canali e prezzo", "da": 0, "a": 152, "etichetta": false},
+  {"k": "GDO", "da": 153, "a": 248, "etichetta": true},
+  {"k": "Enoteche", "da": 249, "a": 394, "etichetta": true},
+  {"k": "Wine-bar e mescita", "da": 395, "a": 551, "etichetta": false},
+  {"k": "Ristoranti", "da": 552, "a": 650, "etichetta": true},
+  {"k": "Vendita online", "da": 651, "a": 768, "etichetta": true},
+  {"k": "Wine delivery", "da": 769, "a": 886, "etichetta": true}
+ ],
+ "v1-p12-4": [
+  {"k": "Comparto vino", "da": 0, "a": 104, "etichetta": false},
+  {"k": "Competenze", "da": 105, "a": 261, "etichetta": false},
+  {"k": "Ogni giorno", "da": 262, "a": 365, "etichetta": true},
+  {"k": "Stesso criterio", "da": 366, "a": 473, "etichetta": false}
+ ],
+ "v1-p12-5-4": [
+  {"k": "Cinque domande", "da": 0, "a": 143, "etichetta": false},
+  {"k": "Tipi di acquisto", "da": 144, "a": 398, "etichetta": false},
+  {"k": "Costo del venduto", "da": 399, "a": 593, "etichetta": false},
+  {"k": "Rischio d'impresa", "da": 594, "a": 827, "etichetta": false},
+  {"k": "Cantina ideale", "da": 828, "a": 1136, "etichetta": true},
+  {"k": "Disposizione", "da": 1137, "a": 1324, "etichetta": false}
+ ],
+ "v1-p12-6": [
+  {"k": "Suddivisione", "da": 0, "a": 219, "etichetta": false},
+  {"k": "Cartellini", "da": 220, "a": 313, "etichetta": false},
+  {"k": "Verticali", "da": 314, "a": 365, "etichetta": true}
+ ],
+ "v1-p12-7": [
+  {"k": "Cantina permanente", "da": 0, "a": 114, "etichetta": false},
+  {"k": "Frigoriferi e armadi", "da": 115, "a": 249, "etichetta": false},
+  {"k": "Senza cantina permanente", "da": 250, "a": 494, "etichetta": false},
+  {"k": "Capienza", "da": 495, "a": 590, "etichetta": true}
+ ],
+ "v1-p12-8": [
+  {"k": "Inventario", "da": 0, "a": 103, "etichetta": false},
+  {"k": "Tre metodi", "da": 104, "a": 438, "etichetta": false},
+  {"k": "Esempi", "da": 439, "a": 592, "etichetta": false},
+  {"k": "Bottiglie escluse", "da": 593, "a": 736, "etichetta": false}
+ ],
+ "v1-p12-9": [
+  {"k": "Ricarico in enoteca", "da": 0, "a": 288, "etichetta": false},
+  {"k": "Metodo della concorrenza", "da": 289, "a": 383, "etichetta": true},
+  {"k": "Percentuale a monte", "da": 384, "a": 524, "etichetta": false},
+  {"k": "Margine prefissato", "da": 525, "a": 655, "etichetta": true},
+  {"k": "Costo e ricarico", "da": 656, "a": 743, "etichetta": false}
+ ],
+ "v1-p12-10-2": [
+  {"k": "Carta dei vini", "da": 0, "a": 182, "etichetta": false},
+  {"k": "Criteri di suddivisione", "da": 183, "a": 429, "etichetta": false},
+  {"k": "Informazioni essenziali", "da": 430, "a": 751, "etichetta": true},
+  {"k": "Senza annata", "da": 752, "a": 1012, "etichetta": false},
+  {"k": "Informazioni facoltative", "da": 1013, "a": 1293, "etichetta": false},
+  {"k": "Carta digitale", "da": 1294, "a": 1441, "etichetta": false}
+ ]
+}

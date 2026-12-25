@@ -1,0 +1,421 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Sapidità, effervescenza, intensità e struttura",
+ "riga": "La Degustazione, vol. 2 - Cap. 4 Il gusto - Parte 3 di 4 - Lezione L07 Gusto",
+ "argomenti": [
+  {
+   "ref": "4.7",
+   "titolo": "Sapidità",
+   "pagine": "pp. 118-119",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento micro e macrosensazioni e l'amaro.",
+   "ricordare": "La sapidità è soprattutto un risultato d'insieme, che dipende innanzitutto da vitigno, ambiente geopedoclimatico e maturità dell'uva, ma anche dalle fasi di lavorazione/elaborazione. È una microsensazione, più sensibile all'influenza delle altre percezioni: per questo ci si riferisce alla saporosità/gustosità complessiva. Scala: poco sapido, moderatamente sapido, sapido, saporito, salato (livello raro). Macrosensazioni: dolcezza, acidità, astringenza, pizzicore; microsensazioni: rotondità, sfumature amarognole, salinità. L'amaro non è nella scheda perché nel vino non è una sensazione costante; è legato soprattutto alle componenti fenoliche. La percezione salina è negativa se supera la gradevolezza, diventa eccessiva e sfuma nell'amaro."
+  },
+  {
+   "ref": "4.8",
+   "titolo": "Effervescenza",
+   "pagine": "pp. 120-121",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nei vini spumanti e frizzanti l'anidride carbonica si riconosce con una percezione tattile, che dipende dalla quantità presente e dalla combinazione con tutti gli altri elementi. È un elemento delle durezze: agisce in sinergia con acidità, sostanze sapide, eventuali tannini e amaricante e li rafforza, smorza la percezione delle componenti morbide e crea lo stesso effetto di una bassa temperatura di servizio. Scala: delicata, moderata, vivace, esuberante, incisiva. L'incisiva domina su tutte le altre componenti e raramente corrisponde a una buona piacevolezza d'insieme; può trattarsi di vini spumanti molto vicini alla data di sboccatura e in alcune situazioni, se necessario, si può ricorrere alla caraffa."
+  },
+  {
+   "ref": "4.9",
+   "titolo": "Intensità gusto-olfattiva",
+   "pagine": "p. 122",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'intensità gusto-olfattiva è il vigore e la stratificazione sensoriale del vino al momento dell'assaggio, cioè la potenza e l'energia che si colgono. Si valuta facendo scorrere il vino nel cavo orale e poi premendolo con la lingua: si colgono così tutta l'energia e l'incisività delle sensazioni tattili e gustative e degli aromi percepiti per via retronasale. Scala, con gli stessi termini dell'esame olfattivo: moderatamente intenso, intenso, molto intenso (impressione rara)."
+  },
+  {
+   "ref": "4.10",
+   "titolo": "Struttura",
+   "pagine": "p. 123",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La struttura è la «solidità» o consistenza tattile del vino e cresce con la quantità di acidi fissi, zuccheri, polifenoli, sali minerali, glicerina, glucidi e sostanze pectiche, insieme all'alcol. Le sostanze non volatili disciolte concorrono a formare l'estratto secco: tra i 16-22 g/l nei vini bianchi e nei rosé, tra i 20-30 g/l nei vini rossi. L'estratto secco si misura facendo evaporare tutte le componenti volatili e pesando ciò che rimane. La struttura si valuta spingendo il vino con la lingua e premendolo contro la volta del palato. Scala: di medio corpo, di corpo pieno, robusto."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa è essenziale per determinare le varie sfumature gustative della sapidità?",
+   "o": [
+    "Il rapporto tra glucosio e fruttosio non trasformati",
+    "Il rapporto tra sali di acidi minerali e organici",
+    "Il titolo alcolometrico del vino",
+    "La quantità di anidride carbonica"
+   ],
+   "a": 1,
+   "e": "Sono i due gruppi di sali presenti nel vino. La sapidità è però soprattutto un risultato d'insieme, determinato innanzitutto da vitigno, ambiente geopedoclimatico e maturità dell'uva.",
+   "w": "4.7, Da dove viene la sapidità; I sali",
+   "u": [
+    "V2.4.7-003",
+    "V2.4.7-004",
+    "V2.4.7-006",
+    "V2.4.7-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La salinità è una macrosensazione.",
+   "a": false,
+   "e": "È una microsensazione, come la rotondità e le sfumature amarognole. Le macrosensazioni sono dolcezza, acidità, astringenza e pizzicore: quando una è elevata, le altre risultano mascherate.",
+   "w": "4.7, Per approfondire: microsensazioni e macrosensazioni",
+   "u": [
+    "V2.4.7-018",
+    "V2.4.7-020",
+    "V2.4.7-021",
+    "V2.4.7-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'amaro non compare nella scheda?",
+   "o": [
+    "Perché nel vino non è costante",
+    "Perché nel vino si coglie per primo",
+    "Perché nel vino è sempre un difetto",
+    "Perché coincide con l'astringenza"
+   ],
+   "a": 0,
+   "e": "Nel vino è legato soprattutto alle componenti fenoliche e la sua percezione non è frequente. A livello di recettori l'individuazione non è immediata, ma è durevole.",
+   "w": "4.7, Per approfondire: l'amaro nel vino",
+   "u": [
+    "V2.4.7-023",
+    "V2.4.7-025",
+    "V2.4.7-026",
+    "V2.4.7-027"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scala della sapidità alla percezione.",
+   "p": [
+    [
+     "Poco sapido",
+     "Solo una sfumatura leggera"
+    ],
+    [
+     "Moderatamente sapido",
+     "Più chiara, anche se contenuta"
+    ],
+    [
+     "Sapido",
+     "Netta, decisa e invitante"
+    ],
+    [
+     "Saporito",
+     "Particolarmente pronunciata"
+    ]
+   ],
+   "e": "Poco sapido è indice di un vino piuttosto semplice, saporito di vini di grande personalità. Il quinto termine è salato, un livello raro in cui domina la sensazione salina.",
+   "w": "4.7, La scala della sapidità",
+   "u": [
+    "V2.4.7-017",
+    "V2.4.7-036",
+    "V2.4.7-037",
+    "V2.4.7-038",
+    "V2.4.7-040",
+    "V2.4.7-041",
+    "V2.4.7-042",
+    "V2.4.7-043"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il livello «salato» si riscontra anche in vini nati da tecniche di concentrazione, come il Vin Jaune dello Jura.",
+   "a": true,
+   "e": "Può dipendere anche da combinazioni varietali e pedoclimatiche o da lunghe evoluzioni ossidative, come nel Marsala Vergine. La percezione salina è negativa se diventa eccessiva e sfuma nell'amaro.",
+   "w": "4.7, La scala della sapidità; Quando diventa negativa",
+   "u": [
+    "V2.4.7-044",
+    "V2.4.7-045",
+    "V2.4.7-046",
+    "V2.4.7-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Talvolta l'anidride carbonica si mantiene anche nei vini giovani fermi, a livelli non riconoscibili, per dare più slancio.",
+   "a": true,
+   "e": "L'energia carbonica rende più vivace il sorso. In spumanti e frizzanti è un elemento fondamentale e contribuisce a caratterizzarne la piacevolezza gustativa.",
+   "w": "4.8, L'effetto sul sorso; Perché descriverla",
+   "u": [
+    "V2.4.8-005",
+    "V2.4.8-006",
+    "V2.4.8-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno spumante molto vicino alla sboccatura ha un'effervescenza aggressiva e dominante. Quale termine si usa e che cosa si può fare?",
+   "o": [
+    "Esuberante: servirlo a temperatura più bassa",
+    "Vivace: nessun intervento è necessario",
+    "Delicata: roteare a lungo il calice",
+    "Incisiva: se necessario, usare la caraffa"
+   ],
+   "a": 3,
+   "e": "Vini come questo possono riequilibrare l'energia con il tempo. A un'effervescenza incisiva corrisponde raramente una buona piacevolezza d'insieme, e in altri casi potrebbe essere non positiva.",
+   "w": "4.8, La scala dell'effervescenza",
+   "u": [
+    "V2.4.8-027",
+    "V2.4.8-028",
+    "V2.4.8-029",
+    "V2.4.8-030",
+    "V2.4.8-031",
+    "V2.4.8-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine dell'effervescenza ai vini che può caratterizzare.",
+   "p": [
+    [
+     "Delicata",
+     "Frizzanti con pochissima anidride carbonica e residuo zuccherino"
+    ],
+    [
+     "Moderata",
+     "Maggior parte dei vini frizzanti"
+    ],
+    [
+     "Vivace",
+     "Spumanti con lunghe maturazioni sui lieviti"
+    ],
+    [
+     "Esuberante",
+     "Spumanti giovani"
+    ]
+   ],
+   "e": "Si passa dal leggerissimo formicolio della delicata al pizzicore netto della vivace, fino a quello potente e marcato dell'esuberante. La moderata si trova più raramente in spumanti con lunghissime evoluzioni.",
+   "w": "4.8, La scala dell'effervescenza",
+   "u": [
+    "V2.4.8-013",
+    "V2.4.8-014",
+    "V2.4.8-015",
+    "V2.4.8-018",
+    "V2.4.8-019",
+    "V2.4.8-020",
+    "V2.4.8-022",
+    "V2.4.8-024",
+    "V2.4.8-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si valuta l'intensità gusto-olfattiva?",
+   "o": [
+    "Espirando a bocca chiusa e contando i secondi trascorsi",
+    "Attendendo il calore in fondo al cavo orale",
+    "Facendo scorrere il vino e premendolo con la lingua",
+    "Roteando il calice e osservando le pareti"
+   ],
+   "a": 2,
+   "e": "Così si colgono energia e incisività delle sensazioni tattili e gustative e degli aromi percepiti per via retronasale. Accade lo stesso quando si mastica un pezzetto di formaggio.",
+   "w": "4.9, Come si valuta; Il paragone con il cibo",
+   "u": [
+    "V2.4.9-003",
+    "V2.4.9-004",
+    "V2.4.9-005",
+    "V2.4.9-006",
+    "V2.4.9-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "«Molto intenso» indica un'impressione gusto-olfattiva frequente nei vini.",
+   "a": false,
+   "e": "È un'impressione rara e indica la massima forza che un vino esprime. I vini semplici, da consumare in gioventù, sono moderatamente intensi e hanno un ingresso in bocca contenuto e delicato.",
+   "w": "4.9, La scala dell'intensità",
+   "u": [
+    "V2.4.9-010",
+    "V2.4.9-012",
+    "V2.4.9-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra quali valori si può quantificare l'estratto secco dei vini rossi?",
+   "o": [
+    "20-30 g/l",
+    "16-22 g/l",
+    "10-14 g/l",
+    "30-40 g/l"
+   ],
+   "a": 0,
+   "e": "Bianchi e rosé stanno invece tra i 16-22 g/l. L'estratto secco, a cui concorrono le sostanze non volatili disciolte, si misura facendo evaporare le componenti volatili e pesando quello che resta.",
+   "w": "4.10, L'estratto secco",
+   "u": [
+    "V2.4.10-006",
+    "V2.4.10-007",
+    "V2.4.10-008",
+    "V2.4.10-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'assaggio può confermare la consistenza che si era già riscontrata con l'esame visivo.",
+   "a": true,
+   "e": "La struttura è la «solidità» o consistenza tattile del vino. Cresce con la quantità di acidi fissi, zuccheri, polifenoli, sali minerali, glicerina, glucidi e sostanze pectiche, insieme all'alcol.",
+   "w": "4.10, Che cos'è; La conferma dell'esame visivo; Da che cosa dipende",
+   "u": [
+    "V2.4.10-001",
+    "V2.4.10-004",
+    "V2.4.10-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un fortificato dopo lunga maturazione ossidativa mostra una distinta resistenza alla pressione del palato. Quale termine si usa?",
+   "o": [
+    "Di medio corpo",
+    "Di corpo pieno",
+    "Robusto",
+    "Pastoso"
+   ],
+   "a": 2,
+   "e": "Vale anche per rossi particolarmente ricchi e per vini da appassimento dell'uva o da muffa nobile. Il medio corpo è invece della maggior parte dei vini destinati a breve o discreta evoluzione.",
+   "w": "4.10, La scala della struttura",
+   "u": [
+    "V2.4.10-013",
+    "V2.4.10-015",
+    "V2.4.10-019",
+    "V2.4.10-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ciò che concorre alla saporosità del vino al caso indicato dal testo.",
+   "p": [
+    [
+     "Disfacimento dei lieviti",
+     "Maturazione sur lie o autolisi negli spumanti"
+    ],
+    [
+     "Umami",
+     "Rossi particolarmente evoluti o alcuni vini da muffa nobile"
+    ],
+    [
+     "Magnesio e potassio",
+     "Concentrazione superiore alla soglia di percezione"
+    ]
+   ],
+   "e": "L'umami si distingue piuttosto di rado. A preservare le concentrazioni di magnesio e potassio aiutano talvolta moderne tecnologie, come l'elettrodialisi.",
+   "w": "4.7, Le altre sostanze che concorrono; Umami, magnesio e potassio",
+   "u": [
+    "V2.4.7-008",
+    "V2.4.7-009",
+    "V2.4.7-010",
+    "V2.4.7-011",
+    "V2.4.7-012",
+    "V2.4.7-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un vino rosso, quale può essere l'origine di un amaro inteso come sintomo negativo?",
+   "o": [
+    "Una caratteristica varietale",
+    "Una maturazione ossidativa ben riuscita",
+    "Un elevato residuo zuccherino",
+    "Un'eccessiva estrazione polifenolica"
+   ],
+   "a": 3,
+   "e": "Altre origini possibili sono uva non matura, errori nella fermentazione alcolica o malolattica e degradazione ossidativa di composti come i tannini. Un amaro sfumato e gradevole può invece venire dal vitigno o dalla maturazione ossidativa.",
+   "w": "4.7, L'amaro gradevole; L'amaro come sintomo negativo",
+   "u": [
+    "V2.4.7-028",
+    "V2.4.7-029",
+    "V2.4.7-030",
+    "V2.4.7-031",
+    "V2.4.7-032",
+    "V2.4.7-033",
+    "V2.4.7-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'anidride carbonica smorza la percezione dell'acidità.",
+   "a": false,
+   "e": "È una durezza: agisce in sinergia con acidità, sostanze sapide, eventuali tannini e amaricante e li rafforza. Smorza invece la percezione delle componenti morbide.",
+   "w": "4.8, Un elemento delle durezze",
+   "u": [
+    "V2.4.8-007",
+    "V2.4.8-008",
+    "V2.4.8-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa dipende il modo in cui si avverte l'anidride carbonica in bocca?",
+   "o": [
+    "Soltanto dalla quantità di gas presente nel vino",
+    "Da quantità e combinazione con gli altri elementi",
+    "Soltanto dalla temperatura di servizio",
+    "Dalla forma e dalla capacità del calice"
+   ],
+   "a": 1,
+   "e": "È una percezione tattile che può andare da un leggero pizzicore a un carattere quasi pungente. In quest'ultimo caso ricorda tanti spilli sulla superficie della lingua.",
+   "w": "4.8, Come si avverte l'anidride carbonica",
+   "u": [
+    "V2.4.8-001",
+    "V2.4.8-002",
+    "V2.4.8-003",
+    "V2.4.8-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Morbidezze e acidità possono accentuare o mitigare la percezione della sapidità.",
+   "a": true,
+   "e": "La sapidità è più sensibile all'influenza delle altre percezioni, opposte o affini. Per questo ci si riferisce alla saporosità/gustosità complessiva del vino.",
+   "w": "4.7, Una percezione che si lascia influenzare",
+   "u": [
+    "V2.4.7-014",
+    "V2.4.7-015",
+    "V2.4.7-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, per valutare la struttura, si preme il vino con la lingua contro il palato?",
+   "o": [
+    "Per riportare gli aromi alla fossa nasale",
+    "Per liberare l'anidride carbonica in eccesso",
+    "Per avvertire la resistenza legata al suo «spessore»",
+    "Per ridurre l'effetto asciugante provocato dall'alcol"
+   ],
+   "a": 2,
+   "e": "Il vino va «masticato», ma è un liquido e i denti non si possono usare. La resistenza meccanico-liquida è maggiore o minore in relazione allo spessore.",
+   "w": "4.10, Come si valuta",
+   "u": [
+    "V2.4.10-010",
+    "V2.4.10-011",
+    "V2.4.10-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I termini dell'intensità gusto-olfattiva sono diversi da quelli dell'esame olfattivo.",
+   "a": false,
+   "e": "Sono gli stessi tre: moderatamente intenso, intenso, molto intenso. Indicano vigore e stratificazione sensoriale, cioè la potenza e l'energia che si avvertono assaggiando.",
+   "w": "4.9, Che cosa indica; Come va intesa; La scala dell'intensità",
+   "u": [
+    "V2.4.9-001",
+    "V2.4.9-008",
+    "V2.4.9-009"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "v1-p13-1": [
+  {"k": "All'arrivo", "da": 0, "a": 58, "etichetta": false},
+  {"k": "Quattro classi", "da": 59, "a": 244, "etichetta": false},
+  {"k": "Oligominerali", "da": 245, "a": 317, "etichetta": false},
+  {"k": "pH", "da": 318, "a": 423, "etichetta": false},
+  {"k": "Servizio", "da": 424, "a": 664, "etichetta": false}
+ ],
+ "v1-p13-2-2": [
+  {"k": "Calice", "da": 0, "a": 156, "etichetta": false},
+  {"k": "Cristallo", "da": 157, "a": 292, "etichetta": false},
+  {"k": "Contenuto e forma", "da": 293, "a": 569, "etichetta": false},
+  {"k": "Maneggiare i calici", "da": 570, "a": 716, "etichetta": false},
+  {"k": "Cavatappi e tastevin", "da": 717, "a": 860, "etichetta": false},
+  {"k": "Secchiello", "da": 861, "a": 969, "etichetta": false}
+ ],
+ "v1-p13-3-4": [
+  {"k": "Ordine", "da": 0, "a": 216, "etichetta": false},
+  {"k": "Presentazione e servizio", "da": 217, "a": 364, "etichetta": false},
+  {"k": "Spumante e fermo", "da": 365, "a": 540, "etichetta": false},
+  {"k": "Decantazione e caraffamento", "da": 541, "a": 788, "etichetta": false},
+  {"k": "Vino molto maturo", "da": 789, "a": 899, "etichetta": false}
+ ],
+ "v1-p13-4": [
+  {"k": "Limitare gli interventi", "da": 0, "a": 117, "etichetta": false},
+  {"k": "Temperatura dei rossi", "da": 118, "a": 305, "etichetta": false},
+  {"k": "Stappare in anticipo", "da": 306, "a": 431, "etichetta": false},
+  {"k": "Rimedi", "da": 432, "a": 599, "etichetta": false}
+ ],
+ "v1-p13-5": [
+  {"k": "Consumo", "da": 0, "a": 100, "etichetta": false},
+  {"k": "Wine bar", "da": 101, "a": 246, "etichetta": false},
+  {"k": "Gestione economica", "da": 247, "a": 536, "etichetta": false},
+  {"k": "Calcolo del prezzo", "da": 537, "a": 714, "etichetta": false}
+ ],
+ "v1-p13-6": [
+  {"k": "Pinza rovente", "da": 0, "a": 262, "etichetta": false},
+  {"k": "Sciabolatura", "da": 263, "a": 384, "etichetta": false},
+  {"k": "Nabuchodonosor", "da": 385, "a": 470, "etichetta": false},
+  {"k": "Grandi formati", "da": 471, "a": 554, "etichetta": false}
+ ],
+ "v1-p13-7": [
+  {"k": "Durata", "da": 0, "a": 111, "etichetta": false},
+  {"k": "Tawny", "da": 112, "a": 251, "etichetta": false},
+  {"k": "Bianco delicato", "da": 252, "a": 400, "etichetta": false},
+  {"k": "Cucchiaino", "da": 401, "a": 512, "etichetta": false},
+  {"k": "Pompa e dispenser", "da": 513, "a": 690, "etichetta": false},
+  {"k": "Strumento a siringa", "da": 691, "a": 749, "etichetta": false},
+  {"k": "Senza gas inerti", "da": 750, "a": 913, "etichetta": false}
+ ],
+ "v1-p13-8": [
+  {"k": "Effetti della temperatura", "da": 0, "a": 265, "etichetta": false},
+  {"k": "Tabella", "da": 266, "a": 439, "etichetta": false},
+  {"k": "Intervallo", "da": 440, "a": 612, "etichetta": false},
+  {"k": "Stagione calda", "da": 613, "a": 812, "etichetta": false},
+  {"k": "Sbalzi termici", "da": 813, "a": 1024, "etichetta": false}
+ ],
+ "v1-p13-9": [
+  {"k": "Precedenze", "da": 0, "a": 295, "etichetta": false},
+  {"k": "Galateo", "da": 296, "a": 424, "etichetta": false},
+  {"k": "L'alternativa più facile", "da": 425, "a": 561, "etichetta": true},
+  {"k": "Cariche pubbliche", "da": 562, "a": 853, "etichetta": false}
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "v1-c04-s4": [
+  {"k": "Nascita", "da": 0, "a": 113, "etichetta": false},
+  {"k": "Viticoltura in Italia", "da": 114, "a": 261, "etichetta": false},
+  {"k": "Medioevo", "da": 262, "a": 355, "etichetta": false},
+  {"k": "Enologia moderna", "da": 356, "a": 490, "etichetta": false},
+  {"k": "Denominazioni", "da": 491, "a": 547, "etichetta": false},
+  {"k": "Produzione", "da": 548, "a": 696, "etichetta": false}
+ ],
+ "v1-p4-1": [
+  {"k": "Maturazione", "da": 0, "a": 146, "etichetta": false},
+  {"k": "Tipi di maturità", "da": 147, "a": 250, "etichetta": false},
+  {"k": "Pigiatura", "da": 251, "a": 509, "etichetta": false},
+  {"k": "Bianco e rosso", "da": 510, "a": 643, "etichetta": false},
+  {"k": "Spumanti", "da": 644, "a": 694, "etichetta": false}
+ ],
+ "v1-p4-2": [
+  {"k": "Mosto e resa", "da": 0, "a": 118, "etichetta": false},
+  {"k": "Zuccheri", "da": 119, "a": 265, "etichetta": false},
+  {"k": "Acidi", "da": 266, "a": 464, "etichetta": false},
+  {"k": "Non-flavonoidi e flavonoidi", "da": 465, "a": 584, "etichetta": false},
+  {"k": "Imbrunimento", "da": 585, "a": 673, "etichetta": false}
+ ],
+ "v1-p4-3": [
+  {"k": "Anidride solforosa", "da": 0, "a": 110, "etichetta": false},
+  {"k": "Senza solfiti", "da": 111, "a": 242, "etichetta": false},
+  {"k": "Zucchero vietato", "da": 243, "a": 349, "etichetta": false},
+  {"k": "Mosto Concentrato", "da": 350, "a": 509, "etichetta": false},
+  {"k": "Evaporazione e osmosi", "da": 510, "a": 610, "etichetta": false},
+  {"k": "Riduzione degli zuccheri", "da": 611, "a": 694, "etichetta": false}
+ ],
+ "v1-p4-4": [
+  {"k": "Louis Pasteur", "da": 0, "a": 74, "etichetta": false},
+  {"k": "Lieviti", "da": 75, "a": 185, "etichetta": false},
+  {"k": "Saccharomyces cerevisiae", "da": 186, "a": 304, "etichetta": false},
+  {"k": "Temperatura e pH", "da": 305, "a": 487, "etichetta": false},
+  {"k": "Lieviti selezionati", "da": 488, "a": 592, "etichetta": false}
+ ],
+ "v1-p4-5": [
+  {"k": "Fermentazione", "da": 0, "a": 166, "etichetta": false},
+  {"k": "Alcol svolto, potenziale", "da": 167, "a": 397, "etichetta": false},
+  {"k": "Prodotti secondari", "da": 398, "a": 493, "etichetta": false},
+  {"k": "Batteri acetici", "da": 494, "a": 697, "etichetta": false}
+ ],
+ "v1-p4-6": [
+  {"k": "Fermentazione malolattica", "da": 0, "a": 222, "etichetta": false},
+  {"k": "Energia", "da": 223, "a": 434, "etichetta": false},
+  {"k": "Effetti", "da": 435, "a": 603, "etichetta": false},
+  {"k": "Agrodolce", "da": 604, "a": 763, "etichetta": false}
+ ],
+ "v1-p4-7": [
+  {"k": "Macerazione", "da": 0, "a": 154, "etichetta": false},
+  {"k": "Durata e temperatura", "da": 155, "a": 318, "etichetta": false},
+  {"k": "Cappello di vinaccia", "da": 319, "a": 484, "etichetta": false},
+  {"k": "Estrazione", "da": 485, "a": 640, "etichetta": false},
+  {"k": "Svinatura e pressatura", "da": 641, "a": 807, "etichetta": false}
+ ],
+ "v1-p4-8": [
+  {"k": "MPF", "da": 0, "a": 159, "etichetta": false},
+  {"k": "Raffreddamento", "da": 160, "a": 253, "etichetta": false},
+  {"k": "Temperature e tempi", "da": 254, "a": 337, "etichetta": false},
+  {"k": "Criomacerazione", "da": 338, "a": 407, "etichetta": false}
+ ],
+ "v1-p4-9": [
+  {"k": "Vino novello", "da": 0, "a": 93, "etichetta": false},
+  {"k": "Grappoli interi", "da": 94, "a": 319, "etichetta": false},
+  {"k": "Commercio", "da": 320, "a": 423, "etichetta": false},
+  {"k": "Esempio", "da": 424, "a": 483, "etichetta": false}
+ ],
+ "v1-p4-10": [
+  {"k": "Colore", "da": 0, "a": 79, "etichetta": false},
+  {"k": "Metodo", "da": 80, "a": 187, "etichetta": false},
+  {"k": "Uve insieme", "da": 188, "a": 291, "etichetta": false},
+  {"k": "Cerasuoli", "da": 292, "a": 432, "etichetta": false}
+ ],
+ "v1-p4-11": [
+  {"k": "Senza parti solide", "da": 0, "a": 112, "etichetta": false},
+  {"k": "Protezione", "da": 113, "a": 228, "etichetta": false},
+  {"k": "Sequenza", "da": 229, "a": 371, "etichetta": false},
+  {"k": "Sosta sui lieviti", "da": 372, "a": 584, "etichetta": false},
+  {"k": "Malolattica", "da": 585, "a": 724, "etichetta": false},
+  {"k": "Orange wines", "da": 725, "a": 844, "etichetta": false}
+ ],
+ "v1-p4-12-3": [
+  {"k": "Materiali", "da": 0, "a": 208, "etichetta": false},
+  {"k": "Capacità", "da": 209, "a": 404, "etichetta": true},
+  {"k": "Formati piccoli", "da": 405, "a": 476, "etichetta": false},
+  {"k": "Polimerizzazione", "da": 477, "a": 634, "etichetta": false},
+  {"k": "Legni nuovi", "da": 635, "a": 785, "etichetta": false},
+  {"k": "Stagionatura e tostatura", "da": 786, "a": 874, "etichetta": false}
+ ],
+ "v1-p4-13": [
+  {"k": "Svinatura e travaso", "da": 0, "a": 119, "etichetta": false},
+  {"k": "Temperature", "da": 120, "a": 330, "etichetta": false},
+  {"k": "Chiarifica", "da": 331, "a": 447, "etichetta": false},
+  {"k": "Cristalli", "da": 448, "a": 597, "etichetta": false},
+  {"k": "Filtri", "da": 598, "a": 653, "etichetta": false},
+  {"k": "Anidride solforosa", "da": 654, "a": 766, "etichetta": false}
+ ],
+ "v1-p4-14-2": [
+  {"k": "Gas inerti", "da": 0, "a": 121, "etichetta": false},
+  {"k": "Capacità", "da": 122, "a": 233, "etichetta": false},
+  {"k": "Bottiglie", "da": 234, "a": 337, "etichetta": false},
+  {"k": "Sughero", "da": 338, "a": 454, "etichetta": false},
+  {"k": "Odore di tappo", "da": 455, "a": 565, "etichetta": false},
+  {"k": "Scelta del tappo", "da": 566, "a": 781, "etichetta": false}
+ ],
+ "v1-p4-15": [
+  {"k": "Composizione", "da": 0, "a": 122, "etichetta": false},
+  {"k": "Aromi", "da": 123, "a": 278, "etichetta": false},
+  {"k": "Equilibrio", "da": 279, "a": 416, "etichetta": false},
+  {"k": "Acidi", "da": 417, "a": 568, "etichetta": false},
+  {"k": "Acidità e pH", "da": 569, "a": 711, "etichetta": false},
+  {"k": "Anidride carbonica", "da": 712, "a": 866, "etichetta": false}
+ ],
+ "v1-p4-16": [
+  {"k": "Alterazioni e malattie", "da": 0, "a": 258, "etichetta": false},
+  {"k": "Cause delle casse", "da": 259, "a": 441, "etichetta": false},
+  {"k": "Lieviti e batteri", "da": 442, "a": 593, "etichetta": false},
+  {"k": "Vini più leggeri", "da": 594, "a": 702, "etichetta": false},
+  {"k": "Brettanomyces", "da": 703, "a": 809, "etichetta": false}
+ ]
+}

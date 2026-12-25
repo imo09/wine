@@ -1,0 +1,450 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Enografia regionale - il Centro",
+ "riga": "Il Sommelier, vol. 1 - Cap. 7 Il vino italiano - Parte 3 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "7.3.8",
+   "titolo": "Emilia-Romagna",
+   "pagine": "p. 227",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'Emilia-Romagna è seconda solo al Veneto per produzione nell'Italia centro-settentrionale (circa 7.500.000 hl di media negli ultimi anni); da ovest a est si passa dal Gutturnio, da barbera e croatina, ai lambruschi, al pignoletto e alla Romagna di sangiovese, trebbiano romagnolo e albana."
+  },
+  {
+   "ref": "7.3.9",
+   "titolo": "Toscana",
+   "pagine": "p. 225",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Toscana il sangiovese occupa oltre la metà dell'area vitata; Chianti e Chianti Classico, insieme, sono ancora la seconda DOP italiana dopo il Prosecco; il Brunello di Montalcino si ottiene sempre dal sangiovese."
+  },
+  {
+   "ref": "7.3.10",
+   "titolo": "Marche",
+   "pagine": "p. 227",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Nelle Marche il vitigno a bacca bianca più importante è il verdicchio, presente anche nelle DOCG Verdicchio di Matelica Riserva e Verdicchio dei Castelli di Jesi Riserva; montepulciano e sangiovese, in particolare il primo, sono alla base di Conero e Offida Rosso."
+  },
+  {
+   "ref": "7.3.11",
+   "titolo": "Umbria",
+   "pagine": "p. 228",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Umbria le due principali DOCG sono rosse: Torgiano Rosso Riserva, in prevalenza da sangiovese, e Montefalco Sagrantino, dalla caratteristica tannicità."
+  },
+  {
+   "ref": "7.3.12",
+   "titolo": "Lazio",
+   "pagine": "p. 228",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Nel Lazio la produzione viene soprattutto da uve a bacca bianca, in particolare malvasie e trebbiani; le DOCG citate sono Cannellino di Frascati, Frascati Superiore e Cesanese del Piglio."
+  },
+  {
+   "ref": "7.3.13",
+   "titolo": "Abruzzo",
+   "pagine": "pp. 228-229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Abruzzo, quinta regione per quantità, dominano montepulciano e trebbiano d'Abruzzo; le DOCG sono Montepulciano d'Abruzzo Colline Teramane (2003) e Tullum o Terre Tollesi (2019)."
+  },
+  {
+   "ref": "7.3.14",
+   "titolo": "Molise",
+   "pagine": "p. 229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Molise il vitigno autoctono è la tintilia; la piattaforma ampelografica risente dell'influenza delle regioni confinanti."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina ogni zona dell'Emilia-Romagna a ciò che la caratterizza.",
+   "p": [
+    [
+     "Colli Piacentini",
+     "Gutturnio, da barbera e croatina"
+    ],
+    [
+     "Reggiano e Modenese",
+     "Lambruschi"
+    ],
+    [
+     "Colli Bolognesi",
+     "Pignoletto o grechetto di Todi"
+    ],
+    [
+     "Romagna",
+     "Sangiovese, trebbiano romagnolo e albana"
+    ]
+   ],
+   "e": "Le produzioni cambiano da ovest a est: i Colli Piacentini hanno preso molto da Piemonte e Oltrepò Pavese, mentre in Romagna l'albana si conosce da secoli.",
+   "w": "7.3.8, Quanto si produce; I Colli Piacentini; Reggiano e Modenese; I Colli Bolognesi; La Romagna",
+   "u": [
+    "V1.7.3.8-003",
+    "V1.7.3.8-004",
+    "V1.7.3.8-005",
+    "V1.7.3.8-006",
+    "V1.7.3.8-011",
+    "V1.7.3.8-014",
+    "V1.7.3.8-015",
+    "V1.7.3.8-021",
+    "V1.7.3.8-022",
+    "V1.7.3.8-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Toscana il sangiovese occupa oltre la metà dell'area vitata.",
+   "a": true,
+   "e": "Domina tra i vitigni a bacca nera della regione, ed è la prima varietà italiana per superficie. È molto adattabile, ma in Toscana si esprime al meglio, soprattutto sui versanti collinari meglio esposti.",
+   "w": "7.3.9, Il sangiovese",
+   "u": [
+    "V1.7.3.9-007",
+    "V1.7.3.9-008",
+    "V1.7.3.9-009",
+    "V1.7.3.9-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per ettolitri prodotti, Chianti e Chianti Classico insieme sono la seconda DOP italiana. Qual è la prima?",
+   "o": [
+    "Il Brunello di Montalcino",
+    "L'Asti",
+    "Il Prosecco",
+    "Il Montepulciano d'Abruzzo"
+   ],
+   "a": 2,
+   "e": "Le due DOCG sono tra i più celebri vini toscani e restano importanti anche per quantità, subito dopo il Prosecco.",
+   "w": "7.3.9, Chianti e Chianti Classico",
+   "u": [
+    "V1.7.3.9-017",
+    "V1.7.3.9-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale DOCG toscana si fa da cabernet sauvignon e merlot?",
+   "o": [
+    "Morellino di Scansano",
+    "Carmignano",
+    "Montecucco Sangiovese",
+    "Suvereto"
+   ],
+   "a": 3,
+   "e": "Nelle altre tre entra il sangiovese, da solo o in assemblaggio con altre varietà tradizionali.",
+   "w": "7.3.9, Le DOCG da altri vitigni; Il Brunello e le altre DOCG con sangiovese",
+   "u": [
+    "V1.7.3.9-021",
+    "V1.7.3.9-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Brunello di Montalcino si ottiene sempre dal sangiovese.",
+   "a": true,
+   "e": "È una DOCG conosciuta in tutto il mondo. In molte altre DOCG toscane il sangiovese può invece stare da solo oppure in assemblaggio con altre varietà tradizionali.",
+   "w": "7.3.9, Il Brunello e le altre DOCG con sangiovese",
+   "u": [
+    "V1.7.3.9-019",
+    "V1.7.3.9-020",
+    "V1.7.3.9-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la DOCG marchigiana al vitigno o ai vitigni di base.",
+   "p": [
+    [
+     "Verdicchio di Matelica Riserva",
+     "Verdicchio"
+    ],
+    [
+     "Conero",
+     "Montepulciano, soprattutto, e sangiovese"
+    ],
+    [
+     "Offida Bianco",
+     "Pecorino e passerina"
+    ],
+    [
+     "Vernaccia di Serrapetrona",
+     "Vernaccia nera"
+    ]
+   ],
+   "e": "Il Verdicchio di Matelica Riserva nasce nell'alta valle Camerina. La Vernaccia di Serrapetrona è uno spumante, secco o dolce, e l'Offida Rosso ha la stessa base del Conero.",
+   "w": "7.3.10, Il verdicchio; I vini rossi; Le altre DOCG",
+   "u": [
+    "V1.7.3.10-005",
+    "V1.7.3.10-006",
+    "V1.7.3.10-008",
+    "V1.7.3.10-009",
+    "V1.7.3.10-010",
+    "V1.7.3.10-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono le due principali DOCG dell'Umbria?",
+   "o": [
+    "Torgiano Rosso Riserva e Montefalco Sagrantino",
+    "Orvieto e Torgiano Rosso Riserva",
+    "Montefalco Sagrantino e Orvieto",
+    "Cesanese del Piglio e Frascati Superiore"
+   ],
+   "a": 0,
+   "e": "In passato il vino umbro noto era soprattutto l'Orvieto DOC. Negli ultimi anni sono cresciuti molto di importanza i rossi, anche se la produzione resta soprattutto bianca.",
+   "w": "7.3.11, Dall'Orvieto ai rossi; Quanto e che cosa si produce",
+   "u": [
+    "V1.7.3.11-006",
+    "V1.7.3.11-011",
+    "V1.7.3.11-013",
+    "V1.7.3.11-014",
+    "V1.7.3.11-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale origine hanno in prevalenza i terreni viticoli del Lazio?",
+   "o": [
+    "Marina",
+    "Vulcanica",
+    "Alluvionale",
+    "Glaciale"
+   ],
+   "a": 1,
+   "e": "I terreni vulcanici favoriscono la viticoltura insieme al clima mite. Circa un terzo della produzione si concentra nella zona dei Castelli Romani.",
+   "w": "7.3.12, Origini e ambiente; Quanto si produce e dove",
+   "u": [
+    "V1.7.3.12-003",
+    "V1.7.3.12-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Cesanese del Piglio è una DOCG del Lazio.",
+   "a": true,
+   "e": "La base è il cesanese, detto anche cesanese d'Affile. Le altre due DOCG laziali citate sono legate al Frascati: Cannellino di Frascati e Frascati Superiore.",
+   "w": "7.3.12, I vini rossi; Le DOCG del Frascati",
+   "u": [
+    "V1.7.3.12-010",
+    "V1.7.3.12-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali uve si fa la versione Bianco del Tullum o Terre Tollesi?",
+   "o": [
+    "Trebbiano toscano e chardonnay",
+    "Cococciola e trebbiano d'Abruzzo",
+    "Passerina e pecorino",
+    "Chardonnay e cococciola"
+   ],
+   "a": 2,
+   "e": "Il Rosso si fa invece da montepulciano. La DOCG è del 2019, mentre il Montepulciano d'Abruzzo Colline Teramane l'ha avuta nel 2003.",
+   "w": "7.3.13, Le DOCG",
+   "u": [
+    "V1.7.3.13-009",
+    "V1.7.3.13-010",
+    "V1.7.3.13-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Molise ha una produzione di vino simile a quella del vicino Abruzzo.",
+   "a": false,
+   "e": "È molto più bassa, intorno a 250.000 hl all'anno contro gli oltre 3.300.000 abruzzesi, perché la regione ha dimensioni ridotte.",
+   "w": "7.3.14, I numeri - 7.3.13, Il peso della viticoltura",
+   "u": [
+    "V1.7.3.14-001",
+    "V1.7.3.14-002",
+    "V1.7.3.14-003",
+    "V1.7.3.13-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il vitigno autoctono del Molise?",
+   "o": [
+    "Bombino bianco",
+    "Aglianico",
+    "Montepulciano",
+    "Tintilia"
+   ],
+   "a": 3,
+   "e": "Gli altri tre sono presenti, ma vengono da fuori: il bombino bianco dalla Puglia, l'aglianico dalla Campania, il montepulciano dall'Italia centrale.",
+   "w": "7.3.14, I vitigni e le regioni vicine",
+   "u": [
+    "V1.7.3.14-005",
+    "V1.7.3.14-006",
+    "V1.7.3.14-007",
+    "V1.7.3.14-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che cosa i vini della Romagna si distinguono spesso da quelli della zona centroccidentale della regione?",
+   "o": [
+    "Sono più vivaci e frizzanti",
+    "Sono fermi e più strutturati",
+    "Sono quasi tutti passiti",
+    "Vengono quasi solo da vitigni internazionali"
+   ],
+   "a": 1,
+   "e": "Nella zona centroccidentale spesso prevalgono vini vivaci e frizzanti. In Romagna esiste anche un Passito, da albana, compreso nella DOCG Albana di Romagna.",
+   "w": "7.3.8, La Romagna",
+   "u": [
+    "V1.7.3.8-019",
+    "V1.7.3.8-020",
+    "V1.7.3.8-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'Italia centro-settentrionale solo il Piemonte produce più vino dell'Emilia-Romagna.",
+   "a": false,
+   "e": "È il Veneto l'unica regione con una produzione più elevata. L'Emilia-Romagna negli ultimi anni è stata in media a circa 7.500.000 hl.",
+   "w": "7.3.8, Quanto si produce",
+   "u": [
+    "V1.7.3.8-001",
+    "V1.7.3.8-002"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno al suo posto nel vigneto toscano.",
+   "p": [
+    [
+     "Canaiolo",
+     "Accompagna per tradizione il sangiovese"
+    ],
+    [
+     "Trebbiano toscano",
+     "Tra i due bianchi più diffusi"
+    ],
+    [
+     "Ansonica",
+     "Bianco tradizionale detto anche inzolia"
+    ],
+    [
+     "Aleatico",
+     "Base di una DOCG passita dell'Elba"
+    ]
+   ],
+   "e": "Con il canaiolo affianca il sangiovese anche il ciliegiolo. L'altro bianco più diffuso è la malvasia bianca lunga, e dopo vengono vernaccia di San Gimignano e vermentino.",
+   "w": "7.3.9, Gli altri vitigni a bacca nera; I vitigni a bacca bianca; Le DOCG da altri vitigni",
+   "u": [
+    "V1.7.3.9-011",
+    "V1.7.3.9-013",
+    "V1.7.3.9-014",
+    "V1.7.3.9-015",
+    "V1.7.3.9-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella parte laziale della zona dell'Orvieto, che nome prende il trebbiano?",
+   "o": [
+    "Procanico",
+    "Grechetto",
+    "Bellone",
+    "Verdello"
+   ],
+   "a": 0,
+   "e": "L'Orvieto è una produzione condivisa tra Umbria e Lazio. Nella zona laziale al trebbiano si affianca il grechetto.",
+   "w": "7.3.12, La zona dell'Orvieto - 7.3.11, Dall'Orvieto ai rossi",
+   "u": [
+    "V1.7.3.12-011",
+    "V1.7.3.12-012",
+    "V1.7.3.11-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa rende mite il clima del Lazio?",
+   "o": [
+    "I venti freddi e asciutti da nordest",
+    "L'azione del lago di Bolsena e dei suoi vulcani",
+    "L'azione del Tirreno e la protezione degli Appennini",
+    "L'azione dell'Adriatico e la protezione delle Alpi"
+   ],
+   "a": 2,
+   "e": "Il mare mitiga e le montagne riparano. Nella confinante Umbria sono invece Appennino e sistemi collinari a riparare le valli in cui cresce la vite.",
+   "w": "7.3.12, Origini e ambiente - 7.3.11, Posizione e storia",
+   "u": [
+    "V1.7.3.12-002",
+    "V1.7.3.11-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'Est! Est!! Est!!! di Montefiascone si ottiene dall'aleatico.",
+   "a": false,
+   "e": "È un bianco da malvasia bianca e trebbiano. Dall'aleatico, varietà aromatica, viene l'Aleatico di Gradoli: tutti e due nascono in provincia di Viterbo, vicino al lago di Bolsena.",
+   "w": "7.3.12, Due produzioni particolari",
+   "u": [
+    "V1.7.3.12-016",
+    "V1.7.3.12-017",
+    "V1.7.3.12-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali vitigni dominano il vigneto abruzzese e sono alla base soprattutto delle produzioni di punta?",
+   "o": [
+    "Sangiovese e trebbiano toscano",
+    "Montepulciano e trebbiano d'Abruzzo",
+    "Pecorino e passerina",
+    "Montepulciano e cococciola"
+   ],
+   "a": 1,
+   "e": "Gli altri vitigni vengono dopo. Il settore si modernizza pian piano, senza che le produzioni di punta perdano qualità.",
+   "w": "7.3.13, I due vitigni dominanti; Il peso della viticoltura",
+   "u": [
+    "V1.7.3.13-004",
+    "V1.7.3.13-005",
+    "V1.7.3.13-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché in Molise si trovano vitigni tipici del Centro, della Campania e della Puglia?",
+   "o": [
+    "Perché si sente l'influenza delle regioni confinanti",
+    "Perché la fillossera ha distrutto le varietà locali",
+    "Perché la regione produce vini da taglio per le altre",
+    "Perché i vitigni locali non sono iscritti al Registro"
+   ],
+   "a": 0,
+   "e": "Dal Centro vengono per esempio montepulciano e sangiovese, dalla Campania aglianico e falanghina, dalla Puglia il bombino bianco. A questi si somma la tintilia, autoctona.",
+   "w": "7.3.14, I vitigni e le regioni vicine",
+   "u": [
+    "V1.7.3.14-004",
+    "V1.7.3.14-005",
+    "V1.7.3.14-006",
+    "V1.7.3.14-007",
+    "V1.7.3.14-008"
+   ]
+  }
+ ]
+}

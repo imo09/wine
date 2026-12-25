@@ -1,0 +1,956 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Il vino italiano",
+ "riga": "Il Sommelier, vol. 1 - Cap. 7 Il vino italiano - Parti P1-P4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "7.1",
+   "titolo": "I numeri della vite e del vino in Italia",
+   "pagine": "pp. 207-211",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da sapere a memoria i numeri e le percentuali dei vitigni; fuori programma ma utile la serie storica.",
+   "ricordare": "Nel 2021 l'Italia ha circa 675.000 ha di vigneto e produce poco sopra i 50 milioni di ettolitri, quasi il 20% del vino mondiale: è il primo produttore, davanti a Francia e Spagna. Nello stesso anno esporta circa il 40% della produzione, per oltre 7 miliardi di euro. Le DOCG sono 77 e le DOC 330. I vitigni al momento nel Registro Nazionale delle Varietà sono 610, compresi 36 resistenti alle malattie. Primi per superficie: sangiovese (quasi il 9%), trebbiani considerati come un insieme unico (circa il 6,5%), catarratti insieme (5%), poi glera e montepulciano (4,5% ciascuno). I due internazionali più diffusi sono pinot grigio (4%) e merlot (3,5%)."
+  },
+  {
+   "ref": "7.2",
+   "titolo": "I fattori ambientali",
+   "pagine": "pp. 212-216",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria i tipi di clima e il ruolo di mari, montagne e annata; fuori programma ma utile la geologia.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.2.1",
+   "titolo": "Il suolo",
+   "pagine": "p. 212",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "I suoli italiani sono molto vari, ma nella maggior parte dei casi adatti alla Vitis vinifera, e la loro variabilità è una delle cause di selezione naturale di tante varietà."
+  },
+  {
+   "ref": "7.2.2",
+   "titolo": "I fattori climatici",
+   "pagine": "pp. 212-216",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'Italia è al centro della fascia tra i 30° e i 50° di latitudine nord, considerata la più vocata alla vite nell'emisfero boreale. Le tipologie climatiche: continentale freddo nelle aree alpine, continentale temperato al Centro e al Nord (estati calde e poco piovose, picchi di pioggia in primavera e in autunno), più tipicamente mediterraneo al Centro e al Sud, soprattutto lungo le coste (lungo periodo estivo caldo e asciutto, un solo picco di pioggia, invernale). Le montagne influiscono in modo importante sulla distribuzione di venti e precipitazioni. Le grandi masse d'acqua fanno da volano termico: l'azione più importante è quella del Tirreno. Salendo, la temperatura scende di circa 0,5-0,6 °C ogni 100 metri, in funzione dell'umidità relativa. Nella singola annata il fattore decisivo per la qualità del vino è l'andamento climatico stagionale."
+  },
+  {
+   "ref": "7.3",
+   "titolo": "Enografia regionale italiana",
+   "pagine": "pp. 219-237",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni principali e DOCG di ogni regione; da capire il legame tra ambiente e vitigni; fuori programma ma utile produzioni ed elenco delle DOC.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.3.1",
+   "titolo": "Valle d'Aosta",
+   "pagine": "p. 219",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La Valle d'Aosta ha un'unica DOC e i vitigni a bacca nera occupano circa il 75% dell'area vitata; il prié blanc cresce in alcuni dei vigneti italiani più alti (fino a 1200 m) e dà il Blanc de Morgex et de La Salle."
+  },
+  {
+   "ref": "7.3.2",
+   "titolo": "Piemonte",
+   "pagine": "pp. 219-221",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Piemonte la barbera copre un terzo della superficie regionale coltivata a vite; il nebbiolo, il vitigno più noto, è la base delle DOCG Barolo, Barbaresco, Roero, Terre Alfieri, Gattinara e Ghemme; dal moscato bianco vengono Asti e Canelli."
+  },
+  {
+   "ref": "7.3.3",
+   "titolo": "Lombardia",
+   "pagine": "p. 221",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Lombardia contano gli spumanti DOCG Franciacorta e Oltrepò Pavese Metodo Classico e, in Valtellina, il nebbiolo detto chiavennasca, soprattutto con le DOCG Valtellina Superiore e Sforzato di Valtellina."
+  },
+  {
+   "ref": "7.3.4",
+   "titolo": "Trentino-Alto Adige",
+   "pagine": "pp. 221-223",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Trentino-Alto Adige ha 9 DOC: una, Alto Adige, in provincia di Bolzano e 8 in provincia di Trento; la DOC Trento è dedicata agli spumanti metodo classico, soprattutto da chardonnay, pinot nero e pinot meunier."
+  },
+  {
+   "ref": "7.3.5",
+   "titolo": "Veneto",
+   "pagine": "pp. 223-224",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Veneto ha 14 DOCG e 29 DOC: il glera è la base del Prosecco; corvina, rondinella e altre uve locali in parte appassite danno Amarone e Recioto della Valpolicella."
+  },
+  {
+   "ref": "7.3.6",
+   "titolo": "Friuli-Venezia Giulia",
+   "pagine": "p. 224",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Friuli-Venezia Giulia si distingue per l'assoluto valore qualitativo, che riguarda soprattutto i bianchi; le sue DOCG sono Ramandolo, Colli Orientali del Friuli Picolit, Lison (in parte anche in Veneto) e Rosazzo."
+  },
+  {
+   "ref": "7.3.7",
+   "titolo": "Liguria",
+   "pagine": "pp. 224-225",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Liguria il bianco più coltivato è il vermentino, di cui il pigato è la popolazione locale più importante e diffusa; il raro Cinque Terre Sciacchetrà viene da vermentino, albarola e bosco fatti appassire."
+  },
+  {
+   "ref": "7.3.8",
+   "titolo": "Emilia-Romagna",
+   "pagine": "p. 227",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'Emilia-Romagna è seconda solo al Veneto per produzione nell'Italia centro-settentrionale (circa 7.500.000 hl di media negli ultimi anni); da ovest a est si passa dal Gutturnio, da barbera e croatina, ai lambruschi, al pignoletto e alla Romagna di sangiovese, trebbiano romagnolo e albana."
+  },
+  {
+   "ref": "7.3.9",
+   "titolo": "Toscana",
+   "pagine": "p. 225",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Toscana il sangiovese occupa oltre la metà dell'area vitata; Chianti e Chianti Classico, insieme, sono ancora la seconda DOP italiana dopo il Prosecco; il Brunello di Montalcino si ottiene sempre dal sangiovese."
+  },
+  {
+   "ref": "7.3.10",
+   "titolo": "Marche",
+   "pagine": "p. 227",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Nelle Marche il vitigno a bacca bianca più importante è il verdicchio, presente anche nelle DOCG Verdicchio di Matelica Riserva e Verdicchio dei Castelli di Jesi Riserva; montepulciano e sangiovese, in particolare il primo, sono alla base di Conero e Offida Rosso."
+  },
+  {
+   "ref": "7.3.11",
+   "titolo": "Umbria",
+   "pagine": "p. 228",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Umbria le due principali DOCG sono rosse: Torgiano Rosso Riserva, in prevalenza da sangiovese, e Montefalco Sagrantino, dalla caratteristica tannicità."
+  },
+  {
+   "ref": "7.3.12",
+   "titolo": "Lazio",
+   "pagine": "p. 228",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Nel Lazio la produzione viene soprattutto da uve a bacca bianca, in particolare malvasie e trebbiani; le DOCG citate sono Cannellino di Frascati, Frascati Superiore e Cesanese del Piglio."
+  },
+  {
+   "ref": "7.3.13",
+   "titolo": "Abruzzo",
+   "pagine": "pp. 228-229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Abruzzo, quinta regione per quantità, dominano montepulciano e trebbiano d'Abruzzo; le DOCG sono Montepulciano d'Abruzzo Colline Teramane (2003) e Tullum o Terre Tollesi (2019)."
+  },
+  {
+   "ref": "7.3.14",
+   "titolo": "Molise",
+   "pagine": "p. 229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Molise il vitigno autoctono è la tintilia; la piattaforma ampelografica risente dell'influenza delle regioni confinanti."
+  },
+  {
+   "ref": "7.3.15",
+   "titolo": "Campania",
+   "pagine": "p. 229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Campania dall'aglianico si ottengono le DOCG Taurasi, una delle prime in Italia, e Aglianico del Taburno; la falanghina è la varietà a bacca bianca più importante; in provincia di Avellino ci sono le DOCG Fiano di Avellino e Greco di Tufo."
+  },
+  {
+   "ref": "7.3.16",
+   "titolo": "Puglia",
+   "pagine": "pp. 229-231",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Puglia, che negli ultimi anni sfiora in media i 10.000.000 di hl, i vitigni a bacca nera coprono quasi i due terzi del vigneto: da nord a sud, in particolare, sangiovese e montepulciano, uva di Troia, primitivo, negro amaro."
+  },
+  {
+   "ref": "7.3.17",
+   "titolo": "Basilicata",
+   "pagine": "p. 231",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Basilicata domina l'aglianico, con i risultati migliori nell'area vulcanica del Vulture e la DOCG Aglianico del Vulture Superiore."
+  },
+  {
+   "ref": "7.3.18",
+   "titolo": "Calabria",
+   "pagine": "pp. 231-233",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Calabria il vitigno più coltivato è il gaglioppo, più di un quarto della produzione a bacca nera."
+  },
+  {
+   "ref": "7.3.19",
+   "titolo": "Sicilia",
+   "pagine": "p. 233",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La Sicilia è la quarta regione per volume: frappato e nero d'Avola sono la base del Cerasuolo di Vittoria, DOCG dal 2005; catarratto bianco, grillo, inzolia e damaschino danno il Marsala Oro e Ambra, perricone, nero d'Avola e nerello mascalese il Rubino."
+  },
+  {
+   "ref": "7.3.20",
+   "titolo": "Sardegna",
+   "pagine": "p. 234",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Sardegna il vitigno a bacca nera più importante è il cannonau, il vitigno a bacca bianca più diffuso è il nuragus; tra i bianchi più fini ed eleganti il più importante è il Vermentino di Gallura DOCG."
+  },
+  {
+   "ref": "7.3",
+   "titolo": "Le DOCG e le DOC di tutte le regioni",
+   "pagine": "pp. 235-237",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da consultare; i numeri per regione servono al ripasso.",
+   "ricordare": "Nella tabella delle DOCG i numeri più alti sono quelli di Piemonte (19), Veneto (14) e Toscana (11); in quella delle DOC spiccano Piemonte e Toscana, con 41 ciascuna."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina ogni grande vitigno a bacca nera a due DOCG di cui è la base, da solo o con altri.",
+   "p": [
+    [
+     "Nebbiolo",
+     "Barolo e Valtellina Superiore"
+    ],
+    [
+     "Sangiovese",
+     "Brunello di Montalcino e Morellino di Scansano"
+    ],
+    [
+     "Montepulciano",
+     "Conero e Offida Rosso"
+    ],
+    [
+     "Aglianico",
+     "Taurasi e Aglianico del Vulture Superiore"
+    ]
+   ],
+   "e": "Il nebbiolo lega Piemonte e Lombardia, il sangiovese domina in Toscana, il montepulciano prevale nei due rossi marchigiani, l'aglianico unisce Campania e Basilicata.",
+   "w": "7.3.2, Le DOCG da nebbiolo - 7.3.3, La Valtellina - 7.3.9, Il Brunello e le altre DOCG con sangiovese - 7.3.10, I vini rossi - 7.3.15, L'aglianico e i suoi vini - 7.3.17, Poco vino, molto aglianico",
+   "u": [
+    "V1.7.3.2-021",
+    "V1.7.3.3-015",
+    "V1.7.3.3-017",
+    "V1.7.3.9-020",
+    "V1.7.3.9-021",
+    "V1.7.3.10-009",
+    "V1.7.3.15-006",
+    "V1.7.3.15-008",
+    "V1.7.3.17-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'Italia ha così tante varietà di vite?",
+   "o": [
+    "Per le leggi sulle denominazioni di origine",
+    "Per la massiccia introduzione di varietà internazionali dopo la fillossera",
+    "Per la grande variabilità di climi e di suoli, che ne ha guidato la selezione",
+    "Per le rese molto alte dei vitigni locali"
+   ],
+   "a": 2,
+   "e": "Posizione e struttura del Paese creano climi e terreni molto vari, tra le cause della selezione naturale delle varietà. Il loro peso è stato grande soprattutto prima della fillossera.",
+   "w": "7.1, Le ragioni del risultato - 7.2.1, Suoli diversi, varietà diverse - 7.3, Clima, suolo e varietà",
+   "u": [
+    "V1.7.1-005",
+    "V1.7.1-006",
+    "V1.7.2.1-019",
+    "V1.7.2.1-022",
+    "V1.7.3-002",
+    "V1.7.3-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Valle d'Aosta, Trentino-Alto Adige, Liguria, Molise e Calabria non hanno DOCG.",
+   "a": true,
+   "e": "Nella tabella delle DOCG queste cinque regioni hanno solo un trattino. Hanno però delle DOC: il Trentino-Alto Adige 9, la Valle d'Aosta una sola.",
+   "w": "7.3, I vini DOCG, regione per regione; I vini DOC, regione per regione",
+   "u": [
+    "V1.7.3-008",
+    "V1.7.3-011",
+    "V1.7.3-014",
+    "V1.7.3-021",
+    "V1.7.3-025",
+    "V1.7.3-029",
+    "V1.7.3-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale regione ha più DOCG?",
+   "o": [
+    "Piemonte, con 19",
+    "Toscana, con 11",
+    "Veneto, con 14",
+    "Lombardia, con 5"
+   ],
+   "a": 0,
+   "e": "Le altre tre la seguono nell'ordine Veneto, Toscana, Lombardia.",
+   "w": "7.3, I vini DOCG, regione per regione",
+   "u": [
+    "V1.7.3-009",
+    "V1.7.3-010",
+    "V1.7.3-012",
+    "V1.7.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vigneto adriatico e uno tirrenico alla stessa latitudine: che cosa aspettarsi in media?",
+   "o": [
+    "L'adriatico più caldo e più piovoso",
+    "L'adriatico più fresco e meno piovoso",
+    "Nessuna differenza, perché conta solo la latitudine",
+    "Il tirrenico più freddo per effetto del grecale"
+   ],
+   "a": 1,
+   "e": "L'Adriatico riceve i venti freddi e asciutti da nordest. Le perturbazioni arrivano invece in genere da ovest e, con gli Appennini in mezzo, piove di più sul lato tirrenico.",
+   "w": "7.2.2, Grecale e libeccio; Perché piove di più sul lato tirrenico",
+   "u": [
+    "V1.7.2.2-024",
+    "V1.7.2.2-025",
+    "V1.7.2.2-029",
+    "V1.7.2.2-030",
+    "V1.7.2.2-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un mese molto piovoso subito prima della vendemmia preoccupa soprattutto per la muffa grigia.",
+   "a": true,
+   "e": "Per la Botrytis cinerea sono fondamentali le piogge dell'ultimo mese prima della vendemmia. Peronospora e oidio dipendono invece soprattutto dal periodo tra metà maggio e inizio invaiatura.",
+   "w": "7.2.2, La piovosità e le malattie",
+   "u": [
+    "V1.7.2.2-048",
+    "V1.7.2.2-049",
+    "V1.7.2.2-050"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno al vino che ne nasce.",
+   "p": [
+    [
+     "Glera",
+     "Prosecco"
+    ],
+    [
+     "Moscato bianco",
+     "Asti"
+    ],
+    [
+     "Nosiola",
+     "Vino santo"
+    ],
+    [
+     "Zibibbo",
+     "Passiti di Pantelleria"
+    ]
+   ],
+   "e": "Si va dal Veneto al Piemonte, dal Trentino alla Sicilia. Il Prosecco è la produzione veneta più nota, il nosiola serve per tradizione a fare il vino santo.",
+   "w": "7.3.5, Il Prosecco - 7.3.2, Il moscato bianco - 7.3.4, Gli aromatici e il nosiola - 7.3.19, Lo zibibbo di Pantelleria",
+   "u": [
+    "V1.7.3.5-011",
+    "V1.7.3.5-013",
+    "V1.7.3.2-028",
+    "V1.7.3.4-013",
+    "V1.7.3.19-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accomuna Sforzato di Valtellina e Amarone della Valpolicella?",
+   "o": [
+    "La base di nebbiolo",
+    "La rifermentazione in bottiglia",
+    "La provenienza dalla provincia di Verona",
+    "L'uso di uve in parte appassite"
+   ],
+   "a": 3,
+   "e": "Cambiano zona e vitigni: chiavennasca in Lombardia per lo Sforzato, corvina, rondinella e altre uve locali in Veneto per l'Amarone.",
+   "w": "7.3.3, La Valtellina - 7.3.5, La Valpolicella",
+   "u": [
+    "V1.7.3.3-015",
+    "V1.7.3.3-018",
+    "V1.7.3.5-020",
+    "V1.7.3.5-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali vitigni internazionali ritrovi negli spumanti di Franciacorta, Trento e Alta Langa?",
+   "o": [
+    "Riesling e sauvignon",
+    "Glera e garganega",
+    "Pinot nero e chardonnay",
+    "Moscato bianco e cortese"
+   ],
+   "a": 2,
+   "e": "Sono la base dell'Alta Langa. In Franciacorta si aggiunge il pinot bianco, nella DOC Trento il pinot meunier.",
+   "w": "7.3.2, I vitigni internazionali - 7.3.3, Gli spumanti DOCG - 7.3.4, Gli spumanti metodo classico",
+   "u": [
+    "V1.7.3.2-037",
+    "V1.7.3.3-007",
+    "V1.7.3.4-015",
+    "V1.7.3.4-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Intensità di colore e struttura dei lambruschi cambiano con vinificazione, varietà e zona di produzione.",
+   "a": true,
+   "e": "Le varietà sono diverse: salamino, grasparossa, di Sorbara e Marani. Sono i vini più importanti del Reggiano e del Modenese.",
+   "w": "7.3.8, Reggiano e Modenese",
+   "u": [
+    "V1.7.3.8-011",
+    "V1.7.3.8-012",
+    "V1.7.3.8-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Il verdicchio è il vitigno bianco più importante delle Marche. In quante DOCG lo si trova?",
+   "o": [
+    "Una",
+    "Due",
+    "Tre",
+    "Quattro"
+   ],
+   "a": 1,
+   "e": "Sono Verdicchio di Matelica Riserva e Verdicchio dei Castelli di Jesi Riserva. Nelle Marche i vini bianchi prevalgono, anche se i rossi sono in aumento.",
+   "w": "7.3.10, Il verdicchio; I numeri; I vini rossi",
+   "u": [
+    "V1.7.3.10-003",
+    "V1.7.3.10-004",
+    "V1.7.3.10-005",
+    "V1.7.3.10-007"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno a bacca nera alla regione.",
+   "p": [
+    [
+     "Sagrantino",
+     "Umbria"
+    ],
+    [
+     "Cesanese",
+     "Lazio"
+    ],
+    [
+     "Tintilia",
+     "Molise"
+    ],
+    [
+     "Gaglioppo",
+     "Calabria"
+    ]
+   ],
+   "e": "Il sagrantino e il cesanese danno due DOCG, Montefalco Sagrantino e Cesanese del Piglio. La tintilia è l'autoctono molisano, il gaglioppo il vitigno più coltivato in Calabria.",
+   "w": "7.1, I vitigni neri per regione - 7.3.11, Dall'Orvieto ai rossi - 7.3.12, I vini rossi - 7.3.14, I vitigni e le regioni vicine - 7.3.18, Il gaglioppo",
+   "u": [
+    "V1.7.1-111",
+    "V1.7.1-112",
+    "V1.7.1-114",
+    "V1.7.1-118",
+    "V1.7.3.11-015",
+    "V1.7.3.12-015",
+    "V1.7.3.14-005",
+    "V1.7.3.18-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco paglierino tenue, molto acido e poco alcolico, da un vitigno a ciclo molto breve coltivato in quota: quale vino è?",
+   "o": [
+    "Blanc de Morgex et de La Salle",
+    "Gavi o Cortese di Gavi",
+    "Vermentino di Gallura",
+    "Ramandolo"
+   ],
+   "a": 0,
+   "e": "Il vitigno è il prié blanc, che cresce in vigneti fino a 1200 m, dove le montagne limitano fortemente la viticoltura.",
+   "w": "7.3.1, I vigneti più alti; Poco vigneto, tra le montagne",
+   "u": [
+    "V1.7.3.1-004",
+    "V1.7.3.1-008",
+    "V1.7.3.1-009",
+    "V1.7.3.1-010",
+    "V1.7.3.1-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Italia la viticoltura di qualità si è sviluppata su terreni tendenzialmente fertili.",
+   "a": false,
+   "e": "I terreni sono tendenzialmente poveri: per questo la maggior parte della produzione viene da collina e vallate alpine, dove diventa importante la quota.",
+   "w": "7.2.2, Collina, vallate alpine e quota",
+   "u": [
+    "V1.7.2.2-034",
+    "V1.7.2.2-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale DOCG umbra nasce da una varietà omonima e ha una caratteristica tannicità?",
+   "o": [
+    "Torgiano Rosso Riserva",
+    "Orvieto",
+    "Montefalco Sagrantino",
+    "Cesanese del Piglio"
+   ],
+   "a": 2,
+   "e": "L'altra principale DOCG della regione, il Torgiano Rosso Riserva, viene in prevalenza dal sangiovese, il vitigno nero che prevale in Umbria.",
+   "w": "7.3.11, Dall'Orvieto ai rossi; I vitigni a bacca nera",
+   "u": [
+    "V1.7.3.11-009",
+    "V1.7.3.11-014",
+    "V1.7.3.11-015",
+    "V1.7.3.11-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accomuna i terreni viticoli del Lazio e quelli del Vulture?",
+   "o": [
+    "La ricchezza di calcare e gesso",
+    "L'origine alluvionale e ghiaiosa",
+    "L'origine da un supervulcano fossile",
+    "L'origine vulcanica"
+   ],
+   "a": 3,
+   "e": "L'attività vulcanica ha segnato gran parte della penisola, e molti suoli del Centro e del Sud vengono da queste rocce. Nel Vulture l'aglianico dà i risultati migliori della Basilicata.",
+   "w": "7.2.1, L'attività vulcanica - 7.3.12, Origini e ambiente - 7.3.17, Poco vino, molto aglianico",
+   "u": [
+    "V1.7.2.1-015",
+    "V1.7.2.1-017",
+    "V1.7.3.12-003",
+    "V1.7.3.17-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per quantità di vino prodotto l'Abruzzo è la quarta regione italiana.",
+   "a": false,
+   "e": "È la quinta, con oltre 3.300.000 hl l'anno in media. La quarta è la Sicilia, con 4.500.000 hl.",
+   "w": "7.3.13, Il peso della viticoltura - 7.3.19, Quantità e qualità",
+   "u": [
+    "V1.7.3.13-001",
+    "V1.7.3.13-002",
+    "V1.7.3.19-001",
+    "V1.7.3.19-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di queste regioni produce più vino?",
+   "o": [
+    "Toscana",
+    "Puglia",
+    "Sicilia",
+    "Piemonte"
+   ],
+   "a": 1,
+   "e": "La Puglia sfiora i 10.000.000 di hl. La Sicilia ne fa 4.500.000, il Piemonte circa 2.750.000, la Toscana oltre 2.000.000.",
+   "w": "7.3.16, Dai vini da taglio alla qualità - 7.3.19, Quantità e qualità - 7.3.2, Una regione di rossi che cambia - 7.3.9, Le colline",
+   "u": [
+    "V1.7.3.16-006",
+    "V1.7.3.16-007",
+    "V1.7.3.19-001",
+    "V1.7.3.2-002",
+    "V1.7.3.9-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno a bacca bianca alla regione o alle regioni in cui il capitolo lo cita.",
+   "p": [
+    [
+     "Ribolla gialla",
+     "Friuli-Venezia Giulia"
+    ],
+    [
+     "Pigato",
+     "Liguria"
+    ],
+    [
+     "Pecorino",
+     "Abruzzo e Marche"
+    ],
+    [
+     "Nuragus",
+     "Sardegna"
+    ]
+   ],
+   "e": "Il pigato è una popolazione locale di vermentino. Il pecorino, con la passerina, dà l'Offida Bianco nelle Marche e il Tullum Bianco in Abruzzo.",
+   "w": "7.1, I vitigni bianchi e grigi per regione - 7.3.6, I vitigni a bacca bianca e grigia - 7.3.7, Il vermentino e gli altri bianchi - 7.3.10, Le altre DOCG - 7.3.13, Gli altri vitigni; Le DOCG - 7.3.20, I vitigni a bacca bianca",
+   "u": [
+    "V1.7.1-085",
+    "V1.7.1-086",
+    "V1.7.1-089",
+    "V1.7.1-092",
+    "V1.7.1-099",
+    "V1.7.3.6-008",
+    "V1.7.3.7-005",
+    "V1.7.3.7-006",
+    "V1.7.3.10-010",
+    "V1.7.3.13-007",
+    "V1.7.3.13-011",
+    "V1.7.3.20-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché le varietà resistenti rendono la viticoltura più sostenibile?",
+   "o": [
+    "Perché richiedono meno sostanze chimiche per la difesa",
+    "Perché richiedono meno acqua di irrigazione nei mesi caldi",
+    "Perché maturano prima dei grandi caldi",
+    "Perché sostituiscono i portainnesti americani"
+   ],
+   "a": 0,
+   "e": "Resistono alle principali malattie fungine, quindi il vigneto ha meno bisogno di trattamenti. Nel Registro Nazionale sono già 36.",
+   "w": "7.1, Il miglioramento genetico; A che cosa servono le due strade; La ricchezza varietale",
+   "u": [
+    "V1.7.1-026",
+    "V1.7.1-059",
+    "V1.7.1-064"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per quantità prodotta Chianti e Chianti Classico, insieme, superano il Prosecco.",
+   "a": false,
+   "e": "Insieme sono la seconda DOP italiana: davanti c'è il Prosecco, la produzione veneta più nota e più importante per numeri.",
+   "w": "7.3.9, Chianti e Chianti Classico - 7.3.5, Il Prosecco",
+   "u": [
+    "V1.7.3.9-018",
+    "V1.7.3.5-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è l'Est! Est!! Est!!! di Montefiascone?",
+   "o": [
+    "Un rosso della zona dei Castelli Romani",
+    "Un passito umbro da uve sagrantino",
+    "Un bianco della provincia di Viterbo",
+    "Una DOCG toscana da vernaccia"
+   ],
+   "a": 2,
+   "e": "Si fa da malvasia bianca e trebbiano, vicino al lago di Bolsena. Malvasie e trebbiani sono i due gruppi che contano di più tra le uve bianche del Lazio.",
+   "w": "7.3.12, Due produzioni particolari; Le uve a bacca bianca",
+   "u": [
+    "V1.7.3.12-006",
+    "V1.7.3.12-007",
+    "V1.7.3.12-008",
+    "V1.7.3.12-016",
+    "V1.7.3.12-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia tra DOCG e regione è corretta?",
+   "o": [
+    "Ruchè di Castagnole Monferrato - Lombardia",
+    "Ramandolo - Veneto",
+    "Offida - Abruzzo",
+    "Vermentino di Gallura - Sardegna"
+   ],
+   "a": 3,
+   "e": "Il Ruchè è piemontese, il Ramandolo friulano, l'Offida marchigiano.",
+   "w": "7.3, I vini DOCG, regione per regione",
+   "u": [
+    "V1.7.3-009",
+    "V1.7.3-013",
+    "V1.7.3-017",
+    "V1.7.3-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Marsala Rubino si fa con uve bianche come grillo e catarratto.",
+   "a": false,
+   "e": "Il Rubino si fa con uve a bacca nera: perricone, nero d'Avola e nerello mascalese. Le uve bianche servono per Oro e Ambra.",
+   "w": "7.3.19, Il Marsala",
+   "u": [
+    "V1.7.3.19-016",
+    "V1.7.3.19-017",
+    "V1.7.3.19-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vigne nella stessa valle, una 300 metri più in alto. Quanto sarà più fresca, all'incirca?",
+   "o": [
+    "0,5-0,6 °C",
+    "1,5-1,8 °C",
+    "3-4 °C",
+    "5-6 °C"
+   ],
+   "a": 1,
+   "e": "La temperatura scende di circa 0,5-0,6 °C ogni 100 metri, quindi tre volte tanto con 300 metri di dislivello. Il valore esatto dipende dall'umidità relativa.",
+   "w": "7.2.2, Collina, vallate alpine e quota",
+   "u": [
+    "V1.7.2.2-035",
+    "V1.7.2.2-036",
+    "V1.7.2.2-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un'estate molto nuvolosa arriva poca luce alle viti. Quale effetto è più probabile?",
+   "o": [
+    "Meno fotosintesi e meno zuccheri e polifenoli nell'uva",
+    "Un calo più rapido degli acidi, soprattutto dell'acido malico",
+    "Un accumulo maggiore di caroteni e terpeni",
+    "Una minore disponibilità di acqua nel suolo"
+   ],
+   "a": 0,
+   "e": "La luce determina l'attività fotosintetica e l'accumulo degli zuccheri e delle sostanze legate al loro metabolismo, come polifenoli e terpeni. Il calo dell'acido malico dipende invece dalla temperatura, l'acqua nel suolo dalle piogge.",
+   "w": "7.2.2, La luce; La temperatura; La piovosità e l'acqua nel suolo; L'annata",
+   "u": [
+    "V1.7.2.2-046",
+    "V1.7.2.2-039",
+    "V1.7.2.2-040",
+    "V1.7.2.2-041",
+    "V1.7.2.2-042",
+    "V1.7.2.2-043",
+    "V1.7.2.2-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale tendenza degli ultimi anni accomuna Marche, Umbria e Lazio?",
+   "o": [
+    "Il ritorno dei vini da taglio",
+    "L'abbandono dei vitigni a bacca bianca",
+    "Il primato degli spumanti metodo classico",
+    "La crescita dei vini rossi"
+   ],
+   "a": 3,
+   "e": "In tutte e tre le regioni prevalgono ancora i bianchi, ma i rossi hanno guadagnato spazio: per quantità nelle Marche e nel Lazio, per importanza in Umbria.",
+   "w": "7.3.10, I vini rossi; I numeri - 7.3.11, Dall'Orvieto ai rossi; Quanto e che cosa si produce - 7.3.12, I vini rossi; Le uve a bacca bianca",
+   "u": [
+    "V1.7.3.10-003",
+    "V1.7.3.10-007",
+    "V1.7.3.11-006",
+    "V1.7.3.11-013",
+    "V1.7.3.12-006",
+    "V1.7.3.12-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia indica due nomi dello stesso vitigno?",
+   "o": [
+    "Ormeasco e dolcetto",
+    "Procanico e grechetto",
+    "Zinfandel e negro amaro",
+    "Chiavennasca e barbera"
+   ],
+   "a": 0,
+   "e": "In Liguria il dolcetto si chiama ormeasco. Procanico è il trebbiano nella zona laziale dell'Orvieto, zinfandel il primitivo in California, chiavennasca il nebbiolo in Valtellina.",
+   "w": "7.3.7, I vitigni a bacca nera - 7.3.12, La zona dell'Orvieto - 7.3.16, I vitigni a bacca nera, da nord a sud - 7.3.3, La Valtellina",
+   "u": [
+    "V1.7.3.7-008",
+    "V1.7.3.7-009",
+    "V1.7.3.12-012",
+    "V1.7.3.16-012",
+    "V1.7.3.3-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vini liquorosi, passiti e dolci sono caratteristici della Sicilia grazie alle sue particolari condizioni climatiche.",
+   "a": true,
+   "e": "Lo stesso vale per molte altre aree mediterranee. Nel clima più tipicamente mediterraneo l'estate è un lungo periodo caldo e asciutto, e le piogge si concentrano in inverno.",
+   "w": "7.3.19, Vini liquorosi, passiti e dolci - 7.2.2, I tipi di clima",
+   "u": [
+    "V1.7.3.19-014",
+    "V1.7.3.19-015",
+    "V1.7.2.2-019",
+    "V1.7.2.2-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra basso Piemonte e colli friulani la piovosità media annua cambia di oltre 1000 mm. Da che cosa dipendono differenze così?",
+   "o": [
+    "Dalla distanza dai grandi laghi",
+    "Dalla diversa latitudine delle due zone",
+    "Dalla posizione rispetto alle catene montuose",
+    "Dal tipo di suolo e dalla sua ricchezza di scheletro"
+   ],
+   "a": 2,
+   "e": "Le montagne incidono molto sulla distribuzione di venti e piogge, anche dentro la stessa tipologia climatica. La piovosità è uno dei fattori che rendono vocato il Friuli-Venezia Giulia.",
+   "w": "7.2.2, Differenze dentro lo stesso clima - 7.3.6, Perché queste zone sono vocate",
+   "u": [
+    "V1.7.2.2-021",
+    "V1.7.2.2-022",
+    "V1.7.2.2-023",
+    "V1.7.3.6-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra il 2010 e il 2022 qual è stata la vendemmia con meno vino e mosto in Italia?",
+   "o": [
+    "2012",
+    "2017",
+    "2018",
+    "2021"
+   ],
+   "a": 1,
+   "e": "Nel 2017 si sono fatti 42.499.000 hl. L'anno dopo si è toccato il massimo della serie, 54.783.500 hl.",
+   "w": "7.1, La produzione anno per anno",
+   "u": [
+    "V1.7.1-065",
+    "V1.7.1-066",
+    "V1.7.1-067",
+    "V1.7.1-068",
+    "V1.7.1-069",
+    "V1.7.1-070",
+    "V1.7.1-071",
+    "V1.7.1-072",
+    "V1.7.1-073",
+    "V1.7.1-074",
+    "V1.7.1-075",
+    "V1.7.1-076",
+    "V1.7.1-077",
+    "V1.7.1-078"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oltre al Piemonte, in quali regioni il nebbiolo dà vini di ottima struttura e buona longevità?",
+   "o": [
+    "Liguria ed Emilia-Romagna",
+    "Veneto e Friuli-Venezia Giulia",
+    "Trentino-Alto Adige e Veneto",
+    "Valle d'Aosta e Lombardia"
+   ],
+   "a": 3,
+   "e": "In Valle d'Aosta è importante nella Bassa Valle, con Donnas e Arnad-Montjovet. In Lombardia è la chiavennasca della Valtellina, in un ambiente molto diverso da quelli piemontesi.",
+   "w": "7.3.1, La prevalenza dei rossi - 7.3.3, La Valtellina",
+   "u": [
+    "V1.7.3.1-018",
+    "V1.7.3.1-019",
+    "V1.7.3.3-015",
+    "V1.7.3.3-016",
+    "V1.7.3.3-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Valle d'Aosta e in Liguria prevalgono i vini bianchi.",
+   "a": false,
+   "e": "È vero solo per la Liguria. In Valle d'Aosta prevalgono nettamente i rossi, e i vitigni a bacca nera occupano circa il 75% dell'area vitata.",
+   "w": "7.3.1, La prevalenza dei rossi - 7.3.7, Poco vino, storia antica",
+   "u": [
+    "V1.7.3.1-016",
+    "V1.7.3.1-017",
+    "V1.7.3.7-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale regione è abbinata correttamente alle origini della sua viticoltura?",
+   "o": [
+    "Sardegna - forse le prime colonizzazioni fenicie",
+    "Toscana - le colonie della Magna Grecia",
+    "Calabria - gli Etruschi",
+    "Liguria - i Romani"
+   ],
+   "a": 0,
+   "e": "In Toscana si cominciò con gli Etruschi. La Calabria deve la sua tradizione alla Magna Grecia, la Liguria ai Liguri, già prima del VI secolo a.C.",
+   "w": "7.3.20, Una storia antica - 7.3.9, Una storia di vini di prestigio - 7.3.18, Un'eredità della Magna Grecia - 7.3.7, Poco vino, storia antica",
+   "u": [
+    "V1.7.3.20-001",
+    "V1.7.3.20-002",
+    "V1.7.3.9-001",
+    "V1.7.3.18-001",
+    "V1.7.3.7-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La malvasia di Sardegna e la malvasia delle Lipari sono lo stesso vitigno.",
+   "a": true,
+   "e": "È un vitigno aromatico a bacca bianca presente in diverse aree del Mediterraneo. In Sicilia è la base del vino omonimo, in Sardegna dà Malvasia di Bosa e di Cagliari, in Calabria il Greco di Bianco.",
+   "w": "7.3.20, I vitigni a bacca bianca - 7.3.19, La malvasia di Lipari - 7.3.18, I vitigni a bacca bianca",
+   "u": [
+    "V1.7.3.20-016",
+    "V1.7.3.20-017",
+    "V1.7.3.19-022",
+    "V1.7.3.19-023",
+    "V1.7.3.19-024",
+    "V1.7.3.18-014"
+   ]
+  }
+ ]
+}

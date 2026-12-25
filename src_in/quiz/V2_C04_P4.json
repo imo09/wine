@@ -1,0 +1,398 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Equilibrio, persistenza e qualità gusto-olfattiva",
+ "riga": "La Degustazione, vol. 2 - Cap. 4 Il gusto - Parte 4 di 4 - Lezione L07 Gusto",
+ "argomenti": [
+  {
+   "ref": "4.11",
+   "titolo": "Equilibrio",
+   "pagine": "pp. 124-125",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'equilibrio risulta dal rapporto tra le varie componenti che concorrono a definire la gradevolezza dell'assaggio. Ogni tipologia ha una propria piacevolezza: i parametri di riferimento sono tutti i vini della stessa categoria che il degustatore ha assaggiato. Nel definire la qualità gusto-olfattiva è una delle voci che più contribuisce. Può cambiare con l'evoluzione: migliora se il vino deve ancora maturare, diminuisce nel decadimento organolettico. Scala: poco equilibrato, mediamente equilibrato, equilibrato."
+  },
+  {
+   "ref": "4.12",
+   "titolo": "Persistenza gusto-olfattiva",
+   "pagine": "pp. 127-128",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La persistenza è il tempo che va dalla deglutizione o espulsione del vino alla fine della percezione: contano i riconoscimenti tattili, quelli saporiferi e, soprattutto, gli aromi retronasali. Si espira a bocca chiusa e si contano i secondi. La durata si lega sempre all'insieme dei riconoscimenti, mai alla singola presenza. Il «ritorno aromatico» non si conta. Scala: moderatamente persistente (inferiore ai 9 secondi), persistente (da 10 a 14 secondi), molto persistente (oltre 14 secondi)."
+  },
+  {
+   "ref": "4.13",
+   "titolo": "Qualità gusto-olfattiva",
+   "pagine": "pp. 128-129",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La qualità gusto-olfattiva è il giudizio di sintesi e di valore dell'esame gusto-olfattivo. Parametri oggettivi: intensità, struttura, equilibrio, persistenza. Parametri soggettivi: non personali, ma frutto dell'esperienza del degustatore; riferendosi sempre a un modello, cioè alla categoria produttiva, si definiscono eleganza, carattere, espressività, attrattiva e tipicità. Il valore si giudica sempre dentro la categoria: moderatamente persistente vale ottimo per un rosé vinificato in acciaio, ma nella migliore delle ipotesi buono per un bianco aromatico o per un rosso strutturato e maturato in legno. Scala: accettabile, buono, distinto, ottimo, eccellente."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Per valutare la piacevolezza di un vino il riferimento sono i vini della stessa categoria già assaggiati.",
+   "a": true,
+   "e": "Sono i modelli con cui il degustatore arricchisce il proprio bagaglio sensoriale. Ogni tipologia ha infatti una propria piacevolezza: quella di un rosso frizzante non è quella di un liquoroso dolce.",
+   "w": "4.11, A ogni tipologia la sua piacevolezza; I modelli di riferimento",
+   "u": [
+    "V2.4.11-007",
+    "V2.4.11-008",
+    "V2.4.11-013",
+    "V2.4.11-014",
+    "V2.4.11-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'equilibrio contribuisce poco alla definizione della qualità gusto-olfattiva.",
+   "a": false,
+   "e": "È una delle voci che più contribuisce. La piacevolezza può variare da persona a persona, ma va resa il più possibile oggettiva con l'esperienza di numerosi assaggi della stessa categoria.",
+   "w": "4.11, Il peso nel giudizio; Una piacevolezza da rendere oggettiva",
+   "u": [
+    "V2.4.11-018",
+    "V2.4.11-019",
+    "V2.4.11-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso strutturato all'inizio del suo percorso e un novello appena uscito: come può cambiare la loro piacevolezza?",
+   "o": [
+    "Resta uguale in tutti e due i vini",
+    "Il novello migliora, il rosso peggiora",
+    "Il rosso può migliorare, il novello è già al massimo",
+    "Migliora in tutti e due i vini con il passare dei mesi"
+   ],
+   "a": 2,
+   "e": "Nel rosso l'irruenza tannica limita la piacevolezza, ma con il tempo l'effetto astringente si riduce. Il novello è al punto di massima gradevolezza, espressa nella freschezza e destinata ad affievolirsi.",
+   "w": "4.11, Come cambia nel tempo",
+   "u": [
+    "V2.4.11-021",
+    "V2.4.11-022",
+    "V2.4.11-024",
+    "V2.4.11-025",
+    "V2.4.11-026",
+    "V2.4.11-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino è mediamente equilibrato a causa della presenza di durezze. Che cosa si può dire?",
+   "o": [
+    "Ha già una piacevolezza ottima o eccellente",
+    "Potrebbe evolvere positivamente nel tempo",
+    "Presenta di sicuro anomale alterazioni",
+    "È in fase di decadimento organolettico"
+   ],
+   "a": 1,
+   "e": "Mediamente equilibrato indica una piacevolezza discreta o buona, equilibrato una ottima o eccellente. Il poco equilibrato è una condizione negativa, che può dipendere dalla dominanza di qualche componente o da anomale alterazioni.",
+   "w": "4.11, La scala dell'equilibrio",
+   "u": [
+    "V2.4.11-028",
+    "V2.4.11-029",
+    "V2.4.11-030",
+    "V2.4.11-031",
+    "V2.4.11-032",
+    "V2.4.11-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si misura la persistenza gusto-olfattiva?",
+   "o": [
+    "Espirando a bocca chiusa e contando i secondi",
+    "Premendo a lungo il vino contro il palato",
+    "Contando i secondi che precedono la deglutizione",
+    "Annusando il calice dopo averlo vuotato"
+   ],
+   "a": 0,
+   "e": "Si conta fino a quando non si riconosce più l'insieme delle sensazioni. Il tempo parte dalla deglutizione o espulsione del vino e riguarda riconoscimenti tattili, saporiferi e, soprattutto, aromi retronasali.",
+   "w": "4.12, Che cos'è; Come si misura",
+   "u": [
+    "V2.4.12-004",
+    "V2.4.12-005",
+    "V2.4.12-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se frutta e fiori scompaiono e restano solo spezie e tostature, la persistenza dell'insieme è finita.",
+   "a": true,
+   "e": "La durata non dipende mai da una singola presenza, ma dall'insieme dei riconoscimenti. Finisce quindi quando si perde la riconoscibilità fruttata e floreale.",
+   "w": "4.12, Si misura l'insieme, non il singolo stimolo; Un esempio",
+   "u": [
+    "V2.4.12-012",
+    "V2.4.12-014",
+    "V2.4.12-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I nuovi sentori che compaiono al posto dei precedenti si contano nella persistenza.",
+   "a": false,
+   "e": "In questo caso, molto raro, è più corretto parlare di «ritorno aromatico». Questi riconoscimenti, più o meno piacevoli, non entrano nella quantificazione.",
+   "w": "4.12, Il ritorno aromatico",
+   "u": [
+    "V2.4.12-016",
+    "V2.4.12-017",
+    "V2.4.12-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della persistenza alla durata.",
+   "p": [
+    [
+     "Moderatamente persistente",
+     "Inferiore ai 9 secondi"
+    ],
+    [
+     "Persistente",
+     "Da 10 a 14 secondi"
+    ],
+    [
+     "Molto persistente",
+     "Oltre 14 secondi"
+    ]
+   ],
+   "e": "La durata riguarda l'insieme di aromi e sensazioni tattili e saporifere. Il livello persistente è proprio dei vini di particolare pregio e personalità, e in categorie più semplici è un elemento distintivo.",
+   "w": "4.12, La scala della persistenza",
+   "u": [
+    "V2.4.12-019",
+    "V2.4.12-020",
+    "V2.4.12-023",
+    "V2.4.12-024",
+    "V2.4.12-025",
+    "V2.4.12-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali vini è frequente il livello «molto persistente»?",
+   "o": [
+    "Nei vini di delicata struttura",
+    "Nei vini fortificati",
+    "Nei rosé vinificati in acciaio",
+    "Nei vini novelli"
+   ],
+   "a": 1,
+   "e": "Lo è anche nei vini da vendemmia tardiva con azione della botrite. In altre categorie è segno di vini di assoluto valore, come i bianchi fermentati e maturati in legno e i grandi rossi.",
+   "w": "4.12, La scala della persistenza",
+   "u": [
+    "V2.4.12-027",
+    "V2.4.12-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono i parametri oggettivi della qualità gusto-olfattiva?",
+   "o": [
+    "Eleganza, carattere, espressività e tipicità",
+    "Dolcezza, alcolicità, tannicità e acidità",
+    "Limpidezza, colore, consistenza e fluidità",
+    "Intensità, struttura, equilibrio e persistenza"
+   ],
+   "a": 3,
+   "e": "Riguardano le quantificazioni d'insieme. Con i parametri soggettivi si definiscono invece eleganza, carattere, espressività, attrattiva e tipicità.",
+   "w": "4.13, Che cos'è; I parametri oggettivi; I parametri soggettivi",
+   "u": [
+    "V2.4.13-002",
+    "V2.4.13-003",
+    "V2.4.13-004",
+    "V2.4.13-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le quanti-qualificazioni dell'esame gusto-olfattivo sono intensità e struttura.",
+   "a": false,
+   "e": "Sono equilibrio e persistenza, come la complessità nell'esame olfattivo. Quantificano le voci con l'uso appropriato dei termini e nello stesso tempo contribuiscono a qualificare il vino.",
+   "w": "4.13, Le quanti-qualificazioni",
+   "u": [
+    "V2.4.13-007",
+    "V2.4.13-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosé vinificato in acciaio è moderatamente persistente. Quale valore ha nella sua categoria?",
+   "o": [
+    "Ottimo",
+    "Buono",
+    "Accettabile",
+    "Distinto"
+   ],
+   "a": 0,
+   "e": "Se arriva al persistente il valore sarà eccellente. Il valore non è definito dalla quantificazione in sé: l'indagine va sempre contestualizzata, tenendo conto della categoria.",
+   "w": "4.13, Il valore dipende dalla categoria; Un esempio: stessa descrizione, valore diverso",
+   "u": [
+    "V2.4.13-011",
+    "V2.4.13-012",
+    "V2.4.13-013",
+    "V2.4.13-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della qualità gusto-olfattiva al suo significato.",
+   "p": [
+    [
+     "Accettabile",
+     "Senza difetti, ma banale e priva di connotazione"
+    ],
+    [
+     "Buono",
+     "Requisiti attesi, nella norma della tipologia"
+    ],
+    [
+     "Distinto",
+     "Maggior incisività e persistenza nella categoria"
+    ],
+    [
+     "Eccellente",
+     "Grande carattere, pregevole eleganza, si fa ricordare"
+    ]
+   ],
+   "e": "Tra distinto ed eccellente c'è ottimo. Indica intensità e persistenza elevate, sostenute da una spiccata ed equilibrata piacevolezza e personalità.",
+   "w": "4.13, La scala della qualità",
+   "u": [
+    "V2.4.13-023",
+    "V2.4.13-026",
+    "V2.4.13-027",
+    "V2.4.13-028",
+    "V2.4.13-029",
+    "V2.4.13-030",
+    "V2.4.13-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tipologia alla percezione che il testo le collega.",
+   "p": [
+    [
+     "Passito",
+     "Particolare percezione di dolcezza"
+    ],
+    [
+     "Vino rosso",
+     "Astringenza provocata dal tannino"
+    ],
+    [
+     "Vino bianco",
+     "Acidità"
+    ],
+    [
+     "Spumante",
+     "Pizzicore"
+    ]
+   ],
+   "e": "Quello che si percepisce cambia da una tipologia all'altra. Nei vini secchi la dolcezza è assente, mentre il pizzicore, dovuto all'anidride carbonica, si sente anche nei frizzanti.",
+   "w": "4.11, A ogni tipologia la sua piacevolezza",
+   "u": [
+    "V2.4.11-003",
+    "V2.4.11-004",
+    "V2.4.11-005",
+    "V2.4.11-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa serve espirare a bocca chiusa dopo la deglutizione?",
+   "o": [
+    "A raffreddare il cavo orale prima dell'assaggio successivo",
+    "A eliminare la sfumatura amaricante",
+    "A riportare le molecole odorose all'epitelio olfattivo",
+    "A far evaporare l'alcol rimasto sulle mucose"
+   ],
+   "a": 2,
+   "e": "Sono le molecole che l'assaggio ha liberato, riportate nella zona di captazione della fossa nasale. Il conteggio dei secondi serve invece a stabilire la lunghezza della sensazione e a scegliere il termine adatto.",
+   "w": "4.12, A che cosa servono i due gesti",
+   "u": [
+    "V2.4.12-007",
+    "V2.4.12-008",
+    "V2.4.12-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I parametri soggettivi della qualità gusto-olfattiva non vanno intesi come personali.",
+   "a": true,
+   "e": "Nascono dall'esperienza del degustatore e si riferiscono sempre a un modello, cioè alla categoria produttiva. Il giudizio finale unisce il loro valore a quello dei parametri oggettivi.",
+   "w": "4.13, I parametri soggettivi; Il giudizio finale",
+   "u": [
+    "V2.4.13-018",
+    "V2.4.13-019",
+    "V2.4.13-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella persistenza va considerata anche la piacevolezza delle sensazioni tattili e saporifere che permangono.",
+   "a": true,
+   "e": "Anche queste possono diventare caratteri distintivi, soprattutto in certe tipologie. La persistenza è uno dei passaggi che incide maggiormente sulla definizione di valore e qualità complessivi.",
+   "w": "4.12, Perché conta - 4.13, La piacevolezza nella persistenza",
+   "u": [
+    "V2.4.12-002",
+    "V2.4.12-003",
+    "V2.4.13-009",
+    "V2.4.13-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino da vitigno aromatico delicato di struttura non può risultare persistente.",
+   "a": false,
+   "e": "Alcuni di questi vini talvolta fanno eccezione e possono esserlo. La maggior parte dei vini di delicata o media struttura è invece moderatamente persistente.",
+   "w": "4.12, La scala della persistenza",
+   "u": [
+    "V2.4.12-021",
+    "V2.4.12-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa risulta l'equilibrio di un vino?",
+   "o": [
+    "Dalla dominanza di una sola componente",
+    "Dal rapporto tra le varie componenti",
+    "Dalla totale assenza di durezze",
+    "Dalla ricchezza del residuo zuccherino"
+   ],
+   "a": 1,
+   "e": "Ogni voce deve esprimersi ben rapportata alle altre, con riferimento alla categoria. Concorrono zucchero residuo, alcol, glicerina, acidi, tannini, sostanze sapide, anidride carbonica e sostanze minori.",
+   "w": "4.11, Che cos'è; Da dove nasce la gradevolezza",
+   "u": [
+    "V2.4.11-001",
+    "V2.4.11-002",
+    "V2.4.11-009",
+    "V2.4.11-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino ha una particolare ricchezza tannica. Che cosa ne determina il valore del gusto?",
+   "o": [
+    "La quantità di tannini, se supera quella degli zuccheri",
+    "Il titolo alcolometrico, se compensa i tannini",
+    "Il gusto personale di chi degusta",
+    "Il risultato di tutte le presenze nell'insieme percepito"
+   ],
+   "a": 3,
+   "e": "Una ricchezza zuccherina, alcolica o tannica, presa singolarmente, non può determinarlo. La qualità gusto-olfattiva è infatti un giudizio di sintesi e di valore sull'intero esame.",
+   "w": "4.13, Che cos'è; I parametri oggettivi",
+   "u": [
+    "V2.4.13-001",
+    "V2.4.13-005",
+    "V2.4.13-006"
+   ]
+  }
+ ]
+}

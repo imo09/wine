@@ -1,0 +1,392 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La birra: storia e materie prime",
+ "riga": "Il Sommelier - Cap. 9 La birra - Parte 1 di 3 - Lezione L11 Birra",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: una storia lunga 13.000 anni",
+   "pagine": "pp. 277-279",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "fuori programma ma utile; da sapere le date del 1516 e il ruolo di Pasteur.",
+   "ricordare": "La birra nasce dalla fermentazione di un mosto di cereali maltati aromatizzato con luppolo; le tracce più antiche oggi note hanno circa 13.000 anni (Haifa). Il luppolo entra pian piano nell'uso comune, soltanto dopo l'anno 1000; prima si usava il gruyt, miscela di erbe aromatiche e spezie. Nel 1516 Guglielmo IV di Baviera promulga il Reinheitsgebot, l'editto di Purezza: soltanto orzo, acqua e luppolo. Pasteur isola per primo i lieviti e ne dimostra il ruolo nella fermentazione; con Hansen si arriva al Saccharomyces pastorianus e quindi alle Lager, a bassa fermentazione."
+  },
+  {
+   "ref": "9.1",
+   "titolo": "Acqua, malto, luppolo e lievito",
+   "pagine": "pp. 281-286",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le materie prime fondamentali sono quattro: acqua, cereali maltati, luppolo e lievito; l'acqua predomina per quantità. La maltazione passa per idratazione, germinazione (avvio visibile in quattro o cinque giorni), essiccazione sotto al 4% di umidità relativa e forni (kiln). Malti base al 100%: birra bionda; caramellati al 20-40%: ambrate-marroni; tostati sopra al 15%: scure o nere. Del luppolo si usano solo i fiori femminili non fecondati, con l'eccezione di alcune aree storiche anglosassoni: le resine danno amaro, alcuni oli essenziali arricchiscono il profumo, i tannini favoriscono la chiarificazione. Saccharomyces pastorianus: bassa fermentazione, al meglio a 5-12 °C, Lager; Saccharomyces cerevisiae: alta fermentazione, predilige 15-25 °C, Ale. A parte c'è la piccola categoria delle birre a fermentazione spontanea, come i Lambic del Belgio."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Le tracce più antiche oggi note di una birra primordiale, di circa 13.000 anni, provengono da resti rinvenuti ad Haifa, in Israele.",
+   "a": true,
+   "e": "I resti di Haifa sono i più remoti, ma la culla delle più importanti tracce documentate di produzione è considerata la Mesopotamia.",
+   "w": "Intro, Le tracce più antiche",
+   "u": [
+    "V1.9.0-006",
+    "V1.9.0-007",
+    "V1.9.0-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa stabiliva il Codice di Hammurabi a proposito della birra?",
+   "o": [
+    "Le erbe e le spezie ammesse nella ricetta, con le loro proporzioni",
+    "I giusti prezzi, le norme di mescita e la pena per l'ostessa che la annacquava",
+    "Il divieto di venderla fuori dai templi delle divinità femminili",
+    "I compiti dei diversi operatori nelle grandi produzioni"
+   ],
+   "a": 1,
+   "e": "Il Codice regolava prezzi e vendita nei pubblici esercizi. L'ostessa colta ad annacquare la birra era condannata all'annegamento.",
+   "w": "Intro, Il Codice di Hammurabi",
+   "u": [
+    "V1.9.0-020",
+    "V1.9.0-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Prima che si affermasse il luppolo, amaro e aroma venivano dal gruyt, una miscela di erbe aromatiche e spezie.",
+   "a": true,
+   "e": "Il gruyt faceva da amaricante e da aromatizzante. La sua composizione cambiava di continuo secondo la stagione e il luogo.",
+   "w": "Intro, Il gruyt prima del luppolo",
+   "u": [
+    "V1.9.0-044",
+    "V1.9.0-045",
+    "V1.9.0-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali ingredienti l'editto di Purezza del 1516 permetteva di fare la birra?",
+   "o": [
+    "Orzo, frumento, acqua e luppolo",
+    "Malto, acqua, luppolo e lievito",
+    "Orzo, acqua e gruyt",
+    "Orzo, acqua e luppolo"
+   ],
+   "a": 3,
+   "e": "Il Reinheitsgebot, promulgato dal duca Guglielmo IV di Baviera, ammetteva questi tre soli ingredienti. È rimasto in piedi per quasi cinquecento anni.",
+   "w": "Intro, L'editto di Purezza del 1516",
+   "u": [
+    "V1.9.0-049",
+    "V1.9.0-050",
+    "V1.9.0-052"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Louis Pasteur fu il primo a isolare i lieviti e a dimostrare che cosa fanno nella fermentazione.",
+   "a": true,
+   "e": "I suoi studi aprirono un campo inesplorato. Con l'assistente Hansen si arrivò a isolare il Saccharomyces pastorianus, da cui nasceranno le Lager.",
+   "w": "Intro, Pasteur, Hansen e la nascita delle Lager",
+   "u": [
+    "V1.9.0-056",
+    "V1.9.0-057",
+    "V1.9.0-058",
+    "V1.9.0-059"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le acque dure hanno una concentrazione molto bassa di sali minerali.",
+   "a": false,
+   "e": "È il contrario: le acque dure sono particolarmente ricche di sali. Ad averne pochi sono le acque dolci, o morbide.",
+   "w": "9.1.1, Acque dure e acque dolci",
+   "u": [
+    "V1.9.1.1-005",
+    "V1.9.1.1-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Sotto quale umidità relativa l'essiccazione porta le cariossidi, interrompendo la germinazione?",
+   "o": [
+    "4%",
+    "14%",
+    "10%",
+    "40%"
+   ],
+   "a": 0,
+   "e": "Scendendo sotto al 4% si blocca ogni processo enzimatico. Il 14% è invece la soglia di umidità del luppolo essiccato.",
+   "w": "9.1.2, Il principio - 9.1.3, Dalla raccolta all'uso",
+   "u": [
+    "V1.9.1.2-012",
+    "V1.9.1.2-013",
+    "V1.9.1.3-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di malto alla quota d'uso e alla birra che ne deriva.",
+   "p": [
+    [
+     "Malti base",
+     "Al 100%: birra bionda"
+    ],
+    [
+     "Malti caramellati",
+     "Al 20-40%: ambrata o marrone"
+    ],
+    [
+     "Malti tostati",
+     "Sopra al 15%: scura o nera"
+    ]
+   ],
+   "e": "I malti base sono chiari, i caramellati hanno soste più lunghe e temperature superiori, i tostati le temperature più alte. Bastano quote modeste di tostati per scurire la birra.",
+   "w": "9.1.2, Malti base; Malti caramellati; Malti tostati",
+   "u": [
+    "V1.9.1.2-015",
+    "V1.9.1.2-017",
+    "V1.9.1.2-018",
+    "V1.9.1.2-021",
+    "V1.9.1.2-022",
+    "V1.9.1.2-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale componente della luppolina dà il sapore amaro e contribuisce a rendere persistente la schiuma?",
+   "o": [
+    "Gli oli essenziali",
+    "I tannini",
+    "Le resine",
+    "Gli esteri"
+   ],
+   "a": 2,
+   "e": "Le resine hanno anche attività antibatterica e fanno durare la schiuma combinandosi con le proteine. Alcuni oli essenziali arricchiscono il profumo, mentre i tannini stanno nelle parti verdi.",
+   "w": "9.1.3, Che cosa fanno le resine; Dove stanno i componenti utili; Che cosa fanno gli oli essenziali",
+   "u": [
+    "V1.9.1.3-008",
+    "V1.9.1.3-009",
+    "V1.9.1.3-013",
+    "V1.9.1.3-010",
+    "V1.9.1.3-011",
+    "V1.9.1.3-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La maggior parte dei tannini della birra viene dal luppolo.",
+   "a": false,
+   "e": "Dal luppolo viene solo circa un quinto dei tannini. Gli altri quattro quinti vengono dalle scorze del malto, e in degustazione l'astringenza si avverte con difficoltà.",
+   "w": "9.1.3, Che cosa fanno i tannini",
+   "u": [
+    "V1.9.1.3-017",
+    "V1.9.1.3-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la birra si usano soprattutto i fiori maschili del luppolo.",
+   "a": false,
+   "e": "Si usano solo i fiori femminili non fecondati, per assicurare la standardizzazione aromatica di ogni varietà. Fanno eccezione alcune aree storiche anglosassoni.",
+   "w": "9.1.3, Quali fiori si usano",
+   "u": [
+    "V1.9.1.3-005",
+    "V1.9.1.3-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si ottiene soprattutto con il dry hopping?",
+   "o": [
+    "Più amaro, con il luppolo a inizio bollitura",
+    "Più aroma, con il luppolo aggiunto a freddo",
+    "Più limpidezza, con la coagulazione delle proteine",
+    "Più alcol, con nuovi zuccheri fermentescibili"
+   ],
+   "a": 1,
+   "e": "Il luppolo si aggiunge alla birra in fermentazione o in maturazione. Incide in modo determinante sull'aroma, più che sull'amaro.",
+   "w": "9.1.3, Quando si aggiunge",
+   "u": [
+    "V1.9.1.3-025",
+    "V1.9.1.3-026",
+    "V1.9.1.3-027"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di fermentazione al lievito e alla temperatura.",
+   "p": [
+    [
+     "Bassa fermentazione",
+     "Saccharomyces pastorianus, 5-12 °C"
+    ],
+    [
+     "Alta fermentazione",
+     "Saccharomyces cerevisiae, 15-25 °C"
+    ],
+    [
+     "Fermentazione spontanea",
+     "Inoculo dall'ambiente esterno"
+    ]
+   ],
+   "e": "Con la bassa fermentazione si fanno le Lager, con l'alta le Ale. Nella spontanea il lievito arriva dall'ambiente, come nei Lambic del Belgio.",
+   "w": "9.1.4, I due tipi fondamentali; Lievito a bassa fermentazione; Lievito ad alta fermentazione; Birre a fermentazione spontanea",
+   "u": [
+    "V1.9.1.4-004",
+    "V1.9.1.4-005",
+    "V1.9.1.4-006",
+    "V1.9.1.4-008",
+    "V1.9.1.4-010",
+    "V1.9.1.4-011",
+    "V1.9.1.4-013",
+    "V1.9.1.4-015",
+    "V1.9.1.4-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il personaggio o la comunità a ciò che lo lega alla birra.",
+   "p": [
+    [
+     "Ildegarda di Bingen",
+     "Scopre le proprietà antisettiche e antiossidanti del luppolo"
+    ],
+    [
+     "Monaci di Weltenburg",
+     "Permettono lo studio dei vantaggi della maturazione a freddo"
+    ],
+    [
+     "Plinio il Vecchio",
+     "Rimprovera chi si ubriaca di birra egiziana"
+    ],
+    [
+     "Tacito",
+     "La giudica simile a un vino corrotto, adatta ai barbari"
+    ]
+   ],
+   "e": "I due Romani erano critici verso la birra. I contributi monastici riguardano invece il luppolo, attorno al 1150, e la futura lagerizzazione.",
+   "w": "Intro, Ildegarda di Bingen e Weltenburg; Etruschi, Greci e Romani",
+   "u": [
+    "V1.9.0-040",
+    "V1.9.0-041",
+    "V1.9.0-042",
+    "V1.9.0-043",
+    "V1.9.0-031",
+    "V1.9.0-033",
+    "V1.9.0-061"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i cereali devono essere maltati prima di fare la birra?",
+   "o": [
+    "Per separare le scorze dalla parte liquida",
+    "Per portare nel chicco i lieviti che faranno fermentare il mosto",
+    "Per aumentare la riserva di amidi disponibile",
+    "Per semplificare zuccheri e proteine ed estrarre gli enzimi"
+   ],
+   "a": 3,
+   "e": "Gli amidi del chicco sono zuccheri complessi che il lievito non fermenta. La maltazione li rende più semplici e solubili ed estrae gli enzimi.",
+   "w": "9.1.2, Che cosa contiene il chicco",
+   "u": [
+    "V1.9.1.2-004",
+    "V1.9.1.2-005",
+    "V1.9.1.2-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fase della maltazione a ciò che avviene.",
+   "p": [
+    [
+     "Idratazione",
+     "I chicchi si bagnano e poi si stendono su ampie superfici"
+    ],
+    [
+     "Germinazione",
+     "In quattro o cinque giorni spunta una radichetta"
+    ],
+    [
+     "Essiccazione",
+     "Si blocca ogni processo enzimatico"
+    ],
+    [
+     "Passaggio nei kiln",
+     "Il malto verde si stabilizza e si differenzia per tipologia"
+    ]
+   ],
+   "e": "La maltazione fa credere al chicco di poter dare una spiga, poi lo ferma: prima acqua e germinazione, quindi essiccazione e forno.",
+   "w": "9.1.2, Il principio",
+   "u": [
+    "V1.9.1.2-007",
+    "V1.9.1.2-008",
+    "V1.9.1.2-009",
+    "V1.9.1.2-010",
+    "V1.9.1.2-012",
+    "V1.9.1.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei malti caramellati la reazione di Maillard accentua la dolcezza degli zuccheri.",
+   "a": false,
+   "e": "La attenua, e intanto crea colorazioni ambrate. La reazione si innesca perché il malto resta nei kiln più a lungo e a temperature superiori.",
+   "w": "9.1.2, Malti caramellati",
+   "u": [
+    "V1.9.1.2-018",
+    "V1.9.1.2-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un birrificio può sostituire parte del malto con mais o riso?",
+   "o": [
+    "Costano meno e aiutano a cercare un preciso profilo sensoriale",
+    "Portano gli enzimi che mancano al malto base",
+    "Danno il colore scuro senza ricorrere ai malti tostati",
+    "Sono gli unici cereali che il lievito fermenta senza ammostamento"
+   ],
+   "a": 0,
+   "e": "Le ragioni sono il costo e il risultato: si può puntare a un carattere proprio di aroma e gusto e a una migliore stabilità colloidale.",
+   "w": "9.1.2, Perché si usano i succedanei",
+   "u": [
+    "V1.9.1.2-029",
+    "V1.9.1.2-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I sali minerali dell'acqua influenzano la percezione di pienezza, secchezza e astringenza della birra.",
+   "a": true,
+   "e": "Agiscono sullo sfondo, ma sono fondamentali per definire uno specifico stile di birra.",
+   "w": "9.1.1, Perché i sali contano",
+   "u": [
+    "V1.9.1.1-007",
+    "V1.9.1.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale gruppo riunisce solo birre prodotte con Saccharomyces cerevisiae?",
+   "o": [
+    "Pils, Helles, Dunkel",
+    "Märzen, Blonde Bier, Helles",
+    "IPA, Weizen, Dubbel",
+    "Lambic, Pils, IPA"
+   ],
+   "a": 2,
+   "e": "IPA, Weizen e Dubbel sono Ale, ad alta fermentazione. Pils, Helles, Märzen e Dunkel sono Lager, le Lambic sono a fermentazione spontanea.",
+   "w": "9.1.4, Lievito ad alta fermentazione; Lievito a bassa fermentazione; Birre a fermentazione spontanea",
+   "u": [
+    "V1.9.1.4-010",
+    "V1.9.1.4-014",
+    "V1.9.1.4-009",
+    "V1.9.1.4-016"
+   ]
+  }
+ ]
+}

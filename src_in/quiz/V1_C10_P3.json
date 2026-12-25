@@ -1,0 +1,402 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Distillati di vino: Cognac e Armagnac",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 3 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "10.8",
+   "titolo": "Distillati di vino",
+   "pagine": "pp. 341-357",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria Cognac e Armagnac; il resto da capire.",
+   "ricordare": "Il Cognac nasce tra la Charente e la Charente Marittime, da vigneti coltivati per il 98% a ugni blanc, e si distilla solo in alambicco charentais, in due fasi: première chauffe e bonne chauffe. Il distillato può avere al massimo il 72,4% di alcol e diventa Cognac dopo 24 mesi d'invecchiamento, a partire dal 1° aprile dell'anno successivo alla vendemmia. Il Fine Champagne unisce acqueviti di Grande e Petite Champagne, con un minimo del 50% dalla Grande Champagne. Le categorie del Cognac guardano sempre alla botte più giovane: VS almeno 2 anni, VSOP almeno 4, XO almeno 10 dal 2018 in poi, XXO almeno 14. L'Armagnac nasce in Guascogna, nelle zone Bas-Armagnac (considerata la migliore), Ténarèze e Haut-Armagnac; la quasi totalità si distilla con l'armagnaçais, continuo a colonna, il 5% con l'ancestral, discontinuo. Le sue categorie, sempre riferite alla botte più giovane: Tre Stelle o VS almeno 24 mesi, VSOP almeno 4 anni, XO 10 anni dal 2018, Hors d'Age più di 10 anni. Il Cognac è sempre un assemblaggio di più botti, l'Armagnac è spesso millesimato."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quale vitigno copre il 98% delle vigne del Cognac?",
+   "o": [
+    "Folle blanche",
+    "Ugni blanc",
+    "Colombard",
+    "Baco"
+   ],
+   "a": 1,
+   "e": "È il nostro trebbiano toscano, molto produttivo, che dà vini semplici e acidi. Il restante 2% va a folle blanche, colombard e altre sporadiche varietà a bacca bianca.",
+   "w": "10.8.1, I vigneti e i vitigni",
+   "u": [
+    "V1.10.8.1-007",
+    "V1.10.8.1-008",
+    "V1.10.8.1-009",
+    "V1.10.8.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Cognac la parola «Champagne» indica zone legate allo spumante.",
+   "a": false,
+   "e": "Vuol dire «campi» o «campagne»: sono le zone in cui da sempre si pratica l'agricoltura. I Bois sono invece aree dai terreni molto argillosi, un tempo coperte da boschi ricchi di querce.",
+   "w": "10.8.1, Champagne e Bois",
+   "u": [
+    "V1.10.8.1-025",
+    "V1.10.8.1-026",
+    "V1.10.8.1-027",
+    "V1.10.8.1-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica la dicitura Fine Champagne?",
+   "o": [
+    "Un Cognac fatto di sola Grande Champagne",
+    "Un assemblaggio di acqueviti delle Borderies e dei Fins Bois",
+    "Un Cognac con botti di almeno 10 anni",
+    "Grande e Petite Champagne, con minimo il 50% di Grande"
+   ],
+   "a": 3,
+   "e": "È un assemblaggio delle acqueviti di queste due aree, in cui la Grande Champagne pesa almeno per metà.",
+   "w": "10.8.1, Il Fine Champagne",
+   "u": [
+    "V1.10.8.1-050",
+    "V1.10.8.1-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale area del Cognac è la più estesa e copre una grande fetta di prodotti commerciali?",
+   "o": [
+    "Fins Bois",
+    "Grande Champagne",
+    "Borderies",
+    "Petite Champagne"
+   ],
+   "a": 0,
+   "e": "Le acqueviti dei Fins Bois sono piene di vigore, ricche di corpo e riconducibili alle vinacce fresche. Dopo l'invecchiamento soddisfano le esigenze del grande pubblico.",
+   "w": "10.8.1, I Fins Bois",
+   "u": [
+    "V1.10.8.1-046",
+    "V1.10.8.1-047",
+    "V1.10.8.1-048",
+    "V1.10.8.1-049"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel 1875, quando la fillossera apparve nell'area del Cognac, gli ettari vitati erano più di 280.000.",
+   "a": true,
+   "e": "Il flagello li ridusse drasticamente. Nella ripresa i produttori portarono in Charente un vitigno bianco usato nel vicino Bordeaux, l'ugni blanc.",
+   "w": "10.8.1, La fillossera; L'arrivo dell'ugni blanc",
+   "u": [
+    "V1.10.8.1-063",
+    "V1.10.8.1-064",
+    "V1.10.8.1-065",
+    "V1.10.8.1-066",
+    "V1.10.8.1-067"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fase della distillazione del Cognac al grado alcolico.",
+   "p": [
+    [
+     "Première chauffe",
+     "Brouillis, in genere al 25-30%"
+    ],
+    [
+     "Bonne chauffe",
+     "Eau-de-vie al 65-70%"
+    ],
+    [
+     "Limite del disciplinare",
+     "72,4%"
+    ]
+   ],
+   "e": "La première chauffe può durare 8-12 ore e dà un liquido lattiginoso, non privo di impurità. La seconda, lenta e meticolosa, arriva fino a 12 ore.",
+   "w": "10.8.1, elenco delle due fasi di distillazione",
+   "u": [
+    "V1.10.8.1-085",
+    "V1.10.8.1-086",
+    "V1.10.8.1-087",
+    "V1.10.8.1-088",
+    "V1.10.8.1-089",
+    "V1.10.8.1-090",
+    "V1.10.8.1-091"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Da 1000 litri di vino si ricavano appena 100 litri di eau-de-vie.",
+   "a": true,
+   "e": "Di questi solo 62 circa sono il cuore, circa 2 le teste e 32 le code. Per questo il Cognac è detto «l'anima del vino».",
+   "w": "10.8.1, La resa: «l'anima del vino»",
+   "u": [
+    "V1.10.8.1-108",
+    "V1.10.8.1-109",
+    "V1.10.8.1-110",
+    "V1.10.8.1-111",
+    "V1.10.8.1-112"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dopo quanto invecchiamento in legno l'eau-de-vie può chiamarsi Cognac?",
+   "o": [
+    "12 mesi",
+    "36 mesi",
+    "24 mesi",
+    "48 mesi"
+   ],
+   "a": 2,
+   "e": "I mesi si contano dal 1° aprile dell'anno successivo alla vendemmia. Le botti sono in prevalenza di legni del Limousin, lavorati a spacco, senza colla né chiodi.",
+   "w": "10.8.1, Quando si può chiamare Cognac; Le botti",
+   "u": [
+    "V1.10.8.1-092",
+    "V1.10.8.1-093",
+    "V1.10.8.1-096"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sigla del Cognac all'età minima della botte più giovane.",
+   "p": [
+    [
+     "VS",
+     "Almeno 2 anni"
+    ],
+    [
+     "VSOP",
+     "Almeno 4 anni"
+    ],
+    [
+     "XO",
+     "Almeno 10 anni"
+    ],
+    [
+     "XXO",
+     "Almeno 14 anni"
+    ]
+   ],
+   "e": "Conta sempre la botte più giovane, qualunque sia la sua percentuale. La soglia di 10 anni per l'XO vale dal 2018, prima era di 6; nello stesso anno nasce l'XXO.",
+   "w": "10.8.1, La botte più «giovane»; VS (Very Special); VSOP (Very Superior o Special Old Pale); XO (Extra Old); XXO (Extra Extra Old)",
+   "u": [
+    "V1.10.8.1-115",
+    "V1.10.8.1-116",
+    "V1.10.8.1-117",
+    "V1.10.8.1-120",
+    "V1.10.8.1-125",
+    "V1.10.8.1-127",
+    "V1.10.8.1-132",
+    "V1.10.8.1-133"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Cognac è ammesso lo zuccheraggio dei mosti.",
+   "a": false,
+   "e": "Sono vietati sia lo zuccheraggio sia la correzione dei mosti. Si possono invece usare caramello naturale, per l'omogeneità, ed edulcorare il distillato fino a 20 g di zucchero per litro.",
+   "w": "10.8.1, Che cosa è vietato e che cosa è consentito",
+   "u": [
+    "V1.10.8.1-134",
+    "V1.10.8.1-135",
+    "V1.10.8.1-136"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale zona dell'Armagnac, ricca di sabbie silicee, è considerata la migliore?",
+   "o": [
+    "Ténarèze",
+    "Bas-Armagnac",
+    "Haut-Armagnac",
+    "Fins Bois"
+   ],
+   "a": 1,
+   "e": "Dà acqueviti di grande eleganza e delicatezza. La Ténarèze ne dà di corpulente e muscolari, l'Haut-Armagnac oggi è solo il 2% del totale.",
+   "w": "10.8.2, Bas-Armagnac; Ténarèze; Haut-Armagnac",
+   "u": [
+    "V1.10.8.2-025",
+    "V1.10.8.2-028",
+    "V1.10.8.2-029",
+    "V1.10.8.2-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La quasi totalità dell'Armagnac si distilla nell'alambicco continuo armagnaçais.",
+   "a": true,
+   "e": "Il 95% nasce così, in un'unica distillazione che deve dare tra il 52 e il 72,4% di alcol. L'ancestral, discontinuo e a doppia distillazione, copre il 5%.",
+   "w": "10.8.2, elenco dei due alambicchi; I limiti di alcol e di tempo",
+   "u": [
+    "V1.10.8.2-040",
+    "V1.10.8.2-041",
+    "V1.10.8.2-042",
+    "V1.10.8.2-043",
+    "V1.10.8.2-044",
+    "V1.10.8.2-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale differenza c'è di solito tra Armagnac e Cognac?",
+   "o": [
+    "L'Armagnac è un blend più costante",
+    "L'Armagnac matura soltanto in vetro",
+    "L'Armagnac nasce solo da folle blanche",
+    "L'Armagnac è spesso millesimato"
+   ],
+   "a": 3,
+   "e": "Le sue caratteristiche possono quindi mutare molto da un'annata all'altra. Il Cognac nasce da accurati blend e ha qualità costante: è il cavallo da dressage accanto a quello da tiro.",
+   "w": "10.8.2, Blend e millesimo; Due immagini per confrontarlo con il Cognac",
+   "u": [
+    "V1.10.8.2-010",
+    "V1.10.8.2-015",
+    "V1.10.8.2-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'area del Cognac al carattere dei suoi distillati.",
+   "p": [
+    [
+     "Grande Champagne",
+     "Sentori floreali, affinamenti anche lunghissimi"
+    ],
+    [
+     "Petite Champagne",
+     "Eleganza e sentori fruttati"
+    ],
+    [
+     "Borderies",
+     "Sentori di fiori scuri"
+    ],
+    [
+     "Bois",
+     "Robustezza e invecchiamento piuttosto rapido"
+    ]
+   ],
+   "e": "Le due Champagne, con la Grande nel cuore della regione, danno Cognac molto eleganti, soavi e delicati. Quelli dei Bois, corpulenti e dagli intensi ritorni fruttati, si usano negli assemblaggi.",
+   "w": "10.8.1, Le aree, dal cuore verso l'esterno; I Cognac di Grande e Petite Champagne; I Cognac dei Bois; I Cognac delle Borderies",
+   "u": [
+    "V1.10.8.1-029",
+    "V1.10.8.1-031",
+    "V1.10.8.1-032",
+    "V1.10.8.1-033",
+    "V1.10.8.1-034",
+    "V1.10.8.1-041",
+    "V1.10.8.1-042",
+    "V1.10.8.1-043",
+    "V1.10.8.1-044",
+    "V1.10.8.1-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la dicitura commerciale del Cognac alla provenienza.",
+   "p": [
+    [
+     "Blended",
+     "Diverse distillerie e varie zone"
+    ],
+    [
+     "Single Distillery",
+     "Una distilleria con vigneti in più zone"
+    ],
+    [
+     "Single District",
+     "Una distilleria e un solo distretto"
+    ],
+    [
+     "Single Estate",
+     "Un territorio, fino alla vigna singola"
+    ]
+   ],
+   "e": "È una classificazione commerciale, basata su come si assembla. Tutti i Cognac sono comunque frutto di blend.",
+   "w": "10.8.1, La classificazione per assemblaggio; Blended; Single Distillery; Single District; Single Estate",
+   "u": [
+    "V1.10.8.1-140",
+    "V1.10.8.1-141",
+    "V1.10.8.1-142",
+    "V1.10.8.1-146",
+    "V1.10.8.1-148",
+    "V1.10.8.1-150"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale volume non può superare la caldaia dell'alambicco charentais?",
+   "o": [
+    "20 hl",
+    "50 hl",
+    "30 hl",
+    "75 hl"
+   ],
+   "a": 2,
+   "e": "Le dimensioni sono ridotte e la caldaia si può riempire con 25 hl al massimo, salvo un piccolo arrotondamento. Per il Cognac è l'unico alambicco consentito.",
+   "w": "10.8.1, L'alambicco charentais",
+   "u": [
+    "V1.10.8.1-079",
+    "V1.10.8.1-080",
+    "V1.10.8.1-081"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché gli olandesi cominciarono a distillare il vino di Cognac?",
+   "o": [
+    "Reggeva male i lunghi viaggi in mare",
+    "Era troppo alcolico per il consumo a bordo",
+    "Costava più del sale trasportato",
+    "Era vietato venderlo in Francia"
+   ],
+   "a": 0,
+   "e": "Il debole vino locale perdeva in mare eleganza e finezza. Il distillato invece affrontava il viaggio e si allungava di nuovo con acqua al momento del consumo.",
+   "w": "10.8.1, Gli olandesi e la nascita della distillazione",
+   "u": [
+    "V1.10.8.1-057",
+    "V1.10.8.1-059",
+    "V1.10.8.1-060"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'Armagnac il baco è il vitigno più diffuso, con il 75% del vigneto.",
+   "a": false,
+   "e": "Il 75% è di ugni blanc. Il baco, incrocio tra folle blanche e noah nato nel 1898, copre circa il 20%.",
+   "w": "10.8.2, I vitigni",
+   "u": [
+    "V1.10.8.2-034",
+    "V1.10.8.2-036",
+    "V1.10.8.2-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Cognac è comparso prima dell'Armagnac.",
+   "a": false,
+   "e": "L'Armagnac entra in scena nel 1461, il Cognac nel 1549. Con ogni probabilità l'Armagnac è l'acquavite più antica di Francia.",
+   "w": "10.8.2, L'acquavite più antica",
+   "u": [
+    "V1.10.8.2-001",
+    "V1.10.8.2-002",
+    "V1.10.8.2-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un Armagnac Hors d'Age contiene acqueviti con più di 10 anni in botte.",
+   "a": true,
+   "e": "Il riferimento è sempre la botte più giovane. Le altre categorie sono Tre Stelle o VS (24 mesi), VSOP (4 anni) e XO, che dal 2018 richiede 10 anni.",
+   "w": "10.8.2, La classificazione dell'Armagnac",
+   "u": [
+    "V1.10.8.2-064",
+    "V1.10.8.2-066",
+    "V1.10.8.2-067",
+    "V1.10.8.2-069"
+   ]
+  }
+ ]
+}

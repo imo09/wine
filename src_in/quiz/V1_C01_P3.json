@@ -1,0 +1,476 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La vite nel mondo, la maturazione dell'uva e la salute del vigneto",
+ "riga": "Il Sommelier, vol. 1 - Cap. 1 La vite - Parte 3 di 3 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: la vite nel mondo",
+   "pagine": "pp. 11-12",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "fuori programma ma utile, salvo i concetti di domesticazione e di pianta monoica.",
+   "ricordare": "Domesticazione della vite: iniziata circa 11.000 anni fa nelle aree a sud del Caucaso e in Medio Oriente. La selezione dei semenzali più produttivi ha comportato anche il passaggio da piante dioiche (organi riproduttivi su due piante diverse) a monoiche (entrambi sulla stessa pianta, ma in fiori diversi). Vigneto mondiale: circa 7,5 milioni di ettari, poco più del 50% in Europa. Italia, Francia e Spagna: circa un terzo della superficie vitata mondiale e quasi il 50% della produzione vinicola. Produzione media annua: Italia, negli ultimi anni, intorno ai 50 milioni di hl, Francia 45, Spagna poco meno di 40, mondo circa 265."
+  },
+  {
+   "ref": "1.4",
+   "titolo": "La maturazione dell'uva",
+   "pagine": "pp. 21-24",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le tre maturità e i valori di zuccheri e acidi; da capire perché non coincidono.",
+   "ricordare": "La maturazione inizia, per convenzione, all'invaiatura. Rapporto glucosio/fruttosio prossimo a 1 a maturazione fisiologica (seme maturo); nell'uva matura glucosio e fruttosio tra 150 e 250 g/l. Nelle uve è presente anche il saccarosio, a livelli non molto alti (tra 2 e 5 g/l). Acido malico: si ossida in fretta sopra i 30 °C; acido tartarico: diminuisce con maggior lentezza, fino a che non si superano i 35 °C. Maturità tecnologica (rapporto tra zuccheri e acidi), fenolica (componente fenolica, più concentrata nelle bucce e nei vinaccioli) e aromatica (in particolare accumulo degli aromi varietali): in genere si raggiungono tra la seconda metà di agosto e la fine di ottobre, ma non sempre coincidono, a causa di vitigno, ambiente pedoclimatico, andamento stagionale e tipologia di vino. All'inizio della sovramaturazione i tannini, in particolare quelli delle bucce, sono in genere alla massima disponibilità, mentre quella degli antociani tende a diminuire."
+  },
+  {
+   "ref": "1.5",
+   "titolo": "La gestione della salute del vigneto",
+   "pagine": "pp. 25-28",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria i nomi delle malattie e dei parassiti con le condizioni che li favoriscono; da capire il ruolo della nutrizione.",
+   "ricordare": "La vite europea soffre il freddo invernale eccessivo (oltre -18 °C), le gelate primaverili (oltre -1,5 °C), le temperature troppo elevate, la prolungata siccità e le piogge eccessive. Peronospora (Plasmopara viticola): più presente con clima umido e annate con molte piogge; oidio: predilige climi e annate meno piovosi, più caldi e afosi; malattie del legno, come il mal dell'esca: in quasi tutte le aree, in preoccupante aumento. Botrytis cinerea: in genere danneggia l'uva, ma in un particolare tipo di sviluppo e in condizioni climatiche adeguate contribuisce alla produzione di grandi vini da dessert e non solo (marciume nobile). Scaphoideus titanus: principale vettore dei fitoplasmi della flavescenza dorata; i nematodi possono trasmettere alcune delle principali virosi, come l'arricciamento fogliare. Le carenze nutrizionali sono da considerare vere e proprie malattie; anche gli eccessi fanno danni: troppo potassio, su varietà sensibili, può causare disseccamento del raspo, troppo azoto può causare eccessivo rigoglio vegetativo e maggiore sensibilità alle malattie."
+  },
+  {
+   "ref": "1.5.1",
+   "titolo": "Se vuoi approfondire: la lotta integrata, la coltivazione biologica e biodinamica",
+   "pagine": "pp. 27-28",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa distingue una pianta monoica, come la Vitis vinifera sativa, da una dioica?",
+   "o": [
+    "Porta gli organi riproduttivi maschili e femminili su due piante diverse",
+    "Porta entrambi gli organi riproduttivi sulla stessa pianta, in fiori diversi",
+    "Si moltiplica solo per innesto, unendo un tralcio maschile e uno femminile",
+    "Nasce solo da seme e fruttifica senza organi riproduttivi"
+   ],
+   "a": 1,
+   "e": "Le dioiche li portano su due piante diverse. Il passaggio a monoiche è avvenuto coltivando la vite e selezionando i semenzali, cioè le piante nate da seme, più produttivi.",
+   "w": "Intro, Da dioica a monoica",
+   "u": [
+    "V1.1.0-004",
+    "V1.1.0-005",
+    "V1.1.0-006",
+    "V1.1.0-007",
+    "V1.1.0-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sulla produzione mondiale di vino è corretta?",
+   "o": [
+    "La Francia è il primo produttore mondiale, con circa 50 milioni di hl l'anno",
+    "La produzione mondiale media è di circa 50 milioni di hl l'anno",
+    "Dopo Italia, Francia e Spagna, il maggiore produttore sono gli USA",
+    "Cile e Nuova Zelanda riducono produzione e superficie per mancanza di mercati"
+   ],
+   "a": 2,
+   "e": "Italia (50 milioni di hl), Francia (45) e Spagna (37,5) precedono gli USA (23,5). La media mondiale è di circa 265 milioni; Cile e Nuova Zelanda crescono grazie a nuovi mercati.",
+   "w": "Intro, I primi tre produttori; La tendenza della produzione (tabella della produzione media)",
+   "u": [
+    "V1.1.0-020",
+    "V1.1.0-021",
+    "V1.1.0-023",
+    "V1.1.0-027",
+    "V1.1.0-029",
+    "V1.1.0-030",
+    "V1.1.0-031",
+    "V1.1.0-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni momento della storia della vite al suo avvenimento.",
+   "p": [
+    [
+     "Circa 11.000 anni fa",
+     "Inizia la domesticazione, a sud del Caucaso e in Medio Oriente"
+    ],
+    [
+     "Inizio del Novecento",
+     "Dai territori europei la produzione raggiunge numerosi paesi del mondo"
+    ],
+    [
+     "Dagli anni '80",
+     "Il calo dei consumi fa diminuire la superficie vitata"
+    ],
+    [
+     "Tra il 2011 e il 2013",
+     "La superficie vitata mondiale tocca il minimo"
+    ]
+   ],
+   "e": "La domesticazione è recente rispetto alla presenza della vite. Dagli anni '50 la superficie era cresciuta in modo continuo; dopo il minimo si è assestata intorno ai valori attuali.",
+   "w": "Intro, Una pianta antica, una domesticazione recente; Il cammino verso ovest; La superficie vitata dagli anni '50 a oggi",
+   "u": [
+    "V1.1.0-002",
+    "V1.1.0-003",
+    "V1.1.0-012",
+    "V1.1.0-013",
+    "V1.1.0-014",
+    "V1.1.0-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con la maturazione aumenta il fruttosio, fino a un rapporto con il glucosio vicino a 1.",
+   "a": true,
+   "e": "Nell'uva verde predomina il glucosio. Il rapporto si avvicina a 1 alla maturazione fisiologica, quando il seme è maturo; negli altri tipi di frutta non succede.",
+   "w": "1.4, Quando comincia; Il rapporto tra glucosio e fruttosio",
+   "u": [
+    "V1.1.4-003",
+    "V1.1.4-005",
+    "V1.1.4-006",
+    "V1.1.4-007",
+    "V1.1.4-008",
+    "V1.1.4-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se la buccia si rompe, fermentazioni spontanee possono causare il marciume acido, con produzione soprattutto di acido acetico.",
+   "a": true,
+   "e": "Ferite da grandine o lesioni da patogeni e parassiti fanno agire funghi saprofiti, lieviti selvaggi e batteri della buccia. L'acido acetico si riconosce dall'odore pungente.",
+   "w": "1.4, Le fermentazioni spontanee; Il marciume acido",
+   "u": [
+    "V1.1.4-014",
+    "V1.1.4-015",
+    "V1.1.4-016",
+    "V1.1.4-017",
+    "V1.1.4-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si comportano l'acido malico e l'acido tartarico con il caldo estivo?",
+   "o": [
+    "Il malico si ossida in fretta sopra i 30 °C; il tartarico cala più lentamente, finché non si superano i 35 °C",
+    "Il malico si ossida in fretta sopra i 35 °C; il tartarico cala più lentamente, finché non si superano i 30 °C",
+    "Entrambi calano alla stessa velocità non appena si superano i 30 °C",
+    "Il tartarico diminuisce con il caldo, mentre il malico aumenta fino a 35 °C"
+   ],
+   "a": 0,
+   "e": "Gli acidi calano per le alte temperature estive, ma a velocità diverse. Il malico abbonda nelle uve verdi e nelle zone più fredde; il tartarico è fondamentale per l'acidità di mosto e vino.",
+   "w": "1.4, Gli acidi diminuiscono",
+   "u": [
+    "V1.1.4-019",
+    "V1.1.4-020",
+    "V1.1.4-021",
+    "V1.1.4-022",
+    "V1.1.4-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'uva destinata a un vino base spumante si raccoglie prima?",
+   "o": [
+    "Per avere i tannini della buccia al loro massimo livello",
+    "Per avere un mosto con più zuccheri e meno acidi",
+    "Per far passare nel mosto il massimo degli antociani della buccia",
+    "Per avere un mosto più acido e salvare in parte l'acido malico"
+   ],
+   "a": 3,
+   "e": "La maturazione tecnologica, cioè il rapporto tra zuccheri e acidi, cambia con l'obiettivo enologico. Per un vino fermo da medio o lungo invecchiamento contano anche la maturazione aromatica e quella fenolica.",
+   "w": "1.4, La maturazione tecnologica",
+   "u": [
+    "V1.1.4-030",
+    "V1.1.4-031",
+    "V1.1.4-032",
+    "V1.1.4-041",
+    "V1.1.4-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una leggera sovramaturazione dell'uva dà vini con un po' più di colore.",
+   "a": false,
+   "e": "Gli antociani, che rendono il colore più pieno e vivace, diminuiscono leggermente. Aumenta invece la componente tannica, che contribuisce a un vino più strutturato.",
+   "w": "1.4, Tannini e antociani; Che cosa cambia nel vino",
+   "u": [
+    "V1.1.4-047",
+    "V1.1.4-048",
+    "V1.1.4-049",
+    "V1.1.4-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La maturità fenolica arriva dopo quella tecnologica più spesso nelle zone settentrionali e nelle annate fresche.",
+   "a": true,
+   "e": "In questi casi può essere necessario far sovramaturare un po' l'uva, per avere vini più ricchi di sostanze polifenoliche.",
+   "w": "1.4, Se la maturità fenolica arriva dopo",
+   "u": [
+    "V1.1.4-054",
+    "V1.1.4-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nel sauvignon certi aromi si sentono solo dopo, nel mosto e nel vino?",
+   "o": [
+    "Perché si trovano nei vinaccioli insieme ai tannini",
+    "Perché sono legati a molecole di zucchero, come precursori d'aroma",
+    "Perché sono liberi nella buccia, come succede per i moscati",
+    "Perché si formano soltanto quando l'uva va in sovramaturazione"
+   ],
+   "a": 1,
+   "e": "Diventano volatili solo dopo reazioni di idrolisi. Gli aromi liberi, come nei moscati, si percepiscono invece anche masticando un chicco d'uva.",
+   "w": "1.4, La maturazione aromatica",
+   "u": [
+    "V1.1.4-062",
+    "V1.1.4-063",
+    "V1.1.4-064"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra gli eccessi del clima, le gelate primaverili diventano un rischio per la vite europea solo oltre -18 °C.",
+   "a": false,
+   "e": "Per le gelate primaverili la soglia è -1,5 °C; -18 °C è quella del freddo invernale eccessivo.",
+   "w": "1.5, Una pianta mediterranea",
+   "u": [
+    "V1.1.5-001",
+    "V1.1.5-002",
+    "V1.1.5-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nelle varietà sensibili, che cosa può provocare un eccesso di potassio?",
+   "o": [
+    "Un eccessivo rigoglio vegetativo, a scapito della qualità",
+    "L'asfissia radicale nei terreni in prevalenza argillosi",
+    "Carenza di calcio e magnesio, con disseccamento del raspo",
+    "L'occlusione dei vasi linfatici e la morte lenta della pianta"
+   ],
+   "a": 2,
+   "e": "Il rigoglio vegetativo eccessivo e la maggiore sensibilità alle malattie vengono dal troppo azoto; l'asfissia radicale può venire dalle piogge eccessive.",
+   "w": "1.5, Una pianta mediterranea; Quando un elemento è in eccesso",
+   "u": [
+    "V1.1.5-005",
+    "V1.1.5-008",
+    "V1.1.5-009"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni nemico della vite alla sua descrizione.",
+   "p": [
+    [
+     "Peronospora",
+     "Più presente con clima umido e annate con molte piogge"
+    ],
+    [
+     "Oidio",
+     "Predilige climi e annate meno piovosi, più caldi e afosi"
+    ],
+    [
+     "Scaphoideus titanus",
+     "Cicalina, principale vettore dei fitoplasmi della flavescenza dorata"
+    ],
+    [
+     "Nematodi",
+     "Piccoli vermi del terreno, possono trasmettere alcune virosi"
+    ]
+   ],
+   "e": "La peronospora è causata dall'oomicete Plasmopara viticola. Tra le virosi trasmesse dai nematodi c'è l'arricciamento fogliare.",
+   "w": "1.5, Le patologie fungine; Scaphoideus titanus e flavescenza dorata; I parassiti delle radici",
+   "u": [
+    "V1.1.5-018",
+    "V1.1.5-019",
+    "V1.1.5-020",
+    "V1.1.5-031",
+    "V1.1.5-032",
+    "V1.1.5-039",
+    "V1.1.5-040"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni modello di gestione del vigneto alle sue caratteristiche.",
+   "p": [
+    [
+     "Lotta integrata",
+     "Chimica di sintesi ridotta al minimo, con programmi oggi nel SQNPI"
+    ],
+    [
+     "Biologico",
+     "Chimica di sintesi vietata e certificazione ogni anno"
+    ],
+    [
+     "Biodinamica",
+     "Modelli di Rudolf Steiner e marchio «Demeter»"
+    ]
+   ],
+   "e": "La lotta integrata cerca un uso più razionale degli antiparassitari; il biologico ammette strumenti di origine naturale; la biodinamica vuole avvicinare la coltura alle forze energetiche che danno vita alle piante.",
+   "w": "1.5.1, La lotta integrata; Il vigneto biologico; La coltivazione biodinamica; I riferimenti per chi produce",
+   "u": [
+    "V1.1.5.1-004",
+    "V1.1.5.1-005",
+    "V1.1.5.1-006",
+    "V1.1.5.1-014",
+    "V1.1.5.1-015",
+    "V1.1.5.1-017",
+    "V1.1.5.1-018",
+    "V1.1.5.1-019",
+    "V1.1.5.1-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il preparato biodinamico 501, o cornosilice, è letame bovino sepolto in un corno di vacca.",
+   "a": false,
+   "e": "Il 501 è quarzo tritato con acqua piovana, sepolto nel corno in primavera e tolto in autunno; si spruzza sulle piante. Il letame nel corno è il 500, o cornoletame.",
+   "w": "1.5.1, I riferimenti per chi produce (tabella dei preparati)",
+   "u": [
+    "V1.1.5.1-032",
+    "V1.1.5.1-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni maturità dell'uva a ciò che la definisce.",
+   "p": [
+    [
+     "Tecnologica",
+     "Rapporto tra zuccheri e acidi"
+    ],
+    [
+     "Fenolica",
+     "Componente più concentrata in bucce e vinaccioli"
+    ],
+    [
+     "Aromatica",
+     "In particolare, accumulo degli aromi varietali"
+    ],
+    [
+     "Fisiologica",
+     "Il seme è maturo"
+    ]
+   ],
+   "e": "Le prime tre si raggiungono in genere tra la seconda metà di agosto e la fine di ottobre. Le variabili sono molte, quindi non sempre coincidono.",
+   "w": "1.4, Il rapporto tra glucosio e fruttosio; Tre maturità; La maturazione tecnologica; La maturazione fenolica; La maturazione aromatica",
+   "u": [
+    "V1.1.4-009",
+    "V1.1.4-026",
+    "V1.1.4-027",
+    "V1.1.4-029",
+    "V1.1.4-030",
+    "V1.1.4-043",
+    "V1.1.4-060"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni avversità alla sua descrizione.",
+   "p": [
+    [
+     "Botrytis cinerea",
+     "Fungo che in condizioni particolari dà il marciume nobile"
+    ],
+    [
+     "Mal dell'esca",
+     "Malattia fungina del legno"
+    ],
+    [
+     "Tignole",
+     "Piccole farfalle, le larve danneggiano gli acini"
+    ],
+    [
+     "Acari e cicaline",
+     "Artropodi che succhiano la linfa"
+    ]
+   ],
+   "e": "In genere anche la Botrytis danneggia l'uva. Le malattie del legno sono in preoccupante aumento, le larve delle tignole possono favorire i marciumi, acari e cicaline possono trasmettere batteri, fitoplasmi e virus.",
+   "w": "1.5, Le patologie fungine; Botrytis cinerea: danno o risorsa; Le tignole; Acari e cicaline",
+   "u": [
+    "V1.1.5-017",
+    "V1.1.5-022",
+    "V1.1.5-023",
+    "V1.1.5-024",
+    "V1.1.5-027",
+    "V1.1.5-028",
+    "V1.1.5-029",
+    "V1.1.5-030"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni area al suo dato su superficie vitata o produzione.",
+   "p": [
+    [
+     "Mondo",
+     "Circa 7,5 milioni di ettari di vigneto"
+    ],
+    [
+     "Europa",
+     "Poco più del 50% della superficie vitata mondiale"
+    ],
+    [
+     "Italia, Francia e Spagna insieme",
+     "Circa un terzo della superficie vitata mondiale"
+    ],
+    [
+     "Veneto",
+     "Prima regione italiana per produzione"
+    ]
+   ],
+   "e": "Italia, Francia e Spagna danno ancora oggi quasi il 50% della produzione vinicola. In Italia, dopo il Veneto, vengono Puglia ed Emilia-Romagna.",
+   "w": "Intro, Il vigneto mondiale oggi; Le regioni italiane",
+   "u": [
+    "V1.1.0-016",
+    "V1.1.0-017",
+    "V1.1.0-018",
+    "V1.1.0-019",
+    "V1.1.0-049"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono i tenori di zuccheri indicati per l'uva?",
+   "o": [
+    "Glucosio e fruttosio 150-250 g/l, saccarosio 2-5 g/l",
+    "Glucosio e fruttosio 2-5 g/l, saccarosio 150-250 g/l",
+    "Glucosio e fruttosio 50-150 g/l, saccarosio 20-50 g/l",
+    "Glucosio e fruttosio 250-350 g/l, saccarosio assente"
+   ],
+   "a": 0,
+   "e": "Il primo intervallo vale per l'uva matura. Il saccarosio non è molto alto perché viene rapidamente idrolizzato in glucosio e fruttosio.",
+   "w": "1.4, Il rapporto tra glucosio e fruttosio; Il saccarosio",
+   "u": [
+    "V1.1.4-010",
+    "V1.1.4-011",
+    "V1.1.4-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che cosa consiste il sovescio, una delle concimazioni organiche?",
+   "o": [
+    "Nello spargere letame maturo tra i filari",
+    "Nell'aggiungere al terreno gli elementi minerali scarsi",
+    "Nel lasciare fermentare i resti della potatura",
+    "Nel seminare specie erbacee diverse e poi interrarle"
+   ],
+   "a": 3,
+   "e": "Con letame e compost vegetale è una concimazione organica: aumenta la capacità di scambio del terreno, facilita l'assorbimento dei minerali e può evitare o ridurre i concimi minerali.",
+   "w": "1.5, Le concimazioni organiche; I concimi minerali",
+   "u": [
+    "V1.1.5-010",
+    "V1.1.5-011",
+    "V1.1.5-013",
+    "V1.1.5-014"
+   ]
+  }
+ ]
+}

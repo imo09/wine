@@ -1,0 +1,21 @@
+{
+ "v2-ap-s1": [
+  {"k": "Quattro parti", "da": 0, "a": 105, "etichetta": false},
+  {"k": "Consistenza ed effervescenza", "da": 106, "a": 242, "etichetta": false},
+  {"k": "Tre qualità", "da": 243, "a": 372, "etichetta": false},
+  {"k": "Stato evolutivo", "da": 373, "a": 429, "etichetta": false}
+ ],
+ "v2-ap-s2": [
+  {"k": "Ordine", "da": 0, "a": 105, "etichetta": false},
+  {"k": "Spuma e corona", "da": 106, "a": 216, "etichetta": false},
+  {"k": "Colore", "da": 217, "a": 316, "etichetta": false},
+  {"k": "Altre parti", "da": 317, "a": 393, "etichetta": false}
+ ],
+ "v2-ap-s3": [
+  {"k": "Pesi", "da": 0, "a": 110, "etichetta": true},
+  {"k": "Scostamento 0,5", "da": 111, "a": 208, "etichetta": true},
+  {"k": "Scostamento 1", "da": 209, "a": 295, "etichetta": true},
+  {"k": "Scostamento 1,5", "da": 296, "a": 400, "etichetta": true},
+  {"k": "Categoria", "da": 401, "a": 492, "etichetta": false}
+ ]
+}

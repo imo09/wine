@@ -1,0 +1,386 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Disposizione, cantina del giorno, inventari e prezzi",
+ "riga": "Il Sommelier - Cap. 12 Il sommelier - Parte 3 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "12.6",
+   "titolo": "La disposizione delle bottiglie",
+   "pagine": "p. 448",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Bottiglie suddivise per nazione e poi per regione, per colore e per potenzialità di affinamento, così che la ricerca sia rapida e razionale. La sistemazione dovrebbe corrispondere alla ripartizione della carta dei vini. Cartellini in ogni ripiano, meglio ancora in ogni casella: nome del vino, produttore, annata. Verticali: diverse annate di una singola referenza."
+  },
+  {
+   "ref": "12.7",
+   "titolo": "Cantina del giorno e armadi a vino",
+   "pagine": "pp. 448-450",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria le temperature.",
+   "ricordare": "Cantina di stoccaggio permanente: intorno ai 12-14 °C, adatta a valorizzare alcune tipologie di vino ma non tutte. Frigoriferi per spumanti, bianchi e rosati; armadi a vino per i rossi, perché la temperatura non salga a livello di quella della sala. Senza una cantina permanente: armadio con unica temperatura, intorno ai 13-14 °C, a porta piena. Bianchi e spumanti, in quel caso, si raffreddano all'occorrenza: un paio d'ore in frigorifero o pochi minuti in un secchiello con acqua e ghiaccio. Capienza: fino a 180-200 bottiglie in alcuni armadi grandi come un normale frigorifero di casa."
+  },
+  {
+   "ref": "12.8",
+   "titolo": "Vendita del vino, inventari, rotazione delle scorte",
+   "pagine": "pp. 451-453",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria i tre metodi.",
+   "ricordare": "L'inventario è lo strumento più importante: dà l'effettivo controllo su tutto ciò che riguarda il vino. Tre metodi principali per valorizzare lo stock: FIFO (First In - First Out), scarichi valorizzati a partire dai primi carichi; LIFO (Last In - First Out), gli ultimi entrati sono i primi a uscire e il valore residuo è dato dal prezzo unitario degli ordini più datati; prezzo medio ponderato, media tra i costi unitari dei vari ordini. Valore delle 36 bottiglie residue negli esempi: 414,00 € con il FIFO, 360,00 € con il LIFO, 387,00 € con il prezzo medio ponderato (10,75 € a bottiglia). Bottiglie regalate e offerte in promozione, rotte, consumate per prove, alterate o difettose: in apposita colonna, escluse dal conto economico."
+  },
+  {
+   "ref": "12.9",
+   "titolo": "Ricarichi e prezzi di vendita",
+   "pagine": "pp. 453-455",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria i numeri; da capire la logica.",
+   "ricordare": "In enoteca il ricarico è di norma più contenuto, perché il costo del personale pesa meno che nelle aziende ristorative. In genere è accettato e comune un ricarico dal 30% al 50%, con una media del 40%, salvo bottiglie particolari, introvabili o molto ricercate per premi e riconoscimenti. Metodo della concorrenza: prezzo allineato a quello dei locali di livello similare della zona. Percentuale decisa a monte: costo del venduto in genere attorno al 25-30% dello scontrino; con il 25%, 5,00 € di costo e 20,00 € di vendita. Margine prefissato: con il 40% di ricarico tutte le spese non devono superare il 60% dell'incasso, per esempio 12,00 € su 20,00 €. Più alto è il costo di acquisto, più contenuta potrà essere la percentuale di ricarico."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Con quale successione si suddividono le bottiglie in cantina?",
+   "o": [
+    "Produttore, prezzo, annata e formato",
+    "Nazione, regione, colore e potenzialità di affinamento",
+    "Data di acquisto, fornitore, regione e colore",
+    "Colore, prezzo, vitigno e nazione"
+   ],
+   "a": 1,
+   "e": "Lo scopo è che cercare una bottiglia sia rapido e razionale.",
+   "w": "12.6, Dallo spazio all'organizzazione",
+   "u": [
+    "V1.12.6-002",
+    "V1.12.6-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una verticale è una serie di annate diverse di una singola referenza.",
+   "a": true,
+   "e": "Chi conosce l'andamento climatico delle stagioni conosce il potenziale di ogni millesimo. Può quindi consigliare a ciascun cliente l'annata adeguata.",
+   "w": "12.6, Conoscere i propri vini",
+   "u": [
+    "V1.12.6-011",
+    "V1.12.6-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale armadio a vino si consiglia a chi non ha spazio per una cantina permanente?",
+   "o": [
+    "Multitemperature, con porta vetrata",
+    "A unica temperatura, sui 18-20 °C, con porta piena",
+    "Multitemperature, con porta piena",
+    "A unica temperatura, sui 13-14 °C, con porta piena"
+   ],
+   "a": 3,
+   "e": "Così si ricrea alla perfezione l'ambiente ideale di una cantina. Bianchi e spumanti si raffreddano poi all'occorrenza.",
+   "w": "12.7, Chi non ha la cantina",
+   "u": [
+    "V1.12.7-014",
+    "V1.12.7-015",
+    "V1.12.7-016",
+    "V1.12.7-017",
+    "V1.12.7-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In ambito lavorativo l'armadio a vino ha la porta vetrata, per individuare subito lo scomparto giusto.",
+   "a": true,
+   "e": "Il professionista può avere uno o più armadi, a temperatura singola o multitemperature. La porta piena è invece consigliata a chi non ha una cantina permanente.",
+   "w": "12.7, In ambito lavorativo; Chi non ha la cantina",
+   "u": [
+    "V1.12.7-016",
+    "V1.12.7-019",
+    "V1.12.7-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ciò che si vuole conservare alla soluzione indicata.",
+   "p": [
+    [
+     "Spumanti, bianchi e rosati pronti per il servizio",
+     "Frigoriferi"
+    ],
+    [
+     "Rossi pronti per il servizio",
+     "Armadi a vino"
+    ],
+    [
+     "Scorte permanenti",
+     "Cantina intorno ai 12-14 °C"
+    ]
+   ],
+   "e": "La temperatura della cantina permanente valorizza alcune tipologie di vino, ma non tutte. Per questo servono altri apparecchi.",
+   "w": "12.7, Il limite della cantina permanente",
+   "u": [
+    "V1.12.7-002",
+    "V1.12.7-003",
+    "V1.12.7-004",
+    "V1.12.7-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è lo strumento più importante per avere il controllo effettivo sul vino?",
+   "o": [
+    "L'inventario",
+    "La carta dei vini",
+    "L'armadio a vino",
+    "Il listino del fornitore"
+   ],
+   "a": 0,
+   "e": "Dice quante bottiglie ci sono e quanto capitale immobilizzano. È anche la base per determinare ricarico, consumi effettivi e disposizione.",
+   "w": "12.8, A che cosa serve l'inventario",
+   "u": [
+    "V1.12.8-011",
+    "V1.12.8-012",
+    "V1.12.8-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il metodo di valorizzazione dello stock al suo criterio.",
+   "p": [
+    [
+     "FIFO",
+     "Si scarica a partire dai primi carichi"
+    ],
+    [
+     "LIFO",
+     "Gli ultimi arrivati escono per primi"
+    ],
+    [
+     "Prezzo medio ponderato",
+     "Si fa la media tra i costi unitari degli ordini"
+    ]
+   ],
+   "e": "Le sigle stanno per First In - First Out e Last In - First Out. Il terzo metodo miscela i primi due.",
+   "w": "12.8, Metodo FIFO; Metodo LIFO; Metodo del prezzo medio ponderato",
+   "u": [
+    "V1.12.8-016",
+    "V1.12.8-024",
+    "V1.12.8-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le bottiglie rotte, regalate o difettose si segnalano in una colonna apposita ed escono dal conto economico.",
+   "a": true,
+   "e": "Vale anche per quelle consumate per testarne le caratteristiche o provare abbinamenti. Vanno sempre considerate.",
+   "w": "12.8, Le bottiglie fuori dal conto",
+   "u": [
+    "V1.12.8-036",
+    "V1.12.8-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la media del ricarico in genere accettato e comune?",
+   "o": [
+    "10%",
+    "25%",
+    "40%",
+    "60%"
+   ],
+   "a": 2,
+   "e": "Il ricarico va dal 30% al 50%. Fanno eccezione le bottiglie particolari, introvabili o molto ricercate per i premi ricevuti.",
+   "w": "12.9, L'enoteca e il ricarico comune",
+   "u": [
+    "V1.12.9-004",
+    "V1.12.9-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Se il costo del venduto è fissato al 25%, a quanto si vende un vino pagato 5,00 €?",
+   "o": [
+    "10,00 €",
+    "20,00 €",
+    "12,50 €",
+    "25,00 €"
+   ],
+   "a": 1,
+   "e": "Con il 25% il prezzo di acquisto è un quarto di quello di vendita, quindi 5,00 € diventano 20,00 €.",
+   "w": "12.9, La percentuale di ricarico decisa a monte",
+   "u": [
+    "V1.12.9-016",
+    "V1.12.9-018",
+    "V1.12.9-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Più alto è il costo di acquisto di un vino, più alta deve essere la percentuale di ricarico.",
+   "a": false,
+   "e": "È il contrario: al crescere del costo di acquisto la percentuale potrà essere più contenuta, qualunque sia il sistema di calcolo.",
+   "w": "12.9, La regola comune",
+   "u": [
+    "V1.12.9-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con un ricarico ipotetico del 40%, entro quanto devono restare i costi di una bottiglia venduta a 20,00 €?",
+   "o": [
+    "8,00 €",
+    "10,00 €",
+    "16,00 €",
+    "12,00 €"
+   ],
+   "a": 3,
+   "e": "L'insieme delle spese non deve superare il 60% dell'incasso, cioè 12,00 € su 20,00 €. Il 40% è il margine.",
+   "w": "12.9, Il margine prefissato",
+   "u": [
+    "V1.12.9-023",
+    "V1.12.9-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un secchiello con acqua e ghiaccio bianchi e spumanti si raffreddano in un paio d'ore.",
+   "a": false,
+   "e": "Bastano pochi minuti. Il paio d'ore è il tempo che serve in frigorifero.",
+   "w": "12.7, Chi non ha la cantina",
+   "u": [
+    "V1.12.7-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con il LIFO il valore residuo corrisponde al prezzo unitario degli ordini più recenti.",
+   "a": false,
+   "e": "Corrisponde al prezzo degli ordini più datati, perché i pezzi arrivati per ultimi sono già usciti.",
+   "w": "12.8, Metodo LIFO",
+   "u": [
+    "V1.12.8-024",
+    "V1.12.8-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Chi dispone le bottiglie secondo la rotazione tiene nei punti più accessibili quelle che ruotano meno.",
+   "a": false,
+   "e": "Nei punti accessibili stanno le bottiglie a maggior rotazione. Quelle lente, meno note o più care, vanno nelle zone periferiche.",
+   "w": "12.8, Come inventariare e collocare",
+   "u": [
+    "V1.12.8-008",
+    "V1.12.8-009",
+    "V1.12.8-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se il ristorante compra da un grossista, il prezzo di un vino potrebbe cambiare anche durante l'anno.",
+   "a": true,
+   "e": "Quando il prezzo lo fissa il produttore, invece, difficilmente cambia prima dell'uscita dell'annata successiva.",
+   "w": "12.8, Quando cambia il prezzo di acquisto",
+   "u": [
+    "V1.12.8-033",
+    "V1.12.8-034",
+    "V1.12.8-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali dati si leggono sui cartellini di ripiani e caselle?",
+   "o": [
+    "Nome del vino, produttore e annata",
+    "Fornitore, data di acquisto e prezzo pagato",
+    "Vitigno, formato e regione",
+    "Prezzo di vendita, fascia e rotazione"
+   ],
+   "a": 0,
+   "e": "Il cartellino va su ogni ripiano o, meglio ancora, su ogni casella.",
+   "w": "12.6, I cartellini",
+   "u": [
+    "V1.12.6-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale svantaggio ha, con il metodo della concorrenza, chi investe molto nel servizio del vino?",
+   "o": [
+    "Deve proporre un numero limitato di etichette",
+    "Deve abbassare la qualità delle bottiglie",
+    "Ha costi maggiori ma vende allo stesso prezzo degli altri",
+    "Perde i clienti più attenti ai dettagli"
+   ],
+   "a": 2,
+   "e": "Il prezzo è allineato a quello dei locali simili della zona, anche se il servizio è superiore. A goderne è il consumatore.",
+   "w": "12.9, Il metodo della concorrenza",
+   "u": [
+    "V1.12.9-012",
+    "V1.12.9-013",
+    "V1.12.9-014",
+    "V1.12.9-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il metodo al valore delle 36 bottiglie residue negli esempi del libro.",
+   "p": [
+    [
+     "FIFO",
+     "414,00 €"
+    ],
+    [
+     "LIFO",
+     "360,00 €"
+    ],
+    [
+     "Prezzo medio ponderato",
+     "387,00 €"
+    ]
+   ],
+   "e": "Il valore medio unitario è di 10,75 €. Il FIFO dà il valore più alto perché restano gli ordini più recenti, che costano di più.",
+   "w": "12.8, Metodo FIFO; Metodo LIFO; Metodo del prezzo medio ponderato",
+   "u": [
+    "V1.12.8-018",
+    "V1.12.8-023",
+    "V1.12.8-029",
+    "V1.12.8-031",
+    "V1.12.8-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il modo di fissare il prezzo al suo punto di partenza.",
+   "p": [
+    [
+     "Metodo della concorrenza",
+     "I prezzi dei locali simili della zona"
+    ],
+    [
+     "Percentuale decisa a monte",
+     "Il peso del costo del venduto sullo scontrino"
+    ],
+    [
+     "Margine prefissato",
+     "Il margine che ci si propone di ottenere"
+    ]
+   ],
+   "e": "I criteri variano in rapporto all'offerta ristorativa, perché ogni ristorante ha costi e aspettative di vendita propri.",
+   "w": "12.9, Ogni ristorante è un caso a sé; Il metodo della concorrenza; La percentuale di ricarico decisa a monte; Il margine prefissato",
+   "u": [
+    "V1.12.9-007",
+    "V1.12.9-010",
+    "V1.12.9-012",
+    "V1.12.9-016",
+    "V1.12.9-022"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Stabilizzazione, degustazione e materie di origine",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 2 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "10.5",
+   "titolo": "La stabilizzazione",
+   "pagine": "pp. 329-331",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire; da sapere i numeri.",
+   "ricordare": "Il grado alcolico si riduce soltanto con una dose giusta e misurata di acqua demineralizzata oppure deionizzata e povera di sali minerali. L'alcolometro funziona per differenza di peso tra acqua e alcol e le misurazioni dovrebbero essere fatte a 15 °C. Per stabilizzare un distillato lo si può raffreddare fino a -20 °C e poi filtrare. Prima della messa in commercio le leggi consentono l'aggiunta di zucchero e, per correggere il colore, di caramello o zucchero bruciato. La part des anges è la naturale dispersione dell'alcol verso il cielo; full proof è un distillato che non ha subito la riduzione di alcol. Dal legno vengono, tra l'altro, tannini, caratteristiche amaricanti (cumarine), note dolci (vanillina, lattoni) e complessi aromatici speziati (fenoli)."
+  },
+  {
+   "ref": "10.6",
+   "titolo": "La degustazione",
+   "pagine": "pp. 332-335",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria la tecnica e le temperature.",
+   "ricordare": "Avvicinare subito il naso è la prima cosa da non fare con un distillato. Con l'esame visivo si valutano trasparenza, limpidezza, intensità, vivezza e tonalità del colore; il colore può derivare soltanto dall'invecchiamento o dall'aggiunta, consentita, di caramello o zucchero bruciato. Il calice si può avvicinare per fasi: all'altezza del cuore, in molti casi, sentori vegetali; al mento, in genere, sentori più dolci e maturi, con componenti fruttate che possono diventare dominanti; all'orlo la complessità, fino al goût de rancio. In bocca le tecniche citate sono la diluizione progressiva con acqua privata di minerali e la piccolissima porzione «masticata», che provoca una copiosa salivazione. Le temperature di servizio vanno da 0-4 °C per la vodka a 18-20 °C per brandy importanti, cognac, armagnac e alcuni rum molto invecchiati."
+  },
+  {
+   "ref": "10.7",
+   "titolo": "Le materie di origine",
+   "pagine": "pp. 337-339",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "fuori programma ma utile; la tabella si consulta.",
+   "ricordare": "La distillazione può esistere dovunque ci siano zucchero e acqua; i distillati si suddividono per origine: vegetale, vinicola, cerealicola, frutticola o animale. Dal vino vengono Armagnac, Brandy, Cognac e Pisco; dalle vinacce Grappa, Bagaceira, Marc, Orujo e molti altri. La vodka si realizza soprattutto con cereali, ma dal 2008 può partire da qualsiasi prodotto di origine agricola. Lo Jenever, dall'Olanda, è il padre del moderno gin. Dall'agave si ottengono, tra gli altri, Tequila e Mezcal (Messico); dalla canna da zucchero Rum-Rhum-Ron (area caraibica) e Cachaça/Pinga (Brasile)."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Per ridurre il grado alcolico dei distillati si usa acqua ricca di sali minerali.",
+   "a": false,
+   "e": "L'acqua adatta è solo quella demineralizzata, oppure deionizzata e povera di sali. In alcuni casi la si unisce a una parte del distillato, nella «mistella».",
+   "w": "10.5, L'acqua per la riduzione del grado alcolico",
+   "u": [
+    "V1.10.5-001",
+    "V1.10.5-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica l'espressione francese «part des anges»?",
+   "o": [
+    "La prima frazione della distillazione, da scartare",
+    "La naturale dispersione dell'alcol verso il cielo",
+    "Il distillato che non ha subito riduzione",
+    "La quota di distillato donata un tempo ai conventi"
+   ],
+   "a": 1,
+   "e": "È l'espressione poetica usata dai francesi per il Cognac. La si può individuare grazie alla porosità del legno.",
+   "w": "10.5, La part des anges; L'invecchiamento",
+   "u": [
+    "V1.10.5-006",
+    "V1.10.5-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quale temperatura dovrebbero essere fatte le misurazioni con l'alcolometro?",
+   "o": [
+    "0 °C",
+    "20 °C",
+    "78,4 °C",
+    "15 °C"
+   ],
+   "a": 3,
+   "e": "Lo strumento si basa sulla differenza di peso tra acqua e alcol: a temperature diverse una tabella aiuta a leggere il dato. Conforta il mastro distillatore nel decidere dove tagliare teste e code.",
+   "w": "10.5, Come funziona l'alcolometro; L'alcolometro",
+   "u": [
+    "V1.10.5-007",
+    "V1.10.5-009",
+    "V1.10.5-016",
+    "V1.10.5-017",
+    "V1.10.5-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un distillato si può raffreddare fino a -20 °C per farne condensare le sostanze che lo renderebbero meno luminoso.",
+   "a": true,
+   "e": "Il liquido alcolico congela solo a una temperatura negativa superiore alla sua percentuale di alcol. Le sostanze condensate si tolgono poi con una filtrazione.",
+   "w": "10.5, La refrigerazione",
+   "u": [
+    "V1.10.5-019",
+    "V1.10.5-020",
+    "V1.10.5-021",
+    "V1.10.5-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il caramello aggiunto può far sembrare più evoluto un distillato giovane.",
+   "a": true,
+   "e": "Le leggi ne consentono l'uso, come quello dello zucchero bruciato, per correggere il colore. Può però influire anche sul gusto e sull'armonia complessiva.",
+   "w": "10.5, Il completamento: il colore",
+   "u": [
+    "V1.10.5-025",
+    "V1.10.5-026",
+    "V1.10.5-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa dà al distillato la presenza di cumarine acquisite dal legno?",
+   "o": [
+    "Note dolci di vaniglia",
+    "Complessi aromatici speziati",
+    "Caratteristiche amaricanti",
+    "Una maggiore luminosità"
+   ],
+   "a": 2,
+   "e": "Le note dolci vengono da vanillina e spezie dolci (lattoni), i complessi speziati dai fenoli. La botte cede anche i suoi tannini.",
+   "w": "10.5, Lo scambio con il legno; elenco di ciò che si acquisisce dal legno",
+   "u": [
+    "V1.10.5-036",
+    "V1.10.5-037",
+    "V1.10.5-038",
+    "V1.10.5-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il colore di un distillato nasce già nell'alambicco.",
+   "a": false,
+   "e": "Al momento della produzione tutti i distillati sono trasparenti, anche il gin. Il colore può derivare soltanto dall'invecchiamento o dall'aggiunta di caramello o zucchero bruciato.",
+   "w": "10.6, Esame visivo: la trasparenza di partenza; Esame visivo: il colore",
+   "u": [
+    "V1.10.6-003",
+    "V1.10.6-006",
+    "V1.10.6-009"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la distanza del calice dal naso ai profumi che si colgono.",
+   "p": [
+    [
+     "All'altezza del cuore",
+     "Essenza aromatica, in molti casi sentori vegetali"
+    ],
+    [
+     "Al mento",
+     "Sentori più dolci e maturi, componenti fruttate"
+    ],
+    [
+     "All'orlo",
+     "Spezie, note empireumatiche, fino al goût de rancio"
+    ]
+   ],
+   "e": "Ci si avvicina con gradualità, prima a calice fermo e poi con leggere rotazioni. All'orlo gli esami olfattivi devono essere brevi e ripetuti.",
+   "w": "10.6, Esame olfattivo: la tecnica a fasi",
+   "u": [
+    "V1.10.6-021",
+    "V1.10.6-022",
+    "V1.10.6-023",
+    "V1.10.6-024",
+    "V1.10.6-025",
+    "V1.10.6-026",
+    "V1.10.6-027",
+    "V1.10.6-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa può dipendere la sensazione che un distillato «bruci»?",
+   "o": [
+    "Da un difetto di distillazione",
+    "Dalla sapidità dei sali",
+    "Dall'effetto pseudocalorico dell'alcol",
+    "Da un residuo di metanolo"
+   ],
+   "a": 2,
+   "e": "L'alcol in grande concentrazione può produrre questa sensazione. Per limitarla alcune teorie propongono una diluizione progressiva con acqua privata di minerali.",
+   "w": "10.6, Esame gusto-olfattivo: una fase più delicata; La tecnica della diluizione",
+   "u": [
+    "V1.10.6-035",
+    "V1.10.6-036",
+    "V1.10.6-038",
+    "V1.10.6-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei distillati è difficile percepire la sapidità, perché le componenti sapide si eliminano con la distillazione.",
+   "a": true,
+   "e": "L'effetto salmastro può però nascere da particolari condizioni di affinamento. È il caso degli Scotch Whisky in botti all'aperto sulle rive dei mari del Nord.",
+   "w": "10.6, Freschezza, fragranza e sapidità",
+   "u": [
+    "V1.10.6-049",
+    "V1.10.6-050",
+    "V1.10.6-051"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il distillato alla temperatura di servizio.",
+   "p": [
+    [
+     "Vodka",
+     "0-4 °C"
+    ],
+    [
+     "Grappe giovani",
+     "10-12 °C"
+    ],
+    [
+     "Rum, bourbon, blended whisky",
+     "14-16 °C"
+    ],
+    [
+     "Cognac e Armagnac",
+     "18-20 °C"
+    ]
+   ],
+   "e": "La vodka è la più fredda della tabella. A 18-20 °C stanno anche i brandy importanti e alcuni rum molto invecchiati.",
+   "w": "10.6, tabella delle temperature di servizio",
+   "u": [
+    "V1.10.6-052",
+    "V1.10.6-054",
+    "V1.10.6-056",
+    "V1.10.6-058"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa si ottiene la chacha della Georgia?",
+   "o": [
+    "Dai cereali",
+    "Dalle vinacce",
+    "Dall'agave",
+    "Dal latte"
+   ],
+   "a": 1,
+   "e": "È nel gruppo della grappa italiana, della bagaceira portoghese, del marc francese e dell'orujo spagnolo.",
+   "w": "10.7, Origine vitivinicola",
+   "u": [
+    "V1.10.7-011",
+    "V1.10.7-012",
+    "V1.10.7-013",
+    "V1.10.7-014",
+    "V1.10.7-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Kumis e Aiven sono distillati di origine animale, ottenuti dal latte.",
+   "a": true,
+   "e": "Il Kumis è della Russia asiatica, l'Aiven dell'Asia centrale. Di origine animale è anche l'Asali dell'Africa orientale, dal miele.",
+   "w": "10.7, Origine da materie prime vegetali e animali",
+   "u": [
+    "V1.10.7-056",
+    "V1.10.7-057"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il distillato al frutto di partenza.",
+   "p": [
+    [
+     "Slivovitz",
+     "Prugne"
+    ],
+    [
+     "Apple Jack",
+     "Mele"
+    ],
+    [
+     "Framboise",
+     "Lamponi"
+    ],
+    [
+     "Williamine",
+     "Pere"
+    ]
+   ],
+   "e": "Lo Slivovitz è dell'Europa dell'Est, l'Apple Jack dei paesi anglosassoni, la Williamine del Nord Europa. La Framboise, francese, parte da un macerato di lamponi in alcol.",
+   "w": "10.7, Origine da materie prime frutticole",
+   "u": [
+    "V1.10.7-042",
+    "V1.10.7-043",
+    "V1.10.7-045",
+    "V1.10.7-049"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'esame ai parametri che vi si valutano.",
+   "p": [
+    [
+     "Visivo",
+     "Trasparenza, limpidezza, intensità e vivezza"
+    ],
+    [
+     "Olfattivo",
+     "Complessità, finezza ed eleganza dei profumi"
+    ],
+    [
+     "Gusto-olfattivo",
+     "Dolcezza o ruvidità, riconoscibilità e tipicità"
+    ]
+   ],
+   "e": "Nel visivo conta anche la tonalità del colore, mentre la consistenza è poco interessante. In bocca si ricercano anche equilibrio e armonia.",
+   "w": "10.6, Esame visivo: che cosa si valuta; Esame visivo: la rotazione e la consistenza; Esame olfattivo: che cosa si valuta; Esame gusto-olfattivo: che cosa si valuta",
+   "u": [
+    "V1.10.6-012",
+    "V1.10.6-015",
+    "V1.10.6-031",
+    "V1.10.6-045",
+    "V1.10.6-046",
+    "V1.10.6-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con un distillato, come con il vino, la prima cosa da fare è avvicinare il naso al calice.",
+   "a": false,
+   "e": "È la prima cosa da non fare: l'alcol occupa quasi metà del volume e, evaporando, può inibire i sensi. Si perderebbero gli aromi più fini e delicati.",
+   "w": "10.6, Un approccio diverso; Esame olfattivo: perché non avvicinare subito il naso; Esame olfattivo: la taratura dei sensi",
+   "u": [
+    "V1.10.6-019",
+    "V1.10.6-002",
+    "V1.10.6-016",
+    "V1.10.6-017",
+    "V1.10.6-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella tecnica della salivazione, quando comincia la valutazione?",
+   "o": [
+    "Quando si sente aumentare il volume del distillato in bocca",
+    "Quando il sorso tocca il centro della lingua",
+    "Quando il distillato è stato deglutito",
+    "Quando, dopo averlo deglutito, si aggiunge acqua priva di minerali"
+   ],
+   "a": 0,
+   "e": "Una piccolissima porzione si poggia sulla lingua e si «mastica»: la copiosa salivazione ne attenua l'aggressività. A quel punto le componenti si leggono con chiarezza.",
+   "w": "10.6, La tecnica della salivazione",
+   "u": [
+    "V1.10.6-040",
+    "V1.10.6-041",
+    "V1.10.6-042",
+    "V1.10.6-043",
+    "V1.10.6-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa rimanda la parola «proof», usata nei paesi anglosassoni?",
+   "o": [
+    "Alla densità misurata con l'olio d'oliva",
+    "Alla tabella che corregge la temperatura",
+    "Al sigillo che un tempo si applicava per tasse e accise",
+    "Alla polvere da sparo bagnata di distillato e accesa"
+   ],
+   "a": 3,
+   "e": "Indica il suono della polvere quando prende fuoco: più si incendiava, più alcol c'era. L'acqua infatti scioglie il nitrato di potassio e ne riduce la capacità di bruciare.",
+   "w": "10.5, Proof e full proof",
+   "u": [
+    "V1.10.5-012",
+    "V1.10.5-013",
+    "V1.10.5-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa è cambiato per la vodka dal 2008?",
+   "o": [
+    "Può partire da qualsiasi prodotto di origine agricola",
+    "Il nome Wodka è vietato per i prodotti fatti fuori dalla Polonia",
+    "Si può fare soltanto con cereali",
+    "Deve dichiarare in etichetta l'invecchiamento"
+   ],
+   "a": 0,
+   "e": "Ai cereali, scelti per la loro neutralità, si sono aggiunti patate, vino, mele, melasse di barbabietola e barbabietola da zucchero.",
+   "w": "10.7, Altre materie prime: Vodka o Wodka",
+   "u": [
+    "V1.10.7-029",
+    "V1.10.7-030",
+    "V1.10.7-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le leggi vietano di aggiungere zucchero a un distillato prima della messa in commercio.",
+   "a": false,
+   "e": "Lo consentono, per dare una morbidezza e una solida componente aromatica che il distillato altrimenti non avrebbe.",
+   "w": "10.5, Il completamento: lo zucchero",
+   "u": [
+    "V1.10.5-023",
+    "V1.10.5-024"
+   ]
+  }
+ ]
+}

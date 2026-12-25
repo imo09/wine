@@ -1,0 +1,63 @@
+{
+ "v2-c07-s4": [
+  {"k": "Differenza", "da": 0, "a": 99, "etichetta": false},
+  {"k": "Anidride carbonica", "da": 100, "a": 172, "etichetta": false},
+  {"k": "Ordine", "da": 173, "a": 270, "etichetta": false}
+ ],
+ "v2-p7-1": [
+  {"k": "Anidride carbonica", "da": 0, "a": 114, "etichetta": false},
+  {"k": "Origine", "da": 115, "a": 213, "etichetta": false},
+  {"k": "Nucleazione omogenea", "da": 214, "a": 371, "etichetta": false},
+  {"k": "Catenella", "da": 372, "a": 462, "etichetta": false},
+  {"k": "Esplosione", "da": 463, "a": 618, "etichetta": false}
+ ],
+ "v2-p7-2-3": [
+  {"k": "Niente consistenza", "da": 0, "a": 236, "etichetta": false},
+  {"k": "Spuma", "da": 237, "a": 361, "etichetta": true},
+  {"k": "Corona", "da": 362, "a": 402, "etichetta": true},
+  {"k": "Bollicine", "da": 403, "a": 623, "etichetta": true},
+  {"k": "Limite", "da": 624, "a": 817, "etichetta": false}
+ ],
+ "v2-p7-2-5": [
+  {"k": "Limpidezza", "da": 0, "a": 72, "etichetta": true},
+  {"k": "Velato", "da": 73, "a": 213, "etichetta": false},
+  {"k": "Cristallino e brillantezza", "da": 214, "a": 398, "etichetta": false},
+  {"k": "Tonalità", "da": 399, "a": 459, "etichetta": false},
+  {"k": "Gialli", "da": 460, "a": 515, "etichetta": true},
+  {"k": "Rosa", "da": 516, "a": 571, "etichetta": true},
+  {"k": "Rossi", "da": 572, "a": 630, "etichetta": true},
+  {"k": "Dorato e granato", "da": 631, "a": 754, "etichetta": false}
+ ],
+ "v2-p7-3-1": [
+  {"k": "Anidride carbonica", "da": 0, "a": 209, "etichetta": false},
+  {"k": "Roteazione leggera", "da": 210, "a": 508, "etichetta": false},
+  {"k": "Intensità", "da": 509, "a": 612, "etichetta": true}
+ ],
+ "v2-p7-4-2": [
+  {"k": "Descrittori", "da": 0, "a": 212, "etichetta": false},
+  {"k": "Fragrante", "da": 213, "a": 265, "etichetta": false},
+  {"k": "Pane in lievitazione", "da": 266, "a": 391, "etichetta": false},
+  {"k": "Complessità", "da": 392, "a": 621, "etichetta": true},
+  {"k": "Qualità olfattiva", "da": 622, "a": 690, "etichetta": true},
+  {"k": "Anidride carbonica", "da": 691, "a": 862, "etichetta": false}
+ ],
+ "v2-p7-5-12": [
+  {"k": "Anidride carbonica", "da": 0, "a": 232, "etichetta": false},
+  {"k": "Assaggi successivi", "da": 233, "a": 335, "etichetta": false},
+  {"k": "Effervescenza", "da": 336, "a": 527, "etichetta": true},
+  {"k": "Termini esclusi", "da": 528, "a": 689, "etichetta": false},
+  {"k": "Fresco, medio corpo", "da": 690, "a": 834, "etichetta": false},
+  {"k": "Persistenza", "da": 835, "a": 968, "etichetta": true}
+ ],
+ "v2-p7-6": [
+  {"k": "Tenore in zucchero", "da": 0, "a": 160, "etichetta": true},
+  {"k": "Extra-Brut, Brut, Extra-Dry", "da": 161, "a": 238, "etichetta": false},
+  {"k": "Sec, Demi-Sec, Doux", "da": 239, "a": 354, "etichetta": false}
+ ],
+ "v2-p7-7": [
+  {"k": "Valutazione finale", "da": 0, "a": 124, "etichetta": false},
+  {"k": "Stato evolutivo", "da": 125, "a": 252, "etichetta": true},
+  {"k": "Armonia", "da": 253, "a": 423, "etichetta": true},
+  {"k": "Qualità complessiva", "da": 424, "a": 494, "etichetta": true}
+ ]
+}

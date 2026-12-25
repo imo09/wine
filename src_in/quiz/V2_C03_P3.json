@@ -1,0 +1,396 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Complessità e qualità olfattiva",
+ "riga": "La Degustazione, vol. 2 - Cap. 3 L'olfatto - Parte 3 di 3 - Lezione L06 Olfatto",
+ "argomenti": [
+  {
+   "ref": "3.7",
+   "titolo": "Complessità",
+   "pagine": "pp. 86-87",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La complessità è varietà e articolazione dei riconoscimenti, colti in modo netto e in successione, per via diretta e retronasale. Si valuta dopo l'intensità, imprimendo alcune roteazioni al calice. Non è un conteggio puramente numerico: conta la varietà anche all'interno delle stesse famiglie, identificata con facilità e immediatezza, nell'arco di pochi minuti. I livelli sono moderatamente complesso (pochi profumi pur insistendo), complesso (si colgono con facilità più gruppi di descrittori, con una certa differenziazione nelle singole famiglie), ampio (tutta la gamma, con buona presenza di profumi terziari)."
+  },
+  {
+   "ref": "3.8",
+   "titolo": "Qualità olfattiva",
+   "pagine": "pp. 88-91",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La qualità olfattiva è il valore dell'esame olfattivo e unisce un parametro oggettivo (intensità e complessità) e uno soggettivo, che non è il piacere personale ma l'esperienza, cioè la memoria olfattiva. Le quantificazioni non cambiano: cambia il loro valore in riferimento a tipologia, modello e soprattutto categoria. La scala è accettabile, buono, distinto, ottimo, eccellente. Il valore di riferimento è il buono, mentre accettabile equivale a banale. Sotto la soglia dell'accettabile la degustazione si interrompe e il campione si scarta."
+  },
+  {
+   "ref": "3.9",
+   "titolo": "I valori della qualità",
+   "pagine": "pp. 92-94",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "I sei parametri sono purezza olfattiva, tipicità, espressività, carattere, attrattiva, eleganza: si imparano a individuare solo con l'esperienza e in una degustazione professionale si considerano in funzione della categoria e dei modelli di riferimento. La purezza è in primis mancanza di odori anomali o estranei. La tipicità è peculiarità e rispondenza a tipologia, modello, categoria. L'espressività è la spiccata capacità organolettica di manifestare ed esaltare i valori della tipicità, differenziandosi. L'eleganza è una particolare e distintiva perfezione stilistica, innata in alcuni vitigni ma condizionabile dagli areali di coltivazione."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "La complessità si definisce contando i descrittori riconosciuti.",
+   "a": false,
+   "e": "Non è un conteggio puramente numerico. Conta riconoscere profumi diversi anche dentro le stesse famiglie, con facilità e nell'arco di pochi minuti.",
+   "w": "3.7, Non è un conteggio",
+   "u": [
+    "V2.3.7-012",
+    "V2.3.7-013",
+    "V2.3.7-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oltre all'olfazione, che cosa aiuta a valutare la complessità?",
+   "o": [
+    "Annusare una sola volta, a lungo, con il calice fermo",
+    "Masticare un piccolo sorso ed espirare a bocca chiusa",
+    "Passare a un calice più piccolo e riempirlo di più",
+    "Raffreddare il vino per trattenere le molecole volatili"
+   ],
+   "a": 1,
+   "e": "In bocca il vino si scalda e incontra gli enzimi della saliva. Insieme al movimento questo libera altre molecole odorose, che arricchiscono i riconoscimenti.",
+   "w": "3.7, L'aiuto dell'assaggio; Che cosa succede in bocca",
+   "u": [
+    "V2.3.7-008",
+    "V2.3.7-009",
+    "V2.3.7-010",
+    "V2.3.7-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il livello di complessità ai vini in cui si trova più spesso.",
+   "p": [
+    [
+     "Moderatamente complesso",
+     "Vini giovani vinificati in riduzione e destinati a breve evoluzione"
+    ],
+    [
+     "Complesso",
+     "Vini maturati in legno, passiti, vendemmie tardive e fortificati"
+    ],
+    [
+     "Ampio",
+     "Vini di notevole personalità, probabilmente nella maturità espressiva"
+    ]
+   ],
+   "e": "Con ampio è compresa tutta la gamma dei riconoscimenti. C'è anche una buona presenza di profumi terziari.",
+   "w": "3.7, La scala",
+   "u": [
+    "V2.3.7-017",
+    "V2.3.7-019",
+    "V2.3.7-023",
+    "V2.3.7-024",
+    "V2.3.7-026",
+    "V2.3.7-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino di maggior personalità, ma non ancora del tutto espresso, può risultare moderatamente complesso.",
+   "a": true,
+   "e": "Il termine si usa quando si riconoscono pochi profumi anche insistendo. Di solito sono vini giovani, ma può capitare anche con vini di maggior personalità.",
+   "w": "3.7, La scala",
+   "u": [
+    "V2.3.7-018",
+    "V2.3.7-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Su che cosa si basa la valutazione della qualità olfattiva?",
+   "o": [
+    "Sull'esperienza, in rapporto a tipologia, modello e categoria",
+    "Sul piacere personale che il vino dà a chi lo sta degustando",
+    "Sulla sola intensità del profumo, colta con il calice fermo",
+    "Sul numero complessivo di descrittori trovati nelle varie olfazioni"
+   ],
+   "a": 0,
+   "e": "Non basta più scegliere un termine su una scala valida per qualunque vino. Più è ampia l'esperienza, più la valutazione può essere veritiera.",
+   "w": "3.8, L'approccio cambia; Parametro soggettivo",
+   "u": [
+    "V2.3.8-003",
+    "V2.3.8-004",
+    "V2.3.8-005",
+    "V2.3.8-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un profumo moderatamente complesso può valere ottimo in un vino novello e a malapena buono in un passito.",
+   "a": true,
+   "e": "La quantificazione è la stessa, ma il valore cambia con la categoria. Dai passiti, di norma, ci si attende un'adeguata complessità.",
+   "w": "3.8, Parametro oggettivo",
+   "u": [
+    "V2.3.8-009",
+    "V2.3.8-011",
+    "V2.3.8-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vino si definisce «accettabile» per qualità olfattiva?",
+   "o": [
+    "Quello con i requisiti attesi e un'adeguata gradevolezza",
+    "Quello che si distingue per maggior carattere ed espressività",
+    "Quello con difetti evidenti, da scartare",
+    "Quello corretto, ma senza caratteri ben definiti"
+   ],
+   "a": 3,
+   "e": "È un vino scarso di espressività e definirlo accettabile equivale a dirlo banale. Non raggiunge infatti il valore di riferimento, che è il buono.",
+   "w": "3.8, Il significato dei termini; La scala",
+   "u": [
+    "V2.3.8-020",
+    "V2.3.8-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si fa se il valore olfattivo resta sotto la soglia dell'accettabile?",
+   "o": [
+    "Si giudica buono il vino se il colore e la limpidezza lo sono",
+    "Si passa comunque all'esame gusto-olfattivo per conferma",
+    "Si interrompe la degustazione e si scarta il campione",
+    "Si aspetta qualche minuto e si ripete l'esame visivo"
+   ],
+   "a": 2,
+   "e": "Può accadere per anomalie, alterazioni o difetti. Un campione in queste condizioni non prosegue la degustazione.",
+   "w": "3.8, Sotto la soglia",
+   "u": [
+    "V2.3.8-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il parametro della qualità alla sua definizione.",
+   "p": [
+    [
+     "Purezza olfattiva",
+     "In primis assenza di odori anomali o estranei"
+    ],
+    [
+     "Tipicità",
+     "Rispondenza a tipologia, modello e categoria"
+    ],
+    [
+     "Espressività",
+     "Capacità di esaltare la propria tipicità, differenziandosi"
+    ],
+    [
+     "Eleganza",
+     "Perfezione stilistica in cui nulla è fuori posto"
+    ]
+   ],
+   "e": "Gli altri due parametri sono carattere e attrattiva. Spesso si valorizzano l'uno con l'altro e si imparano a individuare solo con l'esperienza.",
+   "w": "3.9, I sei parametri; Si sostengono a vicenda; Purezza olfattiva: che cos'è; Tipicità: che cos'è; Espressività; Eleganza: che cos'è",
+   "u": [
+    "V2.3.9-001",
+    "V2.3.9-002",
+    "V2.3.9-005",
+    "V2.3.9-015",
+    "V2.3.9-019",
+    "V2.3.9-026",
+    "V2.3.9-038",
+    "V2.3.9-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un particolare andamento stagionale può favorire il carattere di un vino.",
+   "a": true,
+   "e": "Il carattere è incisività ed energia, olfattiva e gusto-olfattiva. Da un'annata all'altra possono cambiare spessore tannico, lunghezza del sorso, potenza e ricchezza dei profumi.",
+   "w": "3.9, Carattere",
+   "u": [
+    "V2.3.9-030",
+    "V2.3.9-031",
+    "V2.3.9-032",
+    "V2.3.9-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale scelta produttiva può mascherare la purezza olfattiva?",
+   "o": [
+    "Una scelta attenta dell'esposizione del vigneto",
+    "Un uso eccessivo del legno o della tostatura",
+    "Una maturazione lenta e completa dell'uva in pianta",
+    "Una breve permanenza del vino in acciaio"
+   ],
+   "a": 1,
+   "e": "Lo stesso effetto possono averlo surmaturazioni estreme, che degradano o trasformano alcune molecole. Le peculiarità del vitigno diventano allora difficili da riconoscere.",
+   "w": "3.9, Purezza olfattiva: l'effetto mascherante",
+   "u": [
+    "V2.3.9-011",
+    "V2.3.9-012",
+    "V2.3.9-013",
+    "V2.3.9-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'eleganza di un vino dipende solo dal vitigno.",
+   "a": false,
+   "e": "In alcuni vitigni è innata, come nel nebbiolo e nel sangiovese, ma gli areali possono condizionarla. Lo mostrano i vini di Borgogna e del Centro Loira.",
+   "w": "3.9, Eleganza: vitigni e areali",
+   "u": [
+    "V2.3.9-042",
+    "V2.3.9-043",
+    "V2.3.9-044"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il livello della qualità olfattiva alla sua descrizione.",
+   "p": [
+    [
+     "Buono",
+     "Requisiti attesi, nella positività della norma"
+    ],
+    [
+     "Distinto",
+     "Maggior carattere ed espressività rispetto al livello precedente"
+    ],
+    [
+     "Ottimo",
+     "Forza e varietà dei riconoscimenti, profilo elevato"
+    ],
+    [
+     "Eccellente",
+     "Massimo pregio, con eleganza distintiva e piacevolezza ricercata"
+    ]
+   ],
+   "e": "La scala ha cinque livelli e parte da accettabile. Ogni livello si attribuisce all'interno della categoria del vino.",
+   "w": "3.8, Il significato dei termini; La scala",
+   "u": [
+    "V2.3.8-021",
+    "V2.3.8-022",
+    "V2.3.8-023",
+    "V2.3.8-024",
+    "V2.3.8-026",
+    "V2.3.8-027",
+    "V2.3.8-028",
+    "V2.3.8-029",
+    "V2.3.8-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché si rotea il calice quando si valuta la complessità?",
+   "o": [
+    "Per aumentare la superficie di vino a contatto con l'aria",
+    "Per abbassare la temperatura del vino prima dell'assaggio",
+    "Per far depositare i sedimenti sul fondo del bevante",
+    "Per eliminare le molecole più volatili, che coprono le altre"
+   ],
+   "a": 0,
+   "e": "Così le molecole passano allo stato gassoso e le inspirazioni possono catturarle. Le inspirazioni vanno alternate e distanziate.",
+   "w": "3.7, La roteazione",
+   "u": [
+    "V2.3.7-005",
+    "V2.3.7-006",
+    "V2.3.7-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi riconoscimenti crea complessità?",
+   "o": [
+    "Il fruttato e il floreale, nominati senza altri dettagli",
+    "Una sola famiglia, ma avvertita con molta potenza",
+    "Un macrodescrittore colto già con il calice fermo",
+    "Ciliegia, lampone e mirtillo, poi viola e peonia"
+   ],
+   "a": 3,
+   "e": "A creare complessità è la varietà dentro le famiglie, non il solo fruttato o floreale. I macrodescrittori colti insieme all'intensità vengono dalle molecole più volatili.",
+   "w": "3.7, Dopo l'intensità; Conta la varietà interna alle famiglie",
+   "u": [
+    "V2.3.7-003",
+    "V2.3.7-004",
+    "V2.3.7-015",
+    "V2.3.7-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel definire la qualità olfattiva si modificano le quantificazioni già date a intensità e complessità.",
+   "a": false,
+   "e": "Le quantificazioni restano ferme. Cambia il loro valore, riferito a tipologia, modello e soprattutto categoria di appartenenza.",
+   "w": "3.8, Parametro oggettivo; Che cosa cambia davvero",
+   "u": [
+    "V2.3.8-007",
+    "V2.3.8-008",
+    "V2.3.8-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La complessità riguarda soltanto i profumi colti per via nasale diretta.",
+   "a": false,
+   "e": "Vale per entrambe le vie, diretta e retronasale. È la varietà e l'articolazione dei riconoscimenti, colti in modo netto e in successione.",
+   "w": "3.7, Che cos'è",
+   "u": [
+    "V2.3.7-001",
+    "V2.3.7-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno Schioppettino friulano è privo della nota pepata. Che cosa se ne ricava?",
+   "o": [
+    "Che ha maggiore eleganza rispetto agli altri",
+    "Che va scartato perché difettoso o alterato",
+    "Che non è del tutto rappresentativo",
+    "Che ha una purezza olfattiva più alta"
+   ],
+   "a": 2,
+   "e": "Da questo vino ci si aspetta una chiara nota pepata. Un vino di piena tipicità ha i tratti comuni dell'espressione varietale-territoriale e fa da modello.",
+   "w": "3.9, Tipicità: che cos'è; Tipicità: il modello",
+   "u": [
+    "V2.3.9-020",
+    "V2.3.9-022",
+    "V2.3.9-023",
+    "V2.3.9-024",
+    "V2.3.9-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino ha attrattiva quando spinge a continuare ad annusarlo.",
+   "a": true,
+   "e": "L'attrattiva richiama continuamente l'attenzione, per raffinatezza, incisività o emozione. In bocca il sorso è invitante per piacevolezza, bevibilità e lunghezza.",
+   "w": "3.9, Attrattiva",
+   "u": [
+    "V2.3.9-034",
+    "V2.3.9-035",
+    "V2.3.9-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il «buono» è il valore di riferimento della qualità olfattiva?",
+   "o": [
+    "È il massimo che può raggiungere un vino giovane e semplice",
+    "È il valore che ci si attende da un campione della categoria",
+    "È il livello centrale di una scala composta da tre termini",
+    "È il gradimento personale di chi compra o beve quel vino"
+   ],
+   "a": 1,
+   "e": "Succede lo stesso con un alimento o una bevanda: chi li compra dà per scontato un buon valore organolettico. Un'espressione solo accettabile o discreta non è quella attesa.",
+   "w": "3.8, Il buono come riferimento",
+   "u": [
+    "V2.3.8-018",
+    "V2.3.8-019"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Il colore",
+ "riga": "La Degustazione, vol. 2 - Cap. 2 La vista - Parte 2 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "2.3",
+   "titolo": "Colore",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento i punti su rosé, mogano e tinte insolite.",
+   "ricordare": "Le sostanze che definiscono il colore del vino sono polifenoli, concentrati nell'uva soprattutto nella buccia. Con il calice inclinato in avanti, nel cuore si colgono la tonalità dominante e la quantità o saturazione, nel bordo si apprezzano meglio riflessi e sfumature. L'ordine dell'analisi è: tonalità di base o dominante, quantità o saturazione, eventuali sfumature, vivacità. I gialli sono verdolino, paglierino, dorato, ambrato, mogano; i rosa fiore di pesco, ramato, salmone, corallo, peonia; i rossi amaranto, rubino, carminio, granato, aranciato. La mancanza di vivacità potrebbe indicare un precario stato di salute o segnalare qualche anomalia. La lettura del colore non è mai esaustiva e fine a sé stessa: deve essere avvalorata dagli altri passaggi della degustazione."
+  },
+  {
+   "ref": "2.3.1",
+   "titolo": "Le tonalità del giallo",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.2",
+   "titolo": "Le tonalità del rosa",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.3",
+   "titolo": "Le tonalità del rosso",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Il colore del vino è definito da polifenoli, che nell'uva si concentrano soprattutto nella buccia.",
+   "a": true,
+   "e": "I polifenoli sono una classe chimica. Ne fanno parte anche le sostanze da cui dipendono astringenza e amaro.",
+   "w": "2.3, Le sostanze del colore; Nell'uva e in vigna",
+   "u": [
+    "V2.2.3-001",
+    "V2.2.3-002",
+    "V2.2.3-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove si leggono tonalità dominante e quantità di materia colorante nel calice inclinato?",
+   "o": [
+    "Nel cuore, dove lo spessore è maggiore",
+    "Nel bordo, dove lo spessore è minore",
+    "Sul fondo, a calice dritto",
+    "Sulle lacrime lungo la parete"
+   ],
+   "a": 0,
+   "e": "Nel cuore è maggiore anche la stratificazione dei pigmenti. Nel bordo, più sottile, si apprezzano meglio riflessi e sfumature.",
+   "w": "2.3, Come si osserva; Il cuore; Il bordo",
+   "u": [
+    "V2.2.3-014",
+    "V2.2.3-015",
+    "V2.2.3-016",
+    "V2.2.3-017",
+    "V2.2.3-018",
+    "V2.2.3-019",
+    "V2.2.3-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è l'ordine di analisi del colore?",
+   "o": [
+    "Sfumature, tonalità, vivacità, quantità",
+    "Vivacità, quantità, tonalità, sfumature",
+    "Tonalità, quantità, sfumature, vivacità",
+    "Quantità, tonalità, vivacità, sfumature"
+   ],
+   "a": 2,
+   "e": "Si parte dalla tonalità di base o dominante e si chiude con la vivacità della materia colorante.",
+   "w": "2.3, L'ordine dell'analisi",
+   "u": [
+    "V2.2.3-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un colore spento, cupo o opaco può segnalare un'anomalia.",
+   "a": true,
+   "e": "Indica che manca la vivacità. Potrebbe essere anche l'indizio di un precario stato di salute del vino.",
+   "w": "2.3, La vivacità; Se la vivacità manca",
+   "u": [
+    "V2.2.3-030",
+    "V2.2.3-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino giallo paglierino ha sempre una fittezza tenue.",
+   "a": false,
+   "e": "Tonalità e fittezza sono valutazioni distinte. Un paglierino può essere tenue con sfumature verdoline oppure particolarmente fitto con riflessi dorati.",
+   "w": "2.3, Valutazioni da non confondere",
+   "u": [
+    "V2.2.3-032",
+    "V2.2.3-033",
+    "V2.2.3-034"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tonalità del giallo ai vini in cui si trova.",
+   "p": [
+    [
+     "Verdolino",
+     "Uve con maturità appena raggiunta e acidità decisa"
+    ],
+    [
+     "Paglierino",
+     "Bianchi da rapido consumo o breve-moderata evoluzione"
+    ],
+    [
+     "Ambrato",
+     "Vini botritizzati all'inizio della maturità evolutiva"
+    ],
+    [
+     "Mogano",
+     "Fortificati da uve bianche dopo lunghe maturazioni ossidative"
+    ]
+   ],
+   "e": "L'ambrato può essere legato anche ad appassimento o maturazione ossidativa. Negli altri casi è un'anomalia.",
+   "w": "2.3.1, Verdolino; Paglierino; Ambrato; Mogano",
+   "u": [
+    "V2.2.3.1-003",
+    "V2.2.3.1-004",
+    "V2.2.3.1-007",
+    "V2.2.3.1-014",
+    "V2.2.3.1-015",
+    "V2.2.3.1-016",
+    "V2.2.3.1-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale tonalità del rosa accompagna vini vivaci all'olfatto e al gusto, da consumare rapidamente?",
+   "o": [
+    "Salmone",
+    "Fiore di pesco",
+    "Ramato",
+    "Corallo"
+   ],
+   "a": 1,
+   "e": "Ha scarsa fittezza. Il ramato fa presagire una certa evoluzione, il salmone scelte che privilegiano estrazione e legno, il corallo una buona estrazione di colore.",
+   "w": "2.3.2, Fiore di pesco; Ramato; Salmone; Corallo",
+   "u": [
+    "V2.2.3.2-002",
+    "V2.2.3.2-003",
+    "V2.2.3.2-006",
+    "V2.2.3.2-009",
+    "V2.2.3.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il termine peonia si usa di solito per vini da uve ricche di antociani.",
+   "a": true,
+   "e": "Va dal rosa pastello a un rosa più intenso, con spiccata presenza violacea. La vinificazione punta a valorizzare la freschezza sensoriale.",
+   "w": "2.3.2, Peonia",
+   "u": [
+    "V2.2.3.2-013",
+    "V2.2.3.2-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tonalità del rosso ai vini in cui si trova.",
+   "p": [
+    [
+     "Amaranto",
+     "Vini appena vinificati, novelli"
+    ],
+    [
+     "Rubino",
+     "Rossi da bere presto o longevi nella fase iniziale"
+    ],
+    [
+     "Granato",
+     "Rossi maturati in legno o evoluti"
+    ],
+    [
+     "Aranciato",
+     "Rossi con alle spalle un lungo percorso evolutivo"
+    ]
+   ],
+   "e": "Il viola domina nell'amaranto ed è distinguibile nel rubino. Il granato evidenzia il bruno, l'aranciato una marcata presenza di giallo.",
+   "w": "2.3.3, Amaranto; Rubino; Granato; Aranciato",
+   "u": [
+    "V2.2.3.3-001",
+    "V2.2.3.3-002",
+    "V2.2.3.3-003",
+    "V2.2.3.3-005",
+    "V2.2.3.3-006",
+    "V2.2.3.3-011",
+    "V2.2.3.3-012",
+    "V2.2.3.3-015",
+    "V2.2.3.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando si può apprezzare come positiva la tonalità aranciata in un rosso?",
+   "o": [
+    "Sempre, in qualsiasi rosso",
+    "Nei rossi da consumare nel breve periodo",
+    "Nei novelli e nei rossi frizzanti",
+    "Se è vivace, in grandi rossi dopo 15, 20 o 30 anni"
+   ],
+   "a": 3,
+   "e": "Accade solo raramente. Senza vivacità la tonalità aranciata non è un segno positivo.",
+   "w": "2.3.3, L'evoluzione dei grandi rossi",
+   "u": [
+    "V2.2.3.3-018",
+    "V2.2.3.3-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Due vini con la stessa tonalità rubino richiedono la stessa permanenza in cantina.",
+   "a": false,
+   "e": "Uno semplice, vinificato in acciaio, non andrà conservato a lungo. Uno strutturato, maturato in barrique, ha bisogno di altro tempo per esprimersi.",
+   "w": "2.3, Due vini rubino a confronto",
+   "u": [
+    "V2.2.3-037",
+    "V2.2.3-038",
+    "V2.2.3-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale vino si può riscontrare la rara tonalità dell'ebano?",
+   "o": [
+    "Orange wine",
+    "Chablis dopo lunga evoluzione",
+    "Sherry Pedro Ximenez",
+    "Verdicchio strutturato"
+   ],
+   "a": 2,
+   "e": "L'ebano è un bruno particolarmente scuro. L'oro con sfumature verdi si trova invece in Chablis, Riesling renani e alcuni Verdicchio dopo lunga evoluzione.",
+   "w": "2.3, L'oro con sfumature verdi; L'ebano",
+   "u": [
+    "V2.2.3-041",
+    "V2.2.3-042",
+    "V2.2.3-043",
+    "V2.2.3-047",
+    "V2.2.3-048"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'aspetto del colore ai termini che lo descrivono.",
+   "p": [
+    [
+     "Quantità o saturazione",
+     "Tenue, di buona fittezza, profondo"
+    ],
+    [
+     "Sfumature",
+     "Verdoline, con riflessi dorati"
+    ],
+    [
+     "Vivacità",
+     "Smagliante, fulgido, sgargiante"
+    ],
+    [
+     "Mancanza di vivacità",
+     "Smorto, cupo, opaco"
+    ]
+   ],
+   "e": "La quantità è la fittezza di materia colorante e può variare in ogni colore. I termini della vivacità sono senz'altro positivi.",
+   "w": "2.3, La quantità o saturazione; La vivacità; Valutazioni da non confondere",
+   "u": [
+    "V2.2.3-025",
+    "V2.2.3-026",
+    "V2.2.3-027",
+    "V2.2.3-028",
+    "V2.2.3-029",
+    "V2.2.3-030",
+    "V2.2.3-033",
+    "V2.2.3-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa influenza in primo luogo la presenza di polifenoli nell'uva?",
+   "o": [
+    "L'andamento meteorologico stagionale",
+    "Il vitigno",
+    "L'epoca di raccolta",
+    "Gli interventi in vigna"
+   ],
+   "a": 1,
+   "e": "Ogni varietà ha un proprio corredo di sostanze polifenoliche. Ambiente, stagione, interventi in vigna ed epoca di raccolta lo condizionano a loro volta.",
+   "w": "2.3, Nell'uva e in vigna",
+   "u": [
+    "V2.2.3-005",
+    "V2.2.3-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel vino i polifenoli sono composti stabili.",
+   "a": false,
+   "e": "Con il tempo si ossidano e si combinano con altre molecole. Cambiano così le caratteristiche fisico-chimiche che condizionano il colore.",
+   "w": "2.3, Il colore cambia nel tempo",
+   "u": [
+    "V2.2.3-009",
+    "V2.2.3-010",
+    "V2.2.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un bianco con il bordo quasi incolore, dove si individuano le sfumature?",
+   "o": [
+    "Nel margine più esterno",
+    "Sulla parete del bevante",
+    "In nessun punto del calice",
+    "Direttamente nella massa"
+   ],
+   "a": 3,
+   "e": "Il bordo può essere quasi incolore nei vini meno ricchi di sostanze coloranti, come i rosé di minor struttura e parecchi bianchi.",
+   "w": "2.3, Quando il bordo è quasi incolore",
+   "u": [
+    "V2.2.3-022",
+    "V2.2.3-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue il dorato dal paglierino?",
+   "o": [
+    "Tracce più calde, che ricordano il rame",
+    "Una dominante verde legata alla clorofilla",
+    "Una fittezza sempre scarsa",
+    "Un richiamo allo stelo del grano"
+   ],
+   "a": 0,
+   "e": "Il dorato si riscontra spesso in vini evoluti o da uve a piena maturazione, specie se fermentati o maturati in legno.",
+   "w": "2.3.1, Dorato",
+   "u": [
+    "V2.2.3.1-008",
+    "V2.2.3.1-009",
+    "V2.2.3.1-010",
+    "V2.2.3.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vino richiama la parte più rossastra del legno di mogano?",
+   "o": [
+    "Sherry Amontillado",
+    "Aszú di Tokaj",
+    "Banyuls",
+    "Marsala Vergine"
+   ],
+   "a": 2,
+   "e": "La parte rossastra si trova nei fortificati da uve rosse dopo lunghe evoluzioni. Gli altri vini richiamano le tonalità biondo scuro ramate.",
+   "w": "2.3.1, Il mogano biondo nei vini; Il mogano rossastro nei vini",
+   "u": [
+    "V2.2.3.1-026",
+    "V2.2.3.1-027",
+    "V2.2.3.1-028",
+    "V2.2.3.1-029",
+    "V2.2.3.1-030",
+    "V2.2.3.1-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il corallo è un rosa tenue sfumato d'arancio.",
+   "a": false,
+   "e": "Questa è la descrizione del ramato. Il corallo è un rosa scuro e profondo, in cui è presente la dominante più accesa del rosso.",
+   "w": "2.3.2, Ramato; Corallo",
+   "u": [
+    "V2.2.3.2-004",
+    "V2.2.3.2-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il carminio può rappresentare una fase di maturità del vino.",
+   "a": true,
+   "e": "Talvolta è una fase di passaggio nell'evoluzione di vini con acidità meno pronunciata. Molto dipende dalla genetica varietale e dall'ambiente pedoclimatico.",
+   "w": "2.3.3, Carminio",
+   "u": [
+    "V2.2.3.3-009",
+    "V2.2.3.3-010"
+   ]
+  }
+ ]
+}

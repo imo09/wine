@@ -1,0 +1,412 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La vigna - ecosistema, varietà e portainnesto",
+ "riga": "Il Sommelier, vol. 1 - Cap. 2 La vigna - Parte 1 di 4 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: il vigneto come ecosistema",
+   "pagine": "pp. 33-34",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La vigna è un ecosistema in cui vitigno, caratteristiche del suolo, organismi utili e dannosi e microclima devono interagire alla perfezione, grazie alle tecniche colturali. Terroir vitivinicolo (risoluzione OIV/Viti 333/2010): concetto riferito a un'area in cui le interazioni tra un luogo fisico e biologico identificabile e le pratiche vitivinicole applicate sviluppano un sapere collettivo e danno caratteristiche distintive ai prodotti originari. Cru: zona molto ristretta in cui la combinazione di clima, terreno e varietà determina la peculiarità della produzione. Nella maggior parte dei paesi europei il terroir si esplicita nella Denominazione di Origine Protetta, nei paesi viticoli extraeuropei le maggiori attenzioni vanno al vitigno (varietalism). I fattori della qualità sono di quattro gruppi: pianta, fattori climatici, terreno, tecniche colturali."
+  },
+  {
+   "ref": "2.1",
+   "titolo": "La pianta: varietà e portainnesto",
+   "pagine": "pp. 35-36",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria la definizione di vitigno autoctono e gli esempi.",
+   "ricordare": "Vitigno autoctono italico, o vitigno italico (legge del 12/12/2016 n. 238, articolo 6): appartiene alla specie Vitis vinifera, ne è dimostrata l'origine esclusiva in Italia ed è presente in aree geografiche delimitate del territorio nazionale. In senso più ampio: vitigno coltivato da molto tempo, almeno alcuni decenni, in un determinato territorio. Esempi di autoctoni: albana, schiava, grignolino, croatina, fiano, brachetto, barbera, nebbiolo. La vite di oggi è formata da marza (porzione di tralcio di 1-2 gemme della varietà di V. vinifera scelta) e piede, o portainnesto, derivato in genere dalle specie nordamericane; si innesta per evitare i danni della fillossera. Un clone è un gruppo di individui geneticamente identici. Pinot nero e, ancora di più, nebbiolo sono esempi di vitigni molto più esigenti di altri."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Nell'ecosistema della vigna vitigno, suolo, organismi e microclima arrivano a interagire alla perfezione senza bisogno delle tecniche colturali.",
+   "a": false,
+   "e": "Sono proprio le tecniche colturali a rendere possibile l'interazione. Il risultato cercato sono grappoli ricchi di colore, zuccheri, sostanze polifenoliche e aromi, con cui ottenere gli obiettivi enologici stabiliti.",
+   "w": "Intro, Un nuovo ecosistema; Il risultato da raggiungere",
+   "u": [
+    "V1.2.0-001",
+    "V1.2.0-002",
+    "V1.2.0-003",
+    "V1.2.0-004",
+    "V1.2.0-005"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni scelta che influenza di più la qualità in vigna a ciò che la riguarda.",
+   "p": [
+    [
+     "Caratteristiche fisiche del sito",
+     "Clima e suolo"
+    ],
+    [
+     "Caratteristiche biologiche",
+     "Microflora del suolo e dell'ambiente"
+    ],
+    [
+     "Scelta varietale",
+     "Va insieme alle pratiche di gestione del vigneto"
+    ],
+    [
+     "Data di vendemmia",
+     "Dipende dall'obiettivo enologico"
+    ]
+   ],
+   "e": "La qualità in vigna è determinata dalle scelte fatte quando si decide di impiantare un nuovo vigneto in una determinata area.",
+   "w": "Intro, La qualità dipende dalle scelte d'impianto",
+   "u": [
+    "V1.2.0-006",
+    "V1.2.0-007",
+    "V1.2.0-008",
+    "V1.2.0-009",
+    "V1.2.0-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale frase distingue correttamente terroir e cru?",
+   "o": [
+    "Il cru riassume fattori e scelte che fanno la qualità, il terroir è una zona molto ristretta",
+    "Il terroir indica soltanto clima e suolo, il cru soltanto il vitigno coltivato in quel luogo",
+    "Il terroir riassume fattori e scelte che fanno la qualità, il cru è una zona molto ristretta",
+    "Il terroir è una zona con un solo clone, il cru una zona ampia con molti cloni"
+   ],
+   "a": 2,
+   "e": "Il cru è il terroir espresso in modo ancora più specifico: in una zona molto ristretta la combinazione di clima, terreno e varietà determina la peculiarità della produzione.",
+   "w": "Intro, Il terroir; Il cru",
+   "u": [
+    "V1.2.0-011",
+    "V1.2.0-015",
+    "V1.2.0-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei paesi viticoli extraeuropei, come California e Repubblica Sudafricana, il varietalism porta l'attenzione soprattutto sul luogo di origine.",
+   "a": false,
+   "e": "Il varietalism indica l'attenzione prevalente al vitigno. Vale anche per Cile, Argentina, Australia e Nuova Zelanda.",
+   "w": "Intro, Il vitigno nei paesi extraeuropei",
+   "u": [
+    "V1.2.0-018",
+    "V1.2.0-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per l'OIV il terroir vitivinicolo si riferisce a un'area in cui le interazioni tra luogo e pratiche vitivinicole sviluppano un sapere collettivo.",
+   "a": true,
+   "e": "Lo stabilisce la risoluzione OIV/Viti 333/2010: il luogo è fisico, biologico e identificabile, e i prodotti originari dell'area ne ricevono caratteristiche distintive.",
+   "w": "Intro, La definizione di terroir vitivinicolo",
+   "u": [
+    "V1.2.0-012",
+    "V1.2.0-013",
+    "V1.2.0-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sull'adattabilità dei vitigni è corretta?",
+   "o": [
+    "Il nebbiolo esprime tutta la sua personalità quasi soltanto in Piemonte e in Valtellina",
+    "Il pinot nero si coltiva soltanto in Borgogna, perché altrove la pianta non cresce",
+    "Chardonnay e merlot danno buoni risultati soltanto nelle loro zone d'origine",
+    "Il sangiovese si adatta alle diverse zone viticole ancora meglio di chardonnay, merlot e cabernet"
+   ],
+   "a": 0,
+   "e": "Il nebbiolo è ancora più esigente del pinot nero, che è coltivato quasi ovunque ma di rado tocca le vette della Borgogna. Chardonnay, merlot e cabernet sauvignon si adattano bene in quasi tutte le zone; in misura minore anche syrah, sauvignon, riesling, moscato e sangiovese.",
+   "w": "2.1, L'adattabilità dei vitigni; I vitigni che si adattano bene; I vitigni più esigenti",
+   "u": [
+    "V1.2.1-003",
+    "V1.2.1-004",
+    "V1.2.1-005",
+    "V1.2.1-006",
+    "V1.2.1-007",
+    "V1.2.1-008",
+    "V1.2.1-009",
+    "V1.2.1-010",
+    "V1.2.1-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vitigni più strettamente legati a un territorio andrebbero valorizzati, anche se poco adattabili, per non perdere il patrimonio ampelografico italiano.",
+   "a": true,
+   "e": "Il rischio da evitare è che la scarsa adattabilità porti ad abbandonarli: si perderebbe un patrimonio di varietà definito incredibile.",
+   "w": "2.1, Il rischio dell'abbandono",
+   "u": [
+    "V1.2.1-012",
+    "V1.2.1-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Com'è composta la vite che oggi si coltiva?",
+   "o": [
+    "Marza di 1-2 gemme di specie nordamericane e piede di V. vinifera",
+    "Marza di 5-6 gemme di V. vinifera e piede, in genere, di specie nordamericane",
+    "Marza di 1-2 gemme di V. vinifera e piede della stessa varietà",
+    "Marza di 1-2 gemme di V. vinifera e piede in genere di specie nordamericane"
+   ],
+   "a": 3,
+   "e": "La marza è una porzione di tralcio della varietà scelta, il piede è il portainnesto. Si innesta per evitare i danni della fillossera, che colpisce le radici della vite europea e ne causa la morte.",
+   "w": "2.1, Le due parti della pianta; Perché si innesta",
+   "u": [
+    "V1.2.1-014",
+    "V1.2.1-015",
+    "V1.2.1-016",
+    "V1.2.1-017",
+    "V1.2.1-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le viti franche, cioè non innestate, si trovano ancora in alcune vallate laterali della Valdadige.",
+   "a": true,
+   "e": "Sorgono in genere su suoli particolari, dove la fillossera non riesce a sopravvivere. In Italia ci sono anche in Piemonte e in vallate laterali della Valle d'Aosta, all'estero in alcune zone di Francia, Spagna, Portogallo, Argentina e Cile.",
+   "w": "2.1, Le viti franche",
+   "u": [
+    "V1.2.1-019",
+    "V1.2.1-020",
+    "V1.2.1-021",
+    "V1.2.1-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come procede la selezione dei nuovi cloni, avviata da oltre cinquant'anni?",
+   "o": [
+    "Incrocio tra due varietà diverse, poi risanamento del nuovo vitigno da virus, funghi e batteri",
+    "Selezione massale delle differenze naturali di una popolazione, poi risanamento del materiale",
+    "Prelievo di gemme da tutte le piante senza distinzioni, poi innesto su piede nordamericano",
+    "Risanamento dei soli portainnesti, poi iscrizione della varietà al Registro Nazionale"
+   ],
+   "a": 1,
+   "e": "Si parte dalle differenze presenti per natura in una popolazione; poi il materiale di moltiplicazione viene risanato da virus, funghi e batteri.",
+   "w": "2.1, La selezione dei cloni",
+   "u": [
+    "V1.2.1-024",
+    "V1.2.1-025",
+    "V1.2.1-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un clone è un gruppo di individui geneticamente diversi tra loro, con proprie caratteristiche di fertilità, grappolo, zuccheri, colore e aromi.",
+   "a": false,
+   "e": "Gli individui di un clone sono geneticamente identici. Fertilità, forma e dimensione di grappolo e acino, accumulo di zucchero, sostanze coloranti e aromatiche distinguono un clone dall'altro.",
+   "w": "2.1, Che cos'è un clone",
+   "u": [
+    "V1.2.1-028",
+    "V1.2.1-029"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni varietà al numero dei suoi cloni.",
+   "p": [
+    [
+     "Sangiovese",
+     "130"
+    ],
+    [
+     "Pinot nero",
+     "circa 70"
+    ],
+    [
+     "Nebbiolo",
+     "45"
+    ],
+    [
+     "Trebbiano",
+     "25"
+    ]
+   ],
+   "e": "I 130 cloni di sangiovese sono quelli iscritti al Registro Nazionale delle Varietà di vite, distinti da numeri e sigle dell'ente costitutore. Gli altri valori sono circa 60 per lo chardonnay, circa 40 per il vermentino e 32 per la barbera.",
+   "w": "2.1, Quanti cloni",
+   "u": [
+    "V1.2.1-030",
+    "V1.2.1-031",
+    "V1.2.1-032",
+    "V1.2.1-033",
+    "V1.2.1-034",
+    "V1.2.1-035",
+    "V1.2.1-036",
+    "V1.2.1-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che differenza c'è tra il vitigno autoctono italico della legge n. 238 del 2016 e l'accezione più ampia di autoctono?",
+   "o": [
+    "Per la legge basta una coltivazione di alcuni decenni, in senso ampio serve un'origine solo italiana",
+    "Per la legge basta un'origine incerta, in senso ampio serve l'iscrizione al Registro Nazionale",
+    "Per la legge serve un'origine esclusiva in Italia dimostrata, in senso ampio basta una lunga coltivazione",
+    "Per la legge serve un clone iscritto al Registro, in senso ampio una coltivazione fuori dall'Italia"
+   ],
+   "a": 2,
+   "e": "L'articolo 6 richiede la specie Vitis vinifera, l'origine esclusiva dimostrata in Italia e la presenza in aree geografiche delimitate. In senso ampio il vitigno è coltivato in un determinato territorio da molto tempo, almeno alcuni decenni.",
+   "w": "2.1, La definizione di legge; L'accezione più ampia",
+   "u": [
+    "V1.2.1-040",
+    "V1.2.1-041",
+    "V1.2.1-043"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni gruppo di vitigni agli esempi corretti.",
+   "p": [
+    [
+     "Autoctoni",
+     "Fiano, grignolino, croatina"
+    ],
+    [
+     "Di origine meno certa",
+     "Aglianico, primitivo, vermentino"
+    ],
+    [
+     "Alloctoni, o internazionali",
+     "Syrah, riesling, cabernet franc"
+    ]
+   ],
+   "e": "La distinzione è abbastanza approssimativa, perché per la maggior parte delle varietà non è semplice risalire a un'origine certa. Tra gli autoctoni ci sono anche albana, schiava, brachetto, barbera e nebbiolo.",
+   "w": "2.1, Autoctoni e alloctoni, una distinzione approssimativa; Gli esempi di autoctoni; Gli alloctoni",
+   "u": [
+    "V1.2.1-038",
+    "V1.2.1-039",
+    "V1.2.1-044",
+    "V1.2.1-045",
+    "V1.2.1-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni gruppo di fattori della qualità nel vigneto a un suo esempio.",
+   "p": [
+    [
+     "La pianta",
+     "Resistenza del portainnesto al calcare e ai nematodi"
+    ],
+    [
+     "I fattori climatici",
+     "Ventilazione, giacitura ed esposizione"
+    ],
+    [
+     "Il terreno",
+     "Tessitura e dotazione di sostanza organica"
+    ],
+    [
+     "Le tecniche colturali",
+     "Potatura, trattamenti di difesa e data di vendemmia"
+    ]
+   ],
+   "e": "Nella pianta contano anche le caratteristiche genetiche del vitigno, nel clima il microclima, nel terreno la composizione chimica e la microbiologia. Le tecniche colturali comprendono pure scelta di vitigno e portainnesto, densità d'impianto, sistema di allevamento, nutrizione e individuazione del grado di maturazione.",
+   "w": "Intro, I fattori della qualità nel vigneto",
+   "u": [
+    "V1.2.0-020",
+    "V1.2.0-021",
+    "V1.2.0-022",
+    "V1.2.0-023",
+    "V1.2.0-024",
+    "V1.2.0-025",
+    "V1.2.0-026",
+    "V1.2.0-027",
+    "V1.2.0-028",
+    "V1.2.0-029",
+    "V1.2.0-030",
+    "V1.2.0-031",
+    "V1.2.0-032",
+    "V1.2.0-033",
+    "V1.2.0-034",
+    "V1.2.0-035",
+    "V1.2.0-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La scelta del vitigno e del portainnesto va fatta in base alle caratteristiche pedoclimatiche della zona d'impianto.",
+   "a": true,
+   "e": "A questa scelta è strettamente legata la produzione di vini di qualità.",
+   "w": "2.1, La scelta del vitigno e del portainnesto",
+   "u": [
+    "V1.2.1-001",
+    "V1.2.1-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che cosa si esplicita il terroir vitivinicolo nella maggior parte dei paesi europei?",
+   "o": [
+    "Nella Denominazione di Origine Protetta",
+    "Nel Registro Nazionale delle Varietà di vite",
+    "Nell'elenco dei vitigni internazionali",
+    "Nel numero di cloni di ogni varietà"
+   ],
+   "a": 0,
+   "e": "In Europa il legame con l'area di origine prende la forma della denominazione; nei paesi viticoli extraeuropei le maggiori attenzioni vanno invece al vitigno.",
+   "w": "Intro, Il terroir nei paesi europei",
+   "u": [
+    "V1.2.0-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono i tre scopi della selezione di nuovi cloni?",
+   "o": [
+    "Ridurre il numero di gemme, ritardare la vendemmia e abbassare l'acidità del mosto",
+    "Eliminare l'innesto, aumentare il calcare, difendere dal gelo",
+    "Creare nuove specie, sostituire i vitigni autoctoni e rendere i mosti più colorati",
+    "Migliorare la resistenza alle malattie, la produttività e la qualità delle uve"
+   ],
+   "a": 3,
+   "e": "Oggi, grazie a questo lavoro, esistono diversi cloni per quasi tutte le varietà coltivate.",
+   "w": "2.1, La selezione dei cloni; Che cos'è un clone",
+   "u": [
+    "V1.2.1-023",
+    "V1.2.1-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sui vitigni alloctoni è corretta?",
+   "o": [
+    "Sono definiti dall'articolo 6 del Testo unico della vite e del vino, insieme ai vitigni autoctoni italici",
+    "Si identificano più facilmente degli autoctoni e sono ormai in ogni continente viticolo",
+    "Sono coltivati soltanto nei paesi viticoli extraeuropei",
+    "Hanno tutti un'origine meno certa, come moscato e aglianico"
+   ],
+   "a": 1,
+   "e": "Si chiamano anche internazionali: per loro l'identificazione è più immediata e la presenza riguarda ogni continente in cui si coltiva la vite.",
+   "w": "2.1, Gli alloctoni",
+   "u": [
+    "V1.2.1-046",
+    "V1.2.1-048"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale ragione rende molto restrittiva la definizione di legge di vitigno autoctono?",
+   "o": [
+    "Il numero di cloni iscritti cambia ogni anno",
+    "La fillossera ha cancellato quasi tutte le varietà antiche presenti nel territorio",
+    "La ricerca genetica dà informazioni sempre nuove sull'origine delle varietà",
+    "Le aree geografiche del territorio nazionale non sono delimitate"
+   ],
+   "a": 2,
+   "e": "La legge chiede un'origine esclusiva dimostrata, ma le conoscenze sull'origine sono in continua evoluzione. Per questo si sta affermando un significato più ampio.",
+   "w": "2.1, L'accezione più ampia",
+   "u": [
+    "V1.2.1-042"
+   ]
+  }
+ ]
+}

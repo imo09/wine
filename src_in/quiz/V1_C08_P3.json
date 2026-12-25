@@ -1,0 +1,399 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "L'etichetta - regole e indicazioni",
+ "riga": "Il Sommelier, vol. 1 - Cap. 8 Il vino e le sue leggi - Parte 3 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "8.6",
+   "titolo": "L'etichettatura e il confezionamento",
+   "pagine": "pp. 258-273",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria le indicazioni obbligatorie e facoltative, il contrassegno e le capacità; fuori programma ma utile la storia dell'etichetta.",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.6.1",
+   "titolo": "L'etichetta",
+   "pagine": "pp. 258-260",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'etichetta deve dare le informazioni fondamentali in un «campo visivo unico», senza girare il recipiente; può stare ovunque tranne che sulla base."
+  },
+  {
+   "ref": "8.6.2",
+   "titolo": "L'etichetta e la legge",
+   "pagine": "p. 260",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Titolo alcolometrico volumico effettivo, origine, capacità e, solo per gli spumanti, tenore zuccherino vanno nello stesso campo visivo, in caratteri indelebili e distinguibili con chiarezza."
+  },
+  {
+   "ref": "8.6.3",
+   "titolo": "Indicazioni obbligatorie e facoltative",
+   "pagine": "pp. 261-266",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Obbligatorie: categoria del prodotto (vini senza indicazione di origine), nome della DOP o IGP, titolo alcolometrico complessivo (vini senza indicazione di origine) o effettivo (vini con indicazione di origine), origine e provenienza, annata (solo DOC e DOCG, esclusi spumanti non millesimati, frizzanti e liquorosi), imbottigliatore, eventuale importatore, tenore zuccherino (solo spumanti), allergeni, lotto, volume. Tolleranza sul titolo effettivo: ± 0,5% in volume, ± 0,8% per i vini invecchiati più di 3 anni e per spumanti, frizzanti e liquorosi. Zucchero nei vini non spumanti: secco da 0 a 4 g/l, abboccato da 4 a 12 g/l, amabile oltre il limite massimo dell'abboccato e non più di 45 g/l, dolce almeno 45 g/l; secco e abboccato possono arrivare a 9 e 18 g/l se l'acidità totale, in g/l di acido tartarico, non è inferiore allo zucchero di oltre 2 e 10 g/l. Tra le facoltative valgono soglie di almeno l'85% delle uve per l'annata dei vini a Indicazione Geografica, per le unità geografiche più piccole della DOP e per la varietà nei vini privi di indicazione di origine."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Secondo l'OIV l'etichetta deve dare le informazioni fondamentali in un campo visivo unico, senza girare il recipiente.",
+   "a": true,
+   "e": "Può stare in qualunque parte della superficie del recipiente, tranne la base. È etichetta qualunque materiale descrittivo apposto sul recipiente o allegato a esso.",
+   "w": "8.6.1, Che cosa si intende per etichetta",
+   "u": [
+    "V1.8.6.1-009",
+    "V1.8.6.1-010",
+    "V1.8.6.1-011",
+    "V1.8.6.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da quando gli operatori italiani devono seguire il reg. UE 1169/2011 sull'etichettatura degli alimenti?",
+   "o": [
+    "Dal 1° agosto 2009",
+    "Dal 1° gennaio 2022",
+    "Dal dicembre 2023",
+    "Dal 13 dicembre 2014"
+   ],
+   "a": 3,
+   "e": "L'informazione deve essere chiara e corretta, perché chi acquista non sia tratto in errore. Ne risponde chi confeziona: per il vino, chi confeziona la bottiglia.",
+   "w": "8.6.1, L'obbligo per gli alimenti",
+   "u": [
+    "V1.8.6.1-001",
+    "V1.8.6.1-007",
+    "V1.8.6.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi creò le prime vere etichette di carta?",
+   "o": [
+    "I produttori di champagne",
+    "Gli antichi Egizi",
+    "I vetrai del Medioevo",
+    "I grandi pittori del Novecento"
+   ],
+   "a": 0,
+   "e": "La forma standard diventò il rettangolo: sfrutta al massimo lo spazio e semplifica la stampa.",
+   "w": "8.6.1, L'etichetta di carta",
+   "u": [
+    "V1.8.6.1-018",
+    "V1.8.6.1-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa rientra nella «presentazione» di un vino, secondo la normativa?",
+   "o": [
+    "Solo le scritte obbligatorie",
+    "La degustazione guidata",
+    "La forma e il tipo della bottiglia",
+    "Il listino prezzi della cantina"
+   ],
+   "a": 2,
+   "e": "La presentazione è qualsiasi informazione che arriva al consumatore dal confezionamento. L'etichettatura comprende invece termini, marchi, immagini o simboli su imballaggi, etichette, nastri o fascette.",
+   "w": "8.6.2, Etichettatura e presentazione",
+   "u": [
+    "V1.8.6.2-006",
+    "V1.8.6.2-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un nome geografico aziendale che può confondersi con una DOP può essere scritto più grande della denominazione.",
+   "a": false,
+   "e": "I caratteri non superano 3 mm di altezza per 2 di larghezza, e comunque non vanno oltre la metà di quelli usati per la denominazione.",
+   "w": "8.6.2, I nomi geografici riservati o confondibili",
+   "u": [
+    "V1.8.6.2-014",
+    "V1.8.6.2-015",
+    "V1.8.6.2-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale titolo alcolometrico va in etichetta per i vini con indicazione di origine?",
+   "o": [
+    "Il complessivo",
+    "L'effettivo",
+    "Il potenziale",
+    "Nessuno"
+   ],
+   "a": 1,
+   "e": "Il titolo complessivo, che somma alcol svolto e non svolto, riguarda i vini senza indicazione di origine.",
+   "w": "8.6.3, Le indicazioni obbligatorie",
+   "u": [
+    "V1.8.6.3-012",
+    "V1.8.6.3-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale scarto sul titolo alcolometrico effettivo è ammesso per spumanti e vini invecchiati più di 3 anni?",
+   "o": [
+    "± 0,2% in volume",
+    "± 0,5% in volume",
+    "± 0,8% in volume",
+    "± 1,5% in volume"
+   ],
+   "a": 2,
+   "e": "Lo stesso margine vale per frizzanti e liquorosi. Per gli altri vini lo scarto ammesso è di ± 0,5% in volume.",
+   "w": "8.6.3, Le indicazioni obbligatorie",
+   "u": [
+    "V1.8.6.3-014",
+    "V1.8.6.3-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'indicazione del tenore zuccherino è obbligatoria in etichetta solo per gli spumanti.",
+   "a": true,
+   "e": "Per i vini non spumanti è facoltativa. I termini degli spumanti vanno da brut naturale, o dosaggio zero, a dolce.",
+   "w": "8.6.3, Le indicazioni obbligatorie; Il tenore zuccherino dei vini non spumanti",
+   "u": [
+    "V1.8.6.3-021",
+    "V1.8.6.3-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'indicazione dei vini non spumanti al tenore di zucchero.",
+   "p": [
+    [
+     "Secco",
+     "Da 0 a 4 g/l"
+    ],
+    [
+     "Abboccato",
+     "Da 4 a 12 g/l"
+    ],
+    [
+     "Amabile",
+     "Oltre il massimo dell'abboccato, fino a 45 g/l"
+    ],
+    [
+     "Dolce",
+     "Almeno 45 g/l"
+    ]
+   ],
+   "e": "Secco e abboccato possono arrivare a 9 e a 18 g/l, se l'acidità totale non è troppo più bassa dello zucchero.",
+   "w": "8.6.3, Il tenore zuccherino dei vini non spumanti",
+   "u": [
+    "V1.8.6.3-032",
+    "V1.8.6.3-033",
+    "V1.8.6.3-034",
+    "V1.8.6.3-035",
+    "V1.8.6.3-036",
+    "V1.8.6.3-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando si può indicare l'annata su un vino a Indicazione Geografica?",
+   "o": [
+    "Se almeno l'85% delle uve è di quell'annata",
+    "Sempre, senza condizioni",
+    "Mai, è riservata alle DOCG",
+    "Solo se il vino è invecchiato in botte"
+   ],
+   "a": 0,
+   "e": "La soglia dell'85% vale anche per le unità geografiche più piccole della DOP: almeno quella quota di uve deve venire da lì.",
+   "w": "8.6.3, Facoltative su allergeni e annata; Facoltative su origine e zona geografica",
+   "u": [
+    "V1.8.6.3-030",
+    "V1.8.6.3-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale varietà si può indicare in etichetta solo nella denominazione che la comprende?",
+   "o": [
+    "Merlot",
+    "Chardonnay",
+    "Syrah",
+    "Sagrantino"
+   ],
+   "a": 3,
+   "e": "I decreti sull'etichettatura elencano undici varietà riservate, tra cui albana, cannonau, erbaluce e ruchè. Il sagrantino è legato a Montefalco.",
+   "w": "8.6.3, Le varietà nei vini IGP e DOP",
+   "u": [
+    "V1.8.6.3-049",
+    "V1.8.6.3-050",
+    "V1.8.6.3-052",
+    "V1.8.6.3-053",
+    "V1.8.6.3-058",
+    "V1.8.6.3-059"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La certificazione biodinamica può comparire in etichetta solo se c'è anche quella biologica.",
+   "a": true,
+   "e": "A livello europeo la biodinamica non è regolamentata, mentre il prefisso «bio» è tutelato dalla certificazione biologica. Il logo dei prodotti biodinamici certificati è Demeter.",
+   "w": "8.6.3, La certificazione biodinamica",
+   "u": [
+    "V1.8.6.3-066",
+    "V1.8.6.3-067",
+    "V1.8.6.3-068"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale sostanza va sempre indicata in etichetta tra gli allergeni?",
+   "o": [
+    "Le proteine dell'uovo",
+    "L'anidride solforosa",
+    "Il lattosio",
+    "L'acido tartarico"
+   ],
+   "a": 1,
+   "e": "Si può scrivere «Contiene solfiti», «Contiene sulfiti» oppure «Contiene anidride solforosa».",
+   "w": "8.6.3, Le indicazioni obbligatorie",
+   "u": [
+    "V1.8.6.3-022",
+    "V1.8.6.3-023"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il supporto a ciò che dava le informazioni sul vino.",
+   "p": [
+    [
+     "Anfore egizie",
+     "Iscrizione con annata, regione, qualità e produttore"
+    ],
+    [
+     "Contenitori medievali di terracotta",
+     "Placche di osso, porcellana o metallo"
+    ],
+    [
+     "Bottiglie dopo l'invenzione della litografia",
+     "Etichette stampate, diffuse in tutta Europa"
+    ],
+    [
+     "Prime controetichette",
+     "Anno di vendemmia e di imbottigliamento"
+    ]
+   ],
+   "e": "Le iscrizioni delle tombe egizie sono di almeno 1500 anni prima di Cristo. La litografia è di inizio Ottocento, la prima controetichetta dei primi del XIX secolo.",
+   "w": "8.6.1, Dalle anfore al Medioevo; L'etichetta di carta; La controetichetta",
+   "u": [
+    "V1.8.6.1-013",
+    "V1.8.6.1-014",
+    "V1.8.6.1-015",
+    "V1.8.6.1-016",
+    "V1.8.6.1-019",
+    "V1.8.6.1-021",
+    "V1.8.6.1-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la dicitura facoltativa ai vini che possono usarla.",
+   "p": [
+    [
+     "Fermentato in botte",
+     "Non spumanti DOP o IGP"
+    ],
+    [
+     "Metodo classico, crémant",
+     "Spumanti DOP o IGP"
+    ],
+    [
+     "Superiore, Gran Selezione",
+     "Solo vini a Denominazione di Origine"
+    ],
+    [
+     "Abbazia, castello, torre",
+     "DOP o IGP trasformati nell'area menzionata"
+    ]
+   ],
+   "e": "Per l'invecchiamento in botte si può aggiungere il nome del legno. I termini come castello richiedono che tutte le operazioni di trasformazione avvengano nell'area citata.",
+   "w": "8.6.3, Facoltative su invecchiamento, elaborazione e produzione; Facoltative su operatori e azienda",
+   "u": [
+    "V1.8.6.3-027",
+    "V1.8.6.3-028",
+    "V1.8.6.3-038",
+    "V1.8.6.3-040",
+    "V1.8.6.3-041",
+    "V1.8.6.3-042"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale indicazione deve stare nello stesso campo visivo del titolo alcolometrico effettivo e dell'origine?",
+   "o": [
+    "Il lotto di confezionamento",
+    "Il nome dell'importatore",
+    "La presenza di allergeni",
+    "La capacità del recipiente"
+   ],
+   "a": 3,
+   "e": "Per gli spumanti si aggiunge la classificazione in base al tenore zuccherino. Così si legge tutto senza girare il recipiente, in caratteri indelebili e ben distinguibili.",
+   "w": "8.6.2, Lo stesso campo visivo",
+   "u": [
+    "V1.8.6.2-009",
+    "V1.8.6.2-010",
+    "V1.8.6.2-011",
+    "V1.8.6.2-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino senza indicazione di origine può riportare in etichetta il nome di qualunque vitigno.",
+   "a": false,
+   "e": "Sono ammessi solo Merlot, Cabernet sauvignon, Cabernet franc, Syrah, Chardonnay e Sauvignon. Se si nominano due o più vitigni, insieme devono costituire il 100% delle varietà usate.",
+   "w": "8.6.3, Le varietà nei vini senza indicazione di origine",
+   "u": [
+    "V1.8.6.3-045",
+    "V1.8.6.3-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La certificazione biologica può comparire in etichetta anche se copre soltanto il lavoro in vigna.",
+   "a": false,
+   "e": "Deve coprire sia l'attività di campagna sia i processi di cantina. È volontaria e si accompagna al logo UE, al codice dell'ente certificatore e all'origine della materia prima.",
+   "w": "8.6.3, La certificazione biologica",
+   "u": [
+    "V1.8.6.3-061",
+    "V1.8.6.3-062",
+    "V1.8.6.3-063"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le indicazioni in parole si possono scrivere soltanto nella lingua del paese produttore.",
+   "a": false,
+   "e": "Si possono usare una o più lingue ufficiali dell'Unione Europea. La regola vale sia per le indicazioni obbligatorie sia per le facoltative.",
+   "w": "8.6.2, Le lingue",
+   "u": [
+    "V1.8.6.2-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La nuova OCM Vino conferma gran parte delle norme precedenti su etichettatura e confezionamento.",
+   "a": true,
+   "e": "Introduce però alcune novità su etichettatura e recipienti di DOP e IGP. Le modifiche più recenti toccano le indicazioni in etichetta, il biologico e le pratiche enologiche autorizzate.",
+   "w": "8.6, Le norme di riferimento",
+   "u": [
+    "V1.8.6-001",
+    "V1.8.6-002"
+   ]
+  }
+ ]
+}

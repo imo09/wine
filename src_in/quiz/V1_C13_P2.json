@@ -1,0 +1,447 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Procedure di servizio, decantazione e falsi miti",
+ "riga": "Il Sommelier - Cap. 13 Il servizio - Parte 2 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "13.3",
+   "titolo": "Le procedure di servizio del vino",
+   "pagine": "pp. 478-489",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Si servono prima i vini dalla complessità ridotta, dal corpo delicato, da vitigni neutri, con meno alcol, di minor tannicità e secchi, poi gli altri; non è un vincolo, e il giudice ultimo è il palato del degustatore. La bottiglia si presenta alla sinistra dell'ospite, il vino si serve da destra impugnando la bottiglia dalla base, con l'etichetta sempre visibile. Lo spumante si inclina a 45 gradi circa e si ruota dolcemente dal fondo; il vino fermo sta in verticale sul tavolo di servizio e si taglia la capsula sotto l'anello del collo. La decantazione separa i depositi dei vini con un lungo periodo di affinamento in bottiglia; il caraffamento cerca il massimo contatto con l'aria per vini importanti, sul mercato da breve tempo, che faticano a esprimere appieno il loro potenziale. Non tutti i vini reggono la decantazione: per uno molto maturo è il caso di scegliere una caraffa più stretta."
+  },
+  {
+   "ref": "13.4",
+   "titolo": "Gli errori comuni del servizio e i falsi miti",
+   "pagine": "p. 489",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Senza informazioni specifiche bisognerebbe limitare gli interventi che potrebbero peggiorare la performance del vino. Servire i rossi a temperatura ambiente è sbagliato: nessun luogo in cui si degusta è abbastanza fresco da restare entro i 18 °C, massima auspicabile per i vini più importanti e complessi. Stappare con largo anticipo non ha molto senso, perché nel collo della bottiglia lo scambio gassoso è in pratica inesistente. Se il vino fatica a rivelare profumi e mostra ancora acidità e tannini vigorosi, si può scegliere un calice più ampio, decantare se ci sono sedimenti oppure caraffare."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina il momento del servizio a un suo compito.",
+   "p": [
+    [
+     "Prima del servizio",
+     "Controllare bottiglie e temperature nella cantina del giorno"
+    ],
+    [
+     "Durante il servizio",
+     "Prendere l'ordinazione dei vini dopo aver visto i piatti scelti"
+    ],
+    [
+     "Al termine del servizio",
+     "Scaricare dall'inventario le bottiglie utilizzate"
+    ]
+   ],
+   "e": "Le mansioni si dividono in preparatorie, svolte in servizio e da fare quando la clientela ha lasciato la sala. Alcuni passaggi cambiano secondo il locale o se si è in casa.",
+   "w": "13.3, I compiti in tre momenti",
+   "u": [
+    "V1.13.3-006",
+    "V1.13.3-007",
+    "V1.13.3-009",
+    "V1.13.3-010",
+    "V1.13.3-016",
+    "V1.13.3-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi scrisse nel 1967 la guida da cui viene il «decalogo francese» sulla successione dei vini?",
+   "o": [
+    "Anthelme Brillat-Savarin",
+    "Raymond Dumay",
+    "Giovanni Della Casa",
+    "Karl F.A. Wienke"
+   ],
+   "a": 1,
+   "e": "È la «Guide du vin», la prima guida dei vini. Le sue regole sono prive di presupposti scientifici e molte hanno eccezioni significative.",
+   "w": "13.3.1, Il decalogo francese",
+   "u": [
+    "V1.13.3.1-001",
+    "V1.13.3.1-002",
+    "V1.13.3.1-004",
+    "V1.13.3.1-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per il decalogo francese i vini da servire a temperatura bassa vengono prima di quelli da servire a temperatura ambiente.",
+   "a": true,
+   "e": "La norma vale anche per i bianchi dalla spiccata acidità. Allo stesso modo i bianchi secchi precedono i rossi, i leggeri precedono i robusti e la gradazione alcolica sale gradualmente.",
+   "w": "13.3.1, Le dieci regole",
+   "u": [
+    "V1.13.3.1-010",
+    "V1.13.3.1-011",
+    "V1.13.3.1-012",
+    "V1.13.3.1-013",
+    "V1.13.3.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nelle grandi occasioni il decalogo francese consiglia di servire un solo grande vino.",
+   "a": false,
+   "e": "Per il decalogo è un errore: un grande vino va sempre accompagnato da altri prodotti della stessa categoria o rango.",
+   "w": "13.3.1, Le dieci regole",
+   "u": [
+    "V1.13.3.1-021",
+    "V1.13.3.1-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale ordine tra spumanti rispetta la scaletta per categorie?",
+   "o": [
+    "Metodo classico prima dello Charmat o Martinotti",
+    "Dosati prima di quelli privi di dosaggio",
+    "Millesimati prima degli assemblaggi multimillesimo",
+    "A pressione ridotta, come il Satèn, prima degli altri"
+   ],
+   "a": 3,
+   "e": "Le altre tre coppie vanno invertite. Vengono prima anche i bianchi dei rosé, quelli da uve bianche, quelli a spumantizzazione rapida e quelli vinificati in contenitori inerti.",
+   "w": "13.3.1, Una scaletta per categorie",
+   "u": [
+    "V1.13.3.1-037",
+    "V1.13.3.1-038",
+    "V1.13.3.1-039",
+    "V1.13.3.1-040",
+    "V1.13.3.1-041",
+    "V1.13.3.1-042",
+    "V1.13.3.1-043",
+    "V1.13.3.1-044"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il gesto alla regola di base del servizio.",
+   "p": [
+    [
+     "Presentazione della bottiglia",
+     "Alla sinistra dell'ospite"
+    ],
+    [
+     "Mescita del vino",
+     "Da destra"
+    ],
+    [
+     "Disposizione dei calici",
+     "In diagonale dalla punta del coltello più grande"
+    ],
+    [
+     "Impugnatura della bottiglia",
+     "Dalla base"
+    ]
+   ],
+   "e": "Impugnare dalla base lascia visibile l'etichetta, aiuta a gestire la mescita e riduce il rischio di gocce. Anche nel trasporto, con la base nel palmo sinistro, l'etichetta resta rivolta al cliente o alla sala.",
+   "w": "13.3.2, La presentazione e l'etichetta; L'impugnatura; Il servizio da destra; Il trasporto",
+   "u": [
+    "V1.13.3.2-002",
+    "V1.13.3.2-004",
+    "V1.13.3.2-005",
+    "V1.13.3.2-006",
+    "V1.13.3.2-007",
+    "V1.13.3.2-008",
+    "V1.13.3.2-011",
+    "V1.13.3.2-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando si passa a un'altra tipologia di vino i calici si sostituiscono con altri puliti e più adatti.",
+   "a": true,
+   "e": "Il calice deve seguire le caratteristiche dell'etichetta servita. È una delle procedure comuni, che valgono per un bianco frizzante da pochi euro come per un grande rosso evoluto.",
+   "w": "13.3.2, Il cambio dei calici; Le procedure comuni",
+   "u": [
+    "V1.13.3.2-001",
+    "V1.13.3.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Durante la decantazione, a che cosa serve la candela?",
+   "o": [
+    "A vedere il vino nel collo e fermarsi all'arrivo dei depositi",
+    "A scaldare il vino di qualche grado, per ammorbidirne i tannini",
+    "A tenere lontani dal decanter gli odori estranei della sala",
+    "A rispettare la tradizione, senza una funzione pratica"
+   ],
+   "a": 0,
+   "e": "La bottiglia si tiene tra la luce e gli occhi, appena prima del punto in cui la spalla si innesta nel collo, e il movimento è costante. Al posto della candela va bene anche un'altra fonte di luce.",
+   "w": "13.3.4, La mise en place; I passaggi della decantazione",
+   "u": [
+    "V1.13.3.4-012",
+    "V1.13.3.4-013",
+    "V1.13.3.4-025",
+    "V1.13.3.4-026",
+    "V1.13.3.4-027",
+    "V1.13.3.4-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per quali vini si effettua il caraffamento?",
+   "o": [
+    "Vini affinati a lungo in bottiglia, con un consistente deposito",
+    "Frizzanti con il fondo, nei quali il deposito è voluto",
+    "Vini importanti ma da poco sul mercato, che faticano a esprimersi",
+    "Vini molto maturi, che hanno iniziato a perdere componenti"
+   ],
+   "a": 2,
+   "e": "Il travaso è in genere più rapido e senza candela, per massimizzare il contatto con l'aria. Potrebbero trarne giovamento anche certi vini molto potenti e ricchi, come alcuni passiti o liquorosi.",
+   "w": "13.3.4, Caraffamento; Come si caraffa; Passiti, liquorosi e vini rossi",
+   "u": [
+    "V1.13.3.4-039",
+    "V1.13.3.4-040",
+    "V1.13.3.4-042",
+    "V1.13.3.4-043",
+    "V1.13.3.4-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I frizzanti con il fondo si decantano per eliminare il deposito.",
+   "a": false,
+   "e": "In questi vini il deposito è voluto e fa parte della tipologia, quindi la decantazione non è richiesta. Se invece nasce dalla scelta di non filtrare, è solo antiestetico e si può decidere se decantare o no.",
+   "w": "13.3.4, Depositi da mancata filtrazione e depositi voluti",
+   "u": [
+    "V1.13.3.4-006",
+    "V1.13.3.4-007",
+    "V1.13.3.4-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la temperatura massima auspicabile anche per i vini più importanti e complessi?",
+   "o": [
+    "16 °C",
+    "18 °C",
+    "20 °C",
+    "La temperatura ambiente"
+   ],
+   "a": 1,
+   "e": "Servire i rossi a temperatura ambiente è un luogo comune sbagliato: gli ambienti variano con clima e stagioni e chi degusta percepisce tra i 20 e i 30 °C, molto più di quanto un vino richieda.",
+   "w": "13.4, Il mito della temperatura ambiente",
+   "u": [
+    "V1.13.4-005",
+    "V1.13.4-006",
+    "V1.13.4-007",
+    "V1.13.4-008",
+    "V1.13.4-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Aprire la bottiglia con largo anticipo serve a far ossigenare il vino.",
+   "a": false,
+   "e": "Lo scambio gassoso è in pratica inesistente, perché nel collo il disco di contatto tra vino e ossigeno ha un diametro molto ridotto.",
+   "w": "13.4, Il mito della bottiglia aperta in anticipo",
+   "u": [
+    "V1.13.4-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per il vino fermo la capsula si incide sopra l'anello che si trova sul collo.",
+   "a": false,
+   "e": "Si incide sotto l'anello, per liberare del tutto il cercine ed evitare che, mentre si versa, il vino tocchi dei residui. Poi il collo si pulisce con il tovagliolo di servizio.",
+   "w": "13.3.3, I passaggi con il vino fermo",
+   "u": [
+    "V1.13.3.3-028",
+    "V1.13.3.3-029",
+    "V1.13.3.3-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La spirale dei cavatappi professionali, il «verme», prevede in genere cinque rotazioni complete.",
+   "a": true,
+   "e": "Sfruttarle tutte o fermarsi prima lo decide il sommelier, in base all'esperienza o alla lunghezza del tappo. La punta entra al centro e non deve forare il tappo dalla parte opposta, per non far cadere impurità nel vino.",
+   "w": "13.3.3, I passaggi con il vino fermo",
+   "u": [
+    "V1.13.3.3-031",
+    "V1.13.3.3-032",
+    "V1.13.3.3-033",
+    "V1.13.3.3-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si fa uscire il tappo dello spumante?",
+   "o": [
+    "Bottiglia in verticale, ruotando il tappo con decisione",
+    "Bottiglia a 45 gradi circa, ruotando il tappo stretto nel tovagliolo",
+    "Bottiglia a 45 gradi circa, ruotandola dolcemente dal fondo",
+    "Bottiglia in orizzontale, tirando il tappo con la pinza"
+   ],
+   "a": 2,
+   "e": "La mano sinistra tiene tappo e collo, la destra ruota il fondo, così il tappo esce con la massima delicatezza. Il tovagliolo si può evitare, perché il tessuto potrebbe scivolare e togliere la presa.",
+   "w": "13.3.3, I passaggi con lo spumante",
+   "u": [
+    "V1.13.3.3-015",
+    "V1.13.3.3-016",
+    "V1.13.3.3-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni passaggio del servizio dello spumante all'azione corretta.",
+   "p": [
+    [
+     "Capsula",
+     "Si incide sotto la gabbietta, o si toglie con le linguette"
+    ],
+    [
+     "Gabbietta appena tolta",
+     "Il pollice tiene il tappo assicurato alla bottiglia"
+    ],
+    [
+     "Tappo estratto",
+     "Si annusa e si mette sul piattino da portare al tavolo"
+    ],
+    [
+     "Cliente che ha scelto il vino",
+     "Assaggia per primo ed è rabboccato dopo tutti gli altri"
+    ]
+   ],
+   "e": "Prima la bottiglia si asciuga e si presenta a chi l'ha ordinata. Dopo la stappatura si pulisce il collo, il sommelier assaggia e, avuto il consenso del cliente, serve gli altri secondo le precedenze.",
+   "w": "13.3.3, I passaggi con lo spumante",
+   "u": [
+    "V1.13.3.3-012",
+    "V1.13.3.3-013",
+    "V1.13.3.3-014",
+    "V1.13.3.3-018",
+    "V1.13.3.3-019",
+    "V1.13.3.3-020",
+    "V1.13.3.3-021",
+    "V1.13.3.3-022",
+    "V1.13.3.3-023",
+    "V1.13.3.3-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni criterio di successione al vino che si serve prima.",
+   "p": [
+    [
+     "Complessità",
+     "Quello dalla complessità ridotta"
+    ],
+    [
+     "Vitigno",
+     "Quello da vitigni neutri"
+    ],
+    [
+     "Tannini",
+     "Quello di minor tannicità"
+    ],
+    [
+     "Zuccheri",
+     "Quello secco"
+    ]
+   ],
+   "e": "Gli altri due criteri sono il corpo, dal delicato al robusto, e l'alcol, dal minore al maggiore. Sono indicazioni non vincolanti, che servono a non mortificare i vini più delicati e semplici.",
+   "w": "13.3.1, Che cosa se ne può ricavare; Indicazioni, non vincoli",
+   "u": [
+    "V1.13.3.1-024",
+    "V1.13.3.1-025",
+    "V1.13.3.1-026",
+    "V1.13.3.1-028",
+    "V1.13.3.1-029",
+    "V1.13.3.1-030",
+    "V1.13.3.1-031",
+    "V1.13.3.1-032",
+    "V1.13.3.1-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni categoria all'ordine di servizio che la riguarda.",
+   "p": [
+    [
+     "Bianchi secchi fermi",
+     "Prima quelli con vinificazione in bianco, poi quelli con macerazione"
+    ],
+    [
+     "Rosé secchi fermi",
+     "Prima quelli con brevissime macerazioni, poi quelli con maggiore contatto con le bucce"
+    ],
+    [
+     "Rossi",
+     "Prima i novelli, poi quelli con vinificazione tradizionale"
+    ],
+    [
+     "Dolci",
+     "Prima quelli da vendemmia posticipata, poi quelli con muffa nobile"
+    ]
+   ],
+   "e": "In tutte e quattro le categorie i giovani precedono i più maturi o evoluti e i vini da contenitori inerti precedono quelli in legno. Bianchi e dolci da raccolta tecnologica precedono quelli da vendemmia tardiva o appassimento.",
+   "w": "13.3.1, Una scaletta per categorie",
+   "u": [
+    "V1.13.3.1-034",
+    "V1.13.3.1-045",
+    "V1.13.3.1-046",
+    "V1.13.3.1-047",
+    "V1.13.3.1-048",
+    "V1.13.3.1-051",
+    "V1.13.3.1-052",
+    "V1.13.3.1-053",
+    "V1.13.3.1-055",
+    "V1.13.3.1-056",
+    "V1.13.3.1-057",
+    "V1.13.3.1-062",
+    "V1.13.3.1-063",
+    "V1.13.3.1-064",
+    "V1.13.3.1-066"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quale episodio sembra risalire il detto «servire alla traditora»?",
+   "o": [
+    "Al veleno nascosto in un anello durante un banchetto romano",
+    "A una regola del «Galateo» di Giovanni Della Casa",
+    "A un pranzo raccontato da Brillat-Savarin nel 1825",
+    "All'Ultima Cena, con Giuda che serve il vino a Gesù da sinistra"
+   ],
+   "a": 3,
+   "e": "Per molte persone superstiziose il vino servito dalla sinistra del commensale è presagio di sciagura. Anche per questo servire da destra sembra avere motivazioni storiche.",
+   "w": "13.3.2, La sinistra che porta sciagura; Leggende e riti scaramantici a proposito del servizio del vino",
+   "u": [
+    "V1.13.3.2-014",
+    "V1.13.3.2-015",
+    "V1.13.3.2-016",
+    "V1.13.3.2-017",
+    "V1.13.3.2-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella decantazione, che cosa si fa con il primo sorso versato nel calice per l'assaggio?",
+   "o": [
+    "Si assaggia subito, poi si getta nel secchiello",
+    "Si esamina solo all'olfatto, poi serve ad avvinare la caraffa",
+    "Si offre al cliente, che dà il suo consenso alla decantazione",
+    "Si osserva alla candela, poi si rimette in bottiglia"
+   ],
+   "a": 1,
+   "e": "Avvinata, la caraffa è pronta ad accogliere il vino. Solo dopo si versa altro vino nello stesso calice e si passa all'analisi gusto-olfattiva.",
+   "w": "13.3.4, I passaggi della decantazione",
+   "u": [
+    "V1.13.3.4-020",
+    "V1.13.3.4-021",
+    "V1.13.3.4-022",
+    "V1.13.3.4-023"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Intensità, descrittori e profumi primari, secondari e terziari",
+ "riga": "La Degustazione, vol. 2 - Cap. 3 L'olfatto - Parte 2 di 3 - Lezione L06 Olfatto",
+ "argomenti": [
+  {
+   "ref": "3.4",
+   "titolo": "Intensità",
+   "pagine": "p. 73",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'intensità è la quantità, la forza, la potenza del profumo per via ortonasale. Si valuta con il calice fermo, dopo la consistenza/fluidità, attendendo un momento che il vino si stabilizzi. Comprende tutte le possibili espressioni, talvolta non positive. I livelli sono tre: moderatamente intenso (lieve e contenuto), intenso (deciso, netto, pieno), molto intenso (particolare e massima potenza, non così frequente)."
+  },
+  {
+   "ref": "3.5",
+   "titolo": "Descrittori",
+   "pagine": "pp. 74-78",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento le note chimiche.",
+   "ricordare": "Si indicano dapprima le famiglie, dalle più intense alle più delicate, poi il dettaglio dei descrittori: un generico fruttato, se non viene specificato meglio, non esprime nulla. Aromatico è esaustivo e riguarda i profumi e/o gli aromi primari, propri di pochissime varietà; varietale rimanda al vitigno di origine. Fragrante si identifica solo per via nasale diretta. Il fruttato è legato maggiormente agli esteri, il floreale soprattutto a terpeni ed esteri, l'empireumatico perlopiù ai fenoli ed è spesso originato dalla permanenza in barrique. Non tutti i sentori devono per forza appartenere a una famiglia."
+  },
+  {
+   "ref": "3.6",
+   "titolo": "Profumi/aromi primari, secondari e terziari",
+   "pagine": "pp. 80-85",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "fuori scheda ma utile.",
+   "ricordare": "La suddivisione per epoca di formazione distingue i primari, già percepibili nell'uva solo in alcune varietà; i secondari, nati durante le fasi produttive; i terziari, dell'evoluzione, che non tutti i vini possono esprimere. Nella maggior parte dei vini i più riscontrabili sono i secondari. Il pepe bianco è legato all'eugenolo ceduto dalla botte, il pepe nero solitamente al rotundone, gli idrocarburi alle molecole definite TDN. La scheda analitico-descrittiva dell'AIS prevede invece la descrizione per famiglie di appartenenza."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Come si rileva l'intensità olfattiva?",
+   "o": [
+    "Roteando a lungo il calice e annusando più volte di seguito",
+    "Con il calice fermo al naso e un'inspirazione decisa",
+    "Con un sorso masticato ed espirato a bocca chiusa",
+    "Annusando il calice vuoto, subito dopo l'assaggio"
+   ],
+   "a": 1,
+   "e": "Prima si aspetta un momento che il vino si stabilizzi dopo la roteazione. Intanto le molecole passano alla fase gassosa e saturano lo spazio di testa.",
+   "w": "3.4, Il gesto; Quando si valuta",
+   "u": [
+    "V2.3.4-002",
+    "V2.3.4-005",
+    "V2.3.4-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'intensità olfattiva misura solo i profumi positivi.",
+   "a": false,
+   "e": "Comprende tutte le possibili espressioni, talvolta non positive. Dà conto di quantità, forza e potenza del profumo colto per via ortonasale.",
+   "w": "3.4, Che cosa misura; Che cosa comprende",
+   "u": [
+    "V2.3.4-001",
+    "V2.3.4-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "«Molto intenso» è un profumo che si avverte già avvicinando il calice al naso.",
+   "a": true,
+   "e": "Indica una particolare e massima potenza. È una caratteristica non così frequente, propria di categorie di vini con spiccata espressività.",
+   "w": "3.4, La scala",
+   "u": [
+    "V2.3.4-012",
+    "V2.3.4-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale ordine il degustatore indica le famiglie di descrittori?",
+   "o": [
+    "In ordine alfabetico",
+    "Dalle più delicate alle più intense",
+    "Dalle più intense alle più delicate",
+    "Partendo sempre dal fruttato"
+   ],
+   "a": 2,
+   "e": "Si segue l'ordine con cui le famiglie sono state identificate nel vino. Se prima viene il floreale, poi il fruttato e il vegetale, è probabile che i vitigni siano ricchi di composti terpenici.",
+   "w": "3.5, L'ordine in cui si indicano; Che cosa suggerisce l'ordine",
+   "u": [
+    "V2.3.5-005",
+    "V2.3.5-006",
+    "V2.3.5-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il termine «aromatico» è esaustivo da solo, mentre «fruttato» va precisato.",
+   "a": true,
+   "e": "Aromatico indica una precisa caratteristica. Un generico fruttato, invece, non esprime nulla finché non si dice quale frutto si riconosce.",
+   "w": "3.5, Dalla famiglia al dettaglio; L'esempio del fruttato",
+   "u": [
+    "V2.3.5-012",
+    "V2.3.5-013",
+    "V2.3.5-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la definizione agli esempi che il testo riporta.",
+   "p": [
+    [
+     "Varietale",
+     "Marasca nel sangiovese, bosso nel sauvignon"
+    ],
+    [
+     "Pasticceria/panificazione",
+     "Pasta frolla, dessert e pasticcini alla crema"
+    ],
+    [
+     "Empireumatico",
+     "Catrame, come sfumatura, nei grandi Nebbiolo di Langa"
+    ],
+    [
+     "Altri riconoscimenti",
+     "Burro, cuoio o pellame"
+    ]
+   ],
+   "e": "Le famiglie riuniscono riconoscimenti omogenei per origine. Un sentore riconoscibile, però, non deve per forza appartenere a una famiglia.",
+   "w": "3.5, Le famiglie; Varietale; Pasticceria/panificazione; Empireumatico legato a vitigni e areali; Altri riconoscimenti",
+   "u": [
+    "V2.3.5-003",
+    "V2.3.5-028",
+    "V2.3.5-029",
+    "V2.3.5-062",
+    "V2.3.5-079",
+    "V2.3.5-081",
+    "V2.3.5-083",
+    "V2.3.5-084"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica il descrittore «fragrante» nella scheda AIS?",
+   "o": [
+    "Un profumo con particolare freschezza e intensità",
+    "Un profumo dolce di prodotti da forno e di crema",
+    "Una nota di tostatura generata dalla combustione del legno",
+    "Un profumo che si coglie solo per via retronasale, in bocca"
+   ],
+   "a": 0,
+   "e": "Si applica soprattutto a frutta appena raccolta o a fiori appena recisi e si identifica solo per via nasale diretta. Può trovarsi nei vini giovani, come carattere di pregio.",
+   "w": "3.5, Fragrante; Quando si usa fragrante",
+   "u": [
+    "V2.3.5-048",
+    "V2.3.5-049",
+    "V2.3.5-050",
+    "V2.3.5-052",
+    "V2.3.5-053",
+    "V2.3.5-054"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le note che ricordano composti chimici, come solventi e smalti, sono sempre un difetto.",
+   "a": false,
+   "e": "Se sono gradevoli e ben integrate accrescono la complessità dei vini strutturati evoluti. Se invece dominano, vanno intese meno positivamente.",
+   "w": "3.5, Odori che ricordano composti chimici; Gradevoli o dominanti",
+   "u": [
+    "V2.3.5-093",
+    "V2.3.5-098",
+    "V2.3.5-099"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali vini si trovano i profumi primari?",
+   "o": [
+    "In tutti i vini giovani, qualunque sia il vitigno",
+    "Solo nei vini evoluti, dopo anni di bottiglia",
+    "Solo nei vini maturati in botti di legno nuovo",
+    "Solo in quelli di poche varietà, come i moscati"
+   ],
+   "a": 3,
+   "e": "Sono profumi che si percepiscono già annusando o masticando l'uva. Caratterizzano poi il vino in tutto il suo percorso, dalla gioventù all'evoluzione.",
+   "w": "3.6, Primari: che cosa sono; Le varietà aromatiche; Primari: come si presentano",
+   "u": [
+    "V2.3.6-011",
+    "V2.3.6-012",
+    "V2.3.6-014",
+    "V2.3.6-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il profumo secondario alla sua origine.",
+   "p": [
+    [
+     "Pepe nero",
+     "Di solito il rotundone, per esempio nel Syrah"
+    ],
+    [
+     "Burro",
+     "Fermentazione malolattica"
+    ],
+    [
+     "Zafferano",
+     "Azione larvata della botrite"
+    ],
+    [
+     "Vaniglia",
+     "Rovere, soprattutto se nuovo"
+    ]
+   ],
+   "e": "I profumi secondari nascono durante le fasi produttive. Sono la maggior parte di quelli normalmente percepiti in un vino.",
+   "w": "3.6, Secondari: che cosa sono; Prima e dopo la fermentazione; Secondari: come si presentano; Le molecole del pepe; Lo zafferano",
+   "u": [
+    "V2.3.6-023",
+    "V2.3.6-025",
+    "V2.3.6-036",
+    "V2.3.6-039",
+    "V2.3.6-041",
+    "V2.3.6-043",
+    "V2.3.6-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quali molecole si devono le sfumature di idrocarburi nei vini da riesling?",
+   "o": [
+    "Al rotundone, molecola del gruppo degli isoprenoidi",
+    "Ai TDN, nati dalla degradazione dei carotenoidi",
+    "All'eugenolo, ceduto al vino dal legno della botte",
+    "Agli esteri isoamilici della macerazione carbonica"
+   ],
+   "a": 1,
+   "e": "I TDN sono norisoprenoidi e danno sfumature terziarie. Sono già negli acini, ma per esprimersi richiedono tempo e la componente acida del vino.",
+   "w": "3.6, Gli idrocarburi",
+   "u": [
+    "V2.3.6-055",
+    "V2.3.6-056",
+    "V2.3.6-057",
+    "V2.3.6-058"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini aromatizzati buona parte della componente odorosa viene da molecole estranee all'uva.",
+   "a": true,
+   "e": "Sono molecole esogene, portate dall'aggiunta di spezie, erbe, bacche, cortecce, frutti e altro. Danno al vino un significativo impatto olfattivo.",
+   "w": "3.6, I vini aromatizzati",
+   "u": [
+    "V2.3.6-067",
+    "V2.3.6-068",
+    "V2.3.6-069",
+    "V2.3.6-070"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come vanno descritti i riconoscimenti secondo la scheda analitico-descrittiva dell'AIS?",
+   "o": [
+    "Per classe chimica, come terpeni ed esteri",
+    "Per epoca di formazione, dai primari ai terziari",
+    "Attraverso le famiglie di appartenenza",
+    "Con il solo nome del vitigno di origine"
+   ],
+   "a": 2,
+   "e": "La suddivisione per momenti di formazione si cita più raramente, ma aiuta a definire lo stato evolutivo. Quella per classe chimica è il criterio scientifico, legato all'ambito enologico.",
+   "w": "3.6, Modi diversi di raccontare; Il criterio scientifico; Che cosa prevede la scheda",
+   "u": [
+    "V2.3.6-002",
+    "V2.3.6-003",
+    "V2.3.6-004",
+    "V2.3.6-006",
+    "V2.3.6-008",
+    "V2.3.6-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo speziato è forse la sensazione più facile da riconoscere.",
+   "a": true,
+   "e": "In cucina usiamo le spezie proprio perché vogliamo sentirne l'odore o l'aroma. Il riconoscimento diventa così quasi istintivo, mentre i profumi dei fiori sono i meno memorizzati.",
+   "w": "3.5, Floreale; Speziato",
+   "u": [
+    "V2.3.5-055",
+    "V2.3.5-056",
+    "V2.3.5-057",
+    "V2.3.5-058",
+    "V2.3.5-036"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la famiglia ai composti a cui è legata.",
+   "p": [
+    [
+     "Fruttato",
+     "Maggiormente esteri"
+    ],
+    [
+     "Floreale",
+     "Soprattutto terpeni ed esteri"
+    ],
+    [
+     "Vegetale di erba, fieno e foglie",
+     "Alcuni terpeni, alcoli, pirazine, furani e aldeidi"
+    ],
+    [
+     "Empireumatico",
+     "Perlopiù fenoli"
+    ]
+   ],
+   "e": "Nel fruttato concorrono anche terpeni, aldeidi, chetoni, furani e fenoli. Ai fenoli si legano cenere, braci, legno tostato e fumo di tabacco.",
+   "w": "3.5, Fruttato; Origine e composti del floreale; Vegetale; Empireumatico",
+   "u": [
+    "V2.3.5-033",
+    "V2.3.5-034",
+    "V2.3.5-043",
+    "V2.3.5-045",
+    "V2.3.5-073"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che differenza c'è tra «aromatico» e «varietale»?",
+   "o": [
+    "Nessuna, sono due sinonimi per indicare i profumi dell'uva",
+    "Aromatico riguarda i profumi del legno, varietale quelli della fermentazione",
+    "Aromatico si può dire di tutti i vitigni, varietale solo di pochissimi",
+    "Aromatico rimanda ai profumi dell'uva, varietale ai marcatori del vitigno"
+   ],
+   "a": 3,
+   "e": "Le varietà aromatiche sono pochissime. I profumi varietali si citano invece con la famiglia e il descrittore, a cui si aggiunge il termine «varietale».",
+   "w": "3.5, Aromatico; Varietale; Come si esprime il varietale",
+   "u": [
+    "V2.3.5-018",
+    "V2.3.5-019",
+    "V2.3.5-024",
+    "V2.3.5-025",
+    "V2.3.5-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un passito ha all'olfatto un impatto deciso, netto e pieno. Quale termine si usa?",
+   "o": [
+    "Intenso",
+    "Moderatamente intenso",
+    "Molto intenso",
+    "Fragrante"
+   ],
+   "a": 0,
+   "e": "Con moderatamente intenso l'impatto sarebbe lieve e contenuto. L'intenso si riscontra anche in vini maturati in legno, da uve aromatiche, vendemmie tardive e fortificati.",
+   "w": "3.4, La scala",
+   "u": [
+    "V2.3.4-008",
+    "V2.3.4-009",
+    "V2.3.4-010",
+    "V2.3.4-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali vini è più frequente il richiamo al pane in lievitazione?",
+   "o": [
+    "Nei rossi maturati a lungo in barrique nuove",
+    "Negli spumanti rifermentati in autoclave",
+    "Nei passiti ottenuti da uve con muffa nobile",
+    "Nei vini da vecchie vigne di riesling del Nord Europa"
+   ],
+   "a": 1,
+   "e": "È un sentore legato al lievito, frequente anche negli spumanti con brevi maturazioni sui lieviti. Nei vini fermi si riconosce occasionalmente, per esempio in quelli semplici degustati poco dopo la fermentazione.",
+   "w": "3.5, Il legame con il lievito; Il pane in lievitazione",
+   "u": [
+    "V2.3.5-065",
+    "V2.3.5-066",
+    "V2.3.5-067",
+    "V2.3.5-068"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini bianchi il richiamo è solitamente a fiori rossi o viola.",
+   "a": false,
+   "e": "Di solito i bianchi ricordano fiori dai petali chiari, bianchi o gialli. I fiori più scuri, rossi o viola, si ritrovano nei vini rossi.",
+   "w": "3.5, Fiori chiari e fiori scuri",
+   "u": [
+    "V2.3.5-040",
+    "V2.3.5-041"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tutti i vini, con il tempo, arrivano a esprimere profumi terziari.",
+   "a": false,
+   "e": "I terziari sono i profumi dell'evoluzione, ma non tutti i vini possono esprimerli. Per la maggior parte nascono in una lunga permanenza in ambiente ossido-riduttivo, come la bottiglia.",
+   "w": "3.6, Terziari: che cosa sono; Come nascono i terziari",
+   "u": [
+    "V2.3.6-046",
+    "V2.3.6-047",
+    "V2.3.6-048",
+    "V2.3.6-049"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "v1-c05-s4": [
+  {"k": "Norma di riferimento", "da": 0, "a": 61, "etichetta": true},
+  {"k": "Sovrappressioni", "da": 62, "a": 123, "etichetta": false},
+  {"k": "Spumante", "da": 124, "a": 245, "etichetta": true},
+  {"k": "Spumante di qualità", "da": 246, "a": 312, "etichetta": true},
+  {"k": "Tipo aromatico", "da": 313, "a": 377, "etichetta": true},
+  {"k": "Gassificato", "da": 378, "a": 453, "etichetta": true},
+  {"k": "Frizzante", "da": 454, "a": 546, "etichetta": true}
+ ],
+ "v1-p5-1": [
+  {"k": "Spumanti dolci", "da": 0, "a": 99, "etichetta": true},
+  {"k": "Autoclave (Charmat-Martinotti)", "da": 100, "a": 194, "etichetta": true},
+  {"k": "Metodo classico", "da": 195, "a": 250, "etichetta": true},
+  {"k": "Chardonnay", "da": 251, "a": 336, "etichetta": true},
+  {"k": "Pinot nero", "da": 337, "a": 406, "etichetta": true},
+  {"k": "Pinot meunier", "da": 407, "a": 542, "etichetta": true}
+ ],
+ "v1-p5-2": [
+  {"k": "1865", "da": 0, "a": 59, "etichetta": true},
+  {"k": "Antonio Carpenè", "da": 60, "a": 138, "etichetta": true},
+  {"k": "1902", "da": 139, "a": 205, "etichetta": true},
+  {"k": "1975", "da": 206, "a": 249, "etichetta": true},
+  {"k": "1996", "da": 250, "a": 372, "etichetta": true},
+  {"k": "2009", "da": 373, "a": 405, "etichetta": true}
+ ],
+ "v1-p5-3": [
+  {"k": "Primo produttore", "da": 0, "a": 79, "etichetta": false},
+  {"k": "Vitigni", "da": 80, "a": 189, "etichetta": false},
+  {"k": "Propulsori", "da": 190, "a": 306, "etichetta": false},
+  {"k": "Export", "da": 307, "a": 441, "etichetta": false}
+ ],
+ "v1-p5-4-6": [
+  {"k": "Sequenza", "da": 0, "a": 126, "etichetta": true},
+  {"k": "Cuvée di testa", "da": 127, "a": 190, "etichetta": true},
+  {"k": "Zucchero e pressione", "da": 191, "a": 296, "etichetta": true},
+  {"k": "Presa di spuma", "da": 297, "a": 402, "etichetta": true},
+  {"k": "Spoglie dei lieviti", "da": 403, "a": 546, "etichetta": false},
+  {"k": "Dosaggio", "da": 547, "a": 669, "etichetta": false}
+ ],
+ "v1-p5-5": [
+  {"k": "Tecnica", "da": 0, "a": 196, "etichetta": true},
+  {"k": "Unica fermentazione primaria", "da": 197, "a": 279, "etichetta": true},
+  {"k": "Senza filtrazione, dosaggio", "da": 280, "a": 331, "etichetta": false},
+  {"k": "Torbidità", "da": 332, "a": 440, "etichetta": false},
+  {"k": "Nome", "da": 441, "a": 475, "etichetta": false},
+  {"k": "Prime testimonianze scritte", "da": 476, "a": 524, "etichetta": true},
+  {"k": "Italia", "da": 525, "a": 565, "etichetta": true}
+ ],
+ "v1-p5-6": [
+  {"k": "Uso originario", "da": 0, "a": 113, "etichetta": false},
+  {"k": "18 maggio 1994", "da": 114, "a": 188, "etichetta": true},
+  {"k": "Norma", "da": 189, "a": 218, "etichetta": true},
+  {"k": "Regole", "da": 219, "a": 480, "etichetta": true},
+  {"k": "Produzione", "da": 481, "a": 532, "etichetta": false}
+ ],
+ "v1-p5-7": [
+  {"k": "Metodo", "da": 0, "a": 91, "etichetta": true},
+  {"k": "Tempi", "da": 92, "a": 220, "etichetta": true},
+  {"k": "Fasi isobariche", "da": 221, "a": 299, "etichetta": false},
+  {"k": "Date", "da": 300, "a": 418, "etichetta": true},
+  {"k": "Moscato d'Asti", "da": 419, "a": 503, "etichetta": true},
+  {"k": "Asti", "da": 504, "a": 577, "etichetta": true}
+ ],
+ "v1-p5-8": [
+  {"k": "Frizzanti naturali", "da": 0, "a": 198, "etichetta": true},
+  {"k": "Gassificati", "da": 199, "a": 349, "etichetta": true}
+ ]
+}

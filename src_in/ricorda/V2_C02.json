@@ -1,0 +1,47 @@
+{
+ "v2-c02-s4": [
+  {"k": "Vista", "da": 0, "a": 105, "etichetta": false},
+  {"k": "Coni e bastoncelli", "da": 106, "a": 394, "etichetta": false},
+  {"k": "Tipi di coni", "da": 395, "a": 488, "etichetta": false},
+  {"k": "Colori visibili", "da": 489, "a": 567, "etichetta": false},
+  {"k": "Percezione visiva", "da": 568, "a": 828, "etichetta": false}
+ ],
+ "v2-p2-1": [
+  {"k": "Aspetto", "da": 0, "a": 113, "etichetta": false},
+  {"k": "Luce ideale", "da": 114, "a": 226, "etichetta": false},
+  {"k": "Raggio luminoso", "da": 227, "a": 447, "etichetta": false},
+  {"k": "Enoscopio", "da": 448, "a": 612, "etichetta": false},
+  {"k": "Sfondo", "da": 613, "a": 701, "etichetta": false}
+ ],
+ "v2-p2-2": [
+  {"k": "Limpidezza", "da": 0, "a": 122, "etichetta": false},
+  {"k": "Scala", "da": 123, "a": 203, "etichetta": false},
+  {"k": "Impurità", "da": 204, "a": 282, "etichetta": false},
+  {"k": "Velatura", "da": 283, "a": 430, "etichetta": false},
+  {"k": "Luminosità e trasparenza", "da": 431, "a": 575, "etichetta": false},
+  {"k": "Brillantezza", "da": 576, "a": 694, "etichetta": false}
+ ],
+ "v2-p2-3-3": [
+  {"k": "Polifenoli", "da": 0, "a": 110, "etichetta": false},
+  {"k": "Cuore e bordo", "da": 111, "a": 270, "etichetta": false},
+  {"k": "Ordine dell'analisi", "da": 271, "a": 380, "etichetta": false},
+  {"k": "Gialli, rosa, rossi", "da": 381, "a": 555, "etichetta": false},
+  {"k": "Mancanza di vivacità", "da": 556, "a": 655, "etichetta": false},
+  {"k": "Lettura del colore", "da": 656, "a": 781, "etichetta": false}
+ ],
+ "v2-p2-4": [
+  {"k": "Definizione", "da": 0, "a": 134, "etichetta": false},
+  {"k": "Termini", "da": 135, "a": 333, "etichetta": false},
+  {"k": "Viscosità e zuccheri", "da": 334, "a": 505, "etichetta": false},
+  {"k": "Effetto Marangoni", "da": 506, "a": 764, "etichetta": false}
+ ],
+ "v2-p2-5": [
+  {"k": "Niente consistenza", "da": 0, "a": 185, "etichetta": false},
+  {"k": "Bollicine e catenelle", "da": 186, "a": 390, "etichetta": false},
+  {"k": "Numero delle catenelle", "da": 391, "a": 453, "etichetta": true},
+  {"k": "Velocità di ascesa", "da": 454, "a": 495, "etichetta": true},
+  {"k": "Grana", "da": 496, "a": 537, "etichetta": true},
+  {"k": "Persistenza", "da": 538, "a": 623, "etichetta": true},
+  {"k": "Limite", "da": 624, "a": 726, "etichetta": false}
+ ]
+}

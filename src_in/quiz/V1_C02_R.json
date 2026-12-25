@@ -1,0 +1,731 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - La vigna",
+ "riga": "Il Sommelier, vol. 1 - Cap. 2 La vigna - Parti P1-P4 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: il vigneto come ecosistema",
+   "pagine": "pp. 33-34",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La vigna è un ecosistema in cui vitigno, caratteristiche del suolo, organismi utili e dannosi e microclima devono interagire alla perfezione, grazie alle tecniche colturali. Terroir vitivinicolo (risoluzione OIV/Viti 333/2010): concetto riferito a un'area in cui le interazioni tra un luogo fisico e biologico identificabile e le pratiche vitivinicole applicate sviluppano un sapere collettivo e danno caratteristiche distintive ai prodotti originari. Cru: zona molto ristretta in cui la combinazione di clima, terreno e varietà determina la peculiarità della produzione. Nella maggior parte dei paesi europei il terroir si esplicita nella Denominazione di Origine Protetta, nei paesi viticoli extraeuropei le maggiori attenzioni vanno al vitigno (varietalism). I fattori della qualità sono di quattro gruppi: pianta, fattori climatici, terreno, tecniche colturali."
+  },
+  {
+   "ref": "2.1",
+   "titolo": "La pianta: varietà e portainnesto",
+   "pagine": "pp. 35-36",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria la definizione di vitigno autoctono e gli esempi.",
+   "ricordare": "Vitigno autoctono italico, o vitigno italico (legge del 12/12/2016 n. 238, articolo 6): appartiene alla specie Vitis vinifera, ne è dimostrata l'origine esclusiva in Italia ed è presente in aree geografiche delimitate del territorio nazionale. In senso più ampio: vitigno coltivato da molto tempo, almeno alcuni decenni, in un determinato territorio. Esempi di autoctoni: albana, schiava, grignolino, croatina, fiano, brachetto, barbera, nebbiolo. La vite di oggi è formata da marza (porzione di tralcio di 1-2 gemme della varietà di V. vinifera scelta) e piede, o portainnesto, derivato in genere dalle specie nordamericane; si innesta per evitare i danni della fillossera. Un clone è un gruppo di individui geneticamente identici. Pinot nero e, ancora di più, nebbiolo sono esempi di vitigni molto più esigenti di altri."
+  },
+  {
+   "ref": "2.2",
+   "titolo": "L'ambiente pedoclimatico",
+   "pagine": "pp. 36-44",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria i numeri; da capire come ogni fattore cambia l'uva.",
+   "ricordare": "Freddo: la V. vinifera resiste bene fino a -18 °C in inverno; in primavera la resistenza arriva fino a -10 °C con la gemma cotonosa e scende rapidamente a -2 °C a germogliamento avviato, con 1-2 foglie aperte. Fasce migliori: tra il 30° e il 50° parallelo nell'emisfero boreale, tra il 25° e il 40° in quello australe; in termini di temperatura media annua, indicazione più corretta, la viticoltura di qualità va dalle aree con 10 °C a quelle con 20 °C. Altitudine: la temperatura diminuisce di circa 1 °C ogni 170 m. La vite svolge l'attività vegetativa tra i 10 e i 35 °C, con optimum di attività fotosintetica tra 24-28 °C. Tessitura: scheletro > 2 mm, sabbia 0,02-2 mm, limo 0,002-0,02 mm, argilla 0,0002-0,002 mm; i terreni migliori sono a medio impasto, o franchi. Per le produzioni di qualità la vite predilige terreni piuttosto poveri, che inducono un parziale stress idrico nella fase di maturazione."
+  },
+  {
+   "ref": "2.3",
+   "titolo": "Le tecniche colturali",
+   "pagine": "pp. 44-53",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria; 2.3.5 da capire.",
+   "ricordare": "Portainnesti: Vitis berlandieri x Vitis riparia in genere più adatti a terreni calcarei, argillosi, profondi e freschi; Vitis berlandieri x Vitis rupestris a terreni magri, calcarei e tendenzialmente siccitosi. Densità d'impianto: oggi, in molte aree viticole italiane, da 3500 a 5000 piante/ha, con un minimo di 3300 viti/ha in molti disciplinari di vini a DOP, a partire dal 2010; le alte densità, da sole, non sono sufficienti a garantire alta qualità. Filari: girapoggio secondo le curve di livello, cavalcapoggio con direzione est-ovest, rittochino secondo la linea di massima pendenza e in genere con direzione nord-sud. Potatura secca in inverno, potatura verde durante la stagione vegetativa; corta con speroni di 1-3 gemme, lunga con un tralcio di 5-10 gemme, che può arrivare a 25-30, mista nel guyot. Sistemi a spalliera: i più utilizzati al mondo, con il guyot più usato in Europa e il cordone speronato più diffuso nel resto del mondo. Irrigazione artificiale: in Italia molti disciplinari di produzione ne vietano qualunque intervento, tranne quelli di soccorso."
+  },
+  {
+   "ref": "2.4",
+   "titolo": "La vendemmia",
+   "pagine": "pp. 53-55",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Vendemmia manuale: la più delicata, permette di scegliere i grappoli perfettamente maturi e di portarli in cantina in piccoli contenitori senza schiacciarli. Vendemmia meccanica: rapida e, se ben fatta, può dare un prodotto di buon livello qualitativo; in molte aree viticole italiane varietà, forma di allevamento e terreno ripido e irregolare ne rendono ancora complessa la diffusione. Il momento si decide su rapporto zuccheri/acidi, concentrazione polifenolica e aromatica, sanità dell'uva. Si preferisce anticipare un po' con zona o annata molto calde, se si vuole un vino con un buon contenuto in acidità o destinato a spumanti; si ritarda un po' per vini più strutturati, più ricchi di alcol etilico e di aromi primari. Vendemmia tardiva: posticipata di alcune settimane o mesi, con sovramaturazione nella vigna e spesso con Botrytis cinerea in forma di marciume nobile. Fruttai: nelle aree in cui l'andamento climatico rende problematico tenere a lungo l'uva sulla pianta, gli zuccheri si concentrano in questi locali, opportunamente aerati e adatti a conservare i grappoli per mesi."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Associa ogni obiettivo alla scelta di vendemmia indicata dal capitolo.",
+   "p": [
+    [
+     "Vino per spumanti, da una zona molto calda",
+     "Vendemmia un po' anticipata"
+    ],
+    [
+     "Zuccheri concentrati lasciando l'uva in vigna",
+     "Vendemmia tardiva, con sovramaturazione"
+    ],
+    [
+     "Zuccheri concentrati dove il clima ostacola la sosta sulla pianta",
+     "Conservazione nei fruttai"
+    ],
+    [
+     "Eiswein o Icewine",
+     "Raccolta in gennaio, con grappoli nel ghiaccio"
+    ]
+   ],
+   "e": "La data di vendemmia è una delle scelte che più influenzano la qualità e si decide in funzione dell'obiettivo enologico.",
+   "w": "Intro, La qualità dipende dalle scelte d'impianto - 2.4, Anticipare un po' la vendemmia; La vendemmia tardiva; I fruttai; I vini di ghiaccio",
+   "u": [
+    "V1.2.0-010",
+    "V1.2.4-025",
+    "V1.2.4-032",
+    "V1.2.4-033",
+    "V1.2.4-035",
+    "V1.2.4-036",
+    "V1.2.4-037",
+    "V1.2.4-038",
+    "V1.2.4-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In California l'attenzione maggiore va al vitigno, in un paese europeo alla DOP. Quale lettura dà il capitolo?",
+   "o": [
+    "Sono due modi diversi di indicare la stessa cosa, cioè il clone coltivato",
+    "La prima impostazione è il varietalism, la seconda esplicita il terroir",
+    "La prima indica sempre un cru, la seconda una zonazione",
+    "La prima segue la legge n. 238 del 2016, la seconda l'OIV"
+   ],
+   "a": 1,
+   "e": "Nella maggior parte dei paesi europei il terroir vitivinicolo si esplicita nella Denominazione di Origine Protetta; nei paesi viticoli extraeuropei le maggiori attenzioni vanno al vitigno.",
+   "w": "Intro, Il terroir nei paesi europei; Il vitigno nei paesi extraeuropei",
+   "u": [
+    "V1.2.0-017",
+    "V1.2.0-018",
+    "V1.2.0-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Mettendo insieme i paragrafi 2.1, 2.2.4 e 2.3.1, quali funzioni ha il portainnesto?",
+   "o": [
+    "Dà colore e aromi all'uva, decide la data di vendemmia e protegge dal freddo",
+    "Difende dalla Botrytis, regola la densità d'impianto e sostituisce la potatura verde",
+    "Evita i danni della fillossera, adatta la pianta al terreno e ne determina il vigore",
+    "Determina la varietà del vino, il clone coltivato e il numero di gemme da lasciare"
+   ],
+   "a": 2,
+   "e": "Il piede deriva in genere da specie nordamericane e va scelto in base al terreno. Con il vigore incide anche sullo sviluppo della chioma e quindi sull'ombreggiamento dell'uva.",
+   "w": "2.1, Le due parti della pianta; Perché si innesta - 2.2.4, Il portainnesto - 2.3.1, Perché è fondamentale",
+   "u": [
+    "V1.2.1-016",
+    "V1.2.1-017",
+    "V1.2.2.4-019",
+    "V1.2.2.4-020",
+    "V1.2.3.1-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vigneti vicini di sangiovese, con lo stesso terreno e la stessa gestione, danno grappoli di forma diversa e accumulano zucchero in modo diverso. Quale spiegazione offre il capitolo?",
+   "o": [
+    "Possono avere cloni diversi della stessa varietà",
+    "Uno dei due è per forza una vite franca, non innestata",
+    "Il sangiovese cambia forma del grappolo ogni anno",
+    "Uno dei due vigneti è stato zonato e l'altro no"
+   ],
+   "a": 0,
+   "e": "Ogni clone ha caratteristiche specifiche di fertilità, forma e dimensione di grappolo e acino, accumulo di zucchero e di sostanze coloranti e aromatiche. Quelli di sangiovese iscritti al Registro Nazionale sono 130.",
+   "w": "2.1, Che cos'è un clone; Quanti cloni",
+   "u": [
+    "V1.2.1-028",
+    "V1.2.1-029",
+    "V1.2.1-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la legge n. 238 del 2016 è autoctono italico ogni vitigno coltivato da almeno alcuni decenni in un territorio.",
+   "a": false,
+   "e": "Questa è l'accezione più ampia, che si sta affermando. La legge chiede l'origine esclusiva dimostrata in Italia e la presenza in aree geografiche delimitate del territorio nazionale.",
+   "w": "2.1, La definizione di legge; L'accezione più ampia",
+   "u": [
+    "V1.2.1-040",
+    "V1.2.1-041",
+    "V1.2.1-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale spiegazione dà il capitolo al fatto che il nebbiolo esprime tutta la sua personalità quasi soltanto in Piemonte e in Valtellina?",
+   "o": [
+    "Non si può innestare su un portainnesto di origine nordamericana resistente",
+    "Ha pochissimi cloni e nessuno resiste al freddo",
+    "È un vitigno internazionale di origine meno certa",
+    "È molto esigente: gli serve la giusta combinazione di fattori ambientali"
+   ],
+   "a": 3,
+   "e": "Una varietà esprime tutte le sue peculiarità solo se i fattori ambientali si combinano nel modo giusto, e questo vale soprattutto per le più esigenti, come nebbiolo e pinot nero.",
+   "w": "2.1, I vitigni più esigenti - 2.2, La giusta combinazione",
+   "u": [
+    "V1.2.1-010",
+    "V1.2.1-011",
+    "V1.2.2-005",
+    "V1.2.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una gelata a -15 °C arriva in pieno inverno, una a -3 °C in primavera, con germogli di 20-30 cm. Quale è più pericolosa?",
+   "o": [
+    "L'invernale, perché -15 °C è molto più basso di -3 °C",
+    "La primaverile, perché sotto -2,5 °C è colpito oltre il 90% dei germogli",
+    "Nessuna delle due, perché in ogni stagione la vite resiste bene fino a -18 °C",
+    "Entrambe allo stesso modo, perché conta solo la durata del gelo"
+   ],
+   "a": 1,
+   "e": "D'inverno la V. vinifera resiste bene fino a -18 °C. In primavera la resistenza dipende dallo stadio vegetativo: con 1-2 foglie aperte è già scesa a -2 °C.",
+   "w": "2.2.1, La resistenza al freddo invernale; La resistenza alle gelate primaverili",
+   "u": [
+    "V1.2.2.1-005",
+    "V1.2.2.1-007",
+    "V1.2.2.1-009",
+    "V1.2.2.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con i cambiamenti climatici alcune zone meridionali diventano troppo calde, mentre dall'Inghilterra del Sud cominciano ad arrivare risultati interessanti.",
+   "a": true,
+   "e": "Nell'ultimo millennio la viticoltura europea si era sviluppata soprattutto a cavallo del 45° parallelo.",
+   "w": "2.2.1, Il 45° parallelo e i cambiamenti climatici",
+   "u": [
+    "V1.2.2.1-017",
+    "V1.2.2.1-018",
+    "V1.2.2.1-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con l'aumento delle temperature la viticoltura si sposta anche verso l'alta collina e la montagna. Che cosa trova la vite più in alto?",
+   "o": [
+    "Medie più basse e maggiore escursione termica, ma in genere meno acqua",
+    "Più acqua disponibile, ma anche più ristagni di umidità e più gelate tardive",
+    "Temperature più alte e lavori più facili da meccanizzare",
+    "Suoli più ricchi e una fotosintesi attiva oltre i 35 °C"
+   ],
+   "a": 0,
+   "e": "La temperatura scende di circa 1 °C ogni 170 m e questo aiuta a salvaguardare l'acidità. Sui pendii montani, però, quasi tutte le operazioni si fanno a mano.",
+   "w": "2.2.2, Le condizioni dei pendii montani; Di quanto si raffredda l'aria - 2.2.4, L'aumento delle temperature; La scelta della quota",
+   "u": [
+    "V1.2.2.2-017",
+    "V1.2.2.2-019",
+    "V1.2.2.4-005",
+    "V1.2.2.4-006",
+    "V1.2.2.4-026",
+    "V1.2.2.4-027",
+    "V1.2.2.4-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale uso dell'irrigazione è coerente con quanto dice il capitolo?",
+   "o": [
+    "Per scorrimento nei fossi, con grandi volumi d'acqua, così da aumentare ogni anno la quantità di uva",
+    "Abbondante ogni anno, perché più acqua dà sempre uva migliore",
+    "A goccia nelle annate molto calde, per limitare lo stress e tenere in equilibrio acidi e zuccheri",
+    "Mai, perché anche un parziale stress idrico rovina la maturazione"
+   ],
+   "a": 2,
+   "e": "L'irrigazione può aiutare la qualità, ma l'eccesso idrico può dare troppa uva, di qualità più bassa e più sensibile alle malattie. In Italia molti disciplinari ammettono solo gli interventi di soccorso.",
+   "w": "2.2.3, L'irrigazione da ripensare; I limiti dell'irrigazione - 2.3.5, Dallo scorrimento alla goccia; Che cosa dicono i disciplinari; Come va vista oggi l'irrigazione",
+   "u": [
+    "V1.2.2.3-007",
+    "V1.2.2.3-009",
+    "V1.2.3.5-018",
+    "V1.2.3.5-019",
+    "V1.2.3.5-020",
+    "V1.2.3.5-021",
+    "V1.2.3.5-022",
+    "V1.2.3.5-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la scarsità d'acqua danneggia la vite, mentre un parziale stress idrico in maturazione è utile?",
+   "o": [
+    "Con poca acqua le radici assorbono zuccheri dal suolo",
+    "Il forte stress fa crescere troppi germogli, quello parziale li fa cadere",
+    "Lo stress parziale apre gli stomi e aumenta l'evapotraspirazione, quello forte li chiude solo di notte",
+    "L'uno chiude gli stomi e blocca la fotosintesi, l'altro favorisce l'accumulo nell'acino"
+   ],
+   "a": 3,
+   "e": "Lo stress eccessivo può alterare gli equilibri fisiologici della pianta. Quello parziale è indotto dai terreni piuttosto poveri, che la vite predilige per le produzioni di qualità.",
+   "w": "2.2.3, Poca acqua; L'irrigazione da ripensare - 2.2.5, Perché terreni poveri",
+   "u": [
+    "V1.2.2.3-004",
+    "V1.2.2.3-005",
+    "V1.2.2.3-008",
+    "V1.2.2.5-003",
+    "V1.2.2.5-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni problema del vigneto alla soluzione indicata dal capitolo.",
+   "p": [
+    [
+     "Grappoli troppo caldi",
+     "Gestire la chioma preservando l'ombreggiamento"
+    ],
+    [
+     "Umidità che ristagna tra i grappoli",
+     "Gestire la chioma per favorire la ventilazione"
+    ],
+    [
+     "Acqua in eccesso nel terreno",
+     "Copertura erbosa con specie esigenti in acqua"
+    ],
+    [
+     "Suolo troppo caldo, che perde acqua e sostanza organica",
+     "Copertura erbosa con specie poco competitive per l'acqua"
+    ]
+   ],
+   "e": "Il calore disturba la sintesi degli antociani e accelera il calo dell'acidità; il ristagno può favorire la Botrytis cinerea. Nella potatura verde si tolgono infatti anche le foglie che ostacolano l'aerazione dei grappoli.",
+   "w": "2.2.4, La temperatura dei grappoli; La temperatura del suolo; Le annate e le aree umide - 2.3.3, La potatura verde",
+   "u": [
+    "V1.2.2.4-012",
+    "V1.2.2.4-013",
+    "V1.2.2.4-014",
+    "V1.2.2.4-015",
+    "V1.2.2.4-016",
+    "V1.2.2.4-017",
+    "V1.2.2.4-018",
+    "V1.2.3.3-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le differenze tra un'annata e l'altra dipendono dall'andamento di pioggia, siccità, temperatura e grandinate, che cambia ogni anno.",
+   "a": true,
+   "e": "L'uomo non può modificare l'andamento generale; può agire, in modo limitato, sul microclima, cioè sulle caratteristiche climatiche proprie del vigneto.",
+   "w": "2.2.4, L'andamento meteorologico; Intervenire sul microclima",
+   "u": [
+    "V1.2.2.4-001",
+    "V1.2.2.4-002",
+    "V1.2.2.4-010",
+    "V1.2.2.4-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le zonazioni individuano le Menzioni Geografiche Aggiuntive, che in etichetta possono comparire come Unità Geografiche Aggiuntive.",
+   "a": false,
+   "e": "È il contrario: si individuano le UGA, che in etichetta possono comparire come MGA. Ognuna ha caratteristiche pedoclimatiche uniche, dalle quali è definita la qualità del prodotto.",
+   "w": "2.2.4, UGA e MGA",
+   "u": [
+    "V1.2.2.4-034",
+    "V1.2.2.4-035",
+    "V1.2.2.4-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché sui terreni argillosi si fanno arature periodiche, e con quale limite?",
+   "o": [
+    "Per aumentare la sostanza organica del suolo, ma cresce il rischio di erosione",
+    "Per arieggiare un suolo che si compatta, ma si perde sostanza organica",
+    "Per eliminare lo scheletro, ma cala l'acqua disponibile",
+    "Per interrare leguminose, ma aumenta il compattamento"
+   ],
+   "a": 1,
+   "e": "L'argilla trattiene l'acqua, ma in eccesso può causare asfissia radicale. Le lavorazioni favoriscono l'ossidazione della sostanza organica, indispensabile per la vita nel terreno.",
+   "w": "2.2.5, La tessitura e l'argilla - 2.3.5, Le arature nei terreni argillosi; Il limite delle lavorazioni",
+   "u": [
+    "V1.2.2.5-006",
+    "V1.2.2.5-007",
+    "V1.2.3.5-005",
+    "V1.2.3.5-006",
+    "V1.2.3.5-007",
+    "V1.2.3.5-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Secondo il capitolo i grandi vini nascono soltanto da terreni ricchi di calcare, come le marne.",
+   "a": false,
+   "e": "Il calcare è importante, ma grandi vini si ottengono anche da terreni quasi del tutto privi: i silicei del Nord Piemonte, i vulcanici dell'Etna, le argille silicee o la silice dei grandi cru di Sancerre.",
+   "w": "2.2.5, Con e senza calcare",
+   "u": [
+    "V1.2.2.5-029",
+    "V1.2.2.5-030",
+    "V1.2.2.5-031",
+    "V1.2.2.5-032",
+    "V1.2.2.5-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un terreno troppo sabbioso, povero di sostanza organica, quale pratica migliora il suolo e perché?",
+   "o": [
+    "Il sovescio, che favorisce l'humus e nutre la microflora utile",
+    "Le arature periodiche, che riducono il compattamento",
+    "L'irrigazione per scorrimento, che porta nutrienti con molta acqua",
+    "Il rittochino, che fa defluire l'acqua lungo la pendenza"
+   ],
+   "a": 0,
+   "e": "Si seminano e si interrano graminacee e leguminose, e la capacità di scambio del terreno migliora. La microflora compete con funghi e batteri patogeni.",
+   "w": "2.2.5, La microflora del suolo - 2.3.5, Il sovescio",
+   "u": [
+    "V1.2.2.5-039",
+    "V1.2.3.5-009",
+    "V1.2.3.5-010",
+    "V1.2.3.5-011",
+    "V1.2.3.5-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Su un versante in pendenza si vuole soprattutto contenere l'erosione. Quale combinazione è più coerente con il capitolo?",
+   "o": [
+    "Filari a rittochino e arature periodiche",
+    "Filari a rittochino, irrigazione per scorrimento e nessuna erba",
+    "Filari a girapoggio, ma con arature frequenti",
+    "Filari a girapoggio, lavorazioni minime e copertura erbacea"
+   ],
+   "a": 3,
+   "e": "Girapoggio e cavalcapoggio riducono i rischi di erosione, che il rittochino può invece favorire. Nei vigneti in forte pendenza l'erba mantenuta contiene l'erosione superficiale.",
+   "w": "2.3.2, Girapoggio e cavalcapoggio; Rittochino - 2.3.5, I vigneti in forte pendenza",
+   "u": [
+    "V1.2.3.2-023",
+    "V1.2.3.2-028",
+    "V1.2.3.5-013",
+    "V1.2.3.5-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni tipo di potatura al carico di gemme indicato.",
+   "p": [
+    [
+     "Potatura corta",
+     "Speroni di 1-3 gemme"
+    ],
+    [
+     "Potatura lunga",
+     "Tralcio di 5-10 gemme, fino a 25-30"
+    ],
+    [
+     "Guyot tradizionale",
+     "1-2 speroni di 2 gemme e un capo a frutto"
+    ],
+    [
+     "Potatura ricca",
+     "15-25 gemme per pianta"
+    ]
+   ],
+   "e": "La potatura ricca si usa se interessa soprattutto la quantità, quella povera, con 6-10 gemme, per un'elevata qualità. Il guyot unisce sperone e capo a frutto: è una potatura mista.",
+   "w": "2.3.3, La potatura secca; Potatura corta e potatura lunga; Il guyot tradizionale",
+   "u": [
+    "V1.2.3.3-008",
+    "V1.2.3.3-009",
+    "V1.2.3.3-012",
+    "V1.2.3.3-014",
+    "V1.2.3.3-015",
+    "V1.2.3.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un produttore vuole un vino di elevata qualità, strutturato e ricco di alcol. Quale combinazione di scelte va in questa direzione?",
+   "o": [
+    "Potatura ricca, nessun diradamento e vendemmia anticipata",
+    "Pergola espansa, potatura ricca e vendemmia ritardata",
+    "Poche gemme, diradamento e vendemmia un po' ritardata",
+    "Poche gemme, diradamento e vendemmia anticipata"
+   ],
+   "a": 2,
+   "e": "Il diradamento porta a una maggiore concentrazione delle sostanze estrattive; il ritardo favorisce la concentrazione di zuccheri, polifenoli e terpeni. Le forme alte e espanse danno in generale mosti meno concentrati.",
+   "w": "2.3.2, Le forme alte e espanse - 2.3.3, La potatura secca; Il risultato - 2.4, Ritardare un po' la vendemmia",
+   "u": [
+    "V1.2.3.2-015",
+    "V1.2.3.3-008",
+    "V1.2.3.3-038",
+    "V1.2.4-028",
+    "V1.2.4-029",
+    "V1.2.4-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un'azienda vuole vendemmiare a macchina. Quale vigneto si presta meglio?",
+   "o": [
+    "Terrazze ripide allevate ad alberello",
+    "Vigneto in piano a cordone speronato",
+    "Pergola su un versante alpino",
+    "Alberello piantato in cavità del terreno"
+   ],
+   "a": 1,
+   "e": "Tra gli ostacoli alla raccolta meccanica ci sono la forma di allevamento e il terreno ripido e irregolare. Il cordone speronato, come il GDC, è più adattabile a potatura e vendemmia meccanizzata.",
+   "w": "2.3.4, Il cordone speronato nel resto del mondo - 2.4, Gli ostacoli in Italia",
+   "u": [
+    "V1.2.3.4-032",
+    "V1.2.3.4-033",
+    "V1.2.4-021",
+    "V1.2.4-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'alberello, di origine greca, si adotta in genere nelle zone fresche e piovose.",
+   "a": false,
+   "e": "Si adotta nelle zone calde e con scarsa disponibilità idrica: le poche gemme, 6-8 per pianta, servono ad avere qualità anche dove la vite subisce forti stress.",
+   "w": "2.3.4, Dove e come si usa l'alberello",
+   "u": [
+    "V1.2.3.4-012",
+    "V1.2.3.4-014",
+    "V1.2.3.4-015",
+    "V1.2.3.4-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il marciume nobile della vendemmia tardiva è dovuto alla stessa Botrytis cinerea che i ristagni di umidità possono favorire in vigna.",
+   "a": true,
+   "e": "Nelle aree umide si cerca di evitarla ventilando i grappoli; nella vendemmia tardiva si sviluppa spesso nella sua forma di marciume nobile.",
+   "w": "2.2.4, Le annate e le aree umide - 2.4, La vendemmia tardiva",
+   "u": [
+    "V1.2.2.4-016",
+    "V1.2.2.4-017",
+    "V1.2.4-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, in genere, le uve per i vini migliori si producono in collina e in montagna?",
+   "o": [
+    "I suoli sono più ricchi e l'acqua è più abbondante",
+    "Il clima è più caldo e tutte le operazioni si possono fare con le macchine",
+    "I suoli sono tendenzialmente poveri e i pendii danno più luce alle foglie",
+    "I filari si fanno ombra a vicenda e proteggono i grappoli"
+   ],
+   "a": 2,
+   "e": "I pendii riducono l'ombra reciproca tra i filari: le foglie hanno così migliori condizioni di insolazione e luminosità per formare gli zuccheri con la fotosintesi.",
+   "w": "2.2.2, Perché collina e montagna; Il vantaggio dei pendii",
+   "u": [
+    "V1.2.2.2-007",
+    "V1.2.2.2-008",
+    "V1.2.2.2-012",
+    "V1.2.2.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune la scelta della spalliera e quella dell'orientamento dei filari nel Nuovo Mondo?",
+   "o": [
+    "Entrambe mirano a sfruttare al meglio la luce",
+    "Entrambe mirano a proteggere i grappoli dal sole",
+    "Entrambe servono a ridurre il numero di gemme",
+    "Entrambe servono a trattenere l'acqua nel suolo"
+   ],
+   "a": 0,
+   "e": "I sistemi a portamento eretto danno in genere alle foglie la migliore esposizione alla luce, più efficace per la fotosintesi. Nel Nuovo Mondo l'orientamento si sceglie per favorire la captazione giornaliera di luce.",
+   "w": "2.3.2, Il Nuovo Mondo vinicolo; I sistemi a portamento eretto - 2.3.4, I sistemi a spalliera nel mondo",
+   "u": [
+    "V1.2.3.2-029",
+    "V1.2.3.2-030",
+    "V1.2.3.2-031",
+    "V1.2.3.2-032",
+    "V1.2.3.4-026"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni forma di allevamento a ciò che mostra il disegno del libro.",
+   "p": [
+    [
+     "Tendone",
+     "Tralci in più direzioni, sotto una rete di fili tesa in alto"
+    ],
+    [
+     "GDC",
+     "Vegetazione divisa in due bracci, su due linee parallele"
+    ],
+    [
+     "Capovolto doppio",
+     "Due tralci piegati ad arco verso il basso, uno per lato"
+    ],
+    [
+     "Casarsa",
+     "Cordone orizzontale, con parte dei germogli che ricade"
+    ]
+   ],
+   "e": "Nella pergola trentina semplice i tralci si stendono da un solo lato del filare, nella doppia su entrambi; l'alberello è una pianta bassa, disegnata senza pali né fili.",
+   "w": "2.3.4, Le forme disegnate dal libro",
+   "u": [
+    "V1.2.3.4-034",
+    "V1.2.3.4-035",
+    "V1.2.3.4-036",
+    "V1.2.3.4-040",
+    "V1.2.3.4-041",
+    "V1.2.3.4-042",
+    "V1.2.3.4-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché alla maggior parte delle varietà servono temperature medie, né troppo alte né troppo basse?",
+   "o": [
+    "Perché l'argilla trattiene l'acqua solo a quelle temperature",
+    "Perché la maggior parte dei vitigni è stata selezionata in queste condizioni",
+    "Perché la fillossera non sopravvive a temperature medie",
+    "Perché i disciplinari di produzione fissano per ogni vitigno limiti di temperatura"
+   ],
+   "a": 1,
+   "e": "Gli eccessi termici sono sempre dannosi: temperature troppo alte possono bloccare l'attività fotosintetica della pianta.",
+   "w": "2.2.4, Le temperature adatte; L'aumento delle temperature",
+   "u": [
+    "V1.2.2.4-003",
+    "V1.2.2.4-004",
+    "V1.2.2.4-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa, insieme al microclima, delinea il carattere specifico di ogni territorio?",
+   "o": [
+    "Numero di cloni, densità d'impianto e potatura",
+    "Latitudine, disciplinare e data di vendemmia",
+    "Resa per ettaro, forma di allevamento, tipo di potatura e uso dell'irrigazione",
+    "Composizione chimica, struttura fisica e componente microbiologica del suolo"
+   ],
+   "a": 3,
+   "e": "Il microclima è fondamentale per definire l'ambiente di ogni piccola zona, ma in questo ambiente interviene anche il suolo, con tutte le sue componenti.",
+   "w": "2.2.4, Il carattere di ogni territorio",
+   "u": [
+    "V1.2.2.4-029",
+    "V1.2.2.4-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Le alte densità, da sole, non garantiscono la qualità. Perché allora in Champagne sono necessarie?",
+   "o": [
+    "I versanti sono troppo ripidi per usare le macchine tra i filari",
+    "Le varietà coltivate hanno gemme basali poco fertili",
+    "In molte zone il suolo che le radici possono esplorare è poco profondo",
+    "Il clima è molto caldo e i grappoli vanno tenuti all'ombra delle foglie"
+   ],
+   "a": 2,
+   "e": "La scarsa profondità non consente alle piante un adeguato sviluppo. In generale la densità va adattata a varietà, clima, tipo di suolo e soprattutto alla profondità esplorabile dalle radici.",
+   "w": "2.3.2, La densità da sola non basta",
+   "u": [
+    "V1.2.3.2-012",
+    "V1.2.3.2-013",
+    "V1.2.3.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I terreni delle vallate alpine, nati da rocce metamorfiche come micascisti e gneiss, sono tendenzialmente calcarei.",
+   "a": false,
+   "e": "Sono tendenzialmente silicei; se ne trovano in Alsazia, nella zona di Carema e Donnas e in molti vigneti di Mosella e Reno. Gli scisti sono anche tra i componenti più diffusi nei terreni da vite, con argille e arenarie.",
+   "w": "2.2.5, I componenti più diffusi; I terreni delle vallate montane",
+   "u": [
+    "V1.2.2.5-028",
+    "V1.2.2.5-034",
+    "V1.2.2.5-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il terreno va nutrito perché ogni anno, con l'uva, se ne va una parte importante delle sostanze nutritive assorbite dalla vite.",
+   "a": true,
+   "e": "Queste sostanze non vengono restituite al suolo, che altrimenti si impoverirebbe. Il terreno va anche gestito, per prevenire l'erosione nelle aree collinari e montane.",
+   "w": "2.3.5, Gestire e nutrire il terreno",
+   "u": [
+    "V1.2.3.5-001",
+    "V1.2.3.5-002",
+    "V1.2.3.5-003",
+    "V1.2.3.5-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A parità di densità d'impianto, come si confrontano guyot e cordone speronato?",
+   "o": [
+    "Il cordone regge meno uva, ma dà mosti più acidi",
+    "Il guyot regge un carico d'uva maggiore ed è più adattabile alla vendemmia meccanizzata",
+    "Reggono lo stesso carico, ma il cordone è più semplice da gestire e da meccanizzare",
+    "Reggono lo stesso carico, ma il guyot è più semplice da gestire"
+   ],
+   "a": 2,
+   "e": "Nel guyot il carico medio è di 1-3 kg di uva per pianta, con un capo a frutto da 6 a 12 gemme. Il cordone speronato è più adattabile a potatura e vendemmia meccanizzata.",
+   "w": "2.3.4, Il guyot in Europa; Il cordone speronato nel resto del mondo",
+   "u": [
+    "V1.2.3.4-027",
+    "V1.2.3.4-028",
+    "V1.2.3.4-030",
+    "V1.2.3.4-031",
+    "V1.2.3.4-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A luglio inoltrato i grappoli sono troppi rispetto ai limiti del disciplinare. Quale intervento prevede il capitolo?",
+   "o": [
+    "Il diradamento, all'inizio dell'invaiatura",
+    "La spollonatura, poco dopo il germogliamento",
+    "La potatura secca, prima della vendemmia",
+    "L'irrigazione di soccorso, fino alla raccolta"
+   ],
+   "a": 0,
+   "e": "Ridurre i grappoli crea un rapporto ottimale tra superficie fogliare e frutti: aumentano la concentrazione delle sostanze estrattive e la qualità del prodotto finale.",
+   "w": "2.3.3, Il diradamento; Il risultato",
+   "u": [
+    "V1.2.3.3-034",
+    "V1.2.3.3-035",
+    "V1.2.3.3-036",
+    "V1.2.3.3-037",
+    "V1.2.3.3-038",
+    "V1.2.3.3-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La definizione di terroir dell'OIV riguarda solo il luogo fisico e biologico e lascia fuori le pratiche vitivinicole.",
+   "a": false,
+   "e": "Il sapere collettivo nasce proprio dalle interazioni tra il luogo e le pratiche applicate: per questo anche la mano dell'uomo fa parte del terroir vitivinicolo.",
+   "w": "Intro, La definizione di terroir vitivinicolo - 2.3, La mano dell'uomo e il terroir",
+   "u": [
+    "V1.2.0-013",
+    "V1.2.3-005",
+    "V1.2.3-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune una chioma che ombreggia i grappoli e la vendemmia di notte?",
+   "o": [
+    "Aumentano la concentrazione degli zuccheri",
+    "Favoriscono lo sviluppo del marciume nobile sui grappoli maturi",
+    "Riducono la carenza di mano d'opera",
+    "Limitano gli effetti delle temperature troppo alte sull'uva"
+   ],
+   "a": 3,
+   "e": "Sulla pianta il troppo calore disturba la sintesi degli antociani e accelera il calo dell'acidità; alla raccolta aumenta il rischio di alterazioni del succo degli acini danneggiati.",
+   "w": "2.2.4, La temperatura dei grappoli - 2.4, La vendemmia di notte",
+   "u": [
+    "V1.2.2.4-012",
+    "V1.2.2.4-013",
+    "V1.2.4-012",
+    "V1.2.4-013",
+    "V1.2.4-014"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,761 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - La birra",
+ "riga": "Il Sommelier - Cap. 9 La birra - Parti P1-P3 - Lezione L11 Birra",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: una storia lunga 13.000 anni",
+   "pagine": "pp. 277-279",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "fuori programma ma utile; da sapere le date del 1516 e il ruolo di Pasteur.",
+   "ricordare": "La birra nasce dalla fermentazione di un mosto di cereali maltati aromatizzato con luppolo; le tracce più antiche oggi note hanno circa 13.000 anni (Haifa). Il luppolo entra pian piano nell'uso comune, soltanto dopo l'anno 1000; prima si usava il gruyt, miscela di erbe aromatiche e spezie. Nel 1516 Guglielmo IV di Baviera promulga il Reinheitsgebot, l'editto di Purezza: soltanto orzo, acqua e luppolo. Pasteur isola per primo i lieviti e ne dimostra il ruolo nella fermentazione; con Hansen si arriva al Saccharomyces pastorianus e quindi alle Lager, a bassa fermentazione."
+  },
+  {
+   "ref": "9.1",
+   "titolo": "Acqua, malto, luppolo e lievito",
+   "pagine": "pp. 281-286",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le materie prime fondamentali sono quattro: acqua, cereali maltati, luppolo e lievito; l'acqua predomina per quantità. La maltazione passa per idratazione, germinazione (avvio visibile in quattro o cinque giorni), essiccazione sotto al 4% di umidità relativa e forni (kiln). Malti base al 100%: birra bionda; caramellati al 20-40%: ambrate-marroni; tostati sopra al 15%: scure o nere. Del luppolo si usano solo i fiori femminili non fecondati, con l'eccezione di alcune aree storiche anglosassoni: le resine danno amaro, alcuni oli essenziali arricchiscono il profumo, i tannini favoriscono la chiarificazione. Saccharomyces pastorianus: bassa fermentazione, al meglio a 5-12 °C, Lager; Saccharomyces cerevisiae: alta fermentazione, predilige 15-25 °C, Ale. A parte c'è la piccola categoria delle birre a fermentazione spontanea, come i Lambic del Belgio."
+  },
+  {
+   "ref": "9.2",
+   "titolo": "La produzione",
+   "pagine": "pp. 288-289",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La produzione della birra comincia dalla stesura della ricetta. Il mastro birraio può seguire uno stile riconosciuto a livello internazionale, «miscelare» caratteristiche di stili diversi creando ibridi, oppure inventare del tutto una birra partendo da zero (in AIS «birre arlecchino»). Il BJCP, ente statunitense, si propone di raccogliere e catalogare tutti i principali stili di birra prodotti nel mondo. In malteria: selezione, pulitura e calibratura dei cereali, acqua, macerazione, germinazione, essiccamento e/o torrefazione; tutto il resto avviene in birrificio. In birrificio sono eventuali la seconda fermentazione, la filtrazione che la segue e la pastorizzazione."
+  },
+  {
+   "ref": "9.3",
+   "titolo": "La creazione del mosto in sala cotta",
+   "pagine": "pp. 291-292",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria le temperature, da capire il meccanismo.",
+   "ricordare": "Il grist (malto e altri cereali), macinato e impastato con acqua, resta 1-2 ore a temperature comprese tra 35-78 °C, diverse secondo la materia prima e il tipo di birra. In ammostamento gli enzimi resi disponibili dalla maltazione riducono gli zuccheri complessi (amidi) in molecole di dimensioni inferiori. Zuccheri più semplici, per lo più tutti fermentescibili, danno birre dal gusto più secco; le destrine, se il lievito non le utilizza, gusti più dolci e avvolgenti. La temperatura finale della miscela, da mantenere in filtrazione, è compresa tra 76-78 °C: inattivazione pressoché completa degli enzimi, non degradazione. In bollitura si arriva a 100 °C, per almeno un'ora: si solubilizzano i principi amaricanti e aromatizzanti del luppolo, coagulano alcune proteine e si degradano del tutto gli enzimi ancora presenti."
+  },
+  {
+   "ref": "9.4",
+   "titolo": "La fermentazione",
+   "pagine": "p. 292",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La fermentazione primaria o tumultuosa può durare da una a tre settimane secondo il tipo di birra, con l'eccezione delle fermentazioni spontanee. Si svolge intorno a 10 °C per la bassa fermentazione e intorno a 20 °C per l'alta. La maturazione o stagionatura a freddo scende via via fino a circa 0 °C e dura 1-6 settimane secondo lo stile. La birra mantenuta in condizioni isobariche è pronta per la vendita; altrimenti prosegue con la rifermentazione in bottiglia, che ha lo scopo principale di renderla frizzante, e in questo caso piccoli sedimenti di lievito sono normali."
+  },
+  {
+   "ref": "9.5",
+   "titolo": "Il confezionamento",
+   "pagine": "p. 295",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire; da sapere i numeri della pastorizzazione.",
+   "ricordare": "Fasi più importanti: lavaggio dei recipienti, riempimento evitando perdite di gas (se in isobarico) e ogni possibile contatto con l'aria, tappatura, eventuale pastorizzazione, etichettatura. La birra artigianale non può essere né filtrata né pastorizzata; quella industriale in genere è filtrata e spesso pastorizzata. Pastorizzazione: 60 °C per 15 minuti in bottiglia o in lattina, 70 °C per pochi secondi sul prodotto sfuso destinato all'infustamento; il gusto finale ne risulta condizionato. Le lattine proteggono dalla luce, al contrario delle bottiglie di vetro, soprattutto se incolori o verdi. La maggior parte delle birre è fatta per il consumo in tempi brevi; una piccola nicchia può evolvere e migliorare anche per diversi decenni."
+  },
+  {
+   "ref": "9.6",
+   "titolo": "La birra e la legge",
+   "pagine": "pp. 296-297",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La legge n. 1354 del 16/08/1962, con le sue modifiche, riserva il nome birra al prodotto della fermentazione alcolica, con ceppi di Saccharomyces carlsbergensis (meglio pastorianus) o di Saccharomyces cerevisiae, di un mosto di malto (di orzo o di frumento almeno al 60% o di loro miscele) e acqua, amaricato con luppolo, suoi derivati o entrambi. Il malto si può sostituire con altri cereali e materie prime amidacee e zuccherine fino a un massimo del 40%, calcolato sull'estratto secco del mosto. La classificazione si basa essenzialmente su titolo alcolometrico volumico e grado saccarometrico (% peso o gradi Plato). Il grado Plato determina solo la quantità di zuccheri: doppio malto vuol dire soltanto più zuccheri in fase di produzione del mosto, non «più alcol». Dati obbligatori in etichetta: titolo alcolometrico, azienda produttrice, sede dello stabilimento, numero di lotto, materie prime con gli eventuali allergeni in evidenza, contenuto in centilitri, TMC. Le tipologie «analcolica» e «leggera» vanno identificate in maniera esplicita; per tutte le altre è sufficiente «birra»."
+  },
+  {
+   "ref": "9.7",
+   "titolo": "Gli stili della birra",
+   "pagine": "pp. 298-299",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire la divisione per fermentazione; le tabelle si consultano.",
+   "ricordare": "Tre gruppi secondo la fermentazione: bassa (genericamente Lager), alta (genericamente Ale), spontanea. Le Lager sono le più diffuse nel mercato mondiale ma con meno tipologie; le Ale sono meno del 10% della produzione mondiale, ma oltre il 50% dei consumi in Belgio e in Gran Bretagna. Maturazione, in genere: almeno 5-6 settimane per la bassa fermentazione, circa 15 giorni per l'alta, ma è una generalizzazione. Le birre a fermentazione spontanea sono per tradizione del Belgio: mosto esposto all'aria per una notte, inoculo naturale di diversi lieviti e batteri, fermentazione in piccole o grandi botti che può durare fino a 2 anni. Lambic e Gueuze sono solo l'1% del mercato; la Lambic è usata anche come base per miscele di gusto meno aspro."
+  },
+  {
+   "ref": "9.8",
+   "titolo": "La degustazione",
+   "pagine": "pp. 301-308",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e i difetti principali; le tabelle dei profumi si consultano.",
+   "ricordare": "La sequenza è esame visivo (schiuma, colore, limpidezza), olfattivo (intensità, complessità, qualità) e gusto-olfattivo, sempre tenendo conto dello stile. La schiuma fa da strato isolante verso l'ossigeno; a grana fine e di grande persistenza è indice di qualità nella maggior parte dei casi. All'olfatto si inspira a bicchiere fermo appena versata la birra, senza rotazioni del calice. Difetti principali: cartone (nonenale, per pastorizzazione o invecchiamento in bottiglia eccessivi), cavolo cotto o mais (dimetil solfuro), burro (diacetile), aglio, cipolla e uova marce (composti solforati, soprattutto nella birra esposta alla luce). Dimetil solfuro ai livelli più delicati nelle Lager più semplici e diacetile a bassi livelli percettivi in Lager molto delicate e molto giovani sono tollerati. L'amaro è dovuto soprattutto ai prodotti di trasformazione delle resine amare del luppolo, il dolce ai cereali impiegati e agli zuccheri residui del malto non fermentati."
+  },
+  {
+   "ref": "9.9",
+   "titolo": "Il servizio",
+   "pagine": "p. 310",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria le due spillature e le temperature.",
+   "ricordare": "Spillatura belga: bicchiere inclinato di 45°, riempito in fretta e raddrizzato man mano che il livello sale; l'eccesso di schiuma si toglie con la spatola. Spillatura tedesca: circa 7 minuti a calice, in tre tempi (un terzo, due terzi, riempimento perfetto), con attese di 2-3 minuti affinché la schiuma si compatti. Temperature: Weizen 5-6 °C, American Lager 5-7 °C, Pilsner 7-8 °C, Lambic e derivate e Ale 8-10 °C, Bock e Stout 9-10 °C, Belgian Strong Ale 10-11 °C."
+  },
+  {
+   "ref": "9.10",
+   "titolo": "A ogni birra il suo bicchiere",
+   "pagine": "p. 311",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Calice stretto e alto: ideale per birre con aromi tenui e limitata struttura, con una colonna di schiuma stabile. Forma troncoconica, stretta verso l'alto: canalizza gli aromi; con un'apertura maggiore e le giuste dimensioni permette di degustare ogni tipologia. Tronco di cono rovesciato (pinta americana o inglese): provoca la dispersione degli aromi, ma quelli dei luppoli di un'American IPA si apprezzano comunque appieno. Per l'Associazione Italiana Sommelier il calice ufficiale per la degustazione delle birre è l'italiano TeKu®."
+  },
+  {
+   "ref": "9.11",
+   "titolo": "Birra e cibo",
+   "pagine": "p. 313",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "fuori programma ma utile; da capire i tre principi.",
+   "ricordare": "Gli abbinamenti si osservano secondo tre principi: contrapposizione, concordanza e valorizzazione. Struttura, intensità e persistenza del piatto devono concordare con quelle della birra. In genere le durezze della birra si bilanciano per contrapposizione con componenti morbide e avvolgenti del piatto; la dolcezza si abbina per concordanza con la dolcezza. La valorizzazione è un fenomeno di solito estraneo alle logiche cibo-vino; in rari casi alcune componenti amaricanti delle birre possono essere valorizzate da abbinamenti coraggiosi, in cui prevalgono le stesse sensazioni erbacee o amarognole."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "L'editto di Purezza fu promulgato dopo anni in cui in Baviera scarseggiava il grano per il pane.",
+   "a": true,
+   "e": "Le carestie dei primi anni del Cinquecento avevano provocato una grande scarsità di grano. Nel 1516 l'editto ammise soltanto orzo, acqua e luppolo.",
+   "w": "Intro, L'editto di Purezza del 1516",
+   "u": [
+    "V1.9.0-048",
+    "V1.9.0-049",
+    "V1.9.0-050"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nella maltazione si «illude» il chicco di poter dare origine a una spiga?",
+   "o": [
+    "Per aumentare la quantità di amido a disposizione del lievito",
+    "Per avviare la germinazione, che attiva gli enzimi",
+    "Per dargli subito un colore ambrato",
+    "Per farvi entrare i lieviti presenti nell'ambiente esterno"
+   ],
+   "a": 1,
+   "e": "Con la germinazione gli enzimi cominciano a modificare amido e proteine, che diventano più semplici e solubili.",
+   "w": "9.1.2, Il principio; Che cosa contiene il chicco",
+   "u": [
+    "V1.9.1.2-006",
+    "V1.9.1.2-007",
+    "V1.9.1.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Aggiungere cereali o sciroppi ad alta fermentescibilità porta a birre più leggere e meno caloriche.",
+   "a": true,
+   "e": "Ogni aggiunta ha un effetto proprio: per esempio i cereali crudi migliorano la schiuma e gli estratti di malto correggono il colore del mosto.",
+   "w": "9.1.2, Effetti delle diverse aggiunte",
+   "u": [
+    "V1.9.1.2-031",
+    "V1.9.1.2-033",
+    "V1.9.1.2-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'amaro della birra viene soprattutto dai tannini del luppolo.",
+   "a": false,
+   "e": "Viene dalle resine del luppolo. I tannini hanno scarsa influenza sull'amaro: in cottura fanno coagulare le proteine e favoriscono la chiarificazione.",
+   "w": "9.1.3, Che cosa fanno le resine; Che cosa fanno i tannini - 9.8.3, Il sapore amaro",
+   "u": [
+    "V1.9.1.3-010",
+    "V1.9.1.3-014",
+    "V1.9.1.3-015",
+    "V1.9.8.3-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un luppolo aggiunto all'inizio della bollitura, dopo un'ora a 100 °C, dà alla birra soprattutto aroma.",
+   "a": false,
+   "e": "Dopo un'ora non ha più aromi da dare, ma è stato decisivo per l'amaro. L'aroma viene dal luppolo di fine bollitura o dal dry hopping.",
+   "w": "9.8.2, Quando si usa il luppolo",
+   "u": [
+    "V1.9.8.2-014",
+    "V1.9.8.2-015",
+    "V1.9.8.2-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un birraio vuole una birra scura con note di caffè e cioccolato: quale scelta è adatta?",
+   "o": [
+    "Malti base usati al 100%",
+    "Malti caramellati al 20-40%",
+    "Malti di frumento e di avena, non tostati",
+    "Malti tostati sopra al 15%"
+   ],
+   "a": 3,
+   "e": "I malti tostati portano aromi di caffè e cioccolato e un gusto tendenzialmente amaricante. Le stesse note si ritrovano nelle Porter.",
+   "w": "9.1.2, Malti tostati - 9.8.2, Il carattere mielato del malto",
+   "u": [
+    "V1.9.1.2-023",
+    "V1.9.1.2-024",
+    "V1.9.8.2-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può accadere a un ibrido come la Hoppy Blanche se altri birrifici lo riproducono?",
+   "o": [
+    "Entra probabilmente tra gli stili riconosciuti",
+    "Diventa a tutti gli effetti una birra arlecchino",
+    "Perde il diritto a chiamarsi birra per la legge",
+    "Diventa una birra a fermentazione spontanea"
+   ],
+   "a": 0,
+   "e": "Gli ibridi mescolano caratteristiche di stili diversi. L'esempio di ibrido entrato tra gli stili è la Weizen Bock.",
+   "w": "9.2, Secondo modo: gli ibridi",
+   "u": [
+    "V1.9.2-010",
+    "V1.9.2-011",
+    "V1.9.2-012",
+    "V1.9.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un birraio vuole una birra dal gusto secco: a quale mosto deve puntare?",
+   "o": [
+    "Con destrine che il lievito non riesce a utilizzare",
+    "Con amidi complessi non ancora degradati",
+    "Con zuccheri semplici, per lo più fermentescibili",
+    "Con enzimi ancora attivi a fine bollitura"
+   ],
+   "a": 2,
+   "e": "Tempo di sosta e temperatura dell'ammostamento decidono il mosto. Gli zuccheri semplici fermentano, le destrine non utilizzate dal lievito danno gusti dolci e avvolgenti.",
+   "w": "9.3, Tempo e temperatura decidono il gusto",
+   "u": [
+    "V1.9.3-013",
+    "V1.9.3-014",
+    "V1.9.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che effetto ha portare la miscela a 76-78 °C alla fine dell'ammostamento?",
+   "o": [
+    "Solubilizza i principi amaricanti del luppolo",
+    "Inattiva quasi del tutto gli enzimi",
+    "Degrada tutti gli enzimi",
+    "Avvia la fermentazione alcolica"
+   ],
+   "a": 1,
+   "e": "È un'inattivazione pressoché completa, non una degradazione: gli enzimi rimasti si degradano del tutto solo nella bollitura, a 100 °C.",
+   "w": "9.3, La temperatura di fine ammostamento; La bollitura",
+   "u": [
+    "V1.9.3-017",
+    "V1.9.3-018",
+    "V1.9.3-027",
+    "V1.9.3-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale combinazione descrive correttamente una Lager?",
+   "o": [
+    "Saccharomyces cerevisiae, primaria a circa 20 °C, maturazione di circa 15 giorni",
+    "Lieviti dell'ambiente, inoculo naturale del mosto all'aria, fermentazione in botte che può durare fino a 2 anni",
+    "Saccharomyces cerevisiae, primaria a circa 10 °C, nessuna maturazione",
+    "Saccharomyces pastorianus, primaria a circa 10 °C, in genere almeno 5-6 settimane di maturazione"
+   ],
+   "a": 3,
+   "e": "Lievito, temperatura e tempi vanno insieme: la bassa fermentazione è fresca e in genere richiede una maturazione più lunga dell'alta.",
+   "w": "9.1.4, Lievito a bassa fermentazione - 9.4, Durata e temperature della fermentazione primaria - 9.7, Tempi di maturazione a confronto",
+   "u": [
+    "V1.9.1.4-005",
+    "V1.9.1.4-008",
+    "V1.9.4-005",
+    "V1.9.7-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le Hefe Weizen non filtrate restano fresche perché il lievito della rifermentazione neutralizza l'ossigeno.",
+   "a": true,
+   "e": "L'ossigeno può accelerare l'invecchiamento e compromettere gusto e aroma. Lo stesso vale per le Ale inglesi cask conditioned.",
+   "w": "9.5, Le birre non filtrate; Birra e ossigeno",
+   "u": [
+    "V1.9.5-004",
+    "V1.9.5-005",
+    "V1.9.5-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché una birra in bottiglia verde rischia il gusto di luce più di una in lattina?",
+   "o": [
+    "Il vetro verde non protegge dalla luce",
+    "La lattina si raffredda più in fretta",
+    "La lattina non si può pastorizzare dopo il riempimento",
+    "Il vetro verde lascia entrare ossigeno"
+   ],
+   "a": 0,
+   "e": "Le lattine proteggono dalla luce, le bottiglie incolori o verdi no. Il gusto di luce è un difetto delle birre esposte, legato a un composto solforato.",
+   "w": "9.5, Lattine e bottiglie - 9.8.2, La tabella dei profumi e degli odori",
+   "u": [
+    "V1.9.5-013",
+    "V1.9.8.2-111"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il grado Plato fa capire al consumatore se gli zuccheri del mosto erano semplici o complessi.",
+   "a": false,
+   "e": "Il grado Plato determina la quantità di zuccheri, non la loro qualità. È fondamentale per il mastro birraio, ma poco interessante per il consumatore.",
+   "w": "9.6, Quantità, non qualità",
+   "u": [
+    "V1.9.6-019",
+    "V1.9.6-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale gruppo di indicazioni è tutto obbligatorio nell'etichetta della birra?",
+   "o": [
+    "Grado Plato, stile, numero di lotto",
+    "Doppio malto, colore, TMC",
+    "Titolo alcolometrico, contenuto in centilitri, TMC",
+    "Tipo di lievito, sede dello stabilimento, quantità di amaro"
+   ],
+   "a": 2,
+   "e": "Sono obbligatori anche azienda produttrice, sede dello stabilimento, lotto e materie prime, con gli eventuali allergeni in evidenza. Speciale e doppio malto sono facoltativi, analcolica e leggera vanno identificate.",
+   "w": "9.6, L'etichetta: i dati obbligatori; Come si indicano le tipologie",
+   "u": [
+    "V1.9.6-023",
+    "V1.9.6-024",
+    "V1.9.6-027",
+    "V1.9.6-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la fermentazione delle Lambic si dice spontanea?",
+   "o": [
+    "Il lievito si aggiunge a fine bollitura",
+    "Il mosto resta all'aria una notte e l'inoculo è naturale",
+    "La birra fermenta da sola in bottiglia",
+    "Si usa lievito recuperato dalle fermentazioni precedenti"
+   ],
+   "a": 1,
+   "e": "Diversi lieviti e batteri danno gusti forti e aciduli. La fermentazione si svolge in botte e può durare fino a 2 anni.",
+   "w": "9.7, Fermentazione spontanea: come si fa",
+   "u": [
+    "V1.9.7-015",
+    "V1.9.7-016",
+    "V1.9.7-017",
+    "V1.9.7-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una Ale inglese servita con poca schiuma va considerata difettosa.",
+   "a": false,
+   "e": "Nelle Ale inglesi e in tante birre molto alcoliche la poca schiuma è in sintonia con lo stile. Le 2-3 dita riguardano la maggior parte delle Lager d'impostazione tedesca.",
+   "w": "9.8.1, La schiuma: quantità e persistenza",
+   "u": [
+    "V1.9.8.1-009",
+    "V1.9.8.1-010",
+    "V1.9.8.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una birra sa di cartone: qual è la causa più probabile?",
+   "o": [
+    "Una stagionatura a freddo troppo breve",
+    "Una cotta bollita con poca energia",
+    "Un luppolo mal conservato prima della bollitura del mosto",
+    "Una pastorizzazione o un invecchiamento eccessivi"
+   ],
+   "a": 3,
+   "e": "L'odore viene dal nonenale. La stagionatura breve porta al burro, la bollitura poco energica peggiora il cavolo cotto, il luppolo mal conservato sa di formaggio vecchio.",
+   "w": "9.8.2, Cartone; Burro (diacetile); Cavolo cotto o mais",
+   "u": [
+    "V1.9.8.2-044",
+    "V1.9.8.2-047",
+    "V1.9.8.2-048",
+    "V1.9.8.2-098"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una birra sa di burro in modo marcato: quale fase è stata probabilmente troppo breve?",
+   "o": [
+    "La stagionatura a freddo",
+    "L'essiccazione del malto in malteria",
+    "Il lavaggio delle trebbie",
+    "La bollitura del mosto"
+   ],
+   "a": 0,
+   "e": "Il diacetile può venire anche da fermentazioni troppo spinte o contaminazioni batteriche. A bassi livelli è tollerabile in Lager molto delicate e molto giovani.",
+   "w": "9.8.2, Burro (diacetile)",
+   "u": [
+    "V1.9.8.2-048",
+    "V1.9.8.2-049"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'acqua di Burton-on-Trent ha favorito le Bitter e le future IPA?",
+   "o": [
+    "Era molto morbida, adatta a birre delicate",
+    "Era ricca di carbonato di calcio, adatta a birre poco luppolate",
+    "Era ricca di solfato di calcio, adatta a birre secche e luppolate",
+    "Era povera di sali, adatta a birre acide"
+   ],
+   "a": 2,
+   "e": "Un tempo l'acqua delle sorgenti vicine decideva lo stile. Il carbonato di calcio è il caso di Dublino, l'acqua molto morbida quello della Pilsner boema.",
+   "w": "9.8.3, La sapidità e l'acqua",
+   "u": [
+    "V1.9.8.3-026",
+    "V1.9.8.3-027",
+    "V1.9.8.3-028",
+    "V1.9.8.3-029",
+    "V1.9.8.3-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale scelta è corretta per degustare tecnicamente una Belgian Strong Ale?",
+   "o": [
+    "Pinta americana, a 5-7 °C",
+    "TeKu®, a 10-11 °C",
+    "Boccale tedesco, a 7-8 °C",
+    "Calice stretto e alto, a 5-6 °C"
+   ],
+   "a": 1,
+   "e": "Il TeKu® è il calice ufficiale dell'Associazione Italiana Sommelier. La Belgian Strong Ale ha la temperatura più alta nella tabella del servizio.",
+   "w": "9.8, Il bicchiere per la degustazione - 9.10, Il TeKu® - 9.9, Le temperature",
+   "u": [
+    "V1.9.8-005",
+    "V1.9.10-022",
+    "V1.9.10-023",
+    "V1.9.9-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella spillatura tedesca ci si ferma a un terzo e poi a due terzi del bicchiere, per far compattare la schiuma.",
+   "a": true,
+   "e": "Ogni attesa serve a compattare la schiuma. Alla fine si ottiene un cappello compatto e fine, più alto del bordo e di lunga durata.",
+   "w": "9.9, La spillatura tedesca; Il risultato della spillatura tedesca",
+   "u": [
+    "V1.9.9-013",
+    "V1.9.9-014",
+    "V1.9.9-015",
+    "V1.9.9-016",
+    "V1.9.9-018",
+    "V1.9.9-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una birra dalle marcate durezze, amara e acida, servita con un piatto morbido e avvolgente segue il principio di:",
+   "o": [
+    "Concordanza",
+    "Valorizzazione",
+    "Persistenza",
+    "Contrapposizione"
+   ],
+   "a": 3,
+   "e": "Le durezze della birra si bilanciano con le componenti morbide del piatto. Struttura, intensità e persistenza devono comunque concordare.",
+   "w": "9.11, La contrapposizione; Struttura, intensità e persistenza",
+   "u": [
+    "V1.9.11-003",
+    "V1.9.11-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la data al fatto storico.",
+   "p": [
+    [
+     "Circa 13.000 anni fa",
+     "Tracce di birra ad Haifa"
+    ],
+    [
+     "3000 a.C.",
+     "Prima bozza di ricetta"
+    ],
+    [
+     "Attorno al 1150",
+     "Studi di Ildegarda di Bingen sul luppolo"
+    ],
+    [
+     "1516",
+     "Editto di Purezza in Baviera"
+    ]
+   ],
+   "e": "Tra la ricetta del 3000 a.C. e l'editto ci sono gli studi medievali sul luppolo, ingrediente entrato nell'uso comune soltanto dopo l'anno 1000.",
+   "w": "Intro, Le tracce più antiche; Com'era la birra delle origini; Ildegarda di Bingen e Weltenburg; L'editto di Purezza del 1516",
+   "u": [
+    "V1.9.0-006",
+    "V1.9.0-007",
+    "V1.9.0-009",
+    "V1.9.0-014",
+    "V1.9.0-041",
+    "V1.9.0-049"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la materia prima o il componente al suo ruolo nella birra.",
+   "p": [
+    [
+     "Resine del luppolo",
+     "Amaro e schiuma persistente"
+    ],
+    [
+     "Acqua",
+     "Prevale per quantità e sostiene tutto il resto"
+    ],
+    [
+     "Esteri",
+     "Aroma di frutta"
+    ],
+    [
+     "Tipo di malto",
+     "Colore"
+    ]
+   ],
+   "e": "Acqua, cereali maltati, luppolo e lievito sono le quattro materie prime. Gli esteri si formano nella fermentazione e nella maturazione, il colore dipende quasi soltanto dal malto.",
+   "w": "9.1.3, Che cosa fanno le resine - 9.1, Le quattro materie prime - 9.8.2, L'aroma di frutta - 9.8.1, Il colore",
+   "u": [
+    "V1.9.1.3-010",
+    "V1.9.1.3-012",
+    "V1.9.1-001",
+    "V1.9.1-002",
+    "V1.9.8.2-017",
+    "V1.9.8.1-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'operazione al suo valore.",
+   "p": [
+    [
+     "Pastorizzazione in bottiglia o lattina",
+     "60 °C per 15 minuti"
+    ],
+    [
+     "Pastorizzazione del prodotto sfuso per i fusti",
+     "70 °C per pochi secondi"
+    ],
+    [
+     "Maturazione a freddo",
+     "Fino a circa 0 °C, per 1-6 settimane"
+    ],
+    [
+     "Fermentazione spontanea in botte",
+     "Può durare fino a 2 anni"
+    ]
+   ],
+   "e": "Più alta è la temperatura di pastorizzazione, più breve è il trattamento. Maturazione e fermentazione spontanea richiedono invece tempi lunghi.",
+   "w": "9.5, La pastorizzazione - 9.4, La maturazione - 9.7, Fermentazione spontanea: come si fa",
+   "u": [
+    "V1.9.5-017",
+    "V1.9.5-018",
+    "V1.9.4-016",
+    "V1.9.4-018",
+    "V1.9.7-017",
+    "V1.9.7-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la birra alla sua origine.",
+   "p": [
+    [
+     "Pils",
+     "Boemia"
+    ],
+    [
+     "Rauch",
+     "Bamberg"
+    ],
+    [
+     "Stout",
+     "Irlanda"
+    ],
+    [
+     "Saison",
+     "Vallonia"
+    ]
+   ],
+   "e": "Pils e Rauch hanno origine in Boemia e a Bamberg. La Stout, scura e di gusto pieno amaro, è irlandese, la Saison viene dalla Vallonia.",
+   "w": "9.7, I principali tipi di birra",
+   "u": [
+    "V1.9.7-025",
+    "V1.9.7-026",
+    "V1.9.7-046",
+    "V1.9.7-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un birrificio vuole fare della propria acqua un segno distintivo del territorio. Come tende a comportarsi?",
+   "o": [
+    "La modifica molto poco: al massimo aggiunge qualche sale",
+    "Ne toglie i sali fino a renderla morbida e adatta a ogni stile",
+    "La corregge a ogni cotta secondo lo stile",
+    "Vi aggiunge sali carbonati per estrarre i tannini"
+   ],
+   "a": 0,
+   "e": "Oggi i sali si possono aggiungere o sottrarre per avvicinarsi a ogni stile. Chi punta sul territorio interviene poco e quasi mai ne toglie.",
+   "w": "9.1.1, Correggere l'acqua",
+   "u": [
+    "V1.9.1.1-010",
+    "V1.9.1.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale bicchiere valorizza una Barley Wine, ricca di complessità olfattiva?",
+   "o": [
+    "Una pinta, con la massima apertura in alto",
+    "Un calice stretto e alto, con la forma a cilindro serrato",
+    "Un troncoconico ampio, con la parte stretta in alto",
+    "Un boccale tedesco, adatto alle grandi sorsate"
+   ],
+   "a": 2,
+   "e": "La parte stretta in alto canalizza gli aromi, l'apertura maggiore li fa apprezzare. Il cilindro serrato è ideale per aromi tenui, la pinta li disperde.",
+   "w": "9.10, I bicchieri di forma troncoconica; Il calice stretto e alto; Il tronco di cono rovesciato",
+   "u": [
+    "V1.9.10-009",
+    "V1.9.10-010",
+    "V1.9.10-011",
+    "V1.9.10-006",
+    "V1.9.10-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una birra a elevato grado alcolico o maturata in botte può migliorare anche per diversi decenni.",
+   "a": true,
+   "e": "È una piccola nicchia, che comprende anche le birre a fermentazione spontanea e quelle in anfora. La maggior parte delle birre è fatta per il consumo in tempi brevi.",
+   "w": "9.5, Birre da bere presto e birre longeve",
+   "u": [
+    "V1.9.5-020",
+    "V1.9.5-021",
+    "V1.9.5-022",
+    "V1.9.5-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il sistema frigorifero, nato con la rivoluzione industriale, fu importante per la birra?",
+   "o": [
+    "Permise di isolare i primi ceppi di lievito",
+    "Permise di produrla ovunque e in ogni periodo dell'anno",
+    "Permise di misurare gli zuccheri del mosto",
+    "Permise di sostituire il gruyt con il luppolo in tutta Europa"
+   ],
+   "a": 1,
+   "e": "Con il freddo artificiale la produzione non dipende più dal luogo e dalla stagione. Tra le invenzioni di quel periodo ci sono anche termometro, macchina a vapore e densimetro.",
+   "w": "Intro, La rivoluzione industriale",
+   "u": [
+    "V1.9.0-053",
+    "V1.9.0-054",
+    "V1.9.0-055"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le birre delle origini erano bionde.",
+   "a": false,
+   "e": "Erano ambrate o brown: la tonalità pale arriva solo dopo le innovazioni della rivoluzione industriale.",
+   "w": "Intro, Com'era la birra delle origini",
+   "u": [
+    "V1.9.0-012",
+    "V1.9.0-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Finita la maturazione, in quale caso la birra è già pronta per essere venduta?",
+   "o": [
+    "Se è stata lavata con acqua calda",
+    "Se conserva lievito sul fondo dei serbatoi chiusi",
+    "Se ha superato i 100 °C",
+    "Se è mantenuta in condizioni isobariche"
+   ],
+   "a": 3,
+   "e": "Altrimenti passa alla rifermentazione in bottiglia, dove una seconda fermentazione la rende frizzante.",
+   "w": "9.4, Dopo la maturazione: due possibilità",
+   "u": [
+    "V1.9.4-019",
+    "V1.9.4-020",
+    "V1.9.4-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In una Lager semplice si avverte un sentore molto delicato di mais cotto. Come va giudicato?",
+   "o": [
+    "Tollerato, perché resta a livelli delicati",
+    "Pregio, perché indica una lunga maturazione a freddo",
+    "Difetto grave, dovuto alla luce",
+    "Segno di spezie aggiunte in produzione"
+   ],
+   "a": 0,
+   "e": "È legato al dimetil solfuro, che nelle Lager più semplici è tollerato ai livelli più delicati. Lo stesso composto dà anche l'odore sgradito di cavolo cotto o mais.",
+   "w": "9.8.2, Profumi e tipologie di birra; Cavolo cotto o mais",
+   "u": [
+    "V1.9.8.2-031",
+    "V1.9.8.2-032",
+    "V1.9.8.2-045"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per legge altri cereali o materie zuccherine possono sostituire il malto fino al 40% dell'estratto secco del mosto.",
+   "a": true,
+   "e": "Il limite completa la regola del malto di orzo o di frumento almeno al 60%. I cereali possono essere anche rotti, macinati o in fiocchi.",
+   "w": "9.6, La sostituzione del malto; Che cosa si può chiamare birra - 9.1.2, Che cosa ammette la norma",
+   "u": [
+    "V1.9.1.2-027",
+    "V1.9.1.2-028",
+    "V1.9.6-006",
+    "V1.9.6-010",
+    "V1.9.6-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come può un birraio abbassare il pH in ammostamento per via indiretta, per ottenere una birra acidula?",
+   "o": [
+    "Con l'aggiunta di acido lattico direttamente nella miscela",
+    "Con acque ricche di sali carbonati",
+    "Con malti acidificanti o pause a temperature molto basse",
+    "Con luppoli aggiunti a freddo"
+   ],
+   "a": 2,
+   "e": "L'acido lattico aggiunto è la via diretta. In alternativa si fanno proliferare batteri lattici in condizioni controllate.",
+   "w": "9.8.3, Il sapore acidulo",
+   "u": [
+    "V1.9.8.3-014",
+    "V1.9.8.3-015",
+    "V1.9.8.3-016",
+    "V1.9.8.3-017"
+   ]
+  }
+ ]
+}

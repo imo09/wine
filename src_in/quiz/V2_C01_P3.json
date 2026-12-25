@@ -1,0 +1,335 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Linguaggio, gestualità e bicchiere",
+ "riga": "La Degustazione, vol. 2 - Cap. 1 Analisi organolettica - Parte 3 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "1.5",
+   "titolo": "Linguaggio e gestualità",
+   "pagine": "pp. 18-19",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Il degustatore deve saper individuare il termine che più rappresenta ciò che percepisce: usarne uno al posto di un altro può penalizzare o enfatizzare il profilo sensoriale. La terminologia è il linguaggio del racconto sensoriale del vino, necessario per comunicarlo e per confrontarsi tra degustatori. L'eleganza dei movimenti contraddistingue il sommelier degustatore, mentre lo stesso tipo di comportamento garantisce un approccio metodico, con cui le varie voci si rilevano restando uniformi e precisi. Descrizioni ed esempi sono solo indicativi. Davanti al campione ogni premessa viene azzerata da un valido degustatore, forte del suo bagaglio di esperienze."
+  },
+  {
+   "ref": "1.6",
+   "titolo": "Il bicchiere per la degustazione",
+   "pagine": "pp. 20-21",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il calice da degustazione, di cui l'ISO ha proposto e determinato le misure, si può usare per tutti i vini e permette di analizzare le componenti visive, olfattive e gustative. Quello adottato dall'AIS è leggermente più grande, ne conserva tutte le peculiarità e risulta più performante nel mettere in evidenza le caratteristiche sensoriali del vino. Le parti sono bordo, bevante, stelo, base o piedino. Il bevante deve essere perfettamente trasparente e incolore, almeno di vetro cristallino con piombo del 9%, e avere la pancia più grande del bordo. Il vetro a contatto con le labbra deve essere molto sottile, circa un millimetro, e perfettamente regolare. Uno stelo di sufficiente lunghezza permette di tenere la mano distante dalla parte che contiene il vino. Per valutare l'effervescenza degli spumanti serve un fondo a «V» abbastanza pronunciato."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Usare un termine al posto di un altro può penalizzare o enfatizzare il profilo sensoriale del vino.",
+   "a": true,
+   "e": "Lo scambio tra termini non permette di essere corretti nella descrizione.",
+   "w": "1.5, Scegliere il termine giusto",
+   "u": [
+    "V2.1.5-002",
+    "V2.1.5-003"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'indicazione sul linguaggio o sui gesti a ciò che permette.",
+   "p": [
+    [
+     "Conoscere e memorizzare la terminologia",
+     "Comunicare il vino e confrontarsi tra degustatori"
+    ],
+    [
+     "Applicare lo stesso tipo di comportamento",
+     "Rilevare le voci in modo uniforme e preciso"
+    ],
+    [
+     "Curare l'eleganza dei movimenti",
+     "Contraddistinguere la figura del sommelier"
+    ]
+   ],
+   "e": "La terminologia è il linguaggio del racconto sensoriale. Il comportamento costante garantisce un approccio metodico.",
+   "w": "1.5, Conoscere e memorizzare i termini; La gestualità",
+   "u": [
+    "V2.1.5-005",
+    "V2.1.5-006",
+    "V2.1.5-007",
+    "V2.1.5-009",
+    "V2.1.5-010",
+    "V2.1.5-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un valido degustatore parte dalle descrizioni di esempio del libro e le adatta al vino.",
+   "a": false,
+   "e": "Descrizioni ed esempi sono solo indicativi. Davanti al campione azzera ogni premessa e sceglie i termini fase per fase, senza condizionamenti.",
+   "w": "1.5, Quanto valgono descrizioni ed esempi; Di fronte al campione",
+   "u": [
+    "V2.1.5-013",
+    "V2.1.5-014",
+    "V2.1.5-015",
+    "V2.1.5-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue il bicchiere dell'AIS da quello ISO?",
+   "o": [
+    "Ha il fondo a «V» per gli spumanti",
+    "È riservato all'esame olfattivo",
+    "Ha un vetro più spesso a contatto con le labbra",
+    "Ha dimensioni leggermente maggiori"
+   ],
+   "a": 3,
+   "e": "Ne conserva tutte le peculiarità, ma risulta più performante nel mettere in evidenza le caratteristiche sensoriali del vino.",
+   "w": "1.6, Il bicchiere dell'AIS",
+   "u": [
+    "V2.1.6-008",
+    "V2.1.6-009",
+    "V2.1.6-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il calice da degustazione con le misure ISO è pensato per un solo tipo di vino.",
+   "a": false,
+   "e": "Si può usare per tutti i vini, bianchi, rosé o rossi, e permette di analizzare le componenti visive, olfattive e gustative.",
+   "w": "1.6, Il calice ISO",
+   "u": [
+    "V2.1.6-005",
+    "V2.1.6-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché lo stelo del calice deve essere di sufficiente lunghezza?",
+   "o": [
+    "Per tenere la mano distante dal vino",
+    "Per indirizzare le sostanze odorose verso il naso",
+    "Per leggere meglio l'effervescenza",
+    "Per rendere più sottile il bordo"
+   ],
+   "a": 0,
+   "e": "Impugnando il bevante la determinazione del colore sarebbe viziata e il calore corporeo potrebbe variare di colpo la temperatura del vino.",
+   "w": "1.6, Perché conta la lunghezza dello stelo",
+   "u": [
+    "V2.1.6-020",
+    "V2.1.6-021",
+    "V2.1.6-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la parte del calice al suo requisito.",
+   "p": [
+    [
+     "Vetro del bevante",
+     "Trasparente, incolore, senza incisioni"
+    ],
+    [
+     "Vetro a contatto con le labbra",
+     "Spessore di circa un millimetro"
+    ],
+    [
+     "Pancia",
+     "Dimensioni maggiori rispetto al bordo"
+    ],
+    [
+     "Fondo per gli spumanti",
+     "A «V» abbastanza pronunciato"
+    ]
+   ],
+   "e": "Il fondo a «V» è ottimale per valutare l'effervescenza, a differenza di quello piatto o leggermente concavo.",
+   "w": "1.6, Il vetro del bevante; La forma del bevante; Lo spessore del vetro; Il bicchiere per gli spumanti",
+   "u": [
+    "V2.1.6-012",
+    "V2.1.6-013",
+    "V2.1.6-026",
+    "V2.1.6-028",
+    "V2.1.6-031",
+    "V2.1.6-032",
+    "V2.1.6-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il vetro del calice deve avere almeno le caratteristiche del vetro cristallino, con il 9% di piombo.",
+   "a": true,
+   "e": "Il vetro cristallino, con una presenza di piombo del 9%, è il requisito minimo del materiale.",
+   "w": "1.6, Il vetro del bevante",
+   "u": [
+    "V2.1.6-014",
+    "V2.1.6-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa resta valido nei bicchieri per il servizio, pur nelle differenti fogge?",
+   "o": [
+    "Il fondo a «V» per tutti i vini",
+    "Le peculiarità del bicchiere da degustazione",
+    "Le dimensioni fissate dall'International Organization for Standardization",
+    "Lo spessore maggiore per i vini rossi"
+   ],
+   "a": 1,
+   "e": "Forme e dimensioni possono cambiare molto, ma le peculiarità del bicchiere da degustazione professionale vanno sempre rispettate.",
+   "w": "1.6, I bicchieri per il servizio",
+   "u": [
+    "V2.1.6-034",
+    "V2.1.6-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella degustazione tecnica il bicchiere ha un ruolo secondario nella valutazione del vino.",
+   "a": false,
+   "e": "Il suo ruolo è fondamentale e determinante: per questo deve rispondere a precise caratteristiche.",
+   "w": "1.6, Perché servono precise caratteristiche",
+   "u": [
+    "V2.1.6-001",
+    "V2.1.6-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono le parti del bicchiere, dall'alto in basso?",
+   "o": [
+    "Bevante, bordo, stelo, base o piedino",
+    "Bordo, stelo, bevante, base o piedino",
+    "Bordo, bevante, stelo, base o piedino",
+    "Bevante, stelo, bordo, base o piedino"
+   ],
+   "a": 2,
+   "e": "Il bordo è l'orlo superiore, il bevante contiene il vino, lo stelo lo unisce alla base, detta anche piedino.",
+   "w": "1.6, Le parti del bicchiere",
+   "u": [
+    "V2.1.6-037",
+    "V2.1.6-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "La presa ottimale offerta da base e stelo aiuta a valutare soprattutto quali aspetti?",
+   "o": [
+    "Limpidezza, colore e consistenza",
+    "Dolcezza, acidità, rotondità e sapidità",
+    "Complessità e qualità olfattiva",
+    "Stato evolutivo e armonia"
+   ],
+   "a": 0,
+   "e": "Permette di maneggiare il calice in modo adeguato durante la valutazione di limpidezza, colore e consistenza.",
+   "w": "1.6, La base e lo stelo",
+   "u": [
+    "V2.1.6-018",
+    "V2.1.6-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per imprimere le roteazioni al calice conviene tenerlo nella parte alta dello stelo.",
+   "a": false,
+   "e": "È molto semplice con una presa nella parte bassa dello stelo. Le roteazioni, discontinue o continue, sono necessarie per l'espressione dei profumi.",
+   "w": "1.6, La presa e le roteazioni",
+   "u": [
+    "V2.1.6-024",
+    "V2.1.6-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi ha proposto e determinato le misure del calice da degustazione?",
+   "o": [
+    "L'Associazione Italiana Sommelier",
+    "Lo studioso Émile Peynaud",
+    "I produttori di bicchieri per il servizio",
+    "L'International Organization for Standardization"
+   ],
+   "a": 3,
+   "e": "È l'istituto noto con l'acronimo ISO. Il bicchiere adottato dall'AIS ha dimensioni leggermente maggiori.",
+   "w": "1.6, Il calice ISO; Il bicchiere dell'AIS",
+   "u": [
+    "V2.1.6-003",
+    "V2.1.6-004",
+    "V2.1.6-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il requisito del bicchiere al suo scopo.",
+   "p": [
+    [
+     "Perfetta trasparenza e colore neutro",
+     "Non compromettere l'analisi visiva"
+    ],
+    [
+     "Vetro sottile e regolare alle labbra",
+     "Non distrarre l'attenzione sensoriale"
+    ],
+    [
+     "Restringimento del bordo",
+     "Indirizzare le sostanze odorose verso il naso"
+    ]
+   ],
+   "e": "Le qualità comuni a tutti i bicchieri da degustazione sono dettate dalla necessità di valutazione.",
+   "w": "1.6, Da dove nascono i requisiti; Il vetro del bevante; La forma del bevante; Lo spessore del vetro",
+   "u": [
+    "V2.1.6-011",
+    "V2.1.6-016",
+    "V2.1.6-027",
+    "V2.1.6-029",
+    "V2.1.6-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale termine deve saper individuare il degustatore nel descrivere un vino?",
+   "o": [
+    "Il più elegante da pronunciare",
+    "Il più rappresentativo di ciò che percepisce",
+    "Il più vicino alle descrizioni riportate come esempio",
+    "Il più favorevole al produttore"
+   ],
+   "a": 1,
+   "e": "La capacità da acquisire è trovare, nella terminologia, il termine che più rappresenta quanto si percepisce nel vino in esame.",
+   "w": "1.5, Scegliere il termine giusto",
+   "u": [
+    "V2.1.5-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quale obiettivo sono stati creati i bicchieri per il servizio del vino?",
+   "o": [
+    "Analizzare tutti i vini con un unico calice",
+    "Ridurre i condizionamenti di chi assaggia",
+    "Dare la massima espressività a specifiche categorie di vino",
+    "Uniformare la temperatura dei vini serviti"
+   ],
+   "a": 2,
+   "e": "Per questo le loro forme e dimensioni sono molto variabili, a differenza del calice da degustazione, che vale per tutti i vini.",
+   "w": "1.6, Il calice ISO; I bicchieri per il servizio",
+   "u": [
+    "V2.1.6-005",
+    "V2.1.6-034",
+    "V2.1.6-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il bicchiere dell'AIS è stato scelto anche sulla base di studi comparativi.",
+   "a": true,
+   "e": "A offrire questi studi è la ricca letteratura, usata come una delle basi della scelta.",
+   "w": "1.6, Il bicchiere dell'AIS",
+   "u": [
+    "V2.1.6-007"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,380 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Organizzazione di una cantina",
+ "riga": "Il Sommelier - Cap. 12 Il sommelier - Parte 2 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "12.5",
+   "titolo": "Organizzazione di una cantina",
+   "pagine": "pp. 438-448",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria la cantina ideale; da capire acquisti, rischi e costi.",
+   "ricordare": "Le cinque domande di partenza: chi e dove, quanto si può investire, quali servizi offrire, di quali spazi si dispone, quanto si può acquistare. Acquisto diretto: ordine alla cantina o tramite agente di zona, un solo spostamento, ma quantitativo minimo abbastanza elevato («porto franco minimo»); acquisto indiretto: tramite intermediari, quantitativi minimi, ma costo di ogni bottiglia più elevato. Il costo del venduto (food & beverage cost) verosimilmente si aggira tra il 25 e il 30%: circa 250-300.000 € nell'esempio di un ristorante di medio-alto livello che fattura circa 1.000.000,00 €. Tra le possibilità per abbassare il rischio d'impresa: un fornitore che garantisca il ritiro dei resi, uno che proponga una garanzia sulle bottiglie difettate, il conto vendita, in cui si paga il vino solo quando è già stato venduto. Cantina ideale: temperatura costante e relativamente bassa, tra i 10 e i 15 °C (il meglio tra 12 e 13 °C); umidità piuttosto elevata, oltre il 65% e fino all'80% circa, ma su questo i pareri scientifici sono diversi; moderata ventilazione; ambienti bui o poco illuminati; niente vibrazioni né altri prodotti. Bianchi e spumanti in basso, rossi leggermente rialzati; bottiglie coricate secondo la tradizione, anche se studi recenti tendono a dare indicazioni diverse, soprattutto per gli spumanti."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa si definisce studiando l'identità del ristorante e il luogo in cui lavora?",
+   "o": [
+    "Il numero di spostamenti delle bottiglie",
+    "Il target di clientela, da cui dipende il valore dei vini in lista",
+    "La temperatura più adatta alla cantina",
+    "Il tempo di pagamento da chiedere ai fornitori"
+   ],
+   "a": 1,
+   "e": "Dal target dipende in gran parte il valore economico dei vini, all'acquisto e alla vendita. In genere lo studio precede l'apertura del locale.",
+   "w": "12.5, Le domande di partenza",
+   "u": [
+    "V1.12.5-005",
+    "V1.12.5-006",
+    "V1.12.5-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Comprare quantitativi minimi riduce il rischio che le bottiglie si deteriorino, ma alza il prezzo di ciascuna.",
+   "a": true,
+   "e": "Anche capitale investito e costi di magazzino sono ridotti. In compenso, con molta affluenza, una referenza può mancare fino all'ordine successivo.",
+   "w": "12.5.1, Quantitativi minimi: i vantaggi; Quantitativi minimi: gli svantaggi",
+   "u": [
+    "V1.12.5.1-005",
+    "V1.12.5.1-007",
+    "V1.12.5.1-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il possibile contro dell'acquisto diretto dalla cantina?",
+   "o": [
+    "Le bottiglie fanno troppi spostamenti",
+    "Ogni bottiglia costa di più per le spese dell'intermediario",
+    "Servono più fatture e più passaggi",
+    "Il quantitativo minimo da acquistare è abbastanza elevato"
+   ],
+   "a": 3,
+   "e": "È il cosiddetto porto franco minimo, espresso in valuta o in merce. Spostamenti e costo per bottiglia più elevato riguardano invece l'acquisto indiretto.",
+   "w": "12.5.1, tabella dei due canali",
+   "u": [
+    "V1.12.5.1-024",
+    "V1.12.5.1-025",
+    "V1.12.5.1-026",
+    "V1.12.5.1-029",
+    "V1.12.5.1-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acquisto indiretto dai grossisti di zona aiuta le nuove attività che non hanno ancora uno storico del venduto.",
+   "a": true,
+   "e": "Gli intermediari comprano un certo quantitativo e lo rivendono in piccoli lotti. Chi comincia può così procedere un po' alla volta.",
+   "w": "12.5.1, L'acquisto indiretto",
+   "u": [
+    "V1.12.5.1-021",
+    "V1.12.5.1-022",
+    "V1.12.5.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'esempio del libro, quale quota del fatturato è verosimilmente il food & beverage cost?",
+   "o": [
+    "25-30%",
+    "10-15%",
+    "40-50%",
+    "60-70%"
+   ],
+   "a": 0,
+   "e": "È il costo del venduto, cioè quanto si investe in cibi e bevande. Su un fatturato di circa 1.000.000,00 € vale circa 250-300.000 €.",
+   "w": "12.5.1, Un esempio di calcolo",
+   "u": [
+    "V1.12.5.1-045",
+    "V1.12.5.1-046",
+    "V1.12.5.1-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come funziona il conto vendita?",
+   "o": [
+    "Si paga in anticipo e si ottiene un piccolo sconto",
+    "Si paga a 30 o 60 giorni dall'ordine",
+    "Si paga il vino solo quando lo si è già venduto",
+    "Si paga subito e si restituiscono le bottiglie invendute"
+   ],
+   "a": 2,
+   "e": "Il capitale non si impegna finché l'incasso non è certo. Nella fornitura normale si paga invece in anticipo oppure a 30 o 60 giorni, con immobilizzazioni ingenti.",
+   "w": "12.5.2, Come ridurlo",
+   "u": [
+    "V1.12.5.2-024",
+    "V1.12.5.2-025",
+    "V1.12.5.2-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un fornitore che garantisce le bottiglie difettate riduce il rischio d'impresa del locale.",
+   "a": true,
+   "e": "Senza questa garanzia ci si potrebbe ritrovare un'intera partita da gettare. Tra i difetti possibili ci sono i problemi di tappo.",
+   "w": "12.5.2, Come ridurlo",
+   "u": [
+    "V1.12.5.2-019",
+    "V1.12.5.2-022",
+    "V1.12.5.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di queste voci rientra tra le spese di gestione del vino?",
+   "o": [
+    "Il compenso dell'enologo che ha prodotto il vino",
+    "L'ammortamento delle scaffalature che accolgono le bottiglie",
+    "Lo sconto del fornitore per il pagamento anticipato",
+    "Il prezzo dei vini comprati dai clienti in enoteca"
+   ],
+   "a": 1,
+   "e": "Le spese comprendono anche affitto dei locali, macchinari, personale, calici, lavaggio della biancheria e costi amministrativi. Il consumatore le vede poco.",
+   "w": "12.5.3, Le voci di costo; Costi poco visibili",
+   "u": [
+    "V1.12.5.3-002",
+    "V1.12.5.3-008",
+    "V1.12.5.3-009",
+    "V1.12.5.3-010",
+    "V1.12.5.3-013",
+    "V1.12.5.3-015",
+    "V1.12.5.3-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il requisito della cantina ideale alla condizione indicata.",
+   "p": [
+    [
+     "Temperatura",
+     "Costante, tra i 10 e i 15 °C"
+    ],
+    [
+     "Umidità",
+     "Oltre il 65% e fino all'80% circa"
+    ],
+    [
+     "Luce",
+     "Ambienti bui o poco illuminati"
+    ],
+    [
+     "Ventilazione",
+     "Moderata"
+    ]
+   ],
+   "e": "Per la temperatura il meglio è tra 12 e 13 °C. La ventilazione evita eccessivi ristagni di umidità e odori di chiuso.",
+   "w": "12.5.4, La temperatura; L'umidità; La luce; La ventilazione",
+   "u": [
+    "V1.12.5.4-012",
+    "V1.12.5.4-013",
+    "V1.12.5.4-017",
+    "V1.12.5.4-021",
+    "V1.12.5.4-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In cantina bianchi e spumanti si sistemano in alto, i rossi in basso.",
+   "a": false,
+   "e": "È il contrario, perché l'aria calda tende a salire. In una cantina adeguata si potrebbero misurare 11-12 °C al pavimento e 13-14 °C a un paio di metri.",
+   "w": "12.5.4, Dove mettere bianchi, spumanti e rossi",
+   "u": [
+    "V1.12.5.4-034",
+    "V1.12.5.4-035",
+    "V1.12.5.4-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale difetto può dare al vino una luce troppo forte?",
+   "o": [
+    "Un ristagno di umidità con odori di chiuso",
+    "Una perdita di elasticità del tappo",
+    "Un blocco della sua espressività",
+    "Sentori di minestrone o cavolo cotto"
+   ],
+   "a": 3,
+   "e": "È il goût de lumière, il gusto di luce. I raggi UV modificano soprattutto riboflavina e metionina, e il colore tende a imbrunire.",
+   "w": "12.5.4, La luce",
+   "u": [
+    "V1.12.5.4-024",
+    "V1.12.5.4-025",
+    "V1.12.5.4-027"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il gruppo di fattori che incide sulla conservabilità al suo esempio.",
+   "p": [
+    [
+     "Fattore endogeno, dalla vigna",
+     "Epoca di raccolta delle uve"
+    ],
+    [
+     "Fattore endogeno, dalla produzione",
+     "Tecniche di vinificazione e maturazione"
+    ],
+    [
+     "Fattore esogeno",
+     "Cura nel trasporto e nella conservazione"
+    ]
+   ],
+   "e": "Gli esogeni riguardano ciò che accade quando il vino ha lasciato l'azienda produttrice, nei locali come a casa.",
+   "w": "12.5.4, Fattori endogeni ed esogeni",
+   "u": [
+    "V1.12.5.4-003",
+    "V1.12.5.4-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Chi compra quantitativi importanti ha un prezzo di acquisto meno stabile.",
+   "a": false,
+   "e": "La stabilità è maggiore, e si può offrire anche più profondità di annate. In cambio servono molti spazi e capitali fermi più a lungo.",
+   "w": "12.5.1, Quantitativi importanti: i vantaggi; Quantitativi importanti: gli svantaggi",
+   "u": [
+    "V1.12.5.1-012",
+    "V1.12.5.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una cantina troppo umida può far perdere elasticità ai tappi in sughero.",
+   "a": false,
+   "e": "Questo rischio viene da una cantina troppo secca. L'eccesso di umidità potrebbe invece rovinare le etichette e creare muffe o microrganismi.",
+   "w": "12.5.4, L'umidità",
+   "u": [
+    "V1.12.5.4-018",
+    "V1.12.5.4-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino di ottimo livello proposto in esclusiva può aiutare il locale a ottenere margini.",
+   "a": true,
+   "e": "L'esclusiva è una carta vincente davanti a una concorrenza talvolta spietata. Può essere anche uno dei motivi per cui il rapporto con un fornitore si consolida.",
+   "w": "12.5.2, Il valore dell'esclusiva; Rapporti che si consolidano",
+   "u": [
+    "V1.12.5.2-009",
+    "V1.12.5.2-012",
+    "V1.12.5.2-013",
+    "V1.12.5.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se la cantina non ha i requisiti ideali conviene fare comunque scorta di vino.",
+   "a": false,
+   "e": "Conviene comprare all'occorrenza e lasciare la conservazione a venditori attrezzati. Altrimenti il vino può perdere valore sensoriale ed economico.",
+   "w": "12.5.4, Caratteristiche della cantina ideale",
+   "u": [
+    "V1.12.5.4-009",
+    "V1.12.5.4-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale caso l'acquisto diretto diventa la soluzione ottimale?",
+   "o": [
+    "Quando si può investire in vini da tenere in magazzino per anni",
+    "Quando il locale ha appena aperto e non conosce le vendite",
+    "Quando si vogliono riordinare singole bottiglie più volte a settimana",
+    "Quando serve un solo fornitore per tutte le bevande"
+   ],
+   "a": 0,
+   "e": "L'altro caso è avere molti spazi a disposizione. Si ordina alla cantina o tramite agente di zona.",
+   "w": "12.5.1, L'acquisto diretto",
+   "u": [
+    "V1.12.5.1-018",
+    "V1.12.5.1-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché al sommelier serve visitare le cantine dei fornitori?",
+   "o": [
+    "Per ottenere il pagamento a 30 giorni",
+    "Per sostituire l'agente di zona",
+    "Per fare sue le parole di chi produce e personalizzare la vendita",
+    "Per controllare l'umidità in cui riposano le bottiglie"
+   ],
+   "a": 2,
+   "e": "Spesso è il sommelier l'ultimo portavoce della qualità di un vino. Più informazioni possiede, meglio trasmette un'emozione a chi lo beve.",
+   "w": "12.5.2, Andar per cantine",
+   "u": [
+    "V1.12.5.2-007",
+    "V1.12.5.2-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce della lista di fornitori alla sua descrizione.",
+   "p": [
+    [
+     "Cantine",
+     "Rapporto diretto con chi produce"
+    ],
+    [
+     "Agenti",
+     "Portavoce e venditori in un certo territorio"
+    ],
+    [
+     "Listini nazionali",
+     "Ricca varietà di aziende di territori diversi"
+    ],
+    [
+     "Listini di importazione",
+     "Gamma ampia di vini del mondo"
+    ]
+   ],
+   "e": "L'espressione può indicare ciascuna di queste cose. Per comporre l'elenco le occasioni di assaggio sono moltissime.",
+   "w": "12.5.2, Che cosa si intende per lista di fornitori; Assaggiare per scegliere",
+   "u": [
+    "V1.12.5.2-001",
+    "V1.12.5.2-002",
+    "V1.12.5.2-003",
+    "V1.12.5.2-004",
+    "V1.12.5.2-005"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il nemico del vino in cantina al suo possibile effetto.",
+   "p": [
+    [
+     "Troppo freddo",
+     "Evoluzione rallentata, fino al blocco dell'espressività"
+    ],
+    [
+     "Oltre 18-20 °C",
+     "Ossidazione e invecchiamento precoce"
+    ],
+    [
+     "Vibrazioni",
+     "Vino sfiancato"
+    ],
+    [
+     "Salumi, formaggi e sigari",
+     "Aromi estranei attraverso il sughero"
+    ]
+   ],
+   "e": "Per questo la cantina ha temperatura costante, è senza vibrazioni e contiene soltanto vino.",
+   "w": "12.5.4, La temperatura; Le vibrazioni; Solo vino",
+   "u": [
+    "V1.12.5.4-012",
+    "V1.12.5.4-014",
+    "V1.12.5.4-015",
+    "V1.12.5.4-028",
+    "V1.12.5.4-029",
+    "V1.12.5.4-030"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,810 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - I vini spumanti",
+ "riga": "Il Sommelier, vol. 1 - Cap. 5 I vini spumanti - Parti P1-P3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: storia e legislazione",
+   "pagine": "pp. 145-147",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le categorie di legge; fuori programma ma utile la storia.",
+   "ricordare": "Norma di riferimento: regolamento europeo 1308/2013 (s.m.i.). Le sovrappressioni si intendono a 20 °C in recipienti chiusi. Spumante: anidride carbonica esclusivamente da fermentazione, almeno 3 bar, partite con titolo totale di almeno 8,5% vol. Spumante di qualità: almeno 3,5 bar e 9% vol totale delle partite. Tipo aromatico: almeno 3 bar, 6% vol effettivo e 10% vol totale. Gassificato: almeno 3 bar, anidride carbonica aggiunta in tutto o in parte. Frizzante: da 1 a 2,5 bar, almeno 7% vol effettivo e 9% vol totale dei prodotti di partenza."
+  },
+  {
+   "ref": "5.1",
+   "titolo": "La piattaforma ampelografica",
+   "pagine": "pp. 147-149",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i vitigni per metodo; da capire perché.",
+   "ricordare": "Spumanti dolci: le più indicate sono le uve aromatiche, come moscato bianco di Canelli e brachetto. Autoclave (Charmat-Martinotti): particolarmente indicate le semiaromatiche, su tutte la glera. Metodo classico: chardonnay, pinot nero, pinot meunier. Chardonnay: ottima acidità, inalterata nel tempo, molto adatto ai lunghi affinamenti. Pinot nero: concorre ad aumentare struttura, complessità e longevità. Pinot meunier: rusticità, spiccata acidità, indicato per la pronta beva, ma non sono rari i vini in purezza di straordinaria longevità."
+  },
+  {
+   "ref": "5.2",
+   "titolo": "La storia del metodo classico italiano",
+   "pagine": "p. 151",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "1865: Carlo Gancia, prima bottiglia di «Moscato Champagne». Antonio Carpenè: studi sulla rifermentazione in bottiglia a Conegliano Veneto. 1902: Giulio Ferrari, prima bottiglia di metodo classico italiano. 1975: Istituto Italiano Metodo Champenoise. 1996: Istituto Talento Metodo Classico, e champenoise riservato per legge al territorio e alla produzione della Champagne. 2009: Istituto Italiano Talento."
+  },
+  {
+   "ref": "5.3",
+   "titolo": "Gli spumanti in Italia e nel mondo",
+   "pagine": "pp. 152-154",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "fuori programma ma utile i numeri; da sapere chi guida i due metodi.",
+   "ricordare": "L'Italia è il primo produttore mondiale, seguita da Francia, Germania e Spagna. Vitigni che trainano la rifermentazione in autoclave: glera e moscato; in bottiglia: chardonnay e pinot nero. Propulsori della rifermentazione in bottiglia: Franciacorta con Oltrepò Pavese, e Trentino, seguiti dall'Alta Langa. Champagne è leader dell'export nel metodo classico; le maison (sigla N.M.) raggiungono insieme quasi il 90% delle esportazioni totali."
+  },
+  {
+   "ref": "5.4",
+   "titolo": "Il metodo classico",
+   "pagine": "pp. 155-162",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza, i termini francesi, i numeri e la scala del dosaggio; da capire il ruolo dei lieviti.",
+   "ricordare": "Sequenza: vino base e cuvée, tiraggio e imbottigliamento, presa di spuma sur lattes, remuage, sboccatura, dosaggio, tappatura. Cuvée di testa: mosto fiore, in genere circa il 60% del totale. Zucchero e pressione: 4 grammi di saccarosio danno 1 bar; intorno a 24 g/l per 6 atmosfere; Satèn 18 g/l. Presa di spuma: circa 1,5% in volume di alcol in più; sosta al buio, a temperature non superiori a 12 °C. Contatto con le spoglie dei lieviti prima della sboccatura: da un minimo di 18 mesi a oltre 10 anni, in funzione delle categorie merceologiche. Scala del dosaggio (g/l): pas dosé 0-3, extra brut 0-6, brut meno di 12, extra dry 12-17, dry 17-32, demi sec 32-50, dolce più di 50."
+  },
+  {
+   "ref": "5.4.1",
+   "titolo": "Produzione del vino base, assemblaggio e preparazione della cuvée",
+   "pagine": "pp. 155-156",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.2",
+   "titolo": "Il tiraggio",
+   "pagine": "pp. 156-158",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.3",
+   "titolo": "La rifermentazione",
+   "pagine": "p. 158",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.4",
+   "titolo": "Il remuage",
+   "pagine": "pp. 158-160",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.5",
+   "titolo": "La sboccatura",
+   "pagine": "pp. 160-161",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.4.6",
+   "titolo": "Tappatura e confezionamento",
+   "pagine": "p. 161",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i nomi.",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.5",
+   "titolo": "Il metodo ancestrale",
+   "pagine": "pp. 163-165",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la tecnica; fuori programma ma utile le denominazioni.",
+   "ricordare": "Tecnica: mosto in fermentazione raffreddato e travasato dai tini alle bottiglie, tappo a corona, bottiglie coricate, lieve aumento della temperatura, fermentazione che riparte e dura circa 2 mesi. Unica fermentazione primaria: per questo di solito meno alcol, intorno all'11-12%. Nessuna filtrazione e nessuno sciroppo di dosaggio. I lieviti restano in bottiglia: per questo il vino può presentare sottili velature e una naturale torbidità. Pét-nat sta per pétillant-naturel. Prime testimonianze scritte: dal 1531, a Limoux. Italia: Colfondo o Prosecco sui lieviti."
+  },
+  {
+   "ref": "5.6",
+   "titolo": "Crémant",
+   "pagine": "p. 166",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le regole.",
+   "ricordare": "Fino agli anni Novanta: metodo classico di alcune regioni della Francia, eccetto la Champagne, e del Lussemburgo. 18 maggio 1994: il termine indica un metodo di produzione, non un'origine. Norma: regolamento UE 607/09. Regole: raccolta a mano, pressatura del grappolo intero, 100 litri di mosto ogni 150 kg di uva, anidride solforosa al massimo 150 mg/l, residuo zuccherino sempre inferiore a 50 g/l, almeno 9 mesi sui lieviti, commercio dopo almeno un anno dall'imbottigliamento. Più della metà della produzione viene dall'Alsazia."
+  },
+  {
+   "ref": "5.7",
+   "titolo": "Il metodo Charmat-Martinotti",
+   "pagine": "pp. 166-171",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e i dati di Asti e Moscato d'Asti; fuori programma ma utile la storia del consorzio.",
+   "ricordare": "Metodo: seconda fermentazione in autoclave, contenitore pressurizzato di grandi dimensioni. Tempi: rifermentazione in genere tra 20 e 30 giorni, sosta sui lieviti circa 90 giorni; Charmat «lunghi» più di 12 mesi sur lie. Dopo la presa di spuma travaso, filtrazioni e imbottigliamento sono isobarici. Date: 1895 brevetto di Martinotti; nel 1910 è invece Charmat che perfeziona le attrezzature e ne registra il brevetto. Moscato d'Asti: fermentazione interrotta a 5,5% vol, circa 2,5 atmosfere, frizzante. Asti: circa 30 giorni, intorno a 7,5% vol, circa 3,5 atmosfere, spumante."
+  },
+  {
+   "ref": "5.8",
+   "titolo": "Vini frizzanti",
+   "pagine": "p. 171",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i limiti di pressione e di alcol.",
+   "ricordare": "Frizzanti naturali: titolo alcolometrico effettivo non inferiore a 7% vol, sovrappressione non inferiore a 1 bar e non superiore a 2,5 bar, anidride carbonica endogena, soltanto dalla fermentazione. Gassificati: anidride carbonica aggiunta in modo artificiale, a bassa temperatura e pressione elevata; bollicine grossolane e di limitata persistenza."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Un produttore vuole uno spumante dolce da moscato bianco, fedele ai profumi dell'uva. Quale scelta è coerente con il capitolo?",
+   "o": [
+    "Metodo classico con lunga sosta sui lieviti e dosaggio dry",
+    "Fermentazione in autoclave bloccata con il freddo",
+    "Aggiunta di anidride carbonica al vino già fermentato",
+    "Remuage sulle pupitre e sboccatura à la glace"
+   ],
+   "a": 1,
+   "e": "Per gli spumanti dolci le uve aromatiche sono le più indicate, perché il metodo lascia pressoché inalterati i caratteri del vitigno. Nell'Asti la fermentazione si ferma quando residuo zuccherino e alcol sono quelli desiderati.",
+   "w": "5.1, Spumanti dolci: uve aromatiche - 5.7, Martinotti e l'Asti; La fermentazione in autoclave",
+   "u": [
+    "V1.5.1-003",
+    "V1.5.1-004",
+    "V1.5.7-048",
+    "V1.5.7-066",
+    "V1.5.7-067"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale qualità rende lo chardonnay molto adatto ai lunghi affinamenti dopo la rifermentazione in bottiglia?",
+   "o": [
+    "Le rese per ettaro, superiori a quelle del pinot nero",
+    "La buccia scura e il grappolo compatto",
+    "L'ottima acidità, che nel tempo resta inalterata",
+    "Il corredo aromatico ampio, con note terrose, animali e speziate"
+   ],
+   "a": 2,
+   "e": "Delle altre due uve storiche, il pinot nero contribuisce ad accrescere struttura, complessità e longevità. Il pinot meunier è indicato per vini di pronta beva, anche se non sono rari quelli in purezza molto longevi.",
+   "w": "5.1, Chardonnay; Pinot nero: diffusione e ruolo; Pinot meunier: uva e vini",
+   "u": [
+    "V1.5.1-015",
+    "V1.5.1-020",
+    "V1.5.1-030",
+    "V1.5.1-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Moscato d'Asti è un vino frizzante e non uno spumante.",
+   "a": true,
+   "e": "La sua fermentazione si interrompe a circa 2,5 atmosfere, e per legge il frizzante va da 1 a 2,5 bar. L'Asti arriva invece a circa 3,5 atmosfere ed è spumante a tutti gli effetti.",
+   "w": "Intro, Vino frizzante - 5.7, Il Moscato d'Asti; L'Asti spumante",
+   "u": [
+    "V1.5.0-048",
+    "V1.5.7-068",
+    "V1.5.7-069",
+    "V1.5.7-072",
+    "V1.5.7-073"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Al tiraggio si aggiungono 16 g/l di zucchero. Quale pressione ci si può attendere, circa?",
+   "o": [
+    "2 bar",
+    "4 bar",
+    "6 bar",
+    "8 bar"
+   ],
+   "a": 1,
+   "e": "Per ogni 4 grammi di saccarosio consumati dai lieviti si sviluppa 1 bar, quindi 16 diviso 4 fa 4. La dose consueta, intorno a 24 g/l, porta a 6 atmosfere.",
+   "w": "5.4.2, Quanto zucchero, quanta pressione",
+   "u": [
+    "V1.5.4.2-007",
+    "V1.5.4.2-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Il freddo serve sia nella sboccatura à la glace sia nella produzione dei gassificati. Con quale ruolo?",
+   "o": [
+    "Nella prima intrappola i sedimenti nel ghiaccio, nella seconda aumenta la solubilizzazione del gas",
+    "In entrambe blocca la fermentazione e conserva nel vino il residuo zuccherino",
+    "Nella prima rende il vino più morbido e avvolgente, nella seconda fa ripartire i lieviti selezionati",
+    "In entrambe serve a separare i cristalli di tartrato prima della filtrazione"
+   ],
+   "a": 0,
+   "e": "Nella sboccatura la soluzione congelante trasforma in ghiaccio pochi millilitri di liquido e la perdita di vino è infinitesimale. Nei gassificati alla bassa temperatura si unisce la pressione elevata.",
+   "w": "5.4.5, La sboccatura à la glace - 5.8, I gassificati",
+   "u": [
+    "V1.5.4.5-002",
+    "V1.5.4.5-003",
+    "V1.5.8-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'ancestrale e nell'Asti la fermentazione viene bloccata con il freddo. Che cosa cambia dopo?",
+   "o": [
+    "In entrambi si aggiunge la liqueur de tirage",
+    "Nell'Asti riparte in bottiglia, nell'ancestrale si aggiunge il gas",
+    "In entrambi si fanno remuage e sboccatura",
+    "Nell'ancestrale riparte in bottiglia, nell'Asti resta bloccata"
+   ],
+   "a": 3,
+   "e": "Nell'ancestrale basta un lieve aumento della temperatura e la fermentazione riprende, per circa 2 mesi. L'Asti va in bottiglia solo a stabilità microbiologica completa, senza microrganismi capaci di fermentare lo zucchero residuo.",
+   "w": "5.5, La tecnica - 5.7, La fermentazione in autoclave; Stabilità e imbottigliamento",
+   "u": [
+    "V1.5.5-003",
+    "V1.5.5-006",
+    "V1.5.5-007",
+    "V1.5.7-067",
+    "V1.5.7-075",
+    "V1.5.7-077"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue un extra brut da un pas dosé?",
+   "o": [
+    "L'extra brut ha poco zucchero, ma aggiunto",
+    "L'extra brut ha più zucchero di un dry",
+    "Il pas dosé ha più di 12 g/l di zucchero",
+    "Nulla: i due termini sono sinonimi"
+   ],
+   "a": 0,
+   "e": "Il pas dosé, detto anche brut nature o dosaggio zero, è senza alcuna aggiunta di zucchero (0-3 g/l). Nell'extra brut (0-6 g/l) lo zucchero non è residuale dalla rifermentazione.",
+   "w": "5.4.5, Dosare o non dosare; La scala del dosaggio",
+   "u": [
+    "V1.5.4.5-017",
+    "V1.5.4.5-018",
+    "V1.5.4.5-023",
+    "V1.5.4.5-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il dosaggio serve ad ammorbidire un vino che, finita la rifermentazione, è secco e spostato verso le durezze.",
+   "a": true,
+   "e": "Gli zuccheri residui arrivano di solito a un massimo di 0,5 g/l. Lo sciroppo di dosaggio interviene sul residuo zuccherino e rende il vino meno tagliente.",
+   "w": "5.4.5, Perché si dosa",
+   "u": [
+    "V1.5.4.5-013",
+    "V1.5.4.5-014",
+    "V1.5.4.5-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la data di sboccatura è utile a chi compra uno spumante metodo classico?",
+   "o": [
+    "Perché indica l'annata di vendemmia delle uve usate",
+    "Perché informa sul tempo di conservazione e sull'epoca ottimale di consumo",
+    "Perché indica la quantità di zucchero aggiunta con lo sciroppo di dosaggio",
+    "Perché senza questa data la bottiglia non si può vendere"
+   ],
+   "a": 1,
+   "e": "Finché restano nel vino, le spoglie del lievito agiscono da veri e propri antiossidanti. È inoltre inevitabile un accesso incontrollato di ossigeno nella bottiglia.",
+   "w": "5.4.5, La data di sboccatura",
+   "u": [
+    "V1.5.4.5-020",
+    "V1.5.4.5-021",
+    "V1.5.4.5-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Charmat-Martinotti i lieviti si eliminano come nel metodo classico, con remuage e sboccatura.",
+   "a": false,
+   "e": "In autoclave le fecce residue si tolgono con una filtrazione. Il metodo classico allontana con la sboccatura i sedimenti raccolti nella bidule, mentre nell'ancestrale i lieviti restano in bottiglia.",
+   "w": "5.4.5, Lo scopo - 5.5, I lieviti in bottiglia - 5.7, La filtrazione e la seconda autoclave",
+   "u": [
+    "V1.5.4.5-001",
+    "V1.5.5-018",
+    "V1.5.7-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni spumante alla sua sosta sui lieviti.",
+   "p": [
+    [
+     "Metodo classico",
+     "da un minimo di 18 mesi a oltre 10 anni"
+    ],
+    [
+     "Charmat-Martinotti",
+     "circa 90 giorni"
+    ],
+    [
+     "Crémant",
+     "almeno 9 mesi"
+    ]
+   ],
+   "e": "Nel metodo classico la durata cambia in funzione delle categorie merceologiche. In autoclave può allungarsi secondo l'obiettivo che ci si pone.",
+   "w": "5.4.4, Il tempo sui lieviti - 5.6, La disciplina - 5.7, La sosta sui lieviti",
+   "u": [
+    "V1.5.4.4-014",
+    "V1.5.6-020",
+    "V1.5.7-027",
+    "V1.5.7-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un produttore spagnolo segue le regole del crémant. Può usare questo termine?",
+   "o": [
+    "No, crémant è riservato alla Francia",
+    "Solo se le uve vengono dall'Alsazia o dalla Borgogna",
+    "Sì, crémant indica un metodo, non un'origine",
+    "Solo se il vino è anche un Cava"
+   ],
+   "a": 2,
+   "e": "Lo si stabilì il 18 maggio 1994: riservare la parola al solo territorio era illegittimo. La produzione resta regolata in modo stringente dal regolamento UE 607/09.",
+   "w": "5.6, La decisione del 1994; La disciplina",
+   "u": [
+    "V1.5.6-010",
+    "V1.5.6-011",
+    "V1.5.6-012",
+    "V1.5.6-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Bollicine grossolane e poco persistenti, profumi e gusto semplici: di che vino si tratta, probabilmente?",
+   "o": [
+    "Metodo classico con lunga sosta sui lieviti",
+    "Charmat «lungo» rifermentato in autoclave",
+    "Pét-nat con lieviti sul fondo",
+    "Vino con anidride carbonica aggiunta"
+   ],
+   "a": 3,
+   "e": "Quando il gas non viene dalla fermentazione ma è un'aggiunta artificiale, le bollicine sono di grana grossolana e di limitata persistenza.",
+   "w": "Intro, Gli spumanti artificiali - 5.8, I gassificati",
+   "u": [
+    "V1.5.0-051",
+    "V1.5.0-053",
+    "V1.5.8-008",
+    "V1.5.8-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Sia nella Champagne del Seicento sia nella prima ipotesi sul Colfondo, le bollicine nascono da fermentazioni fermate dal freddo e riprese in primavera.",
+   "a": true,
+   "e": "In entrambi i casi l'arrivo del freddo lasciava nel vino zuccheri residui, che rifermentavano con la primavera. Per il Colfondo si parla di vendemmie tardive e di vini già in bottiglia.",
+   "w": "Intro, Il cambiamento climatico - 5.5, Prima ipotesi sull'origine: la vendemmia tardiva",
+   "u": [
+    "V1.5.0-019",
+    "V1.5.0-020",
+    "V1.5.5-036",
+    "V1.5.5-037",
+    "V1.5.5-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale figura è legata sia al brevetto della spumantizzazione in grandi recipienti sia alla storia dell'Asti DOCG?",
+   "o": [
+    "Carlo Gancia",
+    "Antonio Carpenè",
+    "Federico Martinotti",
+    "Eugène Charmat"
+   ],
+   "a": 2,
+   "e": "Nel 1895 depositò a Torino il brevetto per produrre spumanti a temperatura e pressione controllata. Per i suoi studi applicati all'enologia astigiana e piemontese può dirsi uno dei padri dell'Asti DOCG.",
+   "w": "5.7, Il brevetto del 1895; Martinotti e l'Asti",
+   "u": [
+    "V1.5.7-011",
+    "V1.5.7-012",
+    "V1.5.7-046",
+    "V1.5.7-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Dagli anni Duemila l'Europa vale circa l'80% della produzione mondiale di spumanti.",
+   "a": true,
+   "e": "Dopo l'Italia il secondo produttore è la Francia, poi vengono Germania e Spagna. Oltre i confini europei la parte maggiore spetta agli USA, grazie agli impianti della Napa Valley.",
+   "w": "5.3, L'Europa; Fuori dall'Europa",
+   "u": [
+    "V1.5.3-038",
+    "V1.5.3-039",
+    "V1.5.3-041"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine francese al suo significato.",
+   "p": [
+    [
+     "Prise de mousse",
+     "la rifermentazione in bottiglia"
+    ],
+    [
+     "Dégorgement",
+     "l'espulsione dei sedimenti raccolti nella bidule"
+    ],
+    [
+     "Muselet",
+     "la gabbietta che blocca il tappo"
+    ],
+    [
+     "Habillage",
+     "la vestizione finale della bottiglia"
+    ]
+   ],
+   "e": "I termini seguono la filiera del metodo classico, dalla seconda fermentazione al confezionamento. La bidule serve proprio a rendere più semplice l'uscita dei depositi.",
+   "w": "5.4.2, La bidule - 5.4.3, La presa di spuma - 5.4.6, La gabbietta; L'habillage",
+   "u": [
+    "V1.5.4.2-027",
+    "V1.5.4.2-028",
+    "V1.5.4.3-001",
+    "V1.5.4.6-006",
+    "V1.5.4.6-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vantaggio dà il tappo a corona durante la permanenza sui lieviti?",
+   "o": [
+    "Chiude in modo del tutto ermetico, meglio del tappo finale",
+    "Consente un'ossigenazione controllata del vino",
+    "Si deforma a fungo e trattiene meglio la pressione",
+    "Cede al vino sostanze che nutrono i lieviti"
+   ],
+   "a": 1,
+   "e": "Non è del tutto ermetico: la guarnizione plastica regola la permeabilità, e il tappo si sceglie secondo l'ossidazione voluta. La chiusura ermetica arriva con il tappo di sughero finale, di diametro lievemente superiore al collo.",
+   "w": "5.4.2, Il tappo a corona e l'ossigeno - 5.4.6, Come è fatto il tappo",
+   "u": [
+    "V1.5.4.2-022",
+    "V1.5.4.2-023",
+    "V1.5.4.2-024",
+    "V1.5.4.2-025",
+    "V1.5.4.6-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le mannoproteine rendono il vino più tagliente.",
+   "a": false,
+   "e": "Danno una sensazione di avvolgenza e morbidezza. Sono tra le componenti di cui il vino si arricchisce con il remuage e il lungo contatto con le spoglie dei lieviti.",
+   "w": "5.4.4, Il tempo sui lieviti",
+   "u": [
+    "V1.5.4.4-015",
+    "V1.5.4.4-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa ottiene chi prolunga oltre 12 mesi la sosta sui lieviti in autoclave?",
+   "o": [
+    "Un grado alcolico più alto e un colore più intenso",
+    "Un vino da vendere come metodo classico",
+    "Bollicine più piccole e maggiore profondità olfattiva",
+    "Una torbidità naturale dovuta ai lieviti sul fondo"
+   ],
+   "a": 2,
+   "e": "Sono gli Charmat cosiddetti «lunghi». La sosta dura circa 90 giorni, ma può allungarsi secondo l'obiettivo del produttore.",
+   "w": "5.7, La sosta sui lieviti",
+   "u": [
+    "V1.5.7-027",
+    "V1.5.7-028",
+    "V1.5.7-029",
+    "V1.5.7-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Vino delicatamente frizzante, velato, con qualche grammo di zucchero, da bere giovane e simbolo delle vinificazioni spontanee: che cos'è?",
+   "o": [
+    "Moscato d'Asti",
+    "Pét-nat",
+    "Crémant",
+    "Satèn"
+   ],
+   "a": 1,
+   "e": "Il pétillant-naturel tiene i lieviti in bottiglia, che danno sottili velature e torbidità. La sua esplosione commerciale è partita dalla valle della Loira nei primi anni Novanta.",
+   "w": "5.5, I pét-nat; Nel calice; I lieviti in bottiglia; Un tema attuale",
+   "u": [
+    "V1.5.5-012",
+    "V1.5.5-014",
+    "V1.5.5-015",
+    "V1.5.5-017",
+    "V1.5.5-018",
+    "V1.5.5-021",
+    "V1.5.5-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il vino spumante di qualità del tipo aromatico deve avere una sovrappressione di almeno 3,5 bar.",
+   "a": false,
+   "e": "Bastano 3 bar, ma con titolo effettivo di almeno 6% vol e totale di almeno 10% vol. La soglia di 3,5 bar è quella del vino spumante di qualità. Nella partita si usano soltanto mosti di uve, anche parzialmente fermentati, di varietà specifiche.",
+   "w": "Intro, Vino spumante di qualità; Vino spumante di qualità del tipo aromatico",
+   "u": [
+    "V1.5.0-036",
+    "V1.5.0-038",
+    "V1.5.0-039",
+    "V1.5.0-040",
+    "V1.5.0-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per le basi del metodo classico si raccoglie in anticipo, a mano e con più passaggi?",
+   "o": [
+    "Per avere più zuccheri e quindi più alcol",
+    "Per ridurre i costi e i tempi della vendemmia",
+    "Per favorire una fermentazione malolattica spontanea",
+    "Per un profilo acidico vivo e duraturo nel tempo"
+   ],
+   "a": 3,
+   "e": "Gli indici di maturazione tecnologica si fissano già in vendemmia tenendo conto dell'acidità. Finezza ed equilibrio, le due parole d'ordine, vanno poi difese da ossidazioni e riduzioni.",
+   "w": "5.4.1, La vendemmia; Finezza ed equilibrio",
+   "u": [
+    "V1.5.4.1-002",
+    "V1.5.4.1-003",
+    "V1.5.4.1-004",
+    "V1.5.4.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un crémant è stato imbottigliato e ha già fatto 9 mesi sui lieviti. Quando può andare in commercio?",
+   "o": [
+    "Subito, perché la sosta minima è finita",
+    "Dopo altri 9 mesi di sosta in cantina",
+    "Quando è passato almeno un anno dall'imbottigliamento",
+    "Quando sono passati 18 mesi dalla vendemmia"
+   ],
+   "a": 2,
+   "e": "Le regole sono due e vanno rispettate insieme: almeno 9 mesi sui lieviti e almeno un anno tra imbottigliamento e immissione in commercio.",
+   "w": "5.6, La disciplina",
+   "u": [
+    "V1.5.6-020",
+    "V1.5.6-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni data al fatto corrispondente.",
+   "p": [
+    [
+     "1622",
+     "Francesco Scacchi propone un metodo per lo spumante"
+    ],
+    [
+     "1884",
+     "è inventata la sboccatura à la glace"
+    ],
+    [
+     "1902",
+     "prima bottiglia di metodo classico italiano"
+    ],
+    [
+     "1932",
+     "nasce il consorzio dei vini tipici di Asti"
+    ]
+   ],
+   "e": "Le date attraversano il capitolo: le prime ipotesi sul metodo, la tecnica della sboccatura, l'opera di Giulio Ferrari in Trentino e la tutela dell'Asti.",
+   "w": "Intro, Francesco Scacchi - 5.2, Giulio Ferrari - 5.4.5, La sboccatura à la glace - 5.7, Il consorzio",
+   "u": [
+    "V1.5.0-013",
+    "V1.5.2-009",
+    "V1.5.2-010",
+    "V1.5.4.5-005",
+    "V1.5.7-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il vino di Champagne, ai tempi di Dom Perignon, non spuntava prezzi interessanti?",
+   "o": [
+    "Aveva bollicine irregolari e grossolane",
+    "Era un vino rosso e poco effervescente",
+    "Si vendeva soltanto dentro la Champagne",
+    "Era troppo dolce per il gusto del tempo"
+   ],
+   "a": 0,
+   "e": "Per questo era poco appetibile, pur essendo venduto nelle principali piazze europee. Qualche anno dopo la morte del monaco, con una tecnica affinata e un'effervescenza ben controllata, gli spumanti diventarono richiestissimi.",
+   "w": "Intro, Dai difetti al successo",
+   "u": [
+    "V1.5.0-026",
+    "V1.5.0-027",
+    "V1.5.0-028"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni metodo o vino all'origine delle sue bollicine.",
+   "p": [
+    [
+     "Metodo classico",
+     "rifermentazione in bottiglia"
+    ],
+    [
+     "Charmat-Martinotti",
+     "seconda fermentazione in autoclave"
+    ],
+    [
+     "Metodo ancestrale",
+     "unica fermentazione, ripresa in bottiglia"
+    ],
+    [
+     "Vini gassificati",
+     "aggiunta artificiale di gas"
+    ]
+   ],
+   "e": "Negli spumanti di qualità l'effervescenza viene sempre da una rifermentazione naturale. Il solletico delicato e cremoso e i richiami di pane e biscotti sono esclusivi della rifermentazione in bottiglia.",
+   "w": "Intro, Da dove vengono le bollicine - 5.4, Le bollicine in degustazione - 5.5, La tecnica; L'alcol - 5.7, Che cosa è il metodo - 5.8, I gassificati",
+   "u": [
+    "V1.5.0-049",
+    "V1.5.0-050",
+    "V1.5.4-002",
+    "V1.5.4-003",
+    "V1.5.4-004",
+    "V1.5.5-006",
+    "V1.5.5-009",
+    "V1.5.7-016",
+    "V1.5.8-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella prima metà del Novecento sperimentazione e produzione di spumanti in Italia crebbero senza interruzioni.",
+   "a": false,
+   "e": "Ci fu una flessione, complici i due conflitti mondiali. Il grande fermento, nella crescita e nel miglioramento tecnologico, comincia dagli anni Sessanta.",
+   "w": "5.2, Il Novecento",
+   "u": [
+    "V1.5.2-011",
+    "V1.5.2-012",
+    "V1.5.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale regione viene subito dopo il Veneto per numero di bottiglie di spumante, tra l'agosto 2021 e il luglio 2022?",
+   "o": [
+    "Lombardia",
+    "Trentino Alto Adige",
+    "Friuli Venezia Giulia",
+    "Piemonte"
+   ],
+   "a": 3,
+   "e": "Il Piemonte arriva a 212.587.474 bottiglie, con Asti al primo posto. Il Veneto ne conta 745.725.753, la Lombardia 51.569.723.",
+   "w": "5.3, Le regioni in crescita; Produzione per regione",
+   "u": [
+    "V1.5.3-007",
+    "V1.5.3-010",
+    "V1.5.3-011",
+    "V1.5.3-012",
+    "V1.5.3-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In Giappone, Messico e Svezia quale domanda di spumanti cresce più di tutte?",
+   "o": [
+    "Quella di spumanti dolci e legati al sistema Prosecco",
+    "Quella di metodo classico millesimato e pas dosé",
+    "Quella di crémant prodotti in Alsazia e in Borgogna",
+    "Quella di vini ancestrali e non filtrati"
+   ],
+   "a": 0,
+   "e": "In questi paesi lo scambio economico si rafforza in maniera costante. In generale l'aumento della produzione è direttamente proporzionale all'interesse dei consumatori e alla capacità degli spumanti di entrare nei diversi mercati.",
+   "w": "5.3, Aumento della produzione e interesse dei consumatori; I mercati; Giappone, Messico e Svezia",
+   "u": [
+    "V1.5.3-043",
+    "V1.5.3-045",
+    "V1.5.3-046",
+    "V1.5.3-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel remuage manuale le bottiglie si ruotano in media tre volte alla settimana.",
+   "a": true,
+   "e": "Si parte da frazioni di 1/8, 1/6 e 1/4 di giro, tanto verso destra quanto verso sinistra. Un segno di gessetto bianco sulla base permette di individuare subito la posizione della bottiglia.",
+   "w": "5.4.4, Il gesto manuale; I controlli",
+   "u": [
+    "V1.5.4.4-007",
+    "V1.5.4.4-008",
+    "V1.5.4.4-009",
+    "V1.5.4.4-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa serve la piccola aggiunta di anidride solforosa ai mosti destinati alle basi?",
+   "o": [
+    "A far partire la fermentazione malolattica",
+    "A sviluppare la pressione voluta in bottiglia",
+    "A dare al vino morbidezza, struttura e una maturità particolare",
+    "A proteggerli dalle ossidazioni e farli decantare bene"
+   ],
+   "a": 3,
+   "e": "Con l'aiuto di bentonite ed enzimi chiarificanti assicura la perfetta decantazione dei composti che causano intorbidamenti sgraditi.",
+   "w": "5.4.1, L'anidride solforosa",
+   "u": [
+    "V1.5.4.1-021",
+    "V1.5.4.1-022",
+    "V1.5.4.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, chiusa la gabbietta, la bottiglia di metodo classico è scossa con vigore?",
+   "o": [
+    "Per distribuire in modo uniforme lo sciroppo di dosaggio",
+    "Per riportare in sospensione le cellule di lievito",
+    "Per far scendere i sedimenti verso la bidule",
+    "Per dare al tappo la caratteristica forma a fungo"
+   ],
+   "a": 0,
+   "e": "I lieviti sono già usciti con la sboccatura: la scossa garbata che li rimette in sospensione, il coup de poignet, si fa durante la maturazione sulle fecce. Seguono lavaggio, asciugatura, vestizione e ancora qualche mese in cantina per stabilizzare il vino.",
+   "w": "5.4.3, Il coup de poignet - 5.4.6, Dopo la chiusura; La sosta prima della vendita",
+   "u": [
+    "V1.5.4.3-009",
+    "V1.5.4.6-009",
+    "V1.5.4.6-010",
+    "V1.5.4.6-013",
+    "V1.5.4.6-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa guadagna e che cosa perde chi sposta la rifermentazione dalla bottiglia all'autoclave?",
+   "o": [
+    "Guadagna eleganza e perde freschezza e fragranza",
+    "Guadagna longevità e perde tempo e denaro",
+    "Guadagna alcol e pressione e perde quantità",
+    "Guadagna tempo, denaro e quantità e perde eleganza"
+   ],
+   "a": 3,
+   "e": "È una scelta pragmatica: l'eleganza e il tocco romantico-decadente abbondano invece nel racconto del metodo classico. In autoclave nascono vini di colore tenue, dai profumi floreali e fruttati e dal gusto sottile e fresco.",
+   "w": "5.7, Il contesto; Che cosa si guadagna e che cosa si perde; Il profilo dei vini",
+   "u": [
+    "V1.5.7-003",
+    "V1.5.7-004",
+    "V1.5.7-005",
+    "V1.5.7-018",
+    "V1.5.7-019",
+    "V1.5.7-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le basi del metodo classico fermentano quasi sempre in botti di legno.",
+   "a": false,
+   "e": "Nella quasi totalità dei casi il recipiente è di acciaio inox. In alcuni casi si usa la botte di legno, perché il vino ne riceva morbidezza, struttura, ricchezza e maturità particolari.",
+   "w": "5.4.1, La fermentazione",
+   "u": [
+    "V1.5.4.1-025",
+    "V1.5.4.1-026"
+   ]
+  }
+ ]
+}

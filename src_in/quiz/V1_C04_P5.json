@@ -1,0 +1,473 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Pratiche di cantina, bottiglia e tappo",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 5 di 6 - Lezione L04 Enologia 2",
+ "argomenti": [
+  {
+   "ref": "4.13",
+   "titolo": "Pratiche di cantina, trattamenti e correzioni del vino",
+   "pagine": "pp. 121-123",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Finita la fermentazione, svinatura per i rossi e travaso per i bianchi e rosati che non stanno a contatto con le bucce. In genere sotto 10 °C per bianchi e rosati, quando non si desidera lo sviluppo dei batteri lattici, anche se sempre più cantine stimolano la malolattica nei bianchi; tra i 18 e 22 °C per incentivarla nei rossi. La chiarifica rimuove particelle in sospensione e composti instabili con flocculanti organici, minerali o sintetici. I cristalli in bottiglia sono bitartrato di potassio: si prevengono con il freddo o con additivi come CMC, poliaspartato di potassio e mannoproteine. I filtri sono sgrossanti, brillantanti o sterilizzanti. L'anidride solforosa è antiossidante e antimicrobica, con limiti specifici definiti dalle normative comunitarie."
+  },
+  {
+   "ref": "4.14",
+   "titolo": "L'imbottigliamento e l'affinamento in bottiglia",
+   "pagine": "pp. 124-134",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.14.1",
+   "titolo": "La bottiglia",
+   "pagine": "pp. 125-129",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria formati e tipologie.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.14.2",
+   "titolo": "Il tappo",
+   "pagine": "pp. 131-134",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria; fuori programma ma utile la filiera del sughero.",
+   "ricordare": "Appena prima di riempire e tappare si insufflano gas inerti (azoto, argon, anidride carbonica) per evitare l'ossidazione. La capacità più consueta è 0,750 l; oltre si parla di grandi formati, dal magnum (1,5 l) al Melchisedek (30 l). La bordolese è la bottiglia più diffusa, con spalla pronunciata; borgognona e renana sono senza spalla. Il sughero è la corteccia del Quercus suber e si usa per i tappi dal terzo taglio, dal quarantatreesimo anno in poi. Le molecole responsabili dell'odore di tappo sono più di una, ma in genere si parla di TCA, la più impattante. Per bianchi e rosati, o per rossi da bere giovani, si prediligono tappi con scambio minimo, se non nullo, come quelli in silicone, a vite o a corona; per i vini di pregio e da evoluzione di solito si usa il sughero."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "A quale temperatura si tengono i rossi per incentivare la malolattica?",
+   "o": [
+    "Sotto i 10 °C",
+    "Sotto 0 °C",
+    "Tra i 18 e 22 °C",
+    "Tra i 30 e 35 °C"
+   ],
+   "a": 2,
+   "e": "Per bianchi e rosati nei quali non si vuole lo sviluppo dei batteri lattici, in genere si resta sotto i 10 °C.",
+   "w": "4.13, La scelta sulla malolattica",
+   "u": [
+    "V1.4.13-008",
+    "V1.4.13-009",
+    "V1.4.13-010",
+    "V1.4.13-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'intervento di cantina al suo scopo.",
+   "p": [
+    [
+     "Chiarifica",
+     "Rimuove particelle in sospensione e composti instabili"
+    ],
+    [
+     "Stabilizzazione dei tartrati",
+     "Evita i cristalli in bottiglia"
+    ],
+    [
+     "Pastorizzazione",
+     "Inattiva enzimi e distrugge microrganismi"
+    ],
+    [
+     "Rabbocchi",
+     "Mantengono il livello del vino nei contenitori"
+    ]
+   ],
+   "e": "I cristalli sono sali di bitartrato di potassio e si evitano con il freddo o con additivi, mentre la pastorizzazione ha un uso marginale. Il livello si controlla per evitare ossidazioni e acetificazioni.",
+   "w": "4.13, La chiarifica; I cristalli in bottiglia; Come si stabilizzano i tartrati; La pastorizzazione; Il livello nei contenitori; Rabbocchi e vasi colmatori",
+   "u": [
+    "V1.4.13-018",
+    "V1.4.13-026",
+    "V1.4.13-027",
+    "V1.4.13-028",
+    "V1.4.13-029",
+    "V1.4.13-030",
+    "V1.4.13-048",
+    "V1.4.13-049",
+    "V1.4.13-050",
+    "V1.4.13-053",
+    "V1.4.13-054",
+    "V1.4.13-056"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale filtro trattiene anche i microrganismi?",
+   "o": [
+    "Sgrossante",
+    "Brillantante",
+    "A farina fossile",
+    "Sterilizzante"
+   ],
+   "a": 3,
+   "e": "Lo sgrossante elimina le particelle più grossolane, il brillantante quelle di dimensioni più piccole. La filtrazione previene intorbidamenti, precipitazioni e rischi di rifermentazione.",
+   "w": "4.13, I tipi di filtro; La filtrazione",
+   "u": [
+    "V1.4.13-037",
+    "V1.4.13-039",
+    "V1.4.13-040",
+    "V1.4.13-041",
+    "V1.4.13-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nelle maturazioni lunghe, soprattutto in contenitori porosi, le pratiche di chiarifica sono superflue.",
+   "a": true,
+   "e": "Il vino si stabilizza con processi naturali, anche se vi si può ricorrere per levigare durezze e migliorare la limpidezza. Servono invece più interventi con maturazioni brevi in contenitori inerti, come l'acciaio.",
+   "w": "4.13, Le maturazioni lunghe; Le maturazioni brevi",
+   "u": [
+    "V1.4.13-016",
+    "V1.4.13-017",
+    "V1.4.13-031",
+    "V1.4.13-032",
+    "V1.4.13-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per acidificare un vino si può usare acido tartarico fino a un massimo di 300 g/hl.",
+   "a": false,
+   "e": "Il massimo è 150 g/hl. Se invece l'acidità è troppo alta si usano bicarbonato di potassio, tartrato neutro di potassio e carbonato di calcio.",
+   "w": "4.13, L'acidità",
+   "u": [
+    "V1.4.13-065",
+    "V1.4.13-066"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I depositi che si trovano nei vini non filtrati danneggiano la qualità del vino.",
+   "a": false,
+   "e": "Non causano alterazioni organolettiche. Il problema nasce se partono fermentazioni di lieviti o batteri indesiderati: il vino è torbido, con sedimenti e una leggera bollicina.",
+   "w": "4.13, I vini non filtrati",
+   "u": [
+    "V1.4.13-045",
+    "V1.4.13-046",
+    "V1.4.13-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché le riempitrici insufflano azoto, argon o anidride carbonica prima della riempitura?",
+   "o": [
+    "Per evitare l'ossidazione del vino",
+    "Per dare al vino una leggera bollicina",
+    "Per stabilizzare i sali di tartrato",
+    "Per far partire la malolattica in bottiglia"
+   ],
+   "a": 0,
+   "e": "Sono gas inerti: a differenza dell'ossigeno non reagiscono con il vino e ne preservano le caratteristiche organolettiche. Dalla riuscita dell'imbottigliamento dipende l'espressione del vino negli anni.",
+   "w": "4.14, I gas inerti; L'ultima fase",
+   "u": [
+    "V1.4.14-002",
+    "V1.4.14-003",
+    "V1.4.14-004",
+    "V1.4.14-005",
+    "V1.4.14-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con bric, bag-in-box e lattine è garantita l'assenza dell'odore di tappo.",
+   "a": true,
+   "e": "I primi due si usano soprattutto per i vini quotidiani e di pronta beva, le lattine in particolare per i frizzanti. Per i vini di qualità il recipiente più usato resta la bottiglia di vetro.",
+   "w": "4.14, I contenitori alternativi; La bottiglia di vetro",
+   "u": [
+    "V1.4.14-007",
+    "V1.4.14-009",
+    "V1.4.14-011",
+    "V1.4.14-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il formato da 750 ml viene dal gallone inglese, che corrispondeva a sei bottiglie.",
+   "a": true,
+   "e": "L'Inghilterra era tra i più grandi consumatori di vino, pur non producendone, e si basava sui galloni imperiali. Da lì vengono anche le casse da sei bottiglie.",
+   "w": "4.14.1, L'origine dei 750 ml",
+   "u": [
+    "V1.4.14.1-015",
+    "V1.4.14.1-016",
+    "V1.4.14.1-017",
+    "V1.4.14.1-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché si produce vetro scuro per le bottiglie?",
+   "o": [
+    "Perché resiste meglio agli urti",
+    "Perché è più leggero",
+    "Perché la luce accelera l'invecchiamento del vino",
+    "Perché il vetro chiaro cede sostanze sgradite al vino"
+   ],
+   "a": 2,
+   "e": "La luce catalizza le ossidazioni e può dare anche il gusto di luce. I vetri scuri sono ambra, marrone, verde o addirittura nero, e oggi la maggior parte blocca i raggi ultravioletti.",
+   "w": "4.14.1, Pregi e limiti del vetro; I colori del vetro",
+   "u": [
+    "V1.4.14.1-022",
+    "V1.4.14.1-023",
+    "V1.4.14.1-024",
+    "V1.4.14.1-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la bottiglia al vino per cui si usa.",
+   "p": [
+    [
+     "Albeisa",
+     "Rossi piemontesi da lungo affinamento"
+    ],
+    [
+     "Bocksbeutel",
+     "Soprattutto rossi della Franconia"
+    ],
+    [
+     "Anfora",
+     "Verdicchio e vini della Provenza"
+    ],
+    [
+     "Clavelin",
+     "Vin Jaune dello Jura"
+    ]
+   ],
+   "e": "L'albeisa viene dalle Langhe e possono utilizzarla solo le aziende aderenti a un consorzio. La clavelin ha una capacità particolare, 0,62 l.",
+   "w": "4.14.1, Albeisa (1); Bocksbeutel o pulcianella (3); Anfora (5); Altre bottiglie particolari",
+   "u": [
+    "V1.4.14.1-045",
+    "V1.4.14.1-046",
+    "V1.4.14.1-049",
+    "V1.4.14.1-050",
+    "V1.4.14.1-056",
+    "V1.4.14.1-061",
+    "V1.4.14.1-062",
+    "V1.4.14.1-091",
+    "V1.4.14.1-092"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la champagnotta ha vetro più spesso e fondo molto incavato?",
+   "o": [
+    "Per resistere alle forti pressioni interne",
+    "Per distinguersi dalla borgognona",
+    "Per proteggere meglio lo Champagne dalla luce",
+    "Per contenere più di 0,750 l"
+   ],
+   "a": 0,
+   "e": "Contiene lo Champagne e tutti gli spumanti rifermentati in bottiglia. La forma è simile a quella della borgognona classica e le capacità vanno da 0,200 l a 15 l.",
+   "w": "4.14.1, Champagnotta (9)",
+   "u": [
+    "V1.4.14.1-074",
+    "V1.4.14.1-075",
+    "V1.4.14.1-077",
+    "V1.4.14.1-078"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il sughero della prima raccolta, dopo circa 25 anni, si usa già per i tappi.",
+   "a": false,
+   "e": "È molto irregolare e duro, e anche quello della seconda estrazione, 9 anni dopo, ha altri scopi. I tappi arrivano dal terzo taglio, dal quarantatreesimo anno in poi.",
+   "w": "4.14.2, I tempi della quercia",
+   "u": [
+    "V1.4.14.2-012",
+    "V1.4.14.2-013",
+    "V1.4.14.2-014",
+    "V1.4.14.2-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale molecola è la più impattante tra quelle che danno l'odore di tappo?",
+   "o": [
+    "Suberina",
+    "TCA",
+    "CMC",
+    "PVPP"
+   ],
+   "a": 1,
+   "e": "Il 2,4,6-tricloroanisolo ha una soglia di percezione molto bassa e nasce da un fenolo del sughero e dal cloro. Il cloro si trova anche nell'ambiente e nelle acque di lavaggio, perciò il difetto non scompare.",
+   "w": "4.14.2, Il TCA; Perché il difetto non scompare",
+   "u": [
+    "V1.4.14.2-032",
+    "V1.4.14.2-033",
+    "V1.4.14.2-034",
+    "V1.4.14.2-035",
+    "V1.4.14.2-037"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di tappo alla sua caratteristica.",
+   "p": [
+    [
+     "Silicone, vite, corona",
+     "Scambio minimo, per vini da bere in 2-3 anni"
+    ],
+    [
+     "Sughero",
+     "Favorisce l'affinamento dei vini di pregio"
+    ],
+    [
+     "Tappi tecnici",
+     "Diversi livelli di permeabilità e di durata"
+    ]
+   ],
+   "e": "I tappi si distinguono soprattutto per l'ossigeno che lasciano entrare e per la tenuta nel tempo. Del sughero in ingresso il 30% diventa tappi monopezzo, il resto è triturato e riassemblato in tappi tecnici.",
+   "w": "4.14.2, I tappi per i vini giovani; I tappi per i vini da evoluzione; I tappi tecnici oggi; Le tipologie di tappo; Monopezzo e tecnici",
+   "u": [
+    "V1.4.14.2-022",
+    "V1.4.14.2-023",
+    "V1.4.14.2-041",
+    "V1.4.14.2-042",
+    "V1.4.14.2-044",
+    "V1.4.14.2-045",
+    "V1.4.14.2-047",
+    "V1.4.14.2-048",
+    "V1.4.14.2-061"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il grande formato alla sua capacità.",
+   "p": [
+    [
+     "Magnum",
+     "1,5 l"
+    ],
+    [
+     "Jéroboam",
+     "3,0 l"
+    ],
+    [
+     "Mathusalem",
+     "6,0 l"
+    ],
+    [
+     "Melchisedek",
+     "30,0 l"
+    ]
+   ],
+   "e": "Si parla di grandi formati sopra 0,750 l, la capacità più consueta. Per i passiti sono comuni invece bottiglie da 0,375 l o 0,500 l.",
+   "w": "4.14.1, Le capacità",
+   "u": [
+    "V1.4.14.1-028",
+    "V1.4.14.1-029",
+    "V1.4.14.1-030",
+    "V1.4.14.1-031",
+    "V1.4.14.1-034",
+    "V1.4.14.1-035",
+    "V1.4.14.1-037",
+    "V1.4.14.1-041"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la bottiglia al suo aspetto.",
+   "p": [
+    [
+     "Bordolese",
+     "Spalla pronunciata, più o meno alta"
+    ],
+    [
+     "Borgognona",
+     "Priva di spalla, verde scuro o altre tonalità"
+    ],
+    [
+     "Renana o alsaziana",
+     "Allungata e slanciata, soprattutto per bianchi"
+    ],
+    [
+     "Marsalese",
+     "In genere vetro marrone scuro o nero"
+    ]
+   ],
+   "e": "La bordolese è la bottiglia più diffusa e si usa soprattutto per i grandi rossi di Bordeaux. La borgognona serve soprattutto per i grandi vini di Borgogna, e anche la renana non ha spalla.",
+   "w": "4.14.1, Bordolese (6); Borgognona o borgognotta (2); Renana o alsaziana (11); Marsalese (12)",
+   "u": [
+    "V1.4.14.1-051",
+    "V1.4.14.1-052",
+    "V1.4.14.1-053",
+    "V1.4.14.1-066",
+    "V1.4.14.1-067",
+    "V1.4.14.1-068",
+    "V1.4.14.1-081",
+    "V1.4.14.1-082",
+    "V1.4.14.1-084"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale agente flocculante per la chiarifica è di origine minerale?",
+   "o": [
+    "La gelatina",
+    "La bentonite",
+    "La caseina",
+    "Il PVPP"
+   ],
+   "a": 1,
+   "e": "È un tipo di argilla. Gelatina e caseina sono di origine organica, come il bianco d'uovo, mentre il PVPP è di origine sintetica.",
+   "w": "4.13, Gli agenti flocculanti",
+   "u": [
+    "V1.4.13-020",
+    "V1.4.13-021",
+    "V1.4.13-022",
+    "V1.4.13-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale paese fornisce la quota maggiore di sughero nel mondo?",
+   "o": [
+    "Spagna",
+    "Italia",
+    "Marocco",
+    "Portogallo"
+   ],
+   "a": 3,
+   "e": "Il Portogallo ha il 34% della produzione, seguito dalla Spagna con il 27%. Il sughero è la corteccia del Quercus suber, che cresce bene nelle zone dal clima mediterraneo.",
+   "w": "4.14.2, I paesi produttori; Da dove viene il sughero",
+   "u": [
+    "V1.4.14.2-006",
+    "V1.4.14.2-007",
+    "V1.4.14.2-008",
+    "V1.4.14.2-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale intervento può aumentare la gradazione alcolica di un vino?",
+   "o": [
+    "La concentrazione a freddo",
+    "L'aggiunta di carbonato di calcio",
+    "La filtrazione brillantante",
+    "La chiarifica con caseina"
+   ],
+   "a": 0,
+   "e": "Toglie parte dell'acqua sotto forma di cristalli di ghiaccio. Si possono anche aggiungere MC e MCR, che portano più zuccheri da fermentare, o fare un taglio con vini dal contenuto alcolico maggiore.",
+   "w": "4.13, La gradazione alcolica",
+   "u": [
+    "V1.4.13-061",
+    "V1.4.13-062",
+    "V1.4.13-063",
+    "V1.4.13-064"
+   ]
+  }
+ ]
+}

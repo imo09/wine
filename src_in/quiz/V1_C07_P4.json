@@ -1,0 +1,458 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Enografia regionale - il Sud e le isole",
+ "riga": "Il Sommelier, vol. 1 - Cap. 7 Il vino italiano - Parte 4 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "7.3.15",
+   "titolo": "Campania",
+   "pagine": "p. 229",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Campania dall'aglianico si ottengono le DOCG Taurasi, una delle prime in Italia, e Aglianico del Taburno; la falanghina è la varietà a bacca bianca più importante; in provincia di Avellino ci sono le DOCG Fiano di Avellino e Greco di Tufo."
+  },
+  {
+   "ref": "7.3.16",
+   "titolo": "Puglia",
+   "pagine": "pp. 229-231",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Puglia, che negli ultimi anni sfiora in media i 10.000.000 di hl, i vitigni a bacca nera coprono quasi i due terzi del vigneto: da nord a sud, in particolare, sangiovese e montepulciano, uva di Troia, primitivo, negro amaro."
+  },
+  {
+   "ref": "7.3.17",
+   "titolo": "Basilicata",
+   "pagine": "p. 231",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Basilicata domina l'aglianico, con i risultati migliori nell'area vulcanica del Vulture e la DOCG Aglianico del Vulture Superiore."
+  },
+  {
+   "ref": "7.3.18",
+   "titolo": "Calabria",
+   "pagine": "pp. 231-233",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Calabria il vitigno più coltivato è il gaglioppo, più di un quarto della produzione a bacca nera."
+  },
+  {
+   "ref": "7.3.19",
+   "titolo": "Sicilia",
+   "pagine": "p. 233",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La Sicilia è la quarta regione per volume: frappato e nero d'Avola sono la base del Cerasuolo di Vittoria, DOCG dal 2005; catarratto bianco, grillo, inzolia e damaschino danno il Marsala Oro e Ambra, perricone, nero d'Avola e nerello mascalese il Rubino."
+  },
+  {
+   "ref": "7.3.20",
+   "titolo": "Sardegna",
+   "pagine": "p. 234",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Sardegna il vitigno a bacca nera più importante è il cannonau, il vitigno a bacca bianca più diffuso è il nuragus; tra i bianchi più fini ed eleganti il più importante è il Vermentino di Gallura DOCG."
+  },
+  {
+   "ref": "7.3",
+   "titolo": "Le DOCG e le DOC di tutte le regioni",
+   "pagine": "pp. 235-237",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da consultare; i numeri per regione servono al ripasso.",
+   "ricordare": "Nella tabella delle DOCG i numeri più alti sono quelli di Piemonte (19), Veneto (14) e Toscana (11); in quella delle DOC spiccano Piemonte e Toscana, con 41 ciascuna."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina ogni vino o vitigno campano a ciò che lo distingue.",
+   "p": [
+    [
+     "Taurasi",
+     "Una delle prime DOCG italiane"
+    ],
+    [
+     "Aglianico del Taburno",
+     "DOCG da aglianico arrivata in tempi più recenti"
+    ],
+    [
+     "Greco di Tufo",
+     "DOCG da uva bianca in provincia di Avellino"
+    ],
+    [
+     "Falanghina",
+     "Varietà a bacca bianca più importante"
+    ]
+   ],
+   "e": "Anche il Taurasi viene dall'aglianico, uno dei vitigni più coltivati della regione. L'altra DOCG bianca della provincia di Avellino è il Fiano di Avellino.",
+   "w": "7.3.15, L'aglianico e i suoi vini; I vitigni a bacca bianca",
+   "u": [
+    "V1.7.3.15-005",
+    "V1.7.3.15-006",
+    "V1.7.3.15-007",
+    "V1.7.3.15-008",
+    "V1.7.3.15-012",
+    "V1.7.3.15-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il piedirosso è detto anche per'e palummo.",
+   "a": true,
+   "e": "L'altro nome è piede di colombo. È uno dei vitigni a bacca nera campani da ricordare oltre all'aglianico, come lo sciascinoso, che si trova nel Sannio. In Campania i rossi hanno una netta prevalenza.",
+   "w": "7.3.15, Gli altri vitigni a bacca nera; Quanto si produce",
+   "u": [
+    "V1.7.3.15-004",
+    "V1.7.3.15-009",
+    "V1.7.3.15-010",
+    "V1.7.3.15-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si chiama il primitivo in California?",
+   "o": [
+    "Carignan",
+    "Zinfandel",
+    "Grenache",
+    "Mourvèdre"
+   ],
+   "a": 1,
+   "e": "Zinfandel è solo un altro nome dello stesso vitigno pugliese, da cui nasce anche la DOCG Primitivo di Manduria Dolce Naturale.",
+   "w": "7.3.16, I vitigni a bacca nera, da nord a sud; Le DOCG",
+   "u": [
+    "V1.7.3.16-012",
+    "V1.7.3.16-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove si coltiva l'uva di Troia?",
+   "o": [
+    "Nel Centro-Nord e nelle Murge",
+    "Nella parte centromeridionale della regione",
+    "Tra le province di Brindisi e Taranto",
+    "Soltanto nel Foggiano"
+   ],
+   "a": 0,
+   "e": "Entra anche nelle DOCG di Castel del Monte: Uva di Troia Riserva e Rosso Riserva, dove si unisce ad aglianico e/o montepulciano.",
+   "w": "7.3.16, I vitigni a bacca nera, da nord a sud; Le DOCG",
+   "u": [
+    "V1.7.3.16-010",
+    "V1.7.3.16-015",
+    "V1.7.3.16-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Puglia i vitigni a bacca nera occupano quasi i due terzi del vigneto.",
+   "a": true,
+   "e": "Sono i più coltivati. Tra loro l'aglianico è diffuso in tutta la regione, mentre le malvasie nere di Brindisi e di Lecce si trovano nel Centro-Sud.",
+   "w": "7.3.16, I vitigni a bacca nera, da nord a sud; Malvasie nere e aglianico",
+   "u": [
+    "V1.7.3.16-008",
+    "V1.7.3.16-017",
+    "V1.7.3.16-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è l'unica DOCG della Basilicata?",
+   "o": [
+    "Matera",
+    "Grottino di Roccanova",
+    "Aglianico del Vulture Superiore",
+    "Terre dell'Alta Val d'Agri"
+   ],
+   "a": 2,
+   "e": "L'aglianico domina la piccola produzione regionale e si trova ovunque, ma i risultati migliori vengono dall'area vulcanica del Vulture. Le altre tre sono DOC.",
+   "w": "7.3.17, Poco vino, molto aglianico - 7.3, I vini DOCG, regione per regione; I vini DOC, regione per regione",
+   "u": [
+    "V1.7.3.17-002",
+    "V1.7.3.17-003",
+    "V1.7.3.17-004",
+    "V1.7.3.17-005",
+    "V1.7.3-024",
+    "V1.7.3-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il vitigno più coltivato in Calabria?",
+   "o": [
+    "Magliocco dolce",
+    "Nerello cappuccio",
+    "Greco nero",
+    "Gaglioppo"
+   ],
+   "a": 3,
+   "e": "Vale da solo più di un quarto della produzione a bacca nera ed è la base dei vini del Nordest calabrese. Nella stessa area, soprattutto intorno al Pollino, ci sono anche greco nero e magliocchi.",
+   "w": "7.3.18, Il gaglioppo; Gli altri vitigni a bacca nera",
+   "u": [
+    "V1.7.3.18-006",
+    "V1.7.3.18-007",
+    "V1.7.3.18-008",
+    "V1.7.3.18-009",
+    "V1.7.3.18-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Cirò è una DOCG della Calabria.",
+   "a": false,
+   "e": "È una delle 9 DOC calabresi: per la Calabria la tabella delle DOCG non riporta nessun vino.",
+   "w": "7.3, I vini DOCG, regione per regione; I vini DOC, regione per regione",
+   "u": [
+    "V1.7.3-025",
+    "V1.7.3-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali uve si fa il Cerasuolo di Vittoria, unica DOCG siciliana?",
+   "o": [
+    "Nerello mascalese e nerello cappuccio",
+    "Frappato e nero d'Avola",
+    "Perricone e nocera nera",
+    "Syrah e merlot"
+   ],
+   "a": 1,
+   "e": "La DOCG è del 2005. Il nero d'Avola è presente in gran parte dell'isola, i nerelli in prevalenza nell'area etnea.",
+   "w": "7.3.19, Il Cerasuolo di Vittoria; I vitigni a bacca nera - 7.3, I vini DOCG, regione per regione",
+   "u": [
+    "V1.7.3.19-004",
+    "V1.7.3.19-005",
+    "V1.7.3.19-008",
+    "V1.7.3.19-009",
+    "V1.7.3-026"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il vitigno siciliano alla zona o al vino.",
+   "p": [
+    [
+     "Zibibbo",
+     "Passiti o liquorosi di Pantelleria"
+    ],
+    [
+     "Carricante",
+     "Zona etnea"
+    ],
+    [
+     "Catarratto bianco",
+     "Zona centroccidentale, in particolare Trapani"
+    ],
+    [
+     "Moscato bianco",
+     "Vini di Noto e di Siracusa"
+    ]
+   ],
+   "e": "Lo zibibbo, o moscato di Alessandria, è ricchissimo di precursori d'aroma. I moscati di Noto e di Siracusa sono storicamente importanti, ma oggi hanno piccoli volumi.",
+   "w": "7.3.19, Lo zibibbo di Pantelleria; I vitigni a bacca bianca; I moscati di Noto e di Siracusa",
+   "u": [
+    "V1.7.3.19-010",
+    "V1.7.3.19-012",
+    "V1.7.3.19-019",
+    "V1.7.3.19-020",
+    "V1.7.3.19-021",
+    "V1.7.3.19-025",
+    "V1.7.3.19-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il cannonau è parente molto stretto, se non lo stesso vitigno, del garnacha spagnolo e del grenache francese.",
+   "a": true,
+   "e": "È il più importante vitigno a bacca nera della Sardegna. Dopo vengono carignano e sangiovese, e poi varietà presenti quasi soltanto sull'isola, come monica e cagnulari.",
+   "w": "7.3.20, Il cannonau; Gli altri vitigni a bacca nera",
+   "u": [
+    "V1.7.3.20-008",
+    "V1.7.3.20-009",
+    "V1.7.3.20-010",
+    "V1.7.3.20-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il vitigno a bacca bianca più diffuso in Sardegna?",
+   "o": [
+    "Nuragus",
+    "Vermentino",
+    "Vernaccia di Oristano",
+    "Torbato"
+   ],
+   "a": 0,
+   "e": "Il vermentino viene subito dopo, seguito dalla vernaccia di Oristano, che è la base del vino omonimo.",
+   "w": "7.3.20, I vitigni a bacca bianca",
+   "u": [
+    "V1.7.3.20-012",
+    "V1.7.3.20-013",
+    "V1.7.3.20-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno pugliese alla sua zona.",
+   "p": [
+    [
+     "Sangiovese e montepulciano",
+     "Foggiano"
+    ],
+    [
+     "Primitivo",
+     "A cavallo tra Brindisi e Taranto"
+    ],
+    [
+     "Negro amaro",
+     "Parte centromeridionale della regione"
+    ],
+    [
+     "Verdeca e bianco d'Alessano",
+     "Zona centrale, in Valle d'Itria"
+    ]
+   ],
+   "e": "I primi tre sono a bacca nera e si incontrano in quest'ordine scendendo da nord a sud. Tra i bianchi, più a nord, a San Severo, è molto diffuso il bombino bianco.",
+   "w": "7.3.16, I vitigni a bacca nera, da nord a sud; I vitigni a bacca bianca",
+   "u": [
+    "V1.7.3.16-009",
+    "V1.7.3.16-011",
+    "V1.7.3.16-013",
+    "V1.7.3.16-020",
+    "V1.7.3.16-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come è cambiata negli ultimi decenni la produzione pugliese?",
+   "o": [
+    "Ha puntato sui bianchi, abbandonando gran parte dei rossi",
+    "Si è ridotta a una piccola produzione di nicchia",
+    "È migliorata molto in qualità, restando tra le più alte",
+    "È passata dai vini di pregio ai vini da taglio"
+   ],
+   "a": 2,
+   "e": "In passato la regione era famosa soprattutto per i vini da taglio. La quantità resta molto grande: negli ultimi anni sfiora in media i 10.000.000 di hl.",
+   "w": "7.3.16, Dai vini da taglio alla qualità",
+   "u": [
+    "V1.7.3.16-004",
+    "V1.7.3.16-005",
+    "V1.7.3.16-006",
+    "V1.7.3.16-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali uve si fanno le tipologie Oro e Ambra del Marsala?",
+   "o": [
+    "Perricone, nero d'Avola e nerello mascalese",
+    "Zibibbo, malvasia di Lipari, moscato bianco e insolia",
+    "Carricante, chardonnay e nerello cappuccio",
+    "Catarratto bianco, grillo, inzolia e damaschino"
+   ],
+   "a": 3,
+   "e": "Sono uve a bacca bianca. Il Marsala può nascere però anche da uve nere: è il caso della tipologia Rubino, da perricone, nero d'Avola e nerello mascalese.",
+   "w": "7.3.19, Il Marsala",
+   "u": [
+    "V1.7.3.19-016",
+    "V1.7.3.19-017",
+    "V1.7.3.19-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali due regioni hanno il maggior numero di DOC, 41 ciascuna?",
+   "o": [
+    "Veneto e Puglia",
+    "Piemonte e Veneto",
+    "Piemonte e Toscana",
+    "Toscana e Lazio"
+   ],
+   "a": 2,
+   "e": "Seguono a distanza Veneto (29), Puglia (28) e Lazio (27).",
+   "w": "7.3, I vini DOC, regione per regione",
+   "u": [
+    "V1.7.3-028",
+    "V1.7.3-030",
+    "V1.7.3-033",
+    "V1.7.3-037",
+    "V1.7.3-040",
+    "V1.7.3-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quando risale la coltivazione della vite in Campania?",
+   "o": [
+    "Ad almeno mille anni prima di Cristo",
+    "Ai primi secoli dell'epoca romana",
+    "Al tempo dei monasteri medievali",
+    "Alla ricostruzione postfillosserica"
+   ],
+   "a": 0,
+   "e": "È una data che precede l'epoca romana e forse anche quella greca. Anche la Puglia, la regione più a est, fu tra le prime, grazie alle conoscenze in arrivo dall'Oriente.",
+   "w": "7.3.15, Origini antichissime - 7.3.16, Una viticoltura venuta da est",
+   "u": [
+    "V1.7.3.15-001",
+    "V1.7.3.15-002",
+    "V1.7.3.16-001",
+    "V1.7.3.16-002",
+    "V1.7.3.16-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quale vitigno si produce il Greco di Bianco, in Calabria?",
+   "o": [
+    "Greco bianco",
+    "Mantonico",
+    "Pecorello",
+    "Malvasia di Lipari"
+   ],
+   "a": 3,
+   "e": "Il nome inganna: il greco bianco è un altro dei numerosi vitigni a bacca bianca della regione, come mantonico, montonico e pecorello.",
+   "w": "7.3.18, I vitigni a bacca bianca",
+   "u": [
+    "V1.7.3.18-013",
+    "V1.7.3.18-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I rosé del Salento si ottengono soprattutto da uva di Troia e montepulciano.",
+   "a": false,
+   "e": "Le uve sono soprattutto negro amaro e malvasie nere di Lecce e Brindisi, che danno una delicata aromaticità. Sono vini molto conosciuti e apprezzati.",
+   "w": "7.3.16, I rosé del Salento",
+   "u": [
+    "V1.7.3.16-025",
+    "V1.7.3.16-026",
+    "V1.7.3.16-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La produzione sarda punta ancora soltanto su vini passiti e liquorosi.",
+   "a": false,
+   "e": "Oggi punta anche su bianchi più fini ed eleganti. Il più importante è il Vermentino di Gallura, unica DOCG dell'isola.",
+   "w": "7.3.20, Quanto e che cosa si produce - 7.3, I vini DOCG, regione per regione",
+   "u": [
+    "V1.7.3.20-005",
+    "V1.7.3.20-006",
+    "V1.7.3-027"
+   ]
+  }
+ ]
+}

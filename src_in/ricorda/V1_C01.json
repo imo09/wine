@@ -1,0 +1,44 @@
+{
+ "v1-c01-s4": [
+  {"k": "Domesticazione della vite", "da": 0, "a": 306, "etichetta": true},
+  {"k": "Vigneto mondiale", "da": 307, "a": 381, "etichetta": true},
+  {"k": "Tre paesi", "da": 382, "a": 497, "etichetta": false},
+  {"k": "Produzione media annua", "da": 498, "a": 630, "etichetta": true}
+ ],
+ "v1-p1-1": [
+  {"k": "Origine", "da": 0, "a": 191, "etichetta": false},
+  {"k": "Segnalazioni", "da": 192, "a": 430, "etichetta": true},
+  {"k": "Nessuna resistenza", "da": 431, "a": 561, "etichetta": false},
+  {"k": "Fillossera", "da": 562, "a": 829, "etichetta": false},
+  {"k": "Varietà coltivate", "da": 830, "a": 995, "etichetta": false}
+ ],
+ "v1-p1-2": [
+  {"k": "Talea e innesto", "da": 0, "a": 215, "etichetta": false},
+  {"k": "Piede franco", "da": 216, "a": 353, "etichetta": false},
+  {"k": "Marza e portainnesto", "da": 354, "a": 434, "etichetta": false},
+  {"k": "Innesto al tavolo", "da": 435, "a": 617, "etichetta": false},
+  {"k": "Innesto in campo", "da": 618, "a": 768, "etichetta": false},
+  {"k": "Confronto", "da": 769, "a": 942, "etichetta": false}
+ ],
+ "v1-p1-3-2": [
+  {"k": "Età del vigneto", "da": 0, "a": 261, "etichetta": true},
+  {"k": "Vieilles vignes", "da": 262, "a": 508, "etichetta": true},
+  {"k": "Sottociclo vegetativo", "da": 509, "a": 772, "etichetta": true},
+  {"k": "Sottociclo produttivo", "da": 773, "a": 1134, "etichetta": true},
+  {"k": "Inverno e primavera", "da": 1135, "a": 1319, "etichetta": false}
+ ],
+ "v1-p1-4": [
+  {"k": "Inizio", "da": 0, "a": 55, "etichetta": false},
+  {"k": "Glucosio e fruttosio", "da": 56, "a": 277, "etichetta": false},
+  {"k": "Acidi", "da": 278, "a": 412, "etichetta": false},
+  {"k": "Tipi di maturità", "da": 413, "a": 793, "etichetta": false},
+  {"k": "Sovramaturazione", "da": 794, "a": 965, "etichetta": false}
+ ],
+ "v1-p1-5-1": [
+  {"k": "Clima", "da": 0, "a": 183, "etichetta": false},
+  {"k": "Malattie", "da": 184, "a": 431, "etichetta": false},
+  {"k": "Botrytis cinerea", "da": 432, "a": 635, "etichetta": true},
+  {"k": "Vettori", "da": 636, "a": 810, "etichetta": false},
+  {"k": "Carenze ed eccessi", "da": 811, "a": 1079, "etichetta": false}
+ ]
+}

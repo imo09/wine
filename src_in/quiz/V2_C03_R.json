@@ -1,0 +1,751 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - L'olfatto",
+ "riga": "La Degustazione, vol. 2 - Cap. 3 L'olfatto - Parti P1-P3 - Lezione L06 Olfatto",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: come funziona l'olfatto",
+   "pagine": "pp. 57-58",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": "L'olfatto è un senso chimico, come il gusto, e il suo contributo all'insieme delle sensazioni gusto-olfattive è stimato nel 70-75%. La regione olfattiva sta nella parte alta della fossa nasale: due piccole aree di circa 2,5 cm², sotto la lamina cribrosa. L'epitelio ha cellule di sostegno, basali e recettoriali. I neuroni recettori sono 10 milioni, ognuno con un bottone olfattivo che possiede oltre 20 ciglia. Lo stimolo, da chimico, diventa segnale nervoso bioelettrico, arriva al bulbo olfattivo e poi alle aree corticali superiori."
+  },
+  {
+   "ref": "3.1",
+   "titolo": "L'esame olfattivo",
+   "pagine": "pp. 60-61",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Nel vino sono state identificate in modo scientifico quasi un migliaio di molecole odorose, ma solo una piccola parte è individuabile e descrivibile con l'olfatto. La riconoscibilità del profumo è legata in primo luogo a volatilità, leggerezza (fra 30 e 350 p.m., Dalton) e solubilità, e poi alla quantità presente nel vino, nello spazio di testa e soprattutto nella cavità nasale. Sotto la soglia di percezione non si avverte nulla. Se varia la concentrazione cambia il riconoscimento. Si riconosce solo ciò che si è già conosciuto e memorizzato."
+  },
+  {
+   "ref": "3.2",
+   "titolo": "Il calice, le modalità, la temperatura",
+   "pagine": "pp. 63-64",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria (gesti e tempi).",
+   "ricordare": "Lo spazio di testa è la fonte di tutti i descrittori olfattivi. Inclinando il calice la superficie di evaporazione aumenta, roteandolo si rinnova continuamente. Tra i vari passaggi si lasciano almeno quindici/venti secondi, e serve più tempo quanto più grandi sono bevante e diametro di apertura. Le inspirazioni è opportuno che siano brevi e sufficientemente distanziate, allontanando ripetutamente il calice. Adattamento e assuefazione sono da evitare. Gli esteri possono volatilizzare anche a 10 °C, mentre per i fenoli volatili occorrono temperature superiori."
+  },
+  {
+   "ref": "3.3",
+   "titolo": "Le vie della percezione",
+   "pagine": "pp. 67-71",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Odore e profumo si percepiscono per via nasale diretta (ortonasale), l'aroma per via retronasale. Molte particelle sono rilevabili, come aromi, solo per via retronasale. Le molecole osmofore sono in buona parte già nell'acino, libere o sotto forma di precursori aromatici, che generano sostanze odorose solo in seguito a una trasformazione chimica. L'acino può contenere anche altre fonti odorose, ad esempio i carotenoidi, la cui presenza non è legata al vitigno. La maggior parte dei profumi di un vino è di origine fermentativa. La valutazione segue un ordine: forza del profumo, descrittori, varietà dei profumi riconoscibili e, solo dopo, giudizio sul valore."
+  },
+  {
+   "ref": "3.4",
+   "titolo": "Intensità",
+   "pagine": "p. 73",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'intensità è la quantità, la forza, la potenza del profumo per via ortonasale. Si valuta con il calice fermo, dopo la consistenza/fluidità, attendendo un momento che il vino si stabilizzi. Comprende tutte le possibili espressioni, talvolta non positive. I livelli sono tre: moderatamente intenso (lieve e contenuto), intenso (deciso, netto, pieno), molto intenso (particolare e massima potenza, non così frequente)."
+  },
+  {
+   "ref": "3.5",
+   "titolo": "Descrittori",
+   "pagine": "pp. 74-78",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento le note chimiche.",
+   "ricordare": "Si indicano dapprima le famiglie, dalle più intense alle più delicate, poi il dettaglio dei descrittori: un generico fruttato, se non viene specificato meglio, non esprime nulla. Aromatico è esaustivo e riguarda i profumi e/o gli aromi primari, propri di pochissime varietà; varietale rimanda al vitigno di origine. Fragrante si identifica solo per via nasale diretta. Il fruttato è legato maggiormente agli esteri, il floreale soprattutto a terpeni ed esteri, l'empireumatico perlopiù ai fenoli ed è spesso originato dalla permanenza in barrique. Non tutti i sentori devono per forza appartenere a una famiglia."
+  },
+  {
+   "ref": "3.6",
+   "titolo": "Profumi/aromi primari, secondari e terziari",
+   "pagine": "pp. 80-85",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "fuori scheda ma utile.",
+   "ricordare": "La suddivisione per epoca di formazione distingue i primari, già percepibili nell'uva solo in alcune varietà; i secondari, nati durante le fasi produttive; i terziari, dell'evoluzione, che non tutti i vini possono esprimere. Nella maggior parte dei vini i più riscontrabili sono i secondari. Il pepe bianco è legato all'eugenolo ceduto dalla botte, il pepe nero solitamente al rotundone, gli idrocarburi alle molecole definite TDN. La scheda analitico-descrittiva dell'AIS prevede invece la descrizione per famiglie di appartenenza."
+  },
+  {
+   "ref": "3.7",
+   "titolo": "Complessità",
+   "pagine": "pp. 86-87",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La complessità è varietà e articolazione dei riconoscimenti, colti in modo netto e in successione, per via diretta e retronasale. Si valuta dopo l'intensità, imprimendo alcune roteazioni al calice. Non è un conteggio puramente numerico: conta la varietà anche all'interno delle stesse famiglie, identificata con facilità e immediatezza, nell'arco di pochi minuti. I livelli sono moderatamente complesso (pochi profumi pur insistendo), complesso (si colgono con facilità più gruppi di descrittori, con una certa differenziazione nelle singole famiglie), ampio (tutta la gamma, con buona presenza di profumi terziari)."
+  },
+  {
+   "ref": "3.8",
+   "titolo": "Qualità olfattiva",
+   "pagine": "pp. 88-91",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La qualità olfattiva è il valore dell'esame olfattivo e unisce un parametro oggettivo (intensità e complessità) e uno soggettivo, che non è il piacere personale ma l'esperienza, cioè la memoria olfattiva. Le quantificazioni non cambiano: cambia il loro valore in riferimento a tipologia, modello e soprattutto categoria. La scala è accettabile, buono, distinto, ottimo, eccellente. Il valore di riferimento è il buono, mentre accettabile equivale a banale. Sotto la soglia dell'accettabile la degustazione si interrompe e il campione si scarta."
+  },
+  {
+   "ref": "3.9",
+   "titolo": "I valori della qualità",
+   "pagine": "pp. 92-94",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "I sei parametri sono purezza olfattiva, tipicità, espressività, carattere, attrattiva, eleganza: si imparano a individuare solo con l'esperienza e in una degustazione professionale si considerano in funzione della categoria e dei modelli di riferimento. La purezza è in primis mancanza di odori anomali o estranei. La tipicità è peculiarità e rispondenza a tipologia, modello, categoria. L'espressività è la spiccata capacità organolettica di manifestare ed esaltare i valori della tipicità, differenziandosi. L'eleganza è una particolare e distintiva perfezione stilistica, innata in alcuni vitigni ma condizionabile dagli areali di coltivazione."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Perché un degustatore raffreddato percepisce meno i profumi?",
+   "o": [
+    "Il nervo trigemino spegne i recettori per difenderli dalle molecole",
+    "L'aria inspirata è troppo fredda per far volatilizzare le molecole",
+    "Il muco più spesso e viscoso ostacola il contatto con i recettori",
+    "Le cellule olfattive smettono di rigenerarsi"
+   ],
+   "a": 2,
+   "e": "Le ghiandole di Bowman secernono un muco che di norma protegge le ciglia e scioglie le molecole. Se la mucosa si gonfia, lo stimolo si attiva con difficoltà.",
+   "w": "Intro, Il muco e il raffreddore",
+   "u": [
+    "V2.3.0-041",
+    "V2.3.0-042",
+    "V2.3.0-043",
+    "V2.3.0-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando si memorizza un odore si fissa anche il ricordo del contesto.",
+   "a": true,
+   "e": "Tutti ricordiamo profumi capaci di riaccendere emozioni. Per chi degusta la memoria olfattiva è anche ciò che permette di riconoscere un descrittore.",
+   "w": "Intro, Odori, ricordi, emozioni - 3.1, Il ruolo del degustatore",
+   "u": [
+    "V2.3.0-003",
+    "V2.3.0-004",
+    "V2.3.1-030",
+    "V2.3.1-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché chi non ha mai annusato e memorizzato una rosa non la riconosce nel vino?",
+   "o": [
+    "Avverte solo un generico odore, che non sa descrivere",
+    "Il profumo di rosa non è volatile alle temperature di servizio",
+    "La rosa resta sotto la soglia di percezione in tutti i vini",
+    "La rosa si coglie solo per via retronasale"
+   ],
+   "a": 0,
+   "e": "Il cervello collega in automatico lo stimolo al descrittore solo se lo ha già conosciuto. Altrimenti la descrizione resta confusa e imprecisa.",
+   "w": "3.1, Il ruolo del degustatore",
+   "u": [
+    "V2.3.1-031",
+    "V2.3.1-032",
+    "V2.3.1-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco giovane servito troppo freddo sembra poco profumato. Che cosa conviene fare?",
+   "o": [
+    "Raffreddarlo ancora e attendere qualche minuto",
+    "Lasciarlo scaldare un po' e roteare il calice",
+    "Riempire di più il calice e annusarlo da fermo",
+    "Annusarlo di continuo, senza lasciare pause"
+   ],
+   "a": 1,
+   "e": "La volatilità delle molecole dipende anche dalla temperatura. La roteazione rinnova la superficie del vino e permette di captare molecole nuove.",
+   "w": "3.1, Che cosa rende riconoscibile un profumo - 3.2, Inclinare e roteare",
+   "u": [
+    "V2.3.1-011",
+    "V2.3.2-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Roteare il calice con insistenza e annusare senza pause fa cogliere più descrittori.",
+   "a": false,
+   "e": "È controproducente: tra i vari passaggi servono almeno quindici/venti secondi perché lo spazio di testa recuperi. Inoltre un recettore troppo stimolato si affatica.",
+   "w": "3.2, I tempi dell'olfazione; Adattamento e assuefazione",
+   "u": [
+    "V2.3.2-019",
+    "V2.3.2-021",
+    "V2.3.2-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il gesto o la condizione al suo effetto sull'olfazione.",
+   "p": [
+    [
+     "Inclinare il calice",
+     "Aumenta la superficie di evaporazione"
+    ],
+    [
+     "Roteare il calice",
+     "Rinnova di continuo la superficie del vino"
+    ],
+    [
+     "Masticare ed espirare a bocca chiusa",
+     "Porta le molecole all'epitelio per via retronasale"
+    ],
+    [
+     "Degustare in alta montagna",
+     "Il vino può risultare più profumato, con meno pressione atmosferica"
+    ]
+   ],
+   "e": "I gesti cambiano la quantità e il tipo di molecole che arrivano all'epitelio. Anche l'ambiente fa variare la loro volatilità.",
+   "w": "3.2, Inclinare e roteare; La pressione atmosferica - 3.3, Il percorso retronasale",
+   "u": [
+    "V2.3.2-007",
+    "V2.3.2-008",
+    "V2.3.2-029",
+    "V2.3.3-007",
+    "V2.3.3-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il profumo di un vino nel calice cambia durante la degustazione?",
+   "o": [
+    "Il vino si guasta a contatto con l'aria",
+    "Il naso inventa sensazioni nuove",
+    "La pressione atmosferica sale",
+    "Lo spazio di testa è dinamico"
+   ],
+   "a": 3,
+   "e": "Ogni molecola ha un proprio coefficiente di volatilizzazione e una propria soglia. Annusando in momenti diversi cambiano le molecole presenti, e quindi i descrittori.",
+   "w": "3.2, Uno spazio dinamico",
+   "u": [
+    "V2.3.2-014",
+    "V2.3.2-016",
+    "V2.3.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La maggior parte dei profumi di un vino è di origine fermentativa.",
+   "a": true,
+   "e": "Molte molecole diventano attive durante la fermentazione alcolica e sono profumi secondari. Altri possono aggiungersi con la malolattica, il legno e maturazioni come quella filmogena o ossidativa.",
+   "w": "3.3, I profumi della fermentazione; Legno e maturazione - 3.6, Secondari: che cosa sono",
+   "u": [
+    "V2.3.3-051",
+    "V2.3.3-053",
+    "V2.3.3-054",
+    "V2.3.3-055",
+    "V2.3.6-023",
+    "V2.3.6-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino ha note di frutti esotici e miele dovute ai carotenoidi. Da che cosa dipende la loro presenza nell'uva?",
+   "o": [
+    "Dal vitigno e dal suo corredo varietale caratteristico",
+    "Dalla fermentazione malolattica",
+    "Da sole, grado di maturazione e stato sanitario",
+    "Dalla tostatura delle doghe della barrique"
+   ],
+   "a": 2,
+   "e": "Nei vini rossi i carotenoidi possono dare note di lampone o di violetta. Un'eccessiva insolazione va però evitata, perché può mascherare i caratteri varietali.",
+   "w": "3.3, Che cosa portano i carotenoidi nel vino; Da che cosa dipendono i carotenoidi; Il lavoro in vigneto",
+   "u": [
+    "V2.3.3-042",
+    "V2.3.3-044",
+    "V2.3.3-045",
+    "V2.3.3-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino ha un impatto deciso e pieno, ma anche insistendo si riconoscono pochi profumi. Come lo descrivi?",
+   "o": [
+    "Intenso e moderatamente complesso",
+    "Moderatamente intenso e ampio",
+    "Molto intenso e complesso",
+    "Moderatamente intenso e complesso"
+   ],
+   "a": 0,
+   "e": "Intensità e complessità misurano cose diverse: la prima forza e potenza, la seconda varietà e articolazione dei riconoscimenti.",
+   "w": "3.4, Che cosa misura; La scala - 3.7, Che cos'è; La scala",
+   "u": [
+    "V2.3.4-001",
+    "V2.3.4-010",
+    "V2.3.7-001",
+    "V2.3.7-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Sentori prima vegetali e poi fruttati possono far pensare a un Sauvignon blanc.",
+   "a": true,
+   "e": "La sequenza dei primi riconoscimenti può dare indicazioni sul vitigno. Questo ordine richiama un gruppo ristretto di specifiche varietà.",
+   "w": "3.5, Che cosa suggerisce l'ordine",
+   "u": [
+    "V2.3.5-009",
+    "V2.3.5-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quale famiglia appartiene la pietra focaia di alcuni Sauvignon del Centro Loira?",
+   "o": [
+    "Speziato",
+    "Vegetale",
+    "Pasticceria/panificazione",
+    "Empireumatico"
+   ],
+   "a": 3,
+   "e": "Ricorda la combustione tra selce e pirite. Talvolta questi sentori si legano ai composti tiolici di alcuni vitigni e areali, come il fumo nei Soave evoluti.",
+   "w": "3.5, Empireumatico; Empireumatico legato a vitigni e areali",
+   "u": [
+    "V2.3.5-070",
+    "V2.3.5-076",
+    "V2.3.5-077",
+    "V2.3.5-078"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il profumo al suo momento di formazione.",
+   "p": [
+    [
+     "Profumo avvertito già negli acini di moscato",
+     "Primario"
+    ],
+    [
+     "Fragola della macerazione carbonica",
+     "Secondario prefermentativo"
+    ],
+    [
+     "Spezie dalla maturazione in botti di legno",
+     "Secondario postfermentativo"
+    ],
+    [
+     "Cherosene nei vini da riesling",
+     "Terziario"
+    ]
+   ],
+   "e": "Saper distinguere i momenti di formazione aiuta, per esempio, a definire lo stato evolutivo del vino.",
+   "w": "3.6, Che cosa prevede la scheda; Le varietà aromatiche; Prima e dopo la fermentazione; Gli idrocarburi",
+   "u": [
+    "V2.3.6-009",
+    "V2.3.6-010",
+    "V2.3.6-014",
+    "V2.3.6-029",
+    "V2.3.6-032",
+    "V2.3.6-033",
+    "V2.3.6-034",
+    "V2.3.6-035",
+    "V2.3.6-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un rosso evoluto la ciliegia fresca è diventata confettura e gli speziati del legno sono più dolci. Che cosa mostra?",
+   "o": [
+    "Un difetto di ossidazione da scartare",
+    "La presenza insieme di secondari e terziari",
+    "Profumi primari rimasti intatti nel tempo",
+    "L'aggiunta di spezie e altre sostanze aromatizzanti"
+   ],
+   "a": 1,
+   "e": "Nei vini evoluti e particolarmente strutturati si trovano insieme i profumi nati in fermentazione e quelli evolutivi. Si aggiungono molecole formate o liberate in bottiglia.",
+   "w": "3.6, Secondari e terziari insieme",
+   "u": [
+    "V2.3.6-063",
+    "V2.3.6-064",
+    "V2.3.6-065",
+    "V2.3.6-066"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Note di solvente dominanti sono segno di un'evoluzione positiva del vino.",
+   "a": false,
+   "e": "Se dominano, la causa è un precoce decadimento olfattivo o una lavorazione non ottimale. Sono apprezzabili solo come sfumature gradevoli e ben integrate.",
+   "w": "3.5, Gradevoli o dominanti",
+   "u": [
+    "V2.3.5-098",
+    "V2.3.5-099"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando si apprezzano, in genere, i vini contraddistinti da profumi primari?",
+   "o": [
+    "Solo dopo una lunga permanenza in bottiglia",
+    "Dopo una maturazione ossidativa",
+    "Nella loro gioventù",
+    "Dopo la maturazione in legno nuovo"
+   ],
+   "a": 2,
+   "e": "Con il tempo i richiami freschi evolvono su note dolci e di essiccazione. Solo in rari casi, come i grandi Gewürztraminer alsaziani, si colgono insieme primari, secondari e terziari.",
+   "w": "3.5, Aromatico - 3.6, Primari e gioventù",
+   "u": [
+    "V2.3.5-021",
+    "V2.3.6-059",
+    "V2.3.6-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino novello è moderatamente complesso. Quale valore può avere la sua complessità?",
+   "o": [
+    "Solo accettabile, perché i profumi sono pochi",
+    "Nessuno, il campione va scartato",
+    "Al massimo buono, come per un passito",
+    "Anche ottimo, per la sua tipologia"
+   ],
+   "a": 3,
+   "e": "Il valore si riferisce alla categoria. Il novello è un rosso da macerazione carbonica, mentre da un passito ci si attende un'adeguata complessità.",
+   "w": "3.8, Parametro oggettivo",
+   "u": [
+    "V2.3.8-009",
+    "V2.3.8-010",
+    "V2.3.8-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il parametro soggettivo della qualità olfattiva è il piacere personale del degustatore.",
+   "a": false,
+   "e": "È la sua esperienza, cioè la memoria olfattiva. Serve a definire purezza, espressività, carattere, eleganza, attrattiva e rispondenza al modello.",
+   "w": "3.8, Parametro soggettivo",
+   "u": [
+    "V2.3.8-014",
+    "V2.3.8-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la situazione al parametro che coinvolge.",
+   "p": [
+    [
+     "Pepe pronunciato in uno Schioppettino",
+     "Espressività che aumenta"
+    ],
+    [
+     "Elementi grossolani che ne coprono altri",
+     "Eleganza che manca"
+    ],
+    [
+     "Odore estraneo al vino",
+     "Purezza che manca"
+    ],
+    [
+     "Continuo desiderio di annusare",
+     "Attrattiva"
+    ]
+   ],
+   "e": "I parametri spesso si supportano a vicenda. Il fascino del vino elegante nasce in primo luogo da purezza e attrattiva.",
+   "w": "3.9, Si sostengono a vicenda; Purezza olfattiva: che cos'è; Espressività; Attrattiva; Eleganza: che cos'è; Eleganza: perché affascina",
+   "u": [
+    "V2.3.9-005",
+    "V2.3.9-015",
+    "V2.3.9-029",
+    "V2.3.9-035",
+    "V2.3.9-040",
+    "V2.3.9-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa succede se si assaggiano vini differenti senza badare alla loro categoria?",
+   "o": [
+    "Si penalizzano i vini con minor incisività",
+    "Si ottiene un giudizio più obiettivo sui singoli vini",
+    "Si riconoscono meglio i vitigni e i territori",
+    "Si sopravvalutano i vini con profumi meno intensi"
+   ],
+   "a": 0,
+   "e": "Per cultivar o scelte enologiche alcuni vini hanno minor incisività o carattere varietale. Per questo i parametri si considerano in funzione della categoria e dei modelli di riferimento.",
+   "w": "3.9, Sempre in rapporto alla categoria",
+   "u": [
+    "V2.3.9-003",
+    "V2.3.9-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale fattore, in primo luogo, rende difficile da uguagliare altrove l'eleganza dei vini di Borgogna?",
+   "o": [
+    "L'uso di barrique nuove con una tostatura intensa",
+    "La fascia climatica, che fa maturare l'uva lentamente",
+    "La surmaturazione in pianta con l'azione della muffa nobile",
+    "La macerazione carbonica di grappoli interi"
+   ],
+   "a": 1,
+   "e": "La maturazione lenta tiene in equilibrio componenti odorose e strutturali. Il clima conta anche a scala minima, nel singolo lieu-dit.",
+   "w": "3.9, Eleganza: vitigni e areali; Eleganza: il ruolo del clima",
+   "u": [
+    "V2.3.9-044",
+    "V2.3.9-045",
+    "V2.3.9-046",
+    "V2.3.9-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino con un'alterazione che lo porta sotto l'accettabile all'olfatto non passa all'assaggio.",
+   "a": true,
+   "e": "La fase olfattiva è una barriera efficace contro anomalie, difetti e alterazioni. Sotto la soglia dell'accettabile la degustazione si interrompe.",
+   "w": "3.2, L'olfatto come allarme - 3.8, Sotto la soglia",
+   "u": [
+    "V2.3.2-039",
+    "V2.3.2-040",
+    "V2.3.8-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché tenere in bocca un po' di vino aiuta a valutarne la complessità?",
+   "o": [
+    "Il vino si raffredda e le molecole diventano più stabili",
+    "La saliva copre gli aromi sgradevoli e lascia gli altri",
+    "Calore ed enzimi salivari liberano altre molecole",
+    "L'alcol evapora e restano solo gli zuccheri"
+   ],
+   "a": 2,
+   "e": "Il calore modifica la volatilizzazione delle molecole più pesanti e gli enzimi ne liberano altre dai precursori. Per via retronasale i riconoscimenti si arricchiscono.",
+   "w": "3.3, Perché la via retronasale conta nel vino; Gli enzimi salivari - 3.7, Che cosa succede in bocca",
+   "u": [
+    "V2.3.3-015",
+    "V2.3.3-016",
+    "V2.3.7-009",
+    "V2.3.7-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali elementi formano il parametro oggettivo della qualità olfattiva?",
+   "o": [
+    "Purezza e carattere",
+    "Tipicità e attrattiva",
+    "Eleganza ed espressività",
+    "Intensità e complessità"
+   ],
+   "a": 3,
+   "e": "La qualità olfattiva è il valore dell'esame olfattivo. Unisce questo parametro a quello soggettivo, legato all'esperienza del degustatore.",
+   "w": "3.8, Che cos'è; I due parametri; Parametro oggettivo; Il valore complessivo",
+   "u": [
+    "V2.3.8-006",
+    "V2.3.8-007",
+    "V2.3.8-017",
+    "V2.3.8-001"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fonte odorosa dell'acino a quando dà odori o aromi.",
+   "p": [
+    [
+     "Molecole libere",
+     "Già annusando o assaggiando l'uva"
+    ],
+    [
+     "Precursori aromatici",
+     "Dopo la scissione del legame con zucchero o aminoacidi"
+    ],
+    [
+     "Carotenoidi",
+     "Quando, a maturazione raggiunta, si frammentano"
+    ]
+   ],
+   "e": "La maggior parte delle molecole dei precursori si percepisce solo dopo la fermentazione alcolica. I carotenoidi proteggono i semi fino alla maturazione, poi si degradano.",
+   "w": "3.3, Le molecole libere; I precursori aromatici; Come si liberano le molecole dei precursori; I carotenoidi",
+   "u": [
+    "V2.3.3-025",
+    "V2.3.3-026",
+    "V2.3.3-029",
+    "V2.3.3-030",
+    "V2.3.3-031",
+    "V2.3.3-034",
+    "V2.3.3-039",
+    "V2.3.3-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché individuiamo facilmente i descrittori che ricordano fumo e bruciato?",
+   "o": [
+    "L'olfatto è da sempre preposto ad avvertire i pericoli",
+    "Sono gli unici descrittori collegati al nervo trigemino",
+    "Si trovano in quasi tutti i vini, anche in quelli giovani",
+    "Hanno molecole più grandi e pesanti delle altre"
+   ],
+   "a": 0,
+   "e": "L'uomo ha sviluppato questa sensibilità per difendersi dal fuoco. L'olfatto è il senso della sopravvivenza e gli animali lo usano ancora per avvertire il pericolo.",
+   "w": "Intro, Il senso della sopravvivenza - 3.2, L'olfatto come allarme",
+   "u": [
+    "V2.3.0-006",
+    "V2.3.0-007",
+    "V2.3.2-036",
+    "V2.3.2-037",
+    "V2.3.2-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno Chardonnay maturato in legno ricorda pepe bianco e vaniglia. Da dove vengono questi due profumi?",
+   "o": [
+    "Dal rotundone, una molecola derivata dai caroteni dell'uva",
+    "Dal rovere, che li cede soprattutto se è nuovo",
+    "Dall'autolisi dei lieviti durante la rifermentazione",
+    "Dall'azione larvata della botrite sugli acini"
+   ],
+   "a": 1,
+   "e": "Il legno cede composti odorosi e rende il vino più sfaccettato. Il pepe bianco si deve all'eugenolo della botte, mentre il pepe nero di solito al rotundone.",
+   "w": "3.3, Legno e maturazione - 3.6, Secondari: come si presentano; Le molecole del pepe",
+   "u": [
+    "V2.3.3-054",
+    "V2.3.6-040",
+    "V2.3.6-041",
+    "V2.3.6-042",
+    "V2.3.6-043"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Dopo l'imbottigliamento il vino è stabile e non si formano altri profumi.",
+   "a": false,
+   "e": "La lenta azione dell'ossigeno e le sostanze del vino favoriscono nuove molecole odorose. L'ossigeno in bottiglia agisce in modo limitato e, all'inizio, può migliorare l'espressione olfattiva.",
+   "w": "3.3, Dopo l'imbottigliamento; L'ossigeno in bottiglia",
+   "u": [
+    "V2.3.3-056",
+    "V2.3.3-057",
+    "V2.3.3-058",
+    "V2.3.3-059"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "La gascromatografia trova nel vino una molecola odorosa che il degustatore non avverte. Come si spiega?",
+   "o": [
+    "L'analisi riconosce soltanto le molecole irritanti",
+    "La molecola appartiene a una classe chimica sempre inodore",
+    "La sua concentrazione può essere sotto la soglia di percezione",
+    "Il vino è stato roteato troppo a lungo prima dell'analisi in laboratorio"
+   ],
+   "a": 2,
+   "e": "Nel vino sono state identificate quasi un migliaio di molecole, ma solo una piccola parte si individua con l'olfatto. Sotto la quantità necessaria allo stimolo non si avverte nulla.",
+   "w": "3.1, Quante sono le molecole odorose; Misurare non è percepire; La soglia di percezione",
+   "u": [
+    "V2.3.1-002",
+    "V2.3.1-005",
+    "V2.3.1-006",
+    "V2.3.1-007",
+    "V2.3.1-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Combinandosi tra loro, le molecole odorose possono rafforzarsi o mascherarsi.",
+   "a": true,
+   "e": "Le interazioni possono anche creare nuovi composti. L'effetto matrice, che nasce dalla combinazione delle molecole osmofore, è uno dei fattori di variabilità dell'olfazione.",
+   "w": "3.1, Le molecole si influenzano tra loro - 3.2, Gli altri fattori di variabilità",
+   "u": [
+    "V2.3.1-028",
+    "V2.3.1-029",
+    "V2.3.2-022",
+    "V2.3.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale descrizione segue il metodo corretto?",
+   "o": [
+    "Sentori fruttati e speziati: pesca gialla e cannella, con sfumature di miele",
+    "Sentori fruttati, molto piacevoli e ben riconoscibili a ogni nuova olfazione",
+    "Esteri e terpeni in evidenza, seguiti da fenoli e da qualche aldeide",
+    "Miele e cipria, poi cannella e pesca, infine un richiamo generico a frutta e spezie"
+   ],
+   "a": 0,
+   "e": "Prima si nominano le famiglie, poi si entra nel dettaglio e si completa con altri sentori. Un generico fruttato, se non lo si precisa, non esprime nulla.",
+   "w": "3.5, Dalla famiglia al dettaglio; L'esempio del fruttato; Come si costruisce la descrizione; Un esempio di descrizione corretta",
+   "u": [
+    "V2.3.5-011",
+    "V2.3.5-015",
+    "V2.3.5-085",
+    "V2.3.5-086",
+    "V2.3.5-087",
+    "V2.3.5-088",
+    "V2.3.5-090",
+    "V2.3.5-091"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le note di miele e uva passa date dall'appassimento si formano solo in alcuni vitigni.",
+   "a": false,
+   "e": "Si formano indipendentemente dal vitigno. Alla creazione di composti odorosi concorrono anche la surmaturazione in pianta e l'azione nobile della botrytis.",
+   "w": "3.3, L'origine del profumo e dell'aroma del vino - 3.6, Prima e dopo la fermentazione",
+   "u": [
+    "V2.3.3-024",
+    "V2.3.6-030",
+    "V2.3.6-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali vini i profumi terziari possono dipendere dai lieviti filmogeni?",
+   "o": [
+    "Marsala e Malaga",
+    "Vernaccia di Oristano e Sherry",
+    "Syrah, Schioppettino e Pelaverga",
+    "Soave e Rossi di Valtellina evoluti"
+   ],
+   "a": 1,
+   "e": "Marsala e Malaga sono invece esempi di maturazione ossidativa. Entrambe le modalità contribuiscono a creare ulteriori molecole odorose.",
+   "w": "3.3, Legno e maturazione - 3.6, Come nascono i terziari",
+   "u": [
+    "V2.3.3-055",
+    "V2.3.6-050",
+    "V2.3.6-051"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "«Eccellente» si attribuisce confrontando il vino con quelli di tutte le altre categorie.",
+   "a": false,
+   "e": "È il massimo pregio, ma sempre all'interno della categoria di appartenenza. Anche i sei parametri della qualità si considerano rispetto alla categoria e ai suoi modelli.",
+   "w": "3.8, Il significato dei termini - 3.9, Sempre in rapporto alla categoria",
+   "u": [
+    "V2.3.8-023",
+    "V2.3.9-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa comporta un'elevata purezza olfattiva?",
+   "o": [
+    "Una maggiore potenza complessiva del profumo",
+    "Un numero più alto di profumi terziari nel calice",
+    "L'assenza di note legate al vitigno di origine",
+    "Una riconoscibilità potenzialmente più nitida"
+   ],
+   "a": 3,
+   "e": "Il vino può esprimere in modo inconfondibile il suo terroir. Anomalie e componenti estranee, al contrario, impediscono di riconoscere i caratteri varietali o territoriali.",
+   "w": "3.9, Purezza olfattiva: le anomalie; Purezza olfattiva: che cos'è",
+   "u": [
+    "V2.3.9-009",
+    "V2.3.9-010",
+    "V2.3.9-016",
+    "V2.3.9-017",
+    "V2.3.9-018"
+   ]
+  }
+ ]
+}

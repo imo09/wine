@@ -1,0 +1,426 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Vin santo, fortificati, Marsala e Madeira",
+ "riga": "Il Sommelier, vol. 1 - Cap. 6 Passiti, fortificati e aromatizzati - Parte 2 di 3 - Lezione L09 Altri vini",
+ "argomenti": [
+  {
+   "ref": "6.5",
+   "titolo": "Vin santo",
+   "pagine": "pp. 183-184",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vin santo è tra i più importanti vini dolci da appassimento forzato in fruttaio. Uve a bacca bianca, per esempio trebbiano toscano, malvasia, grechetto; per l'Occhio di Pernice uve a bacca nera, su tutte sangiovese, canaiolo, malvasia nera. L'appassimento si protrae anche per 5 mesi. I caratelli sono piccole botti di legno di capacità media intorno a 50 litri, per tradizione in granai, essiccatoi del tabacco o soffitte. La fermentazione, lentissima, è opera di lieviti selvaggi («madre») e si interrompe nella stagione più fredda. L'ossidazione è attivata dai lieviti: sotto stress termico e osmotico producono sostanze volatili quali acido acetico e acetaldeide. Invecchiamento minimo ammesso per legge: 3 anni."
+  },
+  {
+   "ref": "6.6",
+   "titolo": "I vini fortificati",
+   "pagine": "pp. 184-200",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria la definizione e la fascia del sole.",
+   "ricordare": "Vini fortificati o liquorosi: vini base a cui si aggiunge alcol etilico in fase postfermentativa. Fascia del sole: tra i 32° e i 41° di latitudine nord, da Madeira a Porto."
+  },
+  {
+   "ref": "6.6.1",
+   "titolo": "Il Marsala",
+   "pagine": "pp. 185-188",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria uve, concia e tipologie; fuori programma ma utile la storia.",
+   "ricordare": "Marsala: concia, cioè alcolizzazione e affinamento, con alcol, mosto cotto o mistella; Oro e Ambra dalle bianche grillo, catarratto, inzolia e damaschino, per il Rubino è possibile usare le rosse pignatello, nero d'Avola e nerello mascalese. Invecchiamento: Fine 1 anno, Superiore almeno 2, Superiore Riserva minimo 4, Vergine 5, Vergine Riserva 10."
+  },
+  {
+   "ref": "6.6.2",
+   "titolo": "Il Madeira",
+   "pagine": "pp. 189-191",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni e metodi.",
+   "ricordare": "Madeira: dolce da malvasia, semidolce da bual, semisecco da una base di verdelho, secco solo da sercial; la tinta negra è oggi alla base di quasi tutti quelli in commercio. Metodi: canteiro, minimo 2 anni in botte, i vini considerati più pregiati; estufagem, forzato, umidità e temperature elevate (45-50 °C) alternate al raffreddamento in cicli per 3 mesi. Da una singola vendemmia e dalle varietà storiche: Colheitas, in rovere almeno 4 anni, e Frasqueiras, almeno 20."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "In quale recipiente fermenta e invecchia il vin santo?",
+   "o": [
+    "In grandi vasche di pietra, chiamate lagares",
+    "In serbatoi di acciaio a temperatura controllata",
+    "In botti di rovere da 412 litri",
+    "In botti piccole da circa 50 litri, i caratelli"
+   ],
+   "a": 3,
+   "e": "I caratelli hanno una capacità media intorno a 50 litri. Per tradizione stanno in granai, essiccatoi del tabacco o soffitte, dove la temperatura cambia molto tra estate e inverno.",
+   "w": "6.5, I caratelli; Fermentare e invecchiare insieme",
+   "u": [
+    "V1.6.5-015",
+    "V1.6.5-016",
+    "V1.6.5-017",
+    "V1.6.5-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel vin santo la fermentazione si interrompe nella stagione fredda e riprende quando le temperature risalgono.",
+   "a": true,
+   "e": "Dipende dalla forte escursione termica dei locali in cui stanno i caratelli. La fermentazione, lentissima, è opera di lieviti selvaggi detti «madre» e può durare anni.",
+   "w": "6.5, I caratelli; Il mosto e la fermentazione; Fermentare e invecchiare insieme",
+   "u": [
+    "V1.6.5-014",
+    "V1.6.5-017",
+    "V1.6.5-018",
+    "V1.6.5-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali uve si fa, soprattutto, il vin santo Occhio di Pernice?",
+   "o": [
+    "Trebbiano toscano e malvasia",
+    "Sangiovese, canaiolo e malvasia nera",
+    "Grechetto e trebbiano toscano",
+    "Corvina e nerello mascalese"
+   ],
+   "a": 1,
+   "e": "È la versione da uve a bacca nera. Il colore tra granato e aranciato fa pensare all'iride della pernice, da cui il nome. Trebbiano toscano, malvasia e grechetto sono invece uve della versione bianca.",
+   "w": "6.5, I vitigni; Il colore",
+   "u": [
+    "V1.6.5-007",
+    "V1.6.5-008",
+    "V1.6.5-030",
+    "V1.6.5-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel vin santo la presenza di acido acetico e acetaldeide è un difetto non voluto.",
+   "a": false,
+   "e": "È intenzionale: li producono i lieviti sotto stress termico e osmotico e, se la gestione è corretta, sono indispensabili al profilo olfattivo, fatto di frutta essiccata, caramello, miele e spezie pungenti.",
+   "w": "6.5, Il ruolo dei lieviti nell'ossidazione",
+   "u": [
+    "V1.6.5-022",
+    "V1.6.5-023",
+    "V1.6.5-024",
+    "V1.6.5-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra quali latitudini si trova la «fascia del sole» dei vini fortificati?",
+   "o": [
+    "Tra 20° e 30° nord",
+    "Tra 45° e 50° nord",
+    "Tra 32° e 41° nord",
+    "Tra 28° e 36° nord"
+   ],
+   "a": 2,
+   "e": "L'estremo meridionale è Madeira, quello settentrionale è Porto. Nella fascia cadono centri di Italia, Spagna e Portogallo, i protagonisti dei vini liquorosi.",
+   "w": "6.6, La fascia del sole; Dai prototipi ai vini perfezionati",
+   "u": [
+    "V1.6.6-014",
+    "V1.6.6-015",
+    "V1.6.6-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Secondo la definizione, che cosa sono i vini fortificati o liquorosi?",
+   "o": [
+    "Vini base che ricevono alcol etilico dopo la fermentazione",
+    "Vini di uve appassite, che da soli superano il 18% vol di alcol",
+    "Vini base a cui si uniscono erbe, spezie e zucchero",
+    "Vini ottenuti pigiando uve congelate in pianta"
+   ],
+   "a": 0,
+   "e": "L'aggiunta di alcol avviene in fase postfermentativa. Il Marsala lo mostra bene: il mosto fermenta fino a consumare tutto lo zucchero e solo dopo si passa alla conciatura.",
+   "w": "6.6, La definizione - 6.6.1, Dal mosto alla conciatura",
+   "u": [
+    "V1.6.6-001",
+    "V1.6.6-002",
+    "V1.6.6.1-042",
+    "V1.6.6.1-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi, nel 1774, spedì in Inghilterra vino marsalese fortificato con brandy?",
+   "o": [
+    "John Woodhouse",
+    "La famiglia Florio",
+    "Horatio Nelson",
+    "La famiglia Ingham-Whitaker"
+   ],
+   "a": 0,
+   "e": "Arrivato a Marsala nel 1773, comprò 60 botti da 412 litri e vi aggiunse brandy. Aveva capito che quella terra poteva dare vini simili a Madeira, Porto e Jerez, molto apprezzati e ben pagati in patria.",
+   "w": "6.6.1, John Woodhouse; La prima spedizione",
+   "u": [
+    "V1.6.6.1-007",
+    "V1.6.6.1-009",
+    "V1.6.6.1-010",
+    "V1.6.6.1-011",
+    "V1.6.6.1-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Marsala è stato il primo vino d'Italia a ottenere la DOC.",
+   "a": true,
+   "e": "Il riconoscimento è del 1963. Nel 1984 il disciplinare ha ristretto la zona al territorio trapanese, esclusi Alcamo, Pantelleria e le isole Egadi: lì il Marsala può essere prodotto, invecchiato e imbottigliato.",
+   "w": "6.6.1, La DOC e la zona",
+   "u": [
+    "V1.6.6.1-034",
+    "V1.6.6.1-035",
+    "V1.6.6.1-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è la mistella usata nella conciatura del Marsala?",
+   "o": [
+    "Un mosto cotto a lungo, fino a diventare denso e scuro",
+    "Un vino base invecchiato in botti scolme",
+    "Un'acquavite ricavata da uve marsalesi",
+    "Un mosto in parte fermentato, bloccato con alcol"
+   ],
+   "a": 3,
+   "e": "Il mosto fermenta fino a 12% vol e poi, con alcol etilico o acquavite, diventa infermentescibile, fino a un massimo di 22% vol. Serve da rinforzo, accanto ad alcol e mosto cotto.",
+   "w": "6.6.1, Dal mosto alla conciatura",
+   "u": [
+    "V1.6.6.1-043",
+    "V1.6.6.1-044",
+    "V1.6.6.1-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni tipologia di Marsala al suo invecchiamento minimo.",
+   "p": [
+    [
+     "Fine",
+     "1 anno"
+    ],
+    [
+     "Superiore",
+     "2 anni"
+    ],
+    [
+     "Superiore Riserva",
+     "4 anni"
+    ],
+    [
+     "Vergine Riserva",
+     "10 anni"
+    ]
+   ],
+   "e": "Le tipologie della DOC sono tre: Fine, Superiore e Vergine, le ultime due anche Riserva. Il Vergine, con 5 anni, è l'alfiere della famiglia dei Marsala, secco e di colore oro.",
+   "w": "6.6.1, Le tipologie",
+   "u": [
+    "V1.6.6.1-055",
+    "V1.6.6.1-056",
+    "V1.6.6.1-057",
+    "V1.6.6.1-058",
+    "V1.6.6.1-059",
+    "V1.6.6.1-061",
+    "V1.6.6.1-062",
+    "V1.6.6.1-063",
+    "V1.6.6.1-064",
+    "V1.6.6.1-065"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che cosa consiste l'estufagem del Madeira?",
+   "o": [
+    "Botti lasciate all'aperto, esposte al sole e alle brezze per anni",
+    "Botti in stanze sature di vapore, con cicli di caldo e raffreddamento",
+    "Botti sovrapposte in piramide, rabboccate dall'alto verso il basso",
+    "Botti chiuse in cantine fredde e umide per 3 mesi"
+   ],
+   "a": 1,
+   "e": "Umidità e 45-50 °C si alternano al raffreddamento per 3 mesi: surriscaldamento e ossidazione sono forzati, come nelle traversate oceaniche ma in tempi ridotti. Il canteiro, più lento, dà i vini ritenuti più pregiati.",
+   "w": "6.6.2, L'estufagem; Il canteiro",
+   "u": [
+    "V1.6.6.2-022",
+    "V1.6.6.2-024",
+    "V1.6.6.2-025",
+    "V1.6.6.2-026",
+    "V1.6.6.2-027",
+    "V1.6.6.2-028"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni vitigno del Madeira alla categoria di dolcezza.",
+   "p": [
+    [
+     "Sercial",
+     "secco"
+    ],
+    [
+     "Verdelho",
+     "semisecco"
+    ],
+    [
+     "Bual",
+     "semidolce"
+    ],
+    [
+     "Malvasia",
+     "dolce"
+    ]
+   ],
+   "e": "Queste quattro varietà nobili si coltivano ancora, ma oggi quasi tutti i Madeira in commercio hanno alla base la tinta negra, da cui si ottengono vini con diverso residuo zuccherino.",
+   "w": "6.6.2, Le quattro categorie; La tinta negra",
+   "u": [
+    "V1.6.6.2-033",
+    "V1.6.6.2-034",
+    "V1.6.6.2-036",
+    "V1.6.6.2-038",
+    "V1.6.6.2-041",
+    "V1.6.6.2-043",
+    "V1.6.6.2-044",
+    "V1.6.6.2-045"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il profilo aromatico del Madeira si può attribuire a una scoperta accidentale, durante un viaggio attraverso i tropici.",
+   "a": true,
+   "e": "Nel Diciottesimo secolo un carico di vino addizionato di brandy, diretto in America, rimase esposto a lungo a temperature molto alte. L'ossidazione prolungata gli diede profumi e sapori caramellizzati molto piacevoli.",
+   "w": "6.6.2, La scoperta accidentale",
+   "u": [
+    "V1.6.6.2-013",
+    "V1.6.6.2-014",
+    "V1.6.6.2-015",
+    "V1.6.6.2-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per legge il vin santo deve invecchiare almeno 5 anni.",
+   "a": false,
+   "e": "Il minimo ammesso è di 3 anni; superandolo, il colore dorato-ambrato delle versioni da uve bianche vira al mogano. Il 5 riguarda un'altra fase: l'appassimento in fruttaio, che può durare anche 5 mesi.",
+   "w": "6.5, Il colore; L'appassimento",
+   "u": [
+    "V1.6.5-011",
+    "V1.6.5-027",
+    "V1.6.5-028",
+    "V1.6.5-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la fortificazione si diffuse tra il Quindicesimo e il Sedicesimo secolo?",
+   "o": [
+    "Perché le tasse sul vino erano molto più alte di quelle sull'alcol",
+    "Perché la fillossera aveva distrutto molti vigneti",
+    "Perché nei lunghi viaggi per mare il vino rischiava di alterarsi",
+    "Perché i riti religiosi richiedevano vini più dolci"
+   ],
+   "a": 2,
+   "e": "Le navi delle esplorazioni attraversavano climi molto diversi e serviva un modo per conservare il vino. Già nell'antica Grecia si univa acquavite o resina al vino per renderlo più serbevole.",
+   "w": "6.6, Perché si diffuse; Le origini greche",
+   "u": [
+    "V1.6.6-004",
+    "V1.6.6-008",
+    "V1.6.6-009",
+    "V1.6.6-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I Marsala Oro e Ambra nascono da uve rosse come pignatello, nero d'Avola e nerello mascalese.",
+   "a": false,
+   "e": "Quelle rosse possono entrare nel Marsala Rubino. Oro e Ambra vengono dalle bianche grillo, catarratto, inzolia e damaschino. La normativa ammette vari sistemi di allevamento, ma la ricchezza di aromi e zuccheri di queste uve si lega al tradizionale alberello.",
+   "w": "6.6.1, Le uve; L'alberello",
+   "u": [
+    "V1.6.6.1-040",
+    "V1.6.6.1-041",
+    "V1.6.6.1-038",
+    "V1.6.6.1-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si intende per «concia» del Marsala?",
+   "o": [
+    "La selezione delle uve destinate al vino base",
+    "L'alcolizzazione e l'affinamento del vino",
+    "L'appassimento delle uve prima della pigiatura",
+    "La fermentazione del mosto fino a zero zuccheri"
+   ],
+   "a": 1,
+   "e": "La concia riunisce due momenti, l'aggiunta di alcol e il perfezionamento del vino. Le aziende dei Florio, nella seconda metà dell'Ottocento, avevano attrezzature moderne e regole rigorose proprio perché la concia risultasse perfetta.",
+   "w": "6.6.1, I Florio e la concia",
+   "u": [
+    "V1.6.6.1-024",
+    "V1.6.6.1-025",
+    "V1.6.6.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'invecchiamento del Marsala, che cos'è l'angels' share?",
+   "o": [
+    "La parte di vino che evapora attraverso il legno",
+    "Il vino prelevato per gli assaggi di cantina",
+    "La quota di mosto cotto che si aggiunge al vino base",
+    "Il deposito che resta sul fondo delle botti"
+   ],
+   "a": 0,
+   "e": "Il legno traspira e una parte del contenuto evapora naturalmente: è la «quota destinata agli angeli». Il vino che resta, dentro botti scolme, si concentra.",
+   "w": "6.6.1, Che cosa succede in botte; L'invecchiamento in perpetuum",
+   "u": [
+    "V1.6.6.1-046",
+    "V1.6.6.1-050",
+    "V1.6.6.1-051"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La fortificazione porta il Madeira a un volume finale compreso tra 18 e 20% vol.",
+   "a": true,
+   "e": "Si usa un distillato con titolo alcolometrico del 96%. La fermentazione, invece, è da sempre spontanea e il modo di condurla cambia da un produttore all'altro.",
+   "w": "6.6.2, Fermentazione e fortificazione",
+   "u": [
+    "V1.6.6.2-009",
+    "V1.6.6.2-010",
+    "V1.6.6.2-011",
+    "V1.6.6.2-012"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine del Madeira al suo tempo minimo in legno.",
+   "p": [
+    [
+     "Canteiro",
+     "2 anni"
+    ],
+    [
+     "Colheitas",
+     "4 anni"
+    ],
+    [
+     "Frasqueiras",
+     "20 anni"
+    ]
+   ],
+   "e": "Colheitas e Frasqueiras hanno il profilo qualitativo più alto, perché vengono dalle varietà storiche e da una singola vendemmia. In generale i Madeira si distinguono anche per anni d'invecchiamento, da un minimo di 5 fino a 40.",
+   "w": "6.6.2, Il canteiro; Colheitas e Frasqueiras; Gli anni d'invecchiamento",
+   "u": [
+    "V1.6.6.2-019",
+    "V1.6.6.2-046",
+    "V1.6.6.2-048",
+    "V1.6.6.2-049",
+    "V1.6.6.2-050"
+   ]
+  }
+ ]
+}

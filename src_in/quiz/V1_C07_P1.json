@@ -1,0 +1,460 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Numeri, suoli e clima del vino italiano",
+ "riga": "Il Sommelier, vol. 1 - Cap. 7 Il vino italiano - Parte 1 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "7.1",
+   "titolo": "I numeri della vite e del vino in Italia",
+   "pagine": "pp. 207-211",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da sapere a memoria i numeri e le percentuali dei vitigni; fuori programma ma utile la serie storica.",
+   "ricordare": "Nel 2021 l'Italia ha circa 675.000 ha di vigneto e produce poco sopra i 50 milioni di ettolitri, quasi il 20% del vino mondiale: è il primo produttore, davanti a Francia e Spagna. Nello stesso anno esporta circa il 40% della produzione, per oltre 7 miliardi di euro. Le DOCG sono 77 e le DOC 330. I vitigni al momento nel Registro Nazionale delle Varietà sono 610, compresi 36 resistenti alle malattie. Primi per superficie: sangiovese (quasi il 9%), trebbiani considerati come un insieme unico (circa il 6,5%), catarratti insieme (5%), poi glera e montepulciano (4,5% ciascuno). I due internazionali più diffusi sono pinot grigio (4%) e merlot (3,5%)."
+  },
+  {
+   "ref": "7.2",
+   "titolo": "I fattori ambientali",
+   "pagine": "pp. 212-216",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria i tipi di clima e il ruolo di mari, montagne e annata; fuori programma ma utile la geologia.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.2.1",
+   "titolo": "Il suolo",
+   "pagine": "p. 212",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "I suoli italiani sono molto vari, ma nella maggior parte dei casi adatti alla Vitis vinifera, e la loro variabilità è una delle cause di selezione naturale di tante varietà."
+  },
+  {
+   "ref": "7.2.2",
+   "titolo": "I fattori climatici",
+   "pagine": "pp. 212-216",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'Italia è al centro della fascia tra i 30° e i 50° di latitudine nord, considerata la più vocata alla vite nell'emisfero boreale. Le tipologie climatiche: continentale freddo nelle aree alpine, continentale temperato al Centro e al Nord (estati calde e poco piovose, picchi di pioggia in primavera e in autunno), più tipicamente mediterraneo al Centro e al Sud, soprattutto lungo le coste (lungo periodo estivo caldo e asciutto, un solo picco di pioggia, invernale). Le montagne influiscono in modo importante sulla distribuzione di venti e precipitazioni. Le grandi masse d'acqua fanno da volano termico: l'azione più importante è quella del Tirreno. Salendo, la temperatura scende di circa 0,5-0,6 °C ogni 100 metri, in funzione dell'umidità relativa. Nella singola annata il fattore decisivo per la qualità del vino è l'andamento climatico stagionale."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quale quota della produzione mondiale di vino fa l'Italia (dati 2021)?",
+   "o": [
+    "Circa il 5%",
+    "Circa il 10%",
+    "Quasi il 20%",
+    "Oltre il 40%"
+   ],
+   "a": 2,
+   "e": "Nel 2021 il mondo ha prodotto 255 milioni di hl e l'Italia poco più di 50 milioni: è il primo produttore, davanti a Francia e Spagna.",
+   "w": "7.1, Il posto nel mondo; Superficie, produzione e aziende",
+   "u": [
+    "V1.7.1-010",
+    "V1.7.1-013",
+    "V1.7.1-014",
+    "V1.7.1-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Registro Nazionale delle Varietà sono iscritti 610 vitigni, di cui 36 resistenti alle malattie.",
+   "a": true,
+   "e": "La ricchezza varietale è il tratto più interessante del vigneto italiano. Molti di questi vitigni hanno solo una diffusione locale, e ogni regione possiede anche numerose varietà minori non ancora iscritte.",
+   "w": "7.1, La ricchezza varietale",
+   "u": [
+    "V1.7.1-024",
+    "V1.7.1-025",
+    "V1.7.1-026",
+    "V1.7.1-027",
+    "V1.7.1-028",
+    "V1.7.1-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il vitigno più coltivato in Italia?",
+   "o": [
+    "Sangiovese",
+    "Trebbiano toscano",
+    "Glera",
+    "Montepulciano"
+   ],
+   "a": 0,
+   "e": "Il sangiovese occupa quasi il 9% del vigneto nazionale. Pesa soprattutto nell'Italia Centrale, ma è presente in quasi tutte le regioni.",
+   "w": "7.1, Il sangiovese",
+   "u": [
+    "V1.7.1-030",
+    "V1.7.1-031",
+    "V1.7.1-032",
+    "V1.7.1-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il vitigno, o il gruppo di vitigni, alla sua quota sul vigneto italiano.",
+   "p": [
+    [
+     "Trebbiani, come insieme unico",
+     "Circa il 6,5%"
+    ],
+    [
+     "Catarratti, sommati",
+     "5%"
+    ],
+    [
+     "Pinot grigio",
+     "4%"
+    ],
+    [
+     "Merlot",
+     "3,5%"
+    ]
+   ],
+   "e": "I catarratti arrivano al terzo posto pur crescendo solo in una parte della Sicilia. Tra loro e il pinot grigio stanno glera e montepulciano, con il 4,5% ciascuno. Dopo il merlot, tra il 2,5 e il 3%, seguono chardonnay, barbera, nero d'Avola, negro amaro e primitivo.",
+   "w": "7.1, I trebbiani; I catarratti; Glera e montepulciano; I due internazionali più diffusi; Gli altri vitigni sopra l'1%",
+   "u": [
+    "V1.7.1-047",
+    "V1.7.1-034",
+    "V1.7.1-035",
+    "V1.7.1-037",
+    "V1.7.1-039",
+    "V1.7.1-041",
+    "V1.7.1-043",
+    "V1.7.1-044",
+    "V1.7.1-045",
+    "V1.7.1-046"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il recupero di vitigni minori come arneis e timorasso aiuta a conservare la variabilità genetica del patrimonio viticolo italiano.",
+   "a": true,
+   "e": "Questa variabilità è necessaria di fronte a sfide come le modificazioni climatiche. La riscoperta è arrivata negli ultimi decenni, dopo la massiccia introduzione di vitigni internazionali cominciata con la ricostruzione postfillosserica.",
+   "w": "7.1, Dagli internazionali alle varietà minori; Perché la riscoperta conta",
+   "u": [
+    "V1.7.1-051",
+    "V1.7.1-052",
+    "V1.7.1-053",
+    "V1.7.1-054",
+    "V1.7.1-055",
+    "V1.7.1-056"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa derivano i suoli acidi e subacidi del Nord Piemonte?",
+   "o": [
+    "Dai depositi evaporitici",
+    "Dalle marne calcaree",
+    "Dall'orogenesi ercinica",
+    "Da un supervulcano fossile"
+   ],
+   "a": 3,
+   "e": "Il supervulcano ha circa 280 milioni di anni ed è stato scoperto solo nei primi anni 2000. I suoli della zona vengono dalle sue rocce.",
+   "w": "7.2.1, Il supervulcano del Nord Piemonte",
+   "u": [
+    "V1.7.2.1-004",
+    "V1.7.2.1-005",
+    "V1.7.2.1-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale gruppo riunisce rocce nate dall'accumulo e dalla trasformazione di materiali vulcanici?",
+   "o": [
+    "Marne calcaree, arenarie, gesso e calcare",
+    "Tufi, porfidi, graniti e basalti",
+    "Arenarie, tufi, marne e carbonati",
+    "Gesso, basalti, calcare e arenarie"
+   ],
+   "a": 1,
+   "e": "Da queste rocce derivano molti suoli dell'Italia centrale e meridionale, ai quali la vite si è adattata molto bene. Marne calcaree, arenarie, calcare e gesso sono invece tipici dei sistemi collinari del Nord e del Centro.",
+   "w": "7.2.1, L'attività vulcanica; La nascita delle colline",
+   "u": [
+    "V1.7.2.1-010",
+    "V1.7.2.1-012",
+    "V1.7.2.1-015",
+    "V1.7.2.1-016",
+    "V1.7.2.1-017",
+    "V1.7.2.1-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'Italia è al centro della fascia tra 30° e 50° di latitudine nord, considerata la più vocata alla vite nell'emisfero boreale.",
+   "a": true,
+   "e": "Il Paese copre quasi 12 gradi di latitudine, da Lampedusa all'Alto Adige, e altrettanti di longitudine.",
+   "w": "7.2.2, La fascia della vite; L'estensione dell'Italia",
+   "u": [
+    "V1.7.2.2-004",
+    "V1.7.2.2-005",
+    "V1.7.2.2-006",
+    "V1.7.2.2-009",
+    "V1.7.2.2-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si distribuiscono le piogge nel clima continentale temperato?",
+   "o": [
+    "Un solo picco d'inverno",
+    "Due picchi, in primavera e in autunno",
+    "Un solo picco d'estate",
+    "Due picchi, in estate e in inverno"
+   ],
+   "a": 1,
+   "e": "Il picco di primavera cade all'inizio del ciclo vegetativo della vite, quello d'autunno in genere a vendemmia finita. Il clima più tipicamente mediterraneo ha invece un solo picco, invernale.",
+   "w": "7.2.2, I tipi di clima",
+   "u": [
+    "V1.7.2.2-015",
+    "V1.7.2.2-016",
+    "V1.7.2.2-017",
+    "V1.7.2.2-018",
+    "V1.7.2.2-019",
+    "V1.7.2.2-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le zone adriatiche sono in media più calde di quelle tirreniche.",
+   "a": false,
+   "e": "Sono in media più fresche, perché ricevono i venti da nordest, come il grecale, più freddi e più asciutti. Alle coste tirreniche arrivano venti più caldi e più umidi, come il libeccio, che viene da sudovest.",
+   "w": "7.2.2, Grecale e libeccio",
+   "u": [
+    "V1.7.2.2-029",
+    "V1.7.2.2-030",
+    "V1.7.2.2-031",
+    "V1.7.2.2-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale mare contribuisce di più all'azione di volano termico sul clima italiano?",
+   "o": [
+    "L'Adriatico",
+    "Lo Ionio",
+    "Il Tirreno",
+    "Il mar Ligure"
+   ],
+   "a": 2,
+   "e": "È più grande e più profondo dell'Adriatico. Il volano termico regola gli eccessi e tiene più miti i mesi invernali: in misura minore lo fanno anche i grandi laghi, come il Garda.",
+   "w": "7.2.2, Il volano termico del mare; I laghi",
+   "u": [
+    "V1.7.2.2-026",
+    "V1.7.2.2-027",
+    "V1.7.2.2-028",
+    "V1.7.2.2-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per la muffa grigia dell'uva, quali piogge sono fondamentali?",
+   "o": [
+    "Quelle dell'ultimo mese prima della vendemmia",
+    "Quelle dei mesi invernali, a pianta ferma",
+    "Quelle all'inizio del ciclo vegetativo",
+    "Quelle tra metà maggio e l'inizio dell'invaiatura"
+   ],
+   "a": 0,
+   "e": "Il periodo tra la metà di maggio e l'inizio dell'invaiatura conta invece soprattutto per malattie fungine come peronospora e oidio, favorite da pioggia e umidità relativa elevata.",
+   "w": "7.2.2, La piovosità e le malattie",
+   "u": [
+    "V1.7.2.2-048",
+    "V1.7.2.2-049",
+    "V1.7.2.2-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con temperature più alte gli acidi dell'uva, in particolare il malico, calano più lentamente.",
+   "a": false,
+   "e": "È il contrario: più i valori termici sono alti, più in fretta calano gli acidi. La temperatura è uno degli aspetti dell'andamento stagionale, il fattore decisivo per la qualità nella singola annata.",
+   "w": "7.2.2, La temperatura; L'annata",
+   "u": [
+    "V1.7.2.2-038",
+    "V1.7.2.2-044",
+    "V1.7.2.2-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni evento geologico alla sua epoca.",
+   "p": [
+    [
+     "Il territorio italiano fa parte della Pangea",
+     "Circa 300 milioni di anni fa"
+    ],
+    [
+     "Attività del supervulcano del Nord Piemonte",
+     "Circa 280 milioni di anni fa"
+    ],
+    [
+     "Comincia l'orogenesi alpina",
+     "50-60 milioni di anni fa"
+    ],
+    [
+     "Comincia l'emersione di marne, arenarie e depositi evaporitici",
+     "Tra 25 e 7 milioni di anni fa"
+    ]
+   ],
+   "e": "Le rocce sedimentarie nate dall'erosione delle montagne della Pangea hanno cominciato ad affiorare con l'orogenesi alpina, a cui si collega anche una forte attività vulcanica. Sollevandosi, i sedimenti hanno poi formato le colline del Nord e del Centro.",
+   "w": "7.2.1, Le tracce più antiche; Il supervulcano del Nord Piemonte; Le rocce sedimentarie; La nascita delle colline; L'attività vulcanica",
+   "u": [
+    "V1.7.2.1-001",
+    "V1.7.2.1-004",
+    "V1.7.2.1-007",
+    "V1.7.2.1-008",
+    "V1.7.2.1-009",
+    "V1.7.2.1-010",
+    "V1.7.2.1-013",
+    "V1.7.2.1-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni voce del vino italiano al suo numero.",
+   "p": [
+    [
+     "DOCG",
+     "77"
+    ],
+    [
+     "DOC",
+     "330"
+    ],
+    [
+     "Vini diversi, contando sottozone, menzioni e tipologie",
+     "Oltre 3500"
+    ],
+    [
+     "Aziende vitivinicole (2021)",
+     "Oltre 350.000"
+    ]
+   ],
+   "e": "I vini si moltiplicano perché alle denominazioni si sommano sottozone, Menzioni Geografiche Aggiuntive e tipologie come Classico, Riserva o Spumante. Alle aziende vitivinicole si aggiungono circa 45.000 aziende vinificatrici.",
+   "w": "7.1, Denominazioni e tipologie; Superficie, produzione e aziende",
+   "u": [
+    "V1.7.1-011",
+    "V1.7.1-012",
+    "V1.7.1-020",
+    "V1.7.1-021",
+    "V1.7.1-022",
+    "V1.7.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nel 2021 circa il 40% del vino italiano è andato all'estero. Quanto valeva questa parte?",
+   "o": [
+    "Circa 2 miliardi di euro",
+    "Oltre 7 miliardi di euro",
+    "Circa 14 miliardi di euro",
+    "Oltre 20 miliardi di euro"
+   ],
+   "a": 1,
+   "e": "I 14 miliardi circa sono il volume d'affari di tutto il settore nello stesso anno: l'export da solo supera i 7.",
+   "w": "7.1, Il valore economico",
+   "u": [
+    "V1.7.1-016",
+    "V1.7.1-017",
+    "V1.7.1-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni regione al vitigno a bacca bianca che la tabella del libro indica per primo.",
+   "p": [
+    [
+     "Veneto",
+     "Glera"
+    ],
+    [
+     "Liguria",
+     "Vermentino"
+    ],
+    [
+     "Emilia-Romagna",
+     "Trebbiano romagnolo"
+    ],
+    [
+     "Sicilia",
+     "Catarratto"
+    ]
+   ],
+   "e": "La tabella elenca, in ordine d'importanza, alcuni tra i vitigni a bacca bianca e grigia più coltivati in ogni regione.",
+   "w": "7.1, I vitigni bianchi e grigi per regione",
+   "u": [
+    "V1.7.1-079",
+    "V1.7.1-084",
+    "V1.7.1-086",
+    "V1.7.1-087",
+    "V1.7.1-098"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "La ricerca lavora sia su varietà resistenti da incrocio sia sui geni di resistenza della Vitis vinifera. A che cosa servono le due strade?",
+   "o": [
+    "A sostituire i vitigni internazionali con le varietà minori delle regioni",
+    "Ad aumentare le rese per ettaro e il grado alcolico dei vini prodotti",
+    "Ad anticipare la vendemmia nelle zone più calde",
+    "Ad ampliare il pool genico e rendere la viticoltura più sostenibile"
+   ],
+   "a": 3,
+   "e": "Sono divergenti solo in apparenza. Le varietà resistenti alle principali malattie fungine nascono da incroci tra specie diverse del genere Vitis, e il vantaggio atteso è un minor bisogno di sostanze chimiche in vigneto.",
+   "w": "7.1, Il miglioramento genetico; A che cosa servono le due strade",
+   "u": [
+    "V1.7.1-057",
+    "V1.7.1-058",
+    "V1.7.1-059",
+    "V1.7.1-060",
+    "V1.7.1-061",
+    "V1.7.1-062",
+    "V1.7.1-063",
+    "V1.7.1-064"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella penisola le zone tirreniche ricevono meno pioggia di quelle adriatiche.",
+   "a": false,
+   "e": "Ne ricevono di più: i grandi sistemi perturbati arrivano in genere da ovest e la catena appenninica influisce in modo importante sul divario. Le montagne incidono infatti sulla distribuzione di piogge e venti.",
+   "w": "7.2.2, Perché piove di più sul lato tirrenico; Il ruolo delle montagne; Differenze dentro lo stesso clima",
+   "u": [
+    "V1.7.2.2-012",
+    "V1.7.2.2-022",
+    "V1.7.2.2-024",
+    "V1.7.2.2-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Di quanto scende circa la temperatura salendo di 100 metri?",
+   "o": [
+    "0,5-0,6 °C",
+    "1-1,5 °C",
+    "2-3 °C",
+    "0,1-0,2 °C"
+   ],
+   "a": 0,
+   "e": "Il valore dipende dall'umidità relativa. La quota conta molto in Italia, dove la maggior parte della produzione viene da collina e vallate alpine.",
+   "w": "7.2.2, Collina, vallate alpine e quota",
+   "u": [
+    "V1.7.2.2-034",
+    "V1.7.2.2-035",
+    "V1.7.2.2-036",
+    "V1.7.2.2-037"
+   ]
+  }
+ ]
+}

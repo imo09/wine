@@ -1,0 +1,408 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La storia del vino",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 1 di 6 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: breve storia del vino",
+   "pagine": "pp. 83-88",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "È verosimile che l'enologia, come la conosciamo oggi, sia nata circa 8000 anni fa tra Asia occidentale e Caucaso. La viticoltura fu introdotta in Italia nel VII secolo a.C., quando i Greci colonizzarono l'Italia meridionale e chiamarono Enotria le loro colonie. Nel Medioevo viticoltura ed enologia furono preservate dai monaci, Benedettini e Cistercensi. Tra la fine del Settecento e l'inizio dell'Ottocento nacque l'enologia moderna, grazie a scienziati come Lavoisier, Chaptal e Pasteur. Le denominazioni di origine italiane sono nate nel 1963. Secondo i dati OIV, nel 2022 la produzione mondiale è stata di circa 260 milioni di ettolitri; l'Italia è il primo produttore, con circa 50 milioni."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "L'uva ha prevalso sugli altri frutti perché unisce bacche ricche di succo, zuccheri e acidi a una buccia con aromi e polifenoli.",
+   "a": true,
+   "e": "Per queste caratteristiche le bevande fermentate d'uva sono diventate prevalenti su quelle di corniolo, mele, sambuco, more, lamponi e sorbo. L'uva è così il frutto enologico per eccellenza.",
+   "w": "Intro, Perché proprio l'uva; L'uva prevale sugli altri frutti",
+   "u": [
+    "V1.4.0-004",
+    "V1.4.0-005",
+    "V1.4.0-006",
+    "V1.4.0-008",
+    "V1.4.0-009",
+    "V1.4.0-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove e quando è verosimile che sia nata l'enologia come la conosciamo oggi?",
+   "o": [
+    "In Egitto, nel IV millennio a.C.",
+    "Tra Asia occidentale e Caucaso, circa 8000 anni fa",
+    "In Grecia, intorno al III millennio a.C.",
+    "Nell'Italia meridionale colonizzata, nel VII secolo a.C."
+   ],
+   "a": 1,
+   "e": "Lì si trovano le prime aree di domesticazione della vite. La prova viene dalla Georgia, dove sono stati ritrovati oggetti per bere e impianti di vinificazione con giare, vasi, piattaforme di pressatura e vasche in pietra.",
+   "w": "Intro, Dove e quando nasce l'enologia",
+   "u": [
+    "V1.4.0-015",
+    "V1.4.0-016",
+    "V1.4.0-017",
+    "V1.4.0-018",
+    "V1.4.0-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel vino antico resine, spezie e miele si aggiungevano solo per migliorarne il sapore.",
+   "a": false,
+   "e": "Servivano a migliorare sia il sapore sia la conservabilità. Il vino di allora era diverso da quello attuale e veniva anche diluito.",
+   "w": "Intro, Un vino diverso da quello di oggi",
+   "u": [
+    "V1.4.0-020",
+    "V1.4.0-021",
+    "V1.4.0-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina popolo o epoca e fatto storico.",
+   "p": [
+    [
+     "Egitto",
+     "Vino limitato a faraoni, sacerdoti e aristocrazia"
+    ],
+    [
+     "Grecia",
+     "Vino per tutta la popolazione, al centro dei simposi"
+    ],
+    [
+     "Etruschi",
+     "Vite coltivata su alberi di altre specie"
+    ],
+    [
+     "Rinascimento",
+     "Nascono i chiaretti francesi"
+    ]
+   ],
+   "e": "In Egitto il vino era una bevanda preziosa, in Grecia lo bevevano ricchi e poveri. Nel Rinascimento nasce anche l'attenzione per i tempi di macerazione, e con le prime produzioni di rosato arrivano i chiaretti.",
+   "w": "Intro, L'Egitto; La Grecia; La viticoltura romana e gli Etruschi; Il Rinascimento",
+   "u": [
+    "V1.4.0-026",
+    "V1.4.0-027",
+    "V1.4.0-032",
+    "V1.4.0-033",
+    "V1.4.0-042",
+    "V1.4.0-063",
+    "V1.4.0-064",
+    "V1.4.0-065"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa stabilì l'editto di Domiziano del 92 d.C.?",
+   "o": [
+    "Impose l'uso delle botti di legno per il trasporto",
+    "Vietò di aggiungere al vino resine di altre piante",
+    "Limitò la produzione di uva a favore del grano",
+    "Riservò il consumo di vino alle classi più ricche"
+   ],
+   "a": 2,
+   "e": "A Roma si produceva una quantità eccessiva di vino, che rischiava di danneggiare l'economia dell'impero. L'editto testimonia una produzione più quantitativa che qualitativa.",
+   "w": "Intro, L'editto di Domiziano",
+   "u": [
+    "V1.4.0-048",
+    "V1.4.0-049",
+    "V1.4.0-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Medioevo a preservare viticoltura ed enologia furono i monaci, Benedettini e Cistercensi.",
+   "a": true,
+   "e": "Il vino serviva ai culti cristiani, alla farmacopea e al consumo personale. In quel periodo la vite si concentrò a nord delle Alpi, per le invasioni musulmane nel sud dell'Europa e il diffondersi dell'islamismo, che vietava il vino.",
+   "w": "Intro, Il Medioevo dei monaci; La vite a nord delle Alpi",
+   "u": [
+    "V1.4.0-054",
+    "V1.4.0-055",
+    "V1.4.0-057",
+    "V1.4.0-058",
+    "V1.4.0-059"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il fiasco italiano è nato in Toscana nel XVII secolo.",
+   "a": false,
+   "e": "È nato nel XIV secolo. Nel XVII si ampliò invece l'uso della bottiglia di vetro con tappo di sughero, che all'inizio si rivestiva di paglia o vimini proprio sul modello del fiasco.",
+   "w": "Intro, Vetro e sughero",
+   "u": [
+    "V1.4.0-072",
+    "V1.4.0-075",
+    "V1.4.0-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché si cominciarono a fortificare vini come Porto, Sherry, Madeira e Marsala?",
+   "o": [
+    "Per conservarli meglio nel lungo trasporto in mare",
+    "Per sostituire i vigneti distrutti dalla fillossera",
+    "Per aggirare i limiti dell'editto di Domiziano",
+    "Per renderli adatti alla rifermentazione in autoclave"
+   ],
+   "a": 0,
+   "e": "La fortificazione serviva anche a esaltarne le caratteristiche organolettiche. Questi vini nacquero, come lo champagne, nell'epoca in cui si perfezionarono le tecniche per ottenere i distillati.",
+   "w": "Intro, Distillati e vini fortificati",
+   "u": [
+    "V1.4.0-080",
+    "V1.4.0-082",
+    "V1.4.0-083",
+    "V1.4.0-084",
+    "V1.4.0-085"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo scienziato al suo contributo all'enologia.",
+   "p": [
+    [
+     "Lavoisier",
+     "Dagli zuccheri si producono alcol etilico e anidride carbonica"
+    ],
+    [
+     "Chaptal",
+     "Zuccheraggio dei mosti per aumentare il grado alcolico"
+    ],
+    [
+     "Pasteur",
+     "Lieviti e batteri visti al microscopio, rimedi alle malattie del vino"
+    ]
+   ],
+   "e": "L'enologia moderna nasce tra la fine del Settecento e l'inizio dell'Ottocento anche grazie alle loro intuizioni. Dallo zuccheraggio di Chaptal viene il termine chaptalizzazione.",
+   "w": "Intro, L'enologia moderna",
+   "u": [
+    "V1.4.0-086",
+    "V1.4.0-087",
+    "V1.4.0-089",
+    "V1.4.0-091",
+    "V1.4.0-092",
+    "V1.4.0-093"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Contro la fillossera fu necessario impiantare i vigneti con viti innestate su piede americano.",
+   "a": true,
+   "e": "Oidio, peronospora e soprattutto fillossera colpirono l'Europa nella seconda metà dell'Ottocento. Cambiò anche il disegno del vigneto, con filari regolari per facilitare i trattamenti: rame contro la peronospora, zolfo contro l'oidio.",
+   "w": "Intro, Cambia la progettazione del vigneto; I flagelli della vite",
+   "u": [
+    "V1.4.0-096",
+    "V1.4.0-098",
+    "V1.4.0-099",
+    "V1.4.0-100",
+    "V1.4.0-101"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quando risalgono le denominazioni di origine italiane?",
+   "o": [
+    "Al 1630",
+    "All'inizio del Novecento",
+    "Alla seconda metà dell'Ottocento",
+    "Al 1963"
+   ],
+   "a": 3,
+   "e": "All'inizio del Novecento nacquero invece le prime cantine sociali e le prime norme per la produzione dei vini. Le prime scuole enologiche sono ancora precedenti, degli anni dei flagelli della vite.",
+   "w": "Intro, Il Novecento: cantine sociali, norme, denominazioni; Le scuole",
+   "u": [
+    "V1.4.0-102",
+    "V1.4.0-104",
+    "V1.4.0-105",
+    "V1.4.0-106"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Secondo i dati OIV 2022 la Francia è il primo produttore mondiale di vino.",
+   "a": false,
+   "e": "Il primo produttore è l'Italia, con circa 50 milioni di ettolitri su circa 260 nel mondo. Seguono Francia con 45, Spagna con 41 e Stati Uniti con 25.",
+   "w": "Intro, Quanto vino si produce",
+   "u": [
+    "V1.4.0-121",
+    "V1.4.0-122",
+    "V1.4.0-123",
+    "V1.4.0-124",
+    "V1.4.0-125"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale paese ha consumato più vino nel 2022?",
+   "o": [
+    "Francia",
+    "Italia",
+    "Stati Uniti",
+    "Germania"
+   ],
+   "a": 2,
+   "e": "Gli Stati Uniti hanno consumato 34 milioni di ettolitri, su 232 nel mondo. Seguono Francia con 25,3, Italia con 23 e Germania con 19,4.",
+   "w": "Intro, Quanto vino si beve",
+   "u": [
+    "V1.4.0-128",
+    "V1.4.0-130",
+    "V1.4.0-131",
+    "V1.4.0-132",
+    "V1.4.0-133"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come nacque, con ogni probabilità, il vino?",
+   "o": [
+    "Da una ricetta dei sacerdoti egizi per i riti religiosi",
+    "Per caso, da succo d'uva fermentato in otri di pelle",
+    "Dal tentativo dei Greci di conservare l'uva nella resina",
+    "Dall'uso delle botti che i Galli riempivano di birra"
+   ],
+   "a": 1,
+   "e": "La fermentazione fu spontanea e avvenne nel Medio Oriente. Già le forme primitive dell'uomo bevevano succhi fermentati di diversi frutti, piacevoli, energetici e capaci di dare una strana euforia.",
+   "w": "Intro, Un vino nato probabilmente per caso; I succhi fermentati dei primi uomini",
+   "u": [
+    "V1.4.0-011",
+    "V1.4.0-012",
+    "V1.4.0-013",
+    "V1.4.0-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il popolo al suo ruolo nella storia della vite.",
+   "p": [
+    [
+     "Greci",
+     "Chiamano Enotria le colonie dell'Italia meridionale"
+    ],
+    [
+     "Galli",
+     "Usano le botti di legno per produrre la birra"
+    ],
+    [
+     "Romani",
+     "Diffondono la viticoltura in Francia, Germania e Spagna"
+    ],
+    [
+     "Spagnoli e portoghesi",
+     "Portano la vite nel Nuovo Mondo"
+    ]
+   ],
+   "e": "I Greci introdussero la viticoltura in Italia nel VII secolo a.C. Le botti si usarono per il vino dopo la conquista della Gallia, e la viticoltura nel Nuovo Mondo culminò nel XVIII secolo con quella californiana.",
+   "w": "Intro, La viticoltura arriva in Italia; Le botti di legno; I Romani e la vite in Europa; La vite nel Nuovo Mondo",
+   "u": [
+    "V1.4.0-036",
+    "V1.4.0-037",
+    "V1.4.0-043",
+    "V1.4.0-044",
+    "V1.4.0-046",
+    "V1.4.0-068",
+    "V1.4.0-071"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi sceglieva e serviva il vino nei banchetti rinascimentali?",
+   "o": [
+    "Il cantiniere",
+    "Il vignaiolo",
+    "L'oste",
+    "Il coppiere"
+   ],
+   "a": 3,
+   "e": "È una figura che nasce in quegli anni e si può associare al sommelier moderno. Nel Rinascimento la viticoltura torna a diffondersi in tutta l'Europa, per l'interesse di nobili e borghesi.",
+   "w": "Intro, Il coppiere; Il Rinascimento",
+   "u": [
+    "V1.4.0-060",
+    "V1.4.0-066",
+    "V1.4.0-067",
+    "V1.4.0-134"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la viticoltura declinò con la caduta dell'impero romano d'Occidente?",
+   "o": [
+    "Le campagne furono abbandonate",
+    "L'islamismo vietò il consumo di vino",
+    "La fillossera distrusse i vigneti",
+    "Le terre migliori furono destinate al grano"
+   ],
+   "a": 0,
+   "e": "L'abbandono fu l'effetto delle invasioni barbariche e dello spostamento della capitale a Bisanzio.",
+   "w": "Intro, Il declino",
+   "u": [
+    "V1.4.0-051",
+    "V1.4.0-052",
+    "V1.4.0-053"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il periodo alla novità nel mondo del vino.",
+   "p": [
+    [
+     "1630",
+     "Bottiglie più resistenti e a basso costo"
+    ],
+    [
+     "Ottocento",
+     "Torchi in ferro e autoclavi per spumanti"
+    ],
+    [
+     "Dal 1963",
+     "Vasche refrigerate e acciaio inox in cantina"
+    ],
+    [
+     "Tra XX e XXI secolo",
+     "Nuovi produttori come Brasile, Russia, Cina e India"
+    ]
+   ],
+   "e": "Il progresso delle bottiglie si deve agli inglesi e al soffiaggio a macchina. Vasche refrigerate e acciaio migliorarono conservazione e fermentazione, mentre i nuovi produttori si contrappongono ai paesi tradizionalisti, legati al terroir.",
+   "w": "Intro, Bottiglie più resistenti; L'industria enologica; La qualità cresce; Tradizionalisti e nuovi produttori",
+   "u": [
+    "V1.4.0-077",
+    "V1.4.0-078",
+    "V1.4.0-079",
+    "V1.4.0-094",
+    "V1.4.0-095",
+    "V1.4.0-107",
+    "V1.4.0-108",
+    "V1.4.0-112",
+    "V1.4.0-113"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Italia e Francia insieme producono circa il 36% del vino mondiale.",
+   "a": true,
+   "e": "Sul vino europeo la loro quota sale al 60%. I dati sono dell'OIV, Organisation Internationale de la Vigne et du Vin.",
+   "w": "Intro, Quanto vino si produce",
+   "u": [
+    "V1.4.0-120",
+    "V1.4.0-126",
+    "V1.4.0-127"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vitigni resistenti alle malattie sono arrivati grazie alla viticoltura di precisione.",
+   "a": false,
+   "e": "Si devono ai miglioramenti genetici, mentre la viticoltura di precisione viene dalle nuove rivoluzioni tecnologiche. La sfida attuale è contrastare i cambiamenti e le avversità del clima.",
+   "w": "Intro, Precisione, genetica, sostenibilità",
+   "u": [
+    "V1.4.0-116",
+    "V1.4.0-117",
+    "V1.4.0-119"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Stato evolutivo",
+ "riga": "La Degustazione - Cap. 5 Considerazioni finali - Parte 1 di 2 - Lezione L16 Degustazione",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 133",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.1",
+   "titolo": "Stato evolutivo",
+   "pagine": "pp. 133-137",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria i due termini in scheda; da capire gli indizi e la parabola; fuori scheda ma utile acerbo, vecchio e la conservazione; approfondimento il riquadro sulla maturità.",
+   "ricordare": "I due termini tra cui scegliere sono pronto e maturo: pronto è già apprezzabile ma con margini di miglioramento, maturo è l'apice, indipendentemente dall'età. Il colore, con le sue sfumature, è un primo indizio e richiede successive conferme. Nei rossi l'evoluzione riduce le sostanze antocianiche totali, con la scomparsa degli antociani in forma libera. Con l'evoluzione si formano sostanze che danno morbidezza e mascherano l'acidità, mentre il tannino perde la possibilità di interagire con le proteine salivari e diventa meno astringente. Più lenta è l'ascesa verso la maturità, più a lungo il vino potrebbe mantenerla e più lento potrebbe essere il declino. Acerbo è il vino ancora poco espressivo all'olfatto e/o spigoloso all'assaggio, vecchio quello oltre il culmine, in fase ormai negativa."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Tra quali due termini si sceglie per definire lo stato evolutivo?",
+   "o": [
+    "Acerbo e vecchio",
+    "Pronto e maturo",
+    "Giovane ed evoluto",
+    "Pronto e vecchio"
+   ],
+   "a": 1,
+   "e": "Oggi la maggior parte dei vini si degusta in questi due momenti del percorso evolutivo. Il termine si sceglie mettendo insieme tutte le informazioni raccolte.",
+   "w": "5.1, Perché due termini",
+   "u": [
+    "V2.5.1-041",
+    "V2.5.1-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino pronto è già espressivo e piacevole, ma ha ancora margini di miglioramento.",
+   "a": true,
+   "e": "Non si esprime ancora completamente, quindi un'ulteriore attesa gli giova.",
+   "w": "5.1, Perché due termini",
+   "u": [
+    "V2.5.1-043",
+    "V2.5.1-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino è maturo solo se ha molti anni.",
+   "a": false,
+   "e": "Maturo indica l'apice del vino, indipendentemente dall'età. Quanto a lungo si mantiene la maturità dipende poi dal vino.",
+   "w": "5.1, Perché due termini",
+   "u": [
+    "V2.5.1-045",
+    "V2.5.1-046",
+    "V2.5.1-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine alla sua descrizione.",
+   "p": [
+    [
+     "Acerbo",
+     "Ancora poco espressivo all'olfatto e/o spigoloso all'assaggio"
+    ],
+    [
+     "Pronto",
+     "Piacevole, ma con margini di miglioramento"
+    ],
+    [
+     "Maturo",
+     "Massima espressività, l'apice"
+    ],
+    [
+     "Vecchio",
+     "Oltre il culmine: colore spento, sapore fiacco"
+    ]
+   ],
+   "e": "Il vino acerbo è lontano dalla sua potenziale piacevolezza. In quello vecchio, colto in una fase ormai negativa, la piacevolezza si perde via via.",
+   "w": "5.1, Il vino acerbo; Perché due termini; Oltre il culmine: vecchio",
+   "u": [
+    "V2.5.1-064",
+    "V2.5.1-067",
+    "V2.5.1-043",
+    "V2.5.1-045",
+    "V2.5.1-046",
+    "V2.5.1-057",
+    "V2.5.1-058",
+    "V2.5.1-060",
+    "V2.5.1-062"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un singolo indizio, come il colore, basta a stabilire lo stato evolutivo.",
+   "a": false,
+   "e": "Tonalità e sfumature sono solo un primo indizio, da confermare. Il quadro si completa procedendo con le varie fasi, e più dettagli si colgono più si è precisi.",
+   "w": "5.1, Un quadro che si completa per gradi; Un primo indizio",
+   "u": [
+    "V2.5.1-002",
+    "V2.5.1-003",
+    "V2.5.1-004",
+    "V2.5.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sentori generalmente non si trovano in un vino a poca distanza dalla vendemmia?",
+   "o": [
+    "Fruttato ancora fresco",
+    "Fruttato ancora verde",
+    "Profumi di fiori freschi",
+    "Confetture, frutta disidratata o essiccata"
+   ],
+   "a": 3,
+   "e": "Anche l'olfatto dà informazioni sullo stato evolutivo. Al contrario, un fruttato ancora fresco o verde non può far pensare a una fase di maturità.",
+   "w": "5.1, I profumi",
+   "u": [
+    "V2.5.1-024",
+    "V2.5.1-025",
+    "V2.5.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché in un vino evoluto l'effetto astringente si riduce?",
+   "o": [
+    "Il tannino non riesce più a interagire con le proteine salivari",
+    "Il vino perde parte dell'alcol che accentuava l'effetto del tannino",
+    "L'acidità aumenta con il tempo e copre il tannino",
+    "La glicerina diminuisce e il vino diventa meno consistente"
+   ],
+   "a": 0,
+   "e": "Il tannino con il tempo si trasforma. Come lui altre sostanze si trasformano e si combinano, e il vino diventa più avvolgente e meno spigoloso.",
+   "w": "5.1, Il tannino; Che cosa cambia al gusto",
+   "u": [
+    "V2.5.1-034",
+    "V2.5.1-035",
+    "V2.5.1-027",
+    "V2.5.1-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un giallo paglierino può appartenere a una vendemmia tardiva da muffa nobile ancora immatura.",
+   "a": true,
+   "e": "Elevati livelli di anidride solforosa ne frenano ancora l'evoluzione cromatica. Lo stesso colore potrebbe però indicare la maturità di un vino vinificato in acciaio e destinato a un rapido consumo.",
+   "w": "5.1, Il giallo paglierino: due letture",
+   "u": [
+    "V2.5.1-009",
+    "V2.5.1-010",
+    "V2.5.1-011",
+    "V2.5.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa dice la parabola dell'evoluzione di un vino che matura lentamente?",
+   "o": [
+    "Avrà una maturità breve e un declino rapido",
+    "Potrebbe restare maturo a lungo, ma declinare in fretta",
+    "Potrebbe restare maturo a lungo e declinare lentamente",
+    "Potrebbe declinare prima di essere maturo"
+   ],
+   "a": 2,
+   "e": "Più lenta è l'ascesa, più a lungo il vino potrebbe conservare la maturità, e altrettanto lento potrebbe essere il declino. Alcuni vini sono maturi già all'immissione al consumo, altri chiedono mesi, anni o anche decenni.",
+   "w": "5.1, La parabola; Quanto tempo serve",
+   "u": [
+    "V2.5.1-052",
+    "V2.5.1-053",
+    "V2.5.1-054",
+    "V2.5.1-055",
+    "V2.5.1-056"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di maturità al suo esempio.",
+   "p": [
+    [
+     "Maturità produttiva",
+     "Spumante messo in commercio con profilo definito e piacevolezza massima"
+    ],
+    [
+     "Maturità evolutiva",
+     "Spumante che dopo una prima fase evolve ancora: deuxième plénitude"
+    ],
+    [
+     "Seconda maturità",
+     "Vino da vendemmia tardiva o muffa nobile, anche dopo 40-50 anni"
+    ]
+   ],
+   "e": "La divisione vale per particolari categorie produttive, compresi i vini a maturazione filmogena, non ossidativa. Conoscere e riconoscere queste sfumature rende il degustatore più preciso.",
+   "w": "5.1, Riquadro - Maturità produttiva e maturità evolutiva; Riquadro - Gli spumanti rifermentati in bottiglia; Riquadro - Vendemmia tardiva e muffa nobile; Riquadro - La maturazione filmogena; Riquadro - Che cosa serve al degustatore",
+   "u": [
+    "V2.5.1-074",
+    "V2.5.1-077",
+    "V2.5.1-078",
+    "V2.5.1-079",
+    "V2.5.1-080",
+    "V2.5.1-081",
+    "V2.5.1-082",
+    "V2.5.1-085",
+    "V2.5.1-086",
+    "V2.5.1-087"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un luogo adatto a conservare il vino deve avere soprattutto temperatura costante e assenza di luce.",
+   "a": true,
+   "e": "Una corretta conservazione è fondamentale perché il vino arrivi alla massima espressività. Senza un luogo adeguato è meglio non tenere a lungo le bottiglie.",
+   "w": "5.1, La conservazione",
+   "u": [
+    "V2.5.1-068",
+    "V2.5.1-069"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Su che cosa si basa la valutazione finale che chiude la degustazione?",
+   "o": [
+    "Solo sull'esame gusto-olfattivo, l'ultimo svolto",
+    "Sulla fase in cui il vino ha dato il meglio",
+    "Sull'esame olfattivo e su quello gusto-olfattivo",
+    "Su tutte e tre le fasi già attraversate"
+   ],
+   "a": 3,
+   "e": "Contano l'esame visivo, quello olfattivo e quello gusto-olfattivo. Per lo stato evolutivo il degustatore si basa sulla propria esperienza sensoriale e stabilisce a che punto del percorso si trova il vino.",
+   "w": "Intro, La fase conclusiva - 5.1, Il compito del degustatore",
+   "u": [
+    "V2.5.0-001",
+    "V2.5.1-001"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il colore a ciò che può dire sullo stato evolutivo.",
+   "p": [
+    [
+     "Giallo verdolino netto",
+     "Non è certo segno di maturità"
+    ],
+    [
+     "Giallo dell'oro o rosso aranciato",
+     "Non può indicare un vino ancora inespresso"
+    ],
+    [
+     "Rosso amaranto",
+     "Novello già maturo o grande rosso all'inizio della sua parabola"
+    ]
+   ],
+   "e": "Dell'esame visivo si considerano la tonalità di base e le eventuali sfumature. Per il rosso amaranto, che può essere anche di un rosso frizzante maturo, il ragionamento può non essere a senso unico.",
+   "w": "5.1, Il colore: i casi chiari; Il rosso amaranto: due letture",
+   "u": [
+    "V2.5.1-006",
+    "V2.5.1-007",
+    "V2.5.1-008",
+    "V2.5.1-013",
+    "V2.5.1-014",
+    "V2.5.1-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come possono cambiare antociani e consistenza in un vino rosso che evolve?",
+   "o": [
+    "Antociani in aumento, consistenza in calo",
+    "Antociani in calo, consistenza un po' più alta",
+    "Antociani in aumento, consistenza un po' più alta",
+    "Antociani e consistenza entrambi in calo"
+   ],
+   "a": 1,
+   "e": "Calano le sostanze antocianiche totali e scompaiono gli antociani in forma libera. La consistenza può crescere leggermente per sostanze come la glicerina, ma dipende anche da altre variabili.",
+   "w": "5.1, La materia colorante nei rossi; La consistenza",
+   "u": [
+    "V2.5.1-017",
+    "V2.5.1-018",
+    "V2.5.1-019",
+    "V2.5.1-020",
+    "V2.5.1-021",
+    "V2.5.1-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché con il tempo l'acidità di un vino risulta meno irruente?",
+   "o": [
+    "La mascherano nuove sostanze che danno morbidezza",
+    "Gran parte degli acidi si trasforma in sali",
+    "Il tannino, trasformandosi, la neutralizza",
+    "La dolcezza cresce fino a coprirla"
+   ],
+   "a": 0,
+   "e": "Anche una piccola parte degli acidi si trasforma in sali. È però minima, e quindi non rilevabile al gusto.",
+   "w": "5.1, L'acidità",
+   "u": [
+    "V2.5.1-031",
+    "V2.5.1-032",
+    "V2.5.1-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini dolci la sensazione di dolcezza tende a diventare più evidente con il tempo.",
+   "a": false,
+   "e": "Tende invece a farsi meno evidente. Talvolta la bilancia un piacevole effetto amaricante.",
+   "w": "5.1, La dolcezza",
+   "u": [
+    "V2.5.1-036",
+    "V2.5.1-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con l'età il vino perde slancio e potenza, e con questi anche complessità ed eleganza.",
+   "a": false,
+   "e": "Complessità, gradevolezza ed eleganza possono invece crescere, come nell'essere umano. In gioventù il vino è forte, esuberante e pieno di energia.",
+   "w": "5.1, Come l'essere umano",
+   "u": [
+    "V2.5.1-038",
+    "V2.5.1-039",
+    "V2.5.1-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali termini si misura la massima espressività di un vino maturo?",
+   "o": [
+    "Età del vino, provenienza e valore raggiunto in commercio",
+    "Tonalità del colore, limpidezza e consistenza nel calice",
+    "Complessità, integrità olfattiva e gradevolezza gusto-olfattiva",
+    "Acidità, tannino e dolcezza, valutati uno per uno"
+   ],
+   "a": 2,
+   "e": "La maturità è il punto di arrivo del vino, l'obiettivo a cui puntare per cogliere la massima piacevolezza in tutte le fasi. Caratteristiche e tempi cambiano da un vino all'altro.",
+   "w": "5.1, Che cosa si intende per maturità; Riquadro - Maturità e potenziale",
+   "u": [
+    "V2.5.1-048",
+    "V2.5.1-049",
+    "V2.5.1-050",
+    "V2.5.1-051",
+    "V2.5.1-071"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Anche un vino già imbottigliato può essere definito acerbo.",
+   "a": true,
+   "e": "Succede se ha bisogno di ulteriore affinamento in bottiglia. Acerbi sono anche i vini in lavorazione e potrebbero esserlo gli spumanti all'inizio della maturazione sui lieviti.",
+   "w": "5.1, Il vino acerbo",
+   "u": [
+    "V2.5.1-063",
+    "V2.5.1-065",
+    "V2.5.1-066",
+    "V2.5.1-067"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è la longevità di un vino?",
+   "o": [
+    "Il periodo che il vino trascorre in cantina prima della messa in commercio",
+    "La capacità di conservare a lungo le proprie caratteristiche sensoriali",
+    "Il numero di anni trascorsi dalla vendemmia",
+    "La durata della sensazione gusto-olfattiva dopo il sorso"
+   ],
+   "a": 1,
+   "e": "Talvolta, con il tempo, queste caratteristiche perfino migliorano. Il potenziale legato alla longevità ha storicamente creato e differenziato prestigio e valore dei vini.",
+   "w": "5.1, Riquadro - La longevità",
+   "u": [
+    "V2.5.1-072",
+    "V2.5.1-073"
+   ]
+  }
+ ]
+}

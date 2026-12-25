@@ -1,0 +1,372 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Amari, bitter e aperitivi",
+ "riga": "Il Sommelier - Cap. 11 I liquori - Parte 2 di 3 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "11.5",
+   "titolo": "Alcuni tra gli amari più comuni",
+   "pagine": "pp. 411-413",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "fuori programma ma utile; si consulta.",
+   "ricordare": "Diversi amari nascono come digestivi o rimedi: Lucano, Montenegro, Braulio, Fernet Branca, Viparo. Il Petrus, olandese, del 1777, è considerato il padre degli amari venuti dopo. L'Unicum, ungherese, del 1790, ha una ricetta segreta con oltre 40 erbe. Date uguali: 1845 per Fernet Branca e Rabarbaro Zucca, 1864 per Jägermeister e Cynar. Elementi chiave: china calissaia nella China Martini, foglie di carciofo nel Cynar, rabarbaro nello Zucca e nello Jägermeister."
+  },
+  {
+   "ref": "11.6",
+   "titolo": "Bitter e aperitivi",
+   "pagine": "p. 414",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "L'Aperol (11% di alcol) fa parte degli aperitivi: per il basso contenuto in alcol non si potrebbe classificare tra i liquori. Il Campari è un'infusione di piante amaricanti, aromatiche e frutti, nata a Novara poco dopo l'unità d'Italia. Il Campari Soda, degli anni Trenta, è il primo preparato miscelato pronto all'uso. Il Campari è la base di molti cocktail catalogati da IBA, tra cui Americano e Milano-Torino."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quale amaro deve la sua tendenza amaricante al carciofo?",
+   "o": [
+    "Braulio",
+    "Cynar",
+    "Averna",
+    "Jefferson"
+   ],
+   "a": 1,
+   "e": "Nel Cynar la nota amara viene dalle foglie di carciofo. È un simbolo dell'«Italia da bere» degli anni Ottanta.",
+   "w": "11.5, Cynar",
+   "u": [
+    "V1.11.5-028",
+    "V1.11.5-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale amaro è considerato il padre di tutti gli amari?",
+   "o": [
+    "Unicum",
+    "Fernet Branca",
+    "Jägermeister",
+    "Petrus"
+   ],
+   "a": 3,
+   "e": "Il Petrus, olandese, risale al 1777: per queste origini lontane è considerato il padre degli amari nati da allora in poi.",
+   "w": "11.5, Petrus",
+   "u": [
+    "V1.11.5-050",
+    "V1.11.5-054"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Fernet Branca nasce nel 1845, con radici e spezie macerate in alcol invecchiato in botti di rovere.",
+   "a": true,
+   "e": "Fu ideato come efficace digestivo. In seguito gli si affiancò il Branca Menta, con note di menta.",
+   "w": "11.5, Fernet Branca",
+   "u": [
+    "V1.11.5-032",
+    "V1.11.5-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo Jägermeister, «l'amaro del guardiacaccia», ha una base di rabarbaro.",
+   "a": true,
+   "e": "Al rabarbaro si uniscono molti altri aromatizzanti. Nato nel 1864, rappresenta la tradizione tedesca degli amari digestivi.",
+   "w": "11.5, Jägermeister",
+   "u": [
+    "V1.11.5-039",
+    "V1.11.5-041"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'Unicum è un amaro tedesco.",
+   "a": false,
+   "e": "L'Unicum è ungherese e la sua origine risale al 1790. Si prepara ancora con un'antica ricetta segreta.",
+   "w": "11.5, Unicum",
+   "u": [
+    "V1.11.5-061"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A chi è dedicato l'Amaro Montenegro?",
+   "o": [
+    "A Elena di Montenegro, per le nozze con Vittorio Emanuele III di Savoia",
+    "A papa Bonifacio VIII, per il giubileo",
+    "Al fondatore della famiglia Averna",
+    "Ai lavoratori delle acciaierie di Terni"
+   ],
+   "a": 0,
+   "e": "L'occasione fu il matrimonio di Elena di Montenegro. L'amaro era in origine un elisir di erbe a scopi medicamentosi, poi passato alla produzione industriale.",
+   "w": "11.5, Amaro Montenegro",
+   "u": [
+    "V1.11.5-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da dove viene il Braulio?",
+   "o": [
+    "Da Caltanissetta",
+    "Dalla provincia di Matera",
+    "Dalla Valtellina",
+    "Da Bologna"
+   ],
+   "a": 2,
+   "e": "Nasce in Valtellina nella seconda metà dell'Ottocento e porta il nome del monte dove si raccoglievano le erbe della ricetta.",
+   "w": "11.5, Braulio",
+   "u": [
+    "V1.11.5-019",
+    "V1.11.5-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'amaro alla sua origine.",
+   "p": [
+    [
+     "Amaro Averna",
+     "Abbazia benedettina di Caltanissetta"
+    ],
+    [
+     "Amaro Lucano",
+     "Un bar della provincia di Matera"
+    ],
+    [
+     "Borsci San Marzano",
+     "Famiglia di etnia arbëreshë"
+    ],
+    [
+     "Vecchio Amaro del Capo",
+     "Distilleria di Limbadi, in Calabria"
+    ]
+   ],
+   "e": "Il Lucano nasce come digestivo. Il Borsci San Marzano deriva da un'antica ricetta albanese. Limbadi si trova in provincia di Vibo Valentia.",
+   "w": "11.5, Amaro Averna; Amaro Lucano; Borsci San Marzano; Vecchio Amaro del Capo",
+   "u": [
+    "V1.11.5-001",
+    "V1.11.5-006",
+    "V1.11.5-023",
+    "V1.11.5-065"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'amaro al suo tratto.",
+   "p": [
+    [
+     "Viparo",
+     "Farmacia di Terni, 1912"
+    ],
+    [
+     "Amaro Pratum",
+     "Prati stabili delle montagne venete"
+    ],
+    [
+     "Rabarbaro Zucca",
+     "Legame con Milano, 1845"
+    ],
+    [
+     "Jefferson",
+     "Origine in provincia di Cosenza"
+    ]
+   ],
+   "e": "Il Viparo nasce come medicinale per i disturbi digestivi, il Pratum richiama i prati nel nome, lo Zucca porta il nome di Ettore Zucca.",
+   "w": "11.5, Viparo; Amaro Pratum; Rabarbaro Zucca; Jefferson",
+   "u": [
+    "V1.11.5-012",
+    "V1.11.5-045",
+    "V1.11.5-056",
+    "V1.11.5-059",
+    "V1.11.5-068"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con l'11% di alcol l'Aperol non può essere classificato tra i liquori e rientra tra gli aperitivi.",
+   "a": true,
+   "e": "È il basso contenuto in alcol a escluderlo dai liquori, anche se le caratteristiche di produzione potrebbero farlo assimilare a un liquore.",
+   "w": "11.6, Aperol, aperitivo o liquore",
+   "u": [
+    "V1.11.6-003",
+    "V1.11.6-004",
+    "V1.11.6-005",
+    "V1.11.6-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Campari nasce a Milano.",
+   "a": false,
+   "e": "Nasce in Piemonte, a Novara, poco dopo l'unità d'Italia. Da allora la ricetta è rimasta invariata.",
+   "w": "11.6, Origine del Campari",
+   "u": [
+    "V1.11.6-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa fu il Campari Soda degli anni Trenta?",
+   "o": [
+    "Il primo bitter italiano",
+    "Il primo preparato miscelato pronto all'uso",
+    "Il primo cocktail catalogato da IBA",
+    "Il primo amaro digestivo"
+   ],
+   "a": 1,
+   "e": "Nacque miscelando più elementi, ma era già pronto all'uso: fu il primo preparato di questo tipo.",
+   "w": "11.6, Dai bar al Campari Soda",
+   "u": [
+    "V1.11.6-014",
+    "V1.11.6-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'Amaro Ramazzotti nasce dalla ricetta di una famiglia bolognese trasferita nel capoluogo lombardo.",
+   "a": true,
+   "e": "La ricetta viene da una famiglia bolognese, ma l'amaro appartiene alla tradizione meneghina ed è un simbolo degli anni Ottanta milanesi.",
+   "w": "11.5, Amaro Ramazzotti",
+   "u": [
+    "V1.11.5-016",
+    "V1.11.5-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel mondo l'Aperol si riconosce più per il confezionamento che per il colore.",
+   "a": false,
+   "e": "Il confezionamento conta, ma l'Aperol si riconosce soprattutto per il caratteristico colore.",
+   "w": "11.6, Aperol",
+   "u": [
+    "V1.11.6-001"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'Aperol si usa soltanto in miscelazione.",
+   "a": false,
+   "e": "La miscelazione è l'impiego principale, ma l'Aperol si beve anche in purezza.",
+   "w": "11.6, Come si usa l'Aperol",
+   "u": [
+    "V1.11.6-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Su che cosa si basa soprattutto la ricetta della China Martini?",
+   "o": [
+    "Sui rizomi del rabarbaro",
+    "Sulle foglie di carciofo",
+    "Su artemisia e genziana",
+    "Sulla corteccia della china calissaia"
+   ],
+   "a": 3,
+   "e": "L'elisir sfrutta le essenze della corteccia di china calissaia, completate da aromatizzanti come vaniglia e agrumi.",
+   "w": "11.5, China Martini",
+   "u": [
+    "V1.11.5-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si ottiene il Campari?",
+   "o": [
+    "Per infusione di piante amaricanti, piante aromatiche e frutti",
+    "Per macerazione di radici e spezie in alcol invecchiato in rovere",
+    "Per infusione in alcol di rizomi di rabarbaro e bucce di agrumi",
+    "Per infusione della corteccia di china calissaia con vaniglia"
+   ],
+   "a": 0,
+   "e": "Il Campari è un'infusione di piante amaricanti, piante aromatiche e frutti, riconoscibile anche per l'intensità del colore.",
+   "w": "11.6, Campari",
+   "u": [
+    "V1.11.6-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa sono Americano, Americano Sbagliato e Milano-Torino?",
+   "o": [
+    "Bar nati dal successo del Campari",
+    "Varianti della ricetta originale del Campari",
+    "Cocktail a base di Campari catalogati da IBA",
+    "Amari prodotti a Novara dalla famiglia Campari"
+   ],
+   "a": 2,
+   "e": "Il Campari è la base di molti cocktail censiti da IBA (International Bartender Association), tra cui anche il Campari On the Rocks.",
+   "w": "11.6, Il Campari nei cocktail",
+   "u": [
+    "V1.11.6-017",
+    "V1.11.6-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'amaro ai suoi componenti.",
+   "p": [
+    [
+     "Jefferson",
+     "Artemisia, genziana e molti agrumi"
+    ],
+    [
+     "Rabarbaro Zucca",
+     "Rizomi in infusione, bucce di agrumi e spezie"
+    ],
+    [
+     "Unicum",
+     "Oltre 40 erbe, in una ricetta segreta"
+    ],
+    [
+     "Vecchio Amaro del Capo",
+     "Erbe spontanee dei boschi calabresi"
+    ]
+   ],
+   "e": "Gli agrumi compaiono sia nel Jefferson, di gusto mediterraneo, sia nello Zucca. Quest'ultimo sfrutta le conoscenze orientali sui rizomi del rabarbaro.",
+   "w": "11.5, Jefferson; Rabarbaro Zucca; Unicum; Vecchio Amaro del Capo",
+   "u": [
+    "V1.11.5-048",
+    "V1.11.5-057",
+    "V1.11.5-058",
+    "V1.11.5-063",
+    "V1.11.5-064",
+    "V1.11.5-066"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'amaro a un tratto della sua storia commerciale.",
+   "p": [
+    [
+     "Amaro Averna",
+     "Riserva dedicata al fondatore, nata nel 2019"
+    ],
+    [
+     "Cynar",
+     "Successo dovuto a una grande strategia di marketing"
+    ],
+    [
+     "Jefferson",
+     "Prodotto e imbottigliato oggi in provincia di Cuneo"
+    ],
+    [
+     "Viparo",
+     "Distribuzione partita dalla farmacia in cui nacque"
+    ]
+   ],
+   "e": "L'Averna cresce dal 1868. Il Jefferson, tra i più premiati negli anni recenti, si produce sempre per conto dell'azienda che lo ha creato.",
+   "w": "11.5, Amaro Averna; Cynar; Jefferson; Viparo",
+   "u": [
+    "V1.11.5-005",
+    "V1.11.5-030",
+    "V1.11.5-046",
+    "V1.11.5-070"
+   ]
+  }
+ ]
+}

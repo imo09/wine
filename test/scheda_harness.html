@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prova scheda</title><base href="../dist/">
+<link rel="icon" href="icons/icon-192.png"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/scheda.css"></head>
+<body><div id="s"></div>
+<script src="data/index.js"></script><script src="data/scheda.js"></script><script src="js/scheda.js"></script>
+<script>
+window.chiamate = [];
+Scheda.mount(document.getElementById('s'), { openText: function (o) { window.chiamate.push(o); } });
+</script>
+</body></html>

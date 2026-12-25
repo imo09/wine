@@ -1,0 +1,378 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Schede a confronto, esame visivo, olfattivo e gusto-olfattivo",
+ "riga": "La Degustazione - Cap. 6 La scheda a punti - Parte 1 di 2 - Lezione L16 Degustazione",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: due schede, due scopi",
+   "pagine": "pp. 145-146",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria i pesi delle fasi.",
+   "ricordare": "La scheda analitico-descrittiva racconta il vino, la scheda a punti ne definisce il valore oggettivo in centesimi, su una scala da 70 a 100. Le valutazioni sono dieci e il valore del vino è la somma dei valori espressi per ogni voce. Pesi: fase visiva al massimo 10%, olfattiva 30%, gusto-olfattiva 40%, considerazioni finali 20%. In ogni passaggio è necessario il riferimento alla categoria di appartenenza del campione."
+  },
+  {
+   "ref": "6.1",
+   "titolo": "Esame visivo",
+   "pagine": "pp. 146-147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'aspetto sintetizza tutto ciò che è stato individuato visivamente. Nel vino fermo considera limpidezza/luminosità, colore e consistenza; nel frizzante o spumante spuma, corona, numero delle catenelle, velocità di ascesa, grana delle bollicine e loro persistenza, limpidezza/luminosità e colore. Si valuta soprattutto l'insieme degli elementi visivi, che devono risultare attrattivi nell'ambito della categoria del vino."
+  },
+  {
+   "ref": "6.2",
+   "titolo": "Esame olfattivo",
+   "pagine": "p. 147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le voci sono tre: intensità (potenza del profumo), purezza/eleganza (integrità e raffinatezza olfattiva), complessità/attrattiva (varietà dei riconoscimenti e capacità di attrarre il degustatore). Il punteggio massimo non è uniforme: ci sono voci di maggior valore."
+  },
+  {
+   "ref": "6.3",
+   "titolo": "Esame gusto-olfattivo",
+   "pagine": "p. 147",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "6. La scheda a punti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le voci sono quattro: intensità e struttura (energia e solidità tattile), equilibrio (piacevolezza del sorso, frutto del rapporto tra tutti gli elementi gustativi), espressività/eleganza (raffinatezza e capacità del vino di esprimersi in maniera distintiva, sottolineandone la tipicità), persistenza/attrattiva (durata delle sensazioni dopo la deglutizione, che in modo significativo contribuisce a definire anche l'attrattiva del sorso). I passaggi incidono in maniera ineguale nel valore complessivo."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "In un concorso tra vini molto simili, perché la scheda descrittiva può non bastare?",
+   "o": [
+    "Perché non rileva le differenze di colore e di profumo",
+    "Perché le sue fasce di valore sono ampie",
+    "Perché non arriva a un giudizio di qualità complessiva",
+    "Perché non considera la denominazione dei vini"
+   ],
+   "a": 1,
+   "e": "La descrizione può cogliere piccole differenze, ma il valore complessivo sarà probabilmente ottimo per tutti. Con la scheda a punti vince invece il punteggio più alto, magari solo di mezzo punto.",
+   "w": "Intro, Il limite della descrizione; L'esempio del concorso; La scheda a punti",
+   "u": [
+    "V2.6.0-007",
+    "V2.6.0-009",
+    "V2.6.0-010",
+    "V2.6.0-011",
+    "V2.6.0-012",
+    "V2.6.0-013",
+    "V2.6.0-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fase al suo peso nella scheda a punti.",
+   "p": [
+    [
+     "Fase visiva",
+     "10%"
+    ],
+    [
+     "Fase olfattiva",
+     "30%"
+    ],
+    [
+     "Fase gusto-olfattiva",
+     "40%"
+    ],
+    [
+     "Considerazioni finali",
+     "20%"
+    ]
+   ],
+   "e": "Il peso diverso evidenzia la differente rilevanza delle fasi. Quello della fase visiva è indicato come massimo.",
+   "w": "Intro, Dieci valutazioni, pesi diversi",
+   "u": [
+    "V2.6.0-018",
+    "V2.6.0-019",
+    "V2.6.0-020",
+    "V2.6.0-021",
+    "V2.6.0-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella scheda a punti ogni voce si giudica in riferimento alla categoria del campione.",
+   "a": true,
+   "e": "È necessario per essere imparziali e credibili. La scheda descrittiva, invece, considera il riferimento alla categoria solo in cinque definizioni.",
+   "w": "Intro, Il riferimento alla categoria",
+   "u": [
+    "V2.6.0-026",
+    "V2.6.0-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa sintetizza l'aspetto nella scheda a punti?",
+   "o": [
+    "La sola limpidezza del vino, ferma o in movimento",
+    "Il colore e le sue eventuali sfumature",
+    "La prima impressione, prima di osservare i dettagli",
+    "Tutto ciò che si è individuato visivamente"
+   ],
+   "a": 3,
+   "e": "L'aspetto riunisce in una sola voce quanto è emerso alla vista. Gli elementi considerati cambiano tra vino fermo e vino frizzante o spumante.",
+   "w": "6.1, L'aspetto",
+   "u": [
+    "V2.6.1-001"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In uno spumante l'aspetto si valuta giudicando nel dettaglio spuma, catenelle e velocità di risalita.",
+   "a": false,
+   "e": "Si valuta quanto sia affascinante l'insieme dell'effervescenza. Gli elementi visivi devono risultare attrattivi nell'ambito della categoria del vino.",
+   "w": "6.1, Conta soprattutto l'insieme",
+   "u": [
+    "V2.6.1-007",
+    "V2.6.1-008",
+    "V2.6.1-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un vino fermo, quali elementi visivi sono più distintivi?",
+   "o": [
+    "Quantità di materia colorante e/o vivacità di una tonalità",
+    "Limpidezza e consistenza, valutate insieme",
+    "La limpidezza, più di ogni altro elemento visivo del vino",
+    "La consistenza, più della quantità di materia colorante"
+   ],
+   "a": 0,
+   "e": "Alcune voci concorrono a definire l'aspetto in modo più incisivo. Limpidezza e consistenza sono meno distintive.",
+   "w": "6.1, Le voci più incisive",
+   "u": [
+    "V2.6.1-010",
+    "V2.6.1-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce dell'esame olfattivo a ciò che valuta.",
+   "p": [
+    [
+     "Intensità",
+     "Potenza del profumo"
+    ],
+    [
+     "Purezza/eleganza",
+     "Integrità e raffinatezza olfattiva"
+    ],
+    [
+     "Complessità/attrattiva",
+     "Varietà dei riconoscimenti e capacità di attrarre il degustatore"
+    ]
+   ],
+   "e": "Sono le tre voci dell'esame olfattivo. Il punteggio massimo non è uguale per tutte: alcune esprimono maggior valore.",
+   "w": "6.2, Le voci dell'esame olfattivo",
+   "u": [
+    "V2.6.2-001",
+    "V2.6.2-002",
+    "V2.6.2-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale voce gusto-olfattiva considera la durata delle sensazioni dopo la deglutizione?",
+   "o": [
+    "Intensità e struttura",
+    "Equilibrio",
+    "Persistenza/attrattiva",
+    "Espressività/eleganza"
+   ],
+   "a": 2,
+   "e": "La durata contribuisce in modo significativo a definire anche l'attrattiva del sorso.",
+   "w": "6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.3-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'equilibrio è la piacevolezza del sorso, frutto del rapporto tra tutti gli elementi gustativi.",
+   "a": true,
+   "e": "Conta il rapporto tra tutti gli elementi, non il valore di uno solo.",
+   "w": "6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.3-002",
+    "V2.6.3-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Chi conosce la terminologia può comprendere un vino dalla sua descrizione, anche senza assaggiarlo.",
+   "a": true,
+   "e": "È come sentirne parlare al telefono: i termini hanno un significato. La scheda analitico-descrittiva racconta così il profilo organolettico del vino.",
+   "w": "Intro, La scheda che descrive",
+   "u": [
+    "V2.6.0-001",
+    "V2.6.0-002"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ciò che la scheda descrittiva fa emergere all'uso che ne deriva.",
+   "p": [
+    [
+     "Tipicità",
+     "Classificare il vino in una categoria produttiva"
+    ],
+    [
+     "Evoluzione",
+     "Definire l'ottimale conservazione"
+    ],
+    [
+     "Peculiarità",
+     "Permettere l'abbinamento con il cibo"
+    ]
+   ],
+   "e": "La scheda analitico-descrittiva non si limita quindi a descrivere il vino.",
+   "w": "Intro, Che cosa permette di fare",
+   "u": [
+    "V2.6.0-003",
+    "V2.6.0-004",
+    "V2.6.0-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono le ampie fasce di valore indicate nell'introduzione per la qualità?",
+   "o": [
+    "Accettabile, discreto, buono, ottimo, eccellente",
+    "Insufficiente, sufficiente, discreto, buono, ottimo",
+    "Scarso, accettabile, medio, buono, eccellente",
+    "Sufficiente, discreto, buono, elevato, eccellente"
+   ],
+   "a": 0,
+   "e": "A queste fasce si riferisce la qualità olfattiva, gusto-olfattiva e complessiva. La definizione resta indicativa, quasi generica.",
+   "w": "Intro, Il limite della descrizione",
+   "u": [
+    "V2.6.0-007",
+    "V2.6.0-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra i parametri che definiscono il pregio di un vino ci sono integrità, carattere ed eleganza.",
+   "a": true,
+   "e": "Si riscontrano anche espressività e capacità di attrarre, insieme ad altri parametri.",
+   "w": "Intro, Il pregio",
+   "u": [
+    "V2.6.0-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è l'obiettivo della scheda a punti?",
+   "o": [
+    "Raccontare il profilo organolettico del vino",
+    "Stabilire l'abbinamento del vino con il cibo",
+    "Determinare l'evoluzione e la conservazione del vino",
+    "Definire il valore oggettivo del vino in centesimi"
+   ],
+   "a": 3,
+   "e": "La scala va da 70 a 100 centesimi. Le altre tre sono funzioni della scheda analitico-descrittiva.",
+   "w": "Intro, La scheda a punti; L'obiettivo e il calcolo",
+   "u": [
+    "V2.6.0-014",
+    "V2.6.0-015",
+    "V2.6.0-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il valore in centesimi del vino è la media dei valori espressi per le dieci valutazioni.",
+   "a": false,
+   "e": "È la somma, non la media, dei valori espressi per ogni voce. Le valutazioni della scheda a punti AIS sono dieci.",
+   "w": "Intro, L'obiettivo e il calcolo; Dieci valutazioni, pesi diversi",
+   "u": [
+    "V2.6.0-017",
+    "V2.6.0-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le voci di una stessa fase incidono tutte in misura uguale.",
+   "a": false,
+   "e": "L'incidenza, e quindi l'importanza, cambia da voce a voce. Vale sia per l'esame olfattivo sia per quello gusto-olfattivo.",
+   "w": "Intro, Pesi diversi anche dentro le fasi - 6.2, Punteggi non uniformi - 6.3, Un peso ineguale",
+   "u": [
+    "V2.6.0-023",
+    "V2.6.2-005",
+    "V2.6.2-006",
+    "V2.6.3-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale elemento dell'aspetto è indicato per il vino fermo, ma non per il frizzante o lo spumante?",
+   "o": [
+    "Limpidezza/luminosità",
+    "Consistenza",
+    "Quantità di materia colorante",
+    "Vivacità del colore"
+   ],
+   "a": 1,
+   "e": "Limpidezza/luminosità e colore si considerano in entrambi i casi. Anche le componenti del colore sono le stesse: tonalità, quantità di materia colorante, eventuali sfumature e vivacità.",
+   "w": "6.1, Nel vino fermo; Nel vino frizzante o spumante",
+   "u": [
+    "V2.6.1-002",
+    "V2.6.1-003",
+    "V2.6.1-004",
+    "V2.6.1-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa valuta la voce intensità e struttura?",
+   "o": [
+    "La potenza del profumo e la varietà dei riconoscimenti",
+    "La raffinatezza del sorso e la sua tipicità",
+    "L'energia del vino al gusto e la sua solidità tattile",
+    "La consistenza del vino osservata nel calice"
+   ],
+   "a": 2,
+   "e": "L'energia, o incisività, si riscontra a livello gusto-olfattivo. La solidità tattile si riconosce all'assaggio.",
+   "w": "6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.3-001"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Della spuma si considera soltanto la permanenza.",
+   "a": false,
+   "e": "Si considerano anche il suo colore, la vivacità e l'aspetto.",
+   "w": "6.1, Nel vino frizzante o spumante",
+   "u": [
+    "V2.6.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella voce espressività/eleganza, che cosa accompagna la raffinatezza?",
+   "o": [
+    "La capacità del vino di esprimersi in maniera distintiva",
+    "La durata delle sensazioni gusto-olfattive dopo il sorso",
+    "L'integrità del profumo",
+    "La potenza del vino all'assaggio"
+   ],
+   "a": 0,
+   "e": "Esprimersi in maniera distintiva sottolinea la tipicità del vino.",
+   "w": "6.3, Le voci dell'esame gusto-olfattivo",
+   "u": [
+    "V2.6.3-004",
+    "V2.6.3-005"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Liquori italiani e stranieri",
+ "riga": "Il Sommelier - Cap. 11 I liquori - Parte 3 di 3 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "11.7",
+   "titolo": "Alcuni tra i più comuni e diffusi liquori",
+   "pagine": "pp. 415-418",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "fuori programma ma utile; si consulta.",
+   "ricordare": "Alchermes: Firenze, frati domenicani di Santa Maria Novella, unico liquore con componenti animali (la cocciniglia, oggi sostituita da coloranti sintetici). Génépy a Indicazione Geografica: artemisia raccolta oltre i 2000 m, almeno l'85% del composto di base. Maraschino: assimilato agli italiani, ma nato in Dalmazia. Nocino: mallo di noce, provincia di Modena, almeno 30% di alcol svolto e più di 100 g/l di zucchero. Mistrà: senza zucchero, quindi molto secco. All'arancia: Cointreau e Grand Marnier sono francesi, il Triple Sec è olandese."
+  },
+  {
+   "ref": "11.8",
+   "titolo": "I più diffusi liquori stranieri",
+   "pagine": "pp. 420-421",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Bénédictine DOM: abbazia di Fécamp, in Normandia, 27 elementi. Chartreuse: liquore «segreto» dei Certosini, ricetta trovata all'inizio del Seicento e riprodotta solo nel 1737, oltre 130 erbe e fiori. Crème de cassis: ribes nero, fino a 400 g di zucchero per litro. Irish Cream: almeno 10% di crema di latte irlandese, 15% di alcol, 1% di Irish Whiskey. Pastis: Marsiglia, 1932, dopo il divieto dell'assenzio; alcol almeno 45% a Marsiglia, 40% altrove."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Chi creò l'Alchermes e quale componente animale usava un tempo?",
+   "o": [
+    "I Certosini; il miele",
+    "I frati domenicani di Santa Maria Novella; la cocciniglia",
+    "I monaci di Fécamp; la crema di latte",
+    "I frati di Benevento; lo zafferano"
+   ],
+   "a": 1,
+   "e": "A Firenze i domenicani ricavavano il rosso dall'infusione in alcol della cocciniglia. Oggi il colore viene da coloranti sintetici.",
+   "w": "11.7, Alchermes",
+   "u": [
+    "V1.11.7-001",
+    "V1.11.7-002",
+    "V1.11.7-003",
+    "V1.11.7-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'amaretto è un amaro molto secco.",
+   "a": false,
+   "e": "È molto dolce e, nonostante il nome, è lontano dalla categoria degli amari. L'ingrediente principale sono le mandorle amare.",
+   "w": "11.7, Amaretto",
+   "u": [
+    "V1.11.7-011",
+    "V1.11.7-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa richiede l'Indicazione Geografica del génépy?",
+   "o": [
+    "Almeno il 30% di alcol svolto",
+    "Almeno 12 anni di maturazione",
+    "Una distillazione in piccoli alambicchi",
+    "Almeno l'85% di artemisia, raccolta oltre i 2000 m"
+   ],
+   "a": 3,
+   "e": "L'artemisia deve costituire almeno l'85% del composto di base ed essere raccolta oltre i 2000 m. Con erbe di quote inferiori si ha un prodotto ben diverso.",
+   "w": "11.7, Génépy",
+   "u": [
+    "V1.11.7-030",
+    "V1.11.7-031",
+    "V1.11.7-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il disciplinare del nocino chiede almeno il 30% di alcol svolto e oltre 100 g/l di zucchero.",
+   "a": true,
+   "e": "Sono i due limiti del disciplinare di produzione europeo. Il nocino nasce dal mallo di noce e ha origine in provincia di Modena.",
+   "w": "11.7, Nocino",
+   "u": [
+    "V1.11.7-057",
+    "V1.11.7-058",
+    "V1.11.7-059"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa prende il colore lo Strega?",
+   "o": [
+    "Dallo zafferano",
+    "Dalla cocciniglia",
+    "Dagli antociani delle bacche",
+    "Dal mallo di noce"
+   ],
+   "a": 0,
+   "e": "Il colore viene dallo zafferano. Il liquore nasce a Benevento all'inizio del Novecento, con angelica, arance e oltre 70 tra erbe e spezie.",
+   "w": "11.7, Strega",
+   "u": [
+    "V1.11.7-071"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il maraschino ha origine in Dalmazia.",
+   "a": true,
+   "e": "È assimilato ai liquori italiani, ma nasce in Dalmazia, sulla costa orientale dell'Adriatico, dalla distillazione dell'infusione di ciliegie marasche.",
+   "w": "11.7, Maraschino",
+   "u": [
+    "V1.11.7-041",
+    "V1.11.7-043"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il liquore all'ingrediente che lo caratterizza.",
+   "p": [
+    [
+     "Frangelico",
+     "Nocciole"
+    ],
+    [
+     "Nocino",
+     "Mallo di noce"
+    ],
+    [
+     "Mirto",
+     "Bacche resinose"
+    ],
+    [
+     "Limoncello",
+     "Scorze di agrumi del Sud Italia"
+    ]
+   ],
+   "e": "Il Frangelico unisce nocciole e spezie, il mirto sfrutta l'olio balsamico delle bacche, il limoncello gli oli essenziali delle bucce.",
+   "w": "11.7, Frangelico; Nocino; Mirto; Limoncello e mandarinetto",
+   "u": [
+    "V1.11.7-022",
+    "V1.11.7-034",
+    "V1.11.7-046",
+    "V1.11.7-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue il Grand Marnier?",
+   "o": [
+    "La distillazione di scorze e fiori di arance amare",
+    "L'origine olandese e l'uso in mixology",
+    "Le bucce di arance tropicali in brandy, poi la maturazione in legno",
+    "L'uso di fiori di zagara e arance dolci"
+   ],
+   "a": 2,
+   "e": "Parte da un distillato di vino in cui macerano bucce di arance tropicali. Le scorze e i fiori di arance amare sono invece del Cointreau.",
+   "w": "11.7, Liquori all'arancia: Cointreau e Grand Marnier",
+   "u": [
+    "V1.11.7-097",
+    "V1.11.7-098",
+    "V1.11.7-099"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il mistrà bresciano è un liquore all'anice molto dolce.",
+   "a": false,
+   "e": "È del tutto privo di zucchero, quindi era e rimane molto secco. Gli ingredienti sono anice, anetolo, anice badiana e assenzio.",
+   "w": "11.7, Mistrà",
+   "u": [
+    "V1.11.7-080",
+    "V1.11.7-082"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quante erbe e fiori entrano nella Chartreuse?",
+   "o": [
+    "27",
+    "Oltre 130",
+    "Oltre 40",
+    "Oltre 70"
+   ],
+   "a": 1,
+   "e": "Servono oltre 130 erbe e fiori. Sono 27 gli elementi della Bénédictine DOM e oltre 70 le erbe e spezie dello Strega.",
+   "w": "11.8, Chartreuse: erbe e maturazione",
+   "u": [
+    "V1.11.8-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La Bénédictine DOM si collega alle ricerche svolte nell'abbazia di Fécamp, in Normandia.",
+   "a": true,
+   "e": "L'origine risale all'inizio del Seicento, da ricette di farmacopea ancora più antiche. La sigla DOM sta per Deo Optimo Magno.",
+   "w": "11.8, Bénédictine DOM: nome e origine",
+   "u": [
+    "V1.11.8-003"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il liquore straniero alla sua regola o origine.",
+   "p": [
+    [
+     "Crème de cassis",
+     "Fino a 400 g di zucchero per litro"
+    ],
+    [
+     "Irish Cream",
+     "Almeno 10% di crema di latte, 15% di alcol, 1% di Irish Whiskey"
+    ],
+    [
+     "Drambuie",
+     "Whisky scozzese e miele"
+    ],
+    [
+     "Pastis",
+     "Marsiglia, 1932"
+    ]
+   ],
+   "e": "L'Irish Cream è la crema di whisky tutelata dalla IG. Il Pastis nasce in conseguenza del divieto dell'assenzio, promulgato nel 1916.",
+   "w": "11.8, Crème de cassis: carattere e tutela; Irish Cream; Drambuie; Pastis: nascita e nome",
+   "u": [
+    "V1.11.8-026",
+    "V1.11.8-036",
+    "V1.11.8-037",
+    "V1.11.8-038",
+    "V1.11.8-039",
+    "V1.11.8-040",
+    "V1.11.8-041",
+    "V1.11.8-045"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I liquori di anice nacquero dolci e diventarono secchi in seguito.",
+   "a": false,
+   "e": "È il contrario: all'inizio erano secchi, poi vi si aggiunsero anche grandi quantità di zucchero.",
+   "w": "11.7, Liquori a base di anice: da secchi a dolci",
+   "u": [
+    "V1.11.7-077"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La ricetta della Chartreuse, trovata all'inizio del Seicento, fu riprodotta subito dai monaci.",
+   "a": false,
+   "e": "La riprodussero solo nel 1737, perché era molto complessa. Sembra derivasse da un'antica ricetta della farmacopea medievale.",
+   "w": "11.8, Chartreuse: la storia",
+   "u": [
+    "V1.11.8-015",
+    "V1.11.8-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Prima di servire la crema di whisky si agita la bottiglia, perché gli elementi fermi potrebbero separarsi.",
+   "a": true,
+   "e": "Agitando con decisione si emulsionano la crema di latte e il whisky, che a riposo potrebbero separarsi.",
+   "w": "11.8, Crema di whisky: composizione e servizio",
+   "u": [
+    "V1.11.8-034",
+    "V1.11.8-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale concentrazione minima in alcol deve avere il Pastis di Marsiglia?",
+   "o": [
+    "15%",
+    "30%",
+    "40%",
+    "45%"
+   ],
+   "a": 3,
+   "e": "Per il Pastis di Marsiglia il minimo è 45%. Il 40% vale per quello prodotto altrove, che deve anche restare sotto i 100 g/l di zuccheri.",
+   "w": "11.8, Pastis: il disciplinare",
+   "u": [
+    "V1.11.8-052",
+    "V1.11.8-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accomuna semi di finocchio e anice verde, che si possono unire all'anice nei liquori?",
+   "o": [
+    "Contengono anetolo",
+    "Contengono antociani",
+    "Danno un colore giallo",
+    "Sono privi di oli essenziali"
+   ],
+   "a": 0,
+   "e": "Ad anice e anice stellato si affiancano altri vegetali che contengono anetolo. Si può aggiungere anche il coriandolo.",
+   "w": "11.7, Liquori a base di anice: gli ingredienti",
+   "u": [
+    "V1.11.7-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa si deve la colorazione tipica del liquore di mirto?",
+   "o": [
+    "Alle foglie della pianta",
+    "Allo zafferano aggiunto",
+    "Agli antociani delle bacche",
+    "A coloranti di origine sintetica"
+   ],
+   "a": 2,
+   "e": "Con l'estrazione degli oli passano nel liquore gli antociani delle bacche, che gli danno il colore. Le foglie entrano solo in piccole percentuali.",
+   "w": "11.7, Il colore del mirto",
+   "u": [
+    "V1.11.7-052"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il liquore al modo in cui si ottiene.",
+   "p": [
+    [
+     "Cherry",
+     "Macerazione di ciliegie in alcol buon gusto, brandy o Cognac"
+    ],
+    [
+     "Cordiale",
+     "Distillazione di un'infusione di frutta, erbe e spezie"
+    ],
+    [
+     "Liquori al caffè",
+     "Miscelazione di alcol e caffè espresso"
+    ],
+    [
+     "Crème de cassis",
+     "Infusione di ribes nero in alcol, con sciroppo di zucchero"
+    ]
+   ],
+   "e": "Cambiano sia la materia prima sia la tecnica: macerazione, distillazione di un infuso, semplice miscelazione, infusione con sciroppo.",
+   "w": "11.7, Cherry; Cordiale; Liquori al caffè - 11.8, Crème de cassis: preparazione",
+   "u": [
+    "V1.11.7-017",
+    "V1.11.7-018",
+    "V1.11.7-024",
+    "V1.11.7-087",
+    "V1.11.8-029"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina i liquori a ciò che li contraddistingue.",
+   "p": [
+    [
+     "Alla liquirizia",
+     "Proprietà digestive e di regolazione della pressione, per le tradizioni calabresi"
+    ],
+    [
+     "A base di uova",
+     "Considerati energetici, nati per recuperare i tuorli avanzati dai torroni"
+    ],
+    [
+     "Alla menta",
+     "Presenza in decine di preparazioni farmaceutiche di oltre un secolo fa"
+    ],
+    [
+     "Triple Sec",
+     "Origine olandese e largo uso in mixology"
+    ]
+   ],
+   "e": "Nei torroni si usava solo l'albume. I liquori a base di uova univano i nutrienti dei tuorli, l'energia dello zucchero e l'alcol. Del Triple Sec esiste una versione italiana simile.",
+   "w": "11.7, Liquori alla liquirizia; Liquori a base di uova: perché erano detti energetici; Liquori a base di uova: l'origine; Liquori alla menta; Triple Sec",
+   "u": [
+    "V1.11.7-093",
+    "V1.11.7-094",
+    "V1.11.7-095",
+    "V1.11.7-102",
+    "V1.11.7-103",
+    "V1.11.7-105",
+    "V1.11.7-109"
+   ]
+  }
+ ]
+}

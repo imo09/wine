@@ -1,0 +1,465 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "L'uva: varietà, grappolo e buccia",
+ "riga": "Il Sommelier, vol. 1 - Cap. 3 L'uva - Parte 1 di 3 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: tante varietà, poche protagoniste",
+   "pagine": "p. 59",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Le varietà di V. vinifera sono migliaia, ma le più coltivate e diffuse, soprattutto fuori dall'Europa, sono poche decine. Alcune si coltivano quasi ovunque (chardonnay, i cabernet, in particolare il cabernet sauvignon, e merlot), altre si esprimono al meglio solo in aree molto ristrette. La varietà ha una composizione specifica che la identifica; terreno, clima, andamento stagionale e tecniche in vigna e in cantina influenzano la maggiore o minore ricchezza di colori, profumi e sapori dei vini."
+  },
+  {
+   "ref": "3.1",
+   "titolo": "Il grappolo",
+   "pagine": "pp. 59-61",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da sapere a memoria le parti e le percentuali; da capire il perché della diraspatura.",
+   "ricordare": "Il grappolo è un'infruttescenza formata da acini inseriti sul raspo, o rachide, che ne rappresenta il 3-5% del peso. La fioritura avviene tra la fine di maggio e l'inizio di giugno, a seconda dell'annata e dell'area di coltivazione. Il raspo è ricco di cellulosa e contiene anche molta acqua, elementi minerali e pectine, ma soprattutto tannini. Questi sono a catena corta e poco polimerizzati e renderebbero il vino troppo duro, aggressivo e astringente: per questo di solito i raspi si eliminano, in parte o del tutto, anche nella produzione del vino rosso, con la diraspatura (quasi sempre prima della pigiatura) o con la diraspapigiatura (acini schiacciati contemporaneamente)."
+  },
+  {
+   "ref": "3.2",
+   "titolo": "L'acino",
+   "pagine": "pp. 61-76",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da sapere a memoria; è il cuore del capitolo.",
+   "ricordare": ""
+  },
+  {
+   "ref": "3.2.1",
+   "titolo": "La buccia",
+   "pagine": "pp. 62-67",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da sapere a memoria antociani, tannini e famiglie aromatiche.",
+   "ricordare": "La buccia è solo il 10-15% del peso dell'acino, i vinaccioli circa il 5%. La pruina trattiene i lieviti del vigneto e contribuisce a proteggere buccia e acino da parassiti ed eccessiva disidratazione. I cinque antociani delle uve a bacca nera sono malvidina (il rosso più intenso), peonidina, cianidina, petunidina e delfinidina: il loro rapporto non cambia nella singola varietà. I tannini danno corpo e astringenza: i polimeri con meno di una decina di molecole (70-90% del totale) rendono il vino più astringente, le catene più grandi meno. La concentrazione degli antociani è massima alla maturità fenolica, quella dei tannini delle bucce aumenta nella sovramaturazione. Nella maggior parte dei casi gli aromi varietali sono glicosilati, cioè legati a zuccheri, e li liberano gli enzimi durante la fermentazione; in moscato e gewürztraminer sono invece liberi già nel frutto. Famiglie e molecole da ricordare: alcoli terpenici, norisoprenoidi, metossipirazine, tioli, composti vanillici, rotundone."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Nel moscato e nel gewürztraminer gli aromi caratteristici sono legati agli zuccheri e diventano volatili soltanto con la fermentazione.",
+   "a": false,
+   "e": "In queste varietà aromatiche sono liberi, e quindi volatili, già nel frutto: per questo il mosto ha un profumo molto simile a quello dell'uva. Molte sostanze odorose stanno nella buccia, ma in queste due varietà si trovano in parte anche nella polpa.",
+   "w": "3.2.1.2, Gli aromi liberi; Dove sono le sostanze odorose",
+   "u": [
+    "V1.3.2.1.2-001",
+    "V1.3.2.1.2-003",
+    "V1.3.2.1.2-004",
+    "V1.3.2.1.2-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli scarti tra una varietà e l'altra sono più rilevanti alla fioritura che al germogliamento.",
+   "a": false,
+   "e": "È il contrario: al germogliamento due varietà possono distanziarsi anche di alcune settimane, alla fioritura meno. La fioritura cade tra la fine di maggio e l'inizio di giugno, secondo l'annata e l'area di coltivazione.",
+   "w": "3.1, Dall'infiorescenza alla fioritura",
+   "u": [
+    "V1.3.1-004",
+    "V1.3.1-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I tannini del raspo sono molecole a catena lunga e molto polimerizzate.",
+   "a": false,
+   "e": "Sono a catena corta e poco polimerizzati: darebbero al vino un carattere troppo duro e aggressivo e troppa astringenza. Per questo di solito i raspi si tolgono, in parte o del tutto, anche per produrre vino rosso.",
+   "w": "3.1, Perché si eliminano i raspi",
+   "u": [
+    "V1.3.1-019",
+    "V1.3.1-020",
+    "V1.3.1-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La pruina trattiene i lieviti che vivono nel vigneto e contribuisce a difendere l'acino da parassiti ed eccessiva disidratazione.",
+   "a": true,
+   "e": "È il sottile strato ceroso che riveste la superficie della buccia: ha quindi un ruolo sia per i lieviti sia per la difesa dell'acino.",
+   "w": "3.2.1, La pruina",
+   "u": [
+    "V1.3.2.1-008",
+    "V1.3.2.1-009",
+    "V1.3.2.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I polimeri con meno di una decina di molecole sono il 70-90% dei tannini totali e rendono il vino più astringente.",
+   "a": true,
+   "e": "L'astringenza cambia con la dimensione delle catene che i tannini formano unendosi tra loro: con catene più grandi il vino è meno astringente.",
+   "w": "3.2.1.1, Lunghezza delle catene e astringenza",
+   "u": [
+    "V1.3.2.1.1-031",
+    "V1.3.2.1.1-032",
+    "V1.3.2.1.1-033",
+    "V1.3.2.1.1-034",
+    "V1.3.2.1.1-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'uva a bacca bianca ha da 10 a 20 volte meno polifenoli di quella a bacca nera.",
+   "a": true,
+   "e": "Per questa minore dotazione l'uva bianca è più delicata, e quindi più esposta a marciumi e a fenomeni di imbrunimento.",
+   "w": "3.2.1.1, Perché l'uva bianca è più delicata",
+   "u": [
+    "V1.3.2.1.1-059",
+    "V1.3.2.1.1-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi vitigni darà sempre vini più ricchi di colore rispetto a nebbiolo e pinot nero?",
+   "o": [
+    "Schiava",
+    "Moscato",
+    "Gaglioppo",
+    "Barbera"
+   ],
+   "a": 3,
+   "e": "Lo stesso vale per cabernet sauvignon, syrah e nero d'Avola. L'intensità colorante può comunque cambiare con l'annata e con l'area di coltivazione.",
+   "w": "Intro, L'esempio del colore",
+   "u": [
+    "V1.3.0-014",
+    "V1.3.0-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "I vinaccioli in genere sono la parte meno importante dell'acino. Quali varietà fanno eccezione?",
+   "o": [
+    "Freisa e grignolino",
+    "Moscato e brachetto",
+    "Chardonnay e merlot",
+    "Riesling e timorasso"
+   ],
+   "a": 0,
+   "e": "I vinaccioli sono i piccoli semi dell'acino e rappresentano circa il 5% del suo peso. Sono ricchi di lignina e di oli, da cui si può ricavare l'olio di vinaccioli.",
+   "w": "3.2, I vinaccioli",
+   "u": [
+    "V1.3.2-006",
+    "V1.3.2-007",
+    "V1.3.2-008",
+    "V1.3.2-009",
+    "V1.3.2-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché dopo la vendemmia l'uva si lavora in fretta e si tratta per frenare i lieviti della buccia?",
+   "o": [
+    "Perché questi lieviti consumano gli acidi organici della polpa",
+    "Perché alcuni ceppi possono a volte favorire gli acidi volatili",
+    "Perché questi lieviti non riescono ad avviare la fermentazione",
+    "Perché il Saccharomyces cerevisiae abbonda sulle uve sane e va eliminato"
+   ],
+   "a": 1,
+   "e": "Acidi volatili come l'acetico alterano il profilo sensoriale del vino. I trattamenti favoriscono il Saccharomyces cerevisiae, in genere poco presente sulle uve sane e abbondante negli ambienti di vinificazione.",
+   "w": "3.2.1, I ceppi in potenza dannosi; Come si interviene",
+   "u": [
+    "V1.3.2.1-015",
+    "V1.3.2.1-016",
+    "V1.3.2.1-017",
+    "V1.3.2.1-018",
+    "V1.3.2.1-019",
+    "V1.3.2.1-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i vini si possono spesso riconoscere e distinguere dal colore?",
+   "o": [
+    "Perché la concentrazione di antociani è uguale in ogni annata",
+    "Perché ogni varietà contiene un solo tipo di antociano",
+    "Perché in ogni varietà il rapporto tra i diversi antociani è fisso",
+    "Perché gli antociani dipendono soltanto da terreno e concimazione"
+   ],
+   "a": 2,
+   "e": "A cambiare è la concentrazione, che dipende da età della vite, annata, terreno, concimazione e soprattutto da vitigno e clone.",
+   "w": "3.2.1.1, Che cosa varia e che cosa resta fisso",
+   "u": [
+    "V1.3.2.1.1-017",
+    "V1.3.2.1.1-018",
+    "V1.3.2.1.1-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa considera la maturità fenolica?",
+   "o": [
+    "L'accumulo e la solubilità di antociani e tannini",
+    "Il rapporto tra zuccheri e acidi della polpa",
+    "La quantità di aromi liberi nella buccia",
+    "Il peso dei vinaccioli rispetto a quello dell'acino"
+   ],
+   "a": 0,
+   "e": "Il rapporto zuccheri/acidi è invece la maturità tecnologica. Per il vino rosso la fenolica aiuta a sapere fino a che punto prolungare il contatto tra bucce e mosto, perché le uve più mature rilasciano meglio i polifenoli.",
+   "w": "3.2.1.1, Quando vendemmiare; Perché conta nel vino rosso",
+   "u": [
+    "V1.3.2.1.1-044",
+    "V1.3.2.1.1-045",
+    "V1.3.2.1.1-046",
+    "V1.3.2.1.1-047",
+    "V1.3.2.1.1-049"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Lo stesso vitigno cresce in due territori diversi. Che cosa cambia, in genere, nel suo profumo?",
+   "o": [
+    "I rapporti tra terpeni, norisoprenoidi, alcoli e fenoli",
+    "L'identità odorosa del vitigno",
+    "La famiglia di aromi che lo caratterizza",
+    "L'intensità, mentre i rapporti tra i gruppi di sostanze cambiano poco"
+   ],
+   "a": 3,
+   "e": "Il territorio incide molto sulla quantità di sostanze profumate, ma il vitigno conserva la sua identità. Il nebbiolo, per esempio, dà profili più o meno intensi, ma di carattere simile.",
+   "w": "3.2.1.2, Territorio e identità del vitigno; L'esempio del nebbiolo",
+   "u": [
+    "V1.3.2.1.2-044",
+    "V1.3.2.1.2-045",
+    "V1.3.2.1.2-046",
+    "V1.3.2.1.2-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni termine al suo significato.",
+   "p": [
+    [
+     "Infruttescenza",
+     "È il grappolo, con bacche bianche, rosate o nere"
+    ],
+    [
+     "Raspo o rachide",
+     "Piccolo ramo su cui sono inseriti gli acini"
+    ],
+    [
+     "Diraspatura",
+     "Toglie i raspi, quasi sempre prima della pigiatura"
+    ],
+    [
+     "Diraspapigiatura",
+     "Toglie i raspi e intanto schiaccia gli acini"
+    ]
+   ],
+   "e": "Il raspo corrisponde al 3-5% del peso del grappolo. Le due operazioni per eliminarlo differiscono per il momento in cui si schiacciano gli acini.",
+   "w": "3.1, Che cos'è; Il raspo; Come si eliminano",
+   "u": [
+    "V1.3.1-001",
+    "V1.3.1-015",
+    "V1.3.1-016",
+    "V1.3.1-022",
+    "V1.3.1-023"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni gruppo di polifenoli al suo ruolo.",
+   "p": [
+    [
+     "Antociani",
+     "Toni amaranto e rubino dei vini rossi giovani"
+    ],
+    [
+     "Flavoni",
+     "Pigmenti gialli, fondamentali per i vini bianchi"
+    ],
+    [
+     "Leucoantociani e catechine",
+     "Incolori, polimerizzando danno i tannini"
+    ],
+    [
+     "Resveratrolo",
+     "Autodifesa delle piante contro i patogeni"
+    ]
+   ],
+   "e": "Il gruppo dei polifenoli è composto da antociani e tannini: di questi ultimi leucoantociani e catechine (flavanoli) sono i precursori. Il resveratrolo è importante anche per l'uomo, nella prevenzione di alcune malattie.",
+   "w": "3.2.1.1, Che cosa sono; Il colore dei vini; I precursori dei tannini; Il resveratrolo",
+   "u": [
+    "V1.3.2.1.1-001",
+    "V1.3.2.1.1-008",
+    "V1.3.2.1.1-009",
+    "V1.3.2.1.1-010",
+    "V1.3.2.1.1-011",
+    "V1.3.2.1.1-012",
+    "V1.3.2.1.1-061",
+    "V1.3.2.1.1-062",
+    "V1.3.2.1.1-063"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni sostanza odorosa ai suoi sentori.",
+   "p": [
+    [
+     "Metossipirazine",
+     "Peperone verde e foglia di pomodoro"
+    ],
+    [
+     "Tioli",
+     "Frutto della passione, bosso, scorza di pompelmo"
+    ],
+    [
+     "Rotundone",
+     "Pepe nero"
+    ],
+    [
+     "TDN",
+     "Idrocarburi, più precisamente cherosene"
+    ]
+   ],
+   "e": "Le metossipirazine segnano i vini da cabernet, i tioli quelli da sauvignon, il rotundone quelli da syrah. Il TDN è un norisoprenoide tipico dei riesling evoluti e di numerose altre varietà a bacca bianca.",
+   "w": "3.2.1.2, Le metossipirazine; I tioli del sauvignon; Il rotundone della syrah; Dai carotenoidi ai norisoprenoidi",
+   "u": [
+    "V1.3.2.1.2-029",
+    "V1.3.2.1.2-030",
+    "V1.3.2.1.2-033",
+    "V1.3.2.1.2-034",
+    "V1.3.2.1.2-035",
+    "V1.3.2.1.2-037",
+    "V1.3.2.1.2-041",
+    "V1.3.2.1.2-042"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni alcol terpenico al suo odore.",
+   "p": [
+    [
+     "Linalolo",
+     "Rosa e fiori d'arancio"
+    ],
+    [
+     "Geraniolo",
+     "Geranio"
+    ],
+    [
+     "α-terpineolo",
+     "Pino, olio essenziale di agrumi o petitgrain"
+    ],
+    [
+     "Citronellolo",
+     "Citronella"
+    ]
+   ],
+   "e": "Gli alcoli terpenici sono tra le sostanze più coinvolte negli aromi floreali e fruttati dell'uva. Ne fanno parte anche il nerolo, isomero del geraniolo, che sa di rosa, e l'eucaliptolo, che sa di foglie di eucalipto.",
+   "w": "3.2.1.2, Gli alcoli terpenici",
+   "u": [
+    "V1.3.2.1.2-011",
+    "V1.3.2.1.2-015",
+    "V1.3.2.1.2-016",
+    "V1.3.2.1.2-017",
+    "V1.3.2.1.2-018",
+    "V1.3.2.1.2-019",
+    "V1.3.2.1.2-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella maggior parte delle uve gli aromi varietali non si sentono annusando il frutto. Che cosa li rende percettibili?",
+   "o": [
+    "La pigiatura, che li fa uscire dalla polpa già liberi",
+    "La scissione dallo zucchero, per azione degli enzimi, in fermentazione",
+    "L'esposizione al sole, che li unisce a molecole di zucchero",
+    "La diraspatura, che elimina le sostanze che li coprono"
+   ],
+   "a": 1,
+   "e": "In queste uve la buccia contiene precursori d'aroma, detti glicosilati perché uniti a zuccheri. Quando gli enzimi li dividono, l'aroma diventa volatile e può arrivare al naso.",
+   "w": "3.2.1.2, Gli aromi legati; Come si liberano; Lo schema: dai precursori agli aromi",
+   "u": [
+    "V1.3.2.1.2-006",
+    "V1.3.2.1.2-007",
+    "V1.3.2.1.2-008",
+    "V1.3.2.1.2-009",
+    "V1.3.2.1.2-010",
+    "V1.3.2.1.2-013",
+    "V1.3.2.1.2-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale gruppo contiene soltanto antociani delle uve a bacca nera?",
+   "o": [
+    "Malvidina, catechina, geraniolo",
+    "Cianidina, linalolo, delfinidina",
+    "Malvidina, peonidina, petunidina",
+    "Peonidina, resveratrolo, lignina"
+   ],
+   "a": 2,
+   "e": "I cinque antociani sono malvidina, peonidina, cianidina, petunidina e delfinidina, presenti in quantità diverse. Nelle varietà a bacca bianca sono assenti.",
+   "w": "3.2.1.1, I cinque antociani; Che cosa varia e che cosa resta fisso",
+   "u": [
+    "V1.3.2.1.1-013",
+    "V1.3.2.1.1-014",
+    "V1.3.2.1.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nel grafico della maturazione, quando è massima la concentrazione degli antociani?",
+   "o": [
+    "All'invaiatura",
+    "Alla maturità fenolica",
+    "Durante la sovramaturazione",
+    "Prima dell'invaiatura"
+   ],
+   "a": 1,
+   "e": "La curva parte da zero all'invaiatura e scende nella sovramaturazione. I tannini dei vinaccioli hanno invece il valore più alto all'invaiatura, quelli delle bucce li superano già prima della maturità fenolica.",
+   "w": "3.2.1.1, Il grafico della maturazione",
+   "u": [
+    "V1.3.2.1.1-051",
+    "V1.3.2.1.1-052",
+    "V1.3.2.1.1-053",
+    "V1.3.2.1.1-054",
+    "V1.3.2.1.1-055"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Alcune varietà danno il meglio solo in aree molto ristrette. Abbina ognuna alla sua regione.",
+   "p": [
+    [
+     "Picolit",
+     "Friuli-Venezia Giulia"
+    ],
+    [
+     "Verdicchio",
+     "Marche"
+    ],
+    [
+     "Sagrantino",
+     "Umbria"
+    ],
+    [
+     "Fiano",
+     "Campania"
+    ]
+   ],
+   "e": "Gli altri esempi sono il nebbiolo in Piemonte, l'aglianico in Basilicata e in Campania, il nero d'Avola in Sicilia. Sono varietà che caratterizzano la produzione della loro area.",
+   "w": "Intro, Le varietà legate a un'area",
+   "u": [
+    "V1.3.0-004",
+    "V1.3.0-005",
+    "V1.3.0-006",
+    "V1.3.0-007",
+    "V1.3.0-008",
+    "V1.3.0-009",
+    "V1.3.0-010",
+    "V1.3.0-011"
+   ]
+  }
+ ]
+}

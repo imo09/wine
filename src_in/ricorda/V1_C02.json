@@ -1,0 +1,40 @@
+{
+ "v1-c02-s4": [
+  {"k": "Ecosistema", "da": 0, "a": 173, "etichetta": false},
+  {"k": "Definizione", "da": 174, "a": 451, "etichetta": false},
+  {"k": "Cru", "da": 452, "a": 571, "etichetta": true},
+  {"k": "Confronto", "da": 572, "a": 761, "etichetta": false},
+  {"k": "Fattori della qualità", "da": 762, "a": 865, "etichetta": false}
+ ],
+ "v1-p2-1": [
+  {"k": "Vitigno autoctono", "da": 0, "a": 350, "etichetta": false},
+  {"k": "Esempi di autoctoni", "da": 351, "a": 447, "etichetta": true},
+  {"k": "Marza e piede", "da": 448, "a": 674, "etichetta": false},
+  {"k": "Clone", "da": 675, "a": 732, "etichetta": false},
+  {"k": "Vitigni esigenti", "da": 733, "a": 822, "etichetta": false}
+ ],
+ "v1-p2-2-5": [
+  {"k": "Freddo", "da": 0, "a": 209, "etichetta": true},
+  {"k": "Fasce migliori", "da": 210, "a": 453, "etichetta": true},
+  {"k": "Altitudine", "da": 454, "a": 517, "etichetta": true},
+  {"k": "Attività vegetativa", "da": 518, "a": 626, "etichetta": false},
+  {"k": "Tessitura", "da": 627, "a": 770, "etichetta": true},
+  {"k": "Terreni poveri", "da": 771, "a": 909, "etichetta": false}
+ ],
+ "v1-p2-3-5": [
+  {"k": "Portainnesti", "da": 0, "a": 210, "etichetta": true},
+  {"k": "Densità d'impianto", "da": 211, "a": 455, "etichetta": true},
+  {"k": "Filari", "da": 456, "a": 626, "etichetta": true},
+  {"k": "Potatura", "da": 627, "a": 811, "etichetta": false},
+  {"k": "Sistemi a spalliera", "da": 812, "a": 948, "etichetta": true},
+  {"k": "Irrigazione artificiale", "da": 949, "a": 1076, "etichetta": true}
+ ],
+ "v1-p2-4": [
+  {"k": "Vendemmia manuale", "da": 0, "a": 157, "etichetta": true},
+  {"k": "Vendemmia meccanica", "da": 158, "a": 387, "etichetta": true},
+  {"k": "Momento", "da": 388, "a": 494, "etichetta": false},
+  {"k": "Anticipare o ritardare", "da": 495, "a": 726, "etichetta": false},
+  {"k": "Vendemmia tardiva", "da": 727, "a": 877, "etichetta": true},
+  {"k": "Fruttai", "da": 878, "a": 1091, "etichetta": true}
+ ]
+}

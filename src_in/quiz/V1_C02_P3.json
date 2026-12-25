@@ -1,0 +1,504 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Le tecniche colturali",
+ "riga": "Il Sommelier, vol. 1 - Cap. 2 La vigna - Parte 3 di 4 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "2.3",
+   "titolo": "Le tecniche colturali",
+   "pagine": "pp. 44-53",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Portainnesti: Vitis berlandieri x Vitis riparia in genere più adatti a terreni calcarei, argillosi, profondi e freschi; Vitis berlandieri x Vitis rupestris a terreni magri, calcarei e tendenzialmente siccitosi. Densità d'impianto: oggi, in molte aree viticole italiane, da 3500 a 5000 piante/ha, con un minimo di 3300 viti/ha in molti disciplinari di vini a DOP, a partire dal 2010; le alte densità, da sole, non sono sufficienti a garantire alta qualità. Filari: girapoggio secondo le curve di livello, cavalcapoggio con direzione est-ovest, rittochino secondo la linea di massima pendenza e in genere con direzione nord-sud. Potatura secca in inverno, potatura verde durante la stagione vegetativa; corta con speroni di 1-3 gemme, lunga con un tralcio di 5-10 gemme, che può arrivare a 25-30, mista nel guyot. Sistemi a spalliera: i più utilizzati al mondo, con il guyot più usato in Europa e il cordone speronato più diffuso nel resto del mondo. Irrigazione artificiale: in Italia molti disciplinari di produzione ne vietano qualunque intervento, tranne quelli di soccorso."
+  },
+  {
+   "ref": "2.3.1",
+   "titolo": "La scelta del portainnesto",
+   "pagine": "pp. 44-45",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.2",
+   "titolo": "La densità d'impianto",
+   "pagine": "pp. 45-47",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.3",
+   "titolo": "La potatura",
+   "pagine": "pp. 47-48",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.4",
+   "titolo": "I sistemi di allevamento",
+   "pagine": "pp. 48-52",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.5",
+   "titolo": "La lavorazione del terreno e l'irrigazione",
+   "pagine": "pp. 52-53",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Le pratiche vitivinicole dell'uomo rientrano nel «sapere collettivo» che l'OIV inserisce nella definizione di terroir vitivinicolo.",
+   "a": true,
+   "e": "Clima e terreno sono fondamentali, ma varietà, portainnesto, densità, potatura e periodo di vendemmia sono scelte dell'uomo. Da queste dipende se la qualità sarà discreta, buona, ottima o eccellente.",
+   "w": "2.3, L'intervento dell'uomo; Le scelte che contano; I livelli di qualità; La mano dell'uomo e il terroir",
+   "u": [
+    "V1.2.3-001",
+    "V1.2.3-003",
+    "V1.2.3-004",
+    "V1.2.3-005",
+    "V1.2.3-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le forme di allevamento alte e espanse, come le pergole, danno in generale mosti più concentrati.",
+   "a": false,
+   "e": "Le produzioni sono molto abbondanti e i mosti meno concentrati e più acidi. Sui versanti molto ripidi della Valpolicella e delle vallate alpine sono però importanti, perché riparano l'uva da un'eccessiva insolazione.",
+   "w": "2.3.2, Le forme alte e espanse",
+   "u": [
+    "V1.2.3.2-015",
+    "V1.2.3.2-016",
+    "V1.2.3.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella fotosintesi clorofilliana l'energia della luce trasforma acqua e anidride carbonica in ossigeno e acidi.",
+   "a": false,
+   "e": "I prodotti sono ossigeno e zuccheri: 6 CO₂ + 6 H₂O = C₆H₁₂O₆ + 6 O₂. L'ossigeno arricchisce l'atmosfera; gli zuccheri passano negli acini, nutrono il seme e favoriscono la maturazione.",
+   "w": "2.3.2, La fotosintesi clorofilliana; La formula",
+   "u": [
+    "V1.2.3.2-033",
+    "V1.2.3.2-034",
+    "V1.2.3.2-035",
+    "V1.2.3.2-036",
+    "V1.2.3.2-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Italia gli impianti a spalliera, potati soprattutto a guyot o a cordone speronato, occupano ormai la maggior parte del vigneto.",
+   "a": true,
+   "e": "Dov'è possibile sostituiscono le pergole, per facilitare la meccanizzazione. A parità di altre condizioni danno i migliori risultati qualitativi, in equilibrio tra qualità e quantità.",
+   "w": "2.3.4, Dalla pergola alla spalliera",
+   "u": [
+    "V1.2.3.4-022",
+    "V1.2.3.4-023",
+    "V1.2.3.4-024",
+    "V1.2.3.4-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il tendone, usato in prevalenza per l'uva da tavola, dà molta uva e vini molto eleganti.",
+   "a": false,
+   "e": "La grande vigoria porta a vini poco eleganti e molto marcati da toni erbacei. Come il sistema a raggi, deriva dalle antiche alberate ed è ormai poco diffuso.",
+   "w": "2.3.4, I sistemi derivati dalle alberate",
+   "u": [
+    "V1.2.3.4-005",
+    "V1.2.3.4-006",
+    "V1.2.3.4-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Italia molti disciplinari di produzione vietano l'irrigazione artificiale, salvo gli interventi di soccorso.",
+   "a": true,
+   "e": "Nelle annate molto calde e asciutte, però, non va più vista come una forzatura: serve a mantenere nell'uva l'equilibrio tra acidi e zuccheri.",
+   "w": "2.3.5, Che cosa dicono i disciplinari; Come va vista oggi l'irrigazione",
+   "u": [
+    "V1.2.3.5-021",
+    "V1.2.3.5-022",
+    "V1.2.3.5-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per un terreno magro, calcareo e tendenzialmente siccitoso, quale incrocio di portainnesti è più adatto?",
+   "o": [
+    "V. riparia x V. rupestris",
+    "V. berlandieri x V. riparia",
+    "V. berlandieri x V. rupestris",
+    "V. vinifera x V. rupestris"
+   ],
+   "a": 2,
+   "e": "Per i terreni calcarei, argillosi, profondi e freschi va meglio, in genere, V. berlandieri x V. riparia. Il portainnesto garantisce il miglior adattamento al terreno: sbagliarlo può ridurre o bloccare la crescita, soprattutto nei suoli difficili.",
+   "w": "2.3.1, Perché è fondamentale; Che cosa succede se si sbaglia; Gli incroci e i terreni adatti",
+   "u": [
+    "V1.2.3.1-001",
+    "V1.2.3.1-002",
+    "V1.2.3.1-003",
+    "V1.2.3.1-004",
+    "V1.2.3.1-005",
+    "V1.2.3.1-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la densità minima riportata da molti disciplinari di vini a DOP a partire dal 2010?",
+   "o": [
+    "2500 viti/ha",
+    "3300 viti/ha",
+    "3500 viti/ha",
+    "5000 viti/ha"
+   ],
+   "a": 1,
+   "e": "Oggi molte aree viticole italiane sono tornate a sesti d'impianto più tradizionali, da 3500 a 5000 piante/ha.",
+   "w": "2.3.2, La situazione di oggi",
+   "u": [
+    "V1.2.3.2-005",
+    "V1.2.3.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nel Nuovo Mondo si può scegliere l'orientamento dei filari più favorevole alla luce?",
+   "o": [
+    "Gli appezzamenti sono piccoli e su forti pendenze",
+    "I filari seguono sempre la linea di massima pendenza, più adatta alle macchine",
+    "Si usano solo forme alte e espanse, come le pergole",
+    "I terreni sono più pianeggianti e le estensioni molto maggiori"
+   ],
+   "a": 3,
+   "e": "In Italia, invece, l'orientamento è spesso obbligato dalla pendenza dei versanti e dalla ridotta dimensione degli appezzamenti.",
+   "w": "2.3.2, L'orientamento dei filari in Italia; Il Nuovo Mondo vinicolo",
+   "u": [
+    "V1.2.3.2-018",
+    "V1.2.3.2-029",
+    "V1.2.3.2-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con la potatura secca, quante gemme per pianta lascia chi punta a un'elevata qualità?",
+   "o": [
+    "6-10",
+    "15-25",
+    "1-3",
+    "25-30"
+   ],
+   "a": 0,
+   "e": "È una potatura povera; quella ricca, con 15-25 gemme, si usa se interessa soprattutto la quantità. La potatura secca si fa in inverno, dà alla pianta la forma scelta e orienta la produzione.",
+   "w": "2.3.3, A che cosa serve; Quando si fa; La potatura secca",
+   "u": [
+    "V1.2.3.3-001",
+    "V1.2.3.3-003",
+    "V1.2.3.3-004",
+    "V1.2.3.3-006",
+    "V1.2.3.3-007",
+    "V1.2.3.3-008",
+    "V1.2.3.3-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché fuori dall'Europa il sistema più diffuso è il cordone speronato?",
+   "o": [
+    "Le varietà più coltivate hanno gemme basali poco fertili",
+    "I terreni sono quasi sempre ripidi e irregolari, poco adatti alle macchine",
+    "Le varietà più coltivate hanno spesso un'elevata fertilità basale",
+    "I disciplinari vietano la potatura mista"
+   ],
+   "a": 2,
+   "e": "È il caso di cabernet sauvignon, chardonnay e pinot. In Europa il sistema più usato è invece il guyot.",
+   "w": "2.3.4, Il guyot in Europa; Il cordone speronato nel resto del mondo",
+   "u": [
+    "V1.2.3.4-027",
+    "V1.2.3.4-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il guyot-poussard è ritenuto utile contro le malattie del legno?",
+   "o": [
+    "Lascia più gemme per pianta e aumenta la produzione",
+    "Limita le ferite di potatura",
+    "Avvolge i germogli sul filo più alto e tiene asciutti i grappoli",
+    "Tiene il tronco a 40-60 cm da terra"
+   ],
+   "a": 1,
+   "e": "Modifica il taglio del guyot classico ed è nato nella Charente tra fine '800 e inizio '900. Nel disegno del libro i tagli stanno sul lato superiore dei due bracci e il flusso di linfa resta continuo.",
+   "w": "2.3.4, Il guyot-poussard; Perché è ritenuto utile; Il disegno del guyot-poussard",
+   "u": [
+    "V1.2.3.4-044",
+    "V1.2.3.4-045",
+    "V1.2.3.4-046",
+    "V1.2.3.4-047",
+    "V1.2.3.4-048"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni intervento sulla pianta alla sua descrizione.",
+   "p": [
+    [
+     "Spollonatura",
+     "Toglie i germogli usciti dal tronco"
+    ],
+    [
+     "Cimatura",
+     "Taglia i germogli troppo lunghi, lasciandone almeno 1-1,5 m"
+    ],
+    [
+     "Sfemminellatura",
+     "Elimina i rami secondari dei germogli"
+    ],
+    [
+     "Diradamento",
+     "Riduce i grappoli eccessivi, all'inizio dell'invaiatura"
+    ]
+   ],
+   "e": "La potatura verde si fa con più interventi nella stagione vegetativa, da poco dopo il germogliamento a fine giugno o inizio luglio. Dopo l'ultimo grappolo si lasciano almeno 7-8 foglie attive; sfogliature e sfemminellature danno luce ai grappoli e 1,5-2 m² di superficie fogliare per kg d'uva.",
+   "w": "2.3.3, Quando si fa; La potatura verde; I tempi; Le cimature; Sfogliature e sfemminellature; Il diradamento",
+   "u": [
+    "V1.2.3.3-005",
+    "V1.2.3.3-023",
+    "V1.2.3.3-026",
+    "V1.2.3.3-027",
+    "V1.2.3.3-028",
+    "V1.2.3.3-029",
+    "V1.2.3.3-030",
+    "V1.2.3.3-031",
+    "V1.2.3.3-032",
+    "V1.2.3.3-033",
+    "V1.2.3.3-034",
+    "V1.2.3.3-035",
+    "V1.2.3.3-036"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni forma di allevamento alla sua diffusione o al suo ambiente.",
+   "p": [
+    [
+     "Alberello",
+     "Zone calde e aride: Pantelleria, Spagna, valle del Rodano"
+    ],
+    [
+     "Pergola",
+     "Trentino, Alto Adige e aree alpine e prealpine"
+    ],
+    [
+     "Guyot",
+     "Il più usato in Europa"
+    ],
+    [
+     "Cordone speronato",
+     "Il più diffuso nel resto del mondo"
+    ]
+   ],
+   "e": "L'alberello, di origine greca, è una delle forme più antiche e punta alla qualità anche dove la vite subisce forti stress. Nella pergola la superficie fogliare fa da tetto ai grappoli e li protegge dal sole.",
+   "w": "2.3.4, L'alberello basso; Dove e come si usa l'alberello; La pergola; Il guyot in Europa; Il cordone speronato nel resto del mondo",
+   "u": [
+    "V1.2.3.4-008",
+    "V1.2.3.4-011",
+    "V1.2.3.4-012",
+    "V1.2.3.4-015",
+    "V1.2.3.4-016",
+    "V1.2.3.4-017",
+    "V1.2.3.4-018",
+    "V1.2.3.4-020",
+    "V1.2.3.4-021",
+    "V1.2.3.4-027",
+    "V1.2.3.4-029"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni situazione del vigneto all'intervento indicato.",
+   "p": [
+    [
+     "Terreni argillosi",
+     "Arature periodiche"
+    ],
+    [
+     "Terreni poveri di sostanza organica",
+     "Sovescio di graminacee e leguminose"
+    ],
+    [
+     "Forte pendenza",
+     "Lavorazioni al minimo e copertura erbacea"
+    ],
+    [
+     "Clima molto asciutto",
+     "Irrigazione artificiale, oggi a goccia"
+    ]
+   ],
+   "e": "Le arature arieggiano il suolo ma favoriscono l'ossidazione della sostanza organica; il sovescio aiuta a formare humus; l'erba contiene l'erosione. La goccia ha sostituito lo scorrimento, che richiede grandi volumi d'acqua.",
+   "w": "2.3.5, Le arature nei terreni argillosi; Il limite delle lavorazioni; Il sovescio; I vigneti in forte pendenza; Quando serve irrigare; Dallo scorrimento alla goccia",
+   "u": [
+    "V1.2.3.5-005",
+    "V1.2.3.5-006",
+    "V1.2.3.5-007",
+    "V1.2.3.5-009",
+    "V1.2.3.5-010",
+    "V1.2.3.5-012",
+    "V1.2.3.5-013",
+    "V1.2.3.5-014",
+    "V1.2.3.5-015",
+    "V1.2.3.5-017",
+    "V1.2.3.5-018",
+    "V1.2.3.5-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni disposizione dei filari alla sua direzione.",
+   "p": [
+    [
+     "Girapoggio",
+     "Lungo le curve di livello"
+    ],
+    [
+     "Cavalcapoggio",
+     "Est-ovest"
+    ],
+    [
+     "Rittochino",
+     "Lungo la massima pendenza, in genere nord-sud"
+    ]
+   ],
+   "e": "Girapoggio e cavalcapoggio danno buona illuminazione alla chioma e riducono i rischi di erosione. Il rittochino permette di usare le macchine su pendenze molto forti, come in Mosel e Rheingau, ma può favorire l'erosione.",
+   "w": "2.3.2, Girapoggio e cavalcapoggio; Rittochino",
+   "u": [
+    "V1.2.3.2-019",
+    "V1.2.3.2-020",
+    "V1.2.3.2-021",
+    "V1.2.3.2-022",
+    "V1.2.3.2-023",
+    "V1.2.3.2-024",
+    "V1.2.3.2-025",
+    "V1.2.3.2-026",
+    "V1.2.3.2-027",
+    "V1.2.3.2-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché con impianti più fitti si ottengono, in genere, vini più colorati e profumati?",
+   "o": [
+    "Le viti hanno più gemme e quindi più grappoli",
+    "Gli acini sono più piccoli, con più buccia rispetto al volume",
+    "Le radici restano in superficie e assorbono dal terreno più ferro",
+    "I grappoli maturano all'ombra e conservano gli acidi"
+   ],
+   "a": 1,
+   "e": "Le gemme per pianta si riducono e i grappoli sono più piccoli: cresce il rapporto tra superficie della buccia e volume dell'acino, e con esso la ricchezza in polifenoli e aromi. L'alta densità da sola però non basta: va adattata a varietà, clima e suolo.",
+   "w": "2.3.2, Che cosa cambia nel grappolo; La densità da sola non basta",
+   "u": [
+    "V1.2.3.2-007",
+    "V1.2.3.2-008",
+    "V1.2.3.2-009",
+    "V1.2.3.2-010",
+    "V1.2.3.2-011",
+    "V1.2.3.2-012",
+    "V1.2.3.2-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni potatura alla sua caratteristica.",
+   "p": [
+    [
+     "Corta",
+     "Speroni di 1-3 gemme, per varietà con gemme basali fertili"
+    ],
+    [
+     "Lunga",
+     "Tralcio di 5-10 gemme, che può arrivare a 25-30"
+    ],
+    [
+     "Mista, come nel guyot tradizionale",
+     "Capo a frutto di 6-10 gemme e 1-2 speroni"
+    ],
+    [
+     "Medio-lunga",
+     "Fino a 12-14 gemme, per croatina e nebbiolo"
+    ]
+   ],
+   "e": "Nella scelta contano soprattutto la varietà e le sue caratteristiche. Croatina e nebbiolo hanno una bassissima fertilità basale e i primi 2-3 germogli di solito non danno grappoli.",
+   "w": "2.3.3, Potatura corta e potatura lunga; Il guyot tradizionale; Quante gemme lasciare; Le varietà poco fertili alla base",
+   "u": [
+    "V1.2.3.3-010",
+    "V1.2.3.3-011",
+    "V1.2.3.3-012",
+    "V1.2.3.3-013",
+    "V1.2.3.3-014",
+    "V1.2.3.3-015",
+    "V1.2.3.3-016",
+    "V1.2.3.3-018",
+    "V1.2.3.3-019",
+    "V1.2.3.3-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali obiettivi guidano la scelta del sistema di allevamento?",
+   "o": [
+    "Foglie ben esposte al sole, aria tra foglie e grappoli, niente ristagni di umidità",
+    "Piante molto vigorose, produzione abbondante, mosti più acidi e toni erbacei nel vino",
+    "Radici superficiali, potatura ricca e vendemmia anticipata",
+    "Grappoli sempre all'ombra, chioma fitta, suolo umido"
+   ],
+   "a": 0,
+   "e": "I ristagni di umidità potrebbero causare pericolosi marciumi del grappolo. La scelta dipende da varietà, condizioni pedoclimatiche, esposizione e pendenza del versante.",
+   "w": "2.3.4, Come si sceglie",
+   "u": [
+    "V1.2.3.4-001",
+    "V1.2.3.4-002",
+    "V1.2.3.4-003",
+    "V1.2.3.4-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come è cambiata la densità d'impianto tra gli anni Ottanta e i primi anni Duemila?",
+   "o": [
+    "Da 6500-9000 a 2500-3000 ceppi per ettaro",
+    "Da 3500-5000 a 3300 ceppi per ettaro",
+    "Da 1000-1200 a 2500-3000 ceppi per ettaro",
+    "Da 2500-3000 fino a 6500-9000 ceppi per ettaro"
+   ],
+   "a": 3,
+   "e": "Si imitavano Borgogna, Champagne e Bordeaux: l'obiettivo erano meno grappoli per pianta, ma con una maggiore concentrazione di componenti nobili.",
+   "w": "2.3.2, L'infittimento degli impianti; Il modello francese",
+   "u": [
+    "V1.2.3.2-001",
+    "V1.2.3.2-002",
+    "V1.2.3.2-003",
+    "V1.2.3.2-004"
+   ]
+  }
+ ]
+}

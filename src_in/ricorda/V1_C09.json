@@ -1,0 +1,81 @@
+{
+ "v1-c09-s4": [
+  {"k": "Origine", "da": 0, "a": 156, "etichetta": false},
+  {"k": "Luppolo e gruyt", "da": 157, "a": 290, "etichetta": false},
+  {"k": "Reinheitsgebot", "da": 291, "a": 404, "etichetta": false},
+  {"k": "Pasteur e Hansen", "da": 405, "a": 576, "etichetta": false}
+ ],
+ "v1-p9-1-4": [
+  {"k": "Materie prime", "da": 0, "a": 118, "etichetta": false},
+  {"k": "Maltazione", "da": 119, "a": 274, "etichetta": false},
+  {"k": "Tipi di malto", "da": 275, "a": 384, "etichetta": false},
+  {"k": "Luppolo", "da": 385, "a": 610, "etichetta": false},
+  {"k": "Saccharomyces", "da": 611, "a": 757, "etichetta": false},
+  {"k": "Fermentazione spontanea", "da": 758, "a": 855, "etichetta": false}
+ ],
+ "v1-p9-2": [
+  {"k": "Ricetta", "da": 0, "a": 286, "etichetta": false},
+  {"k": "BJCP", "da": 287, "a": 407, "etichetta": false},
+  {"k": "In malteria", "da": 408, "a": 570, "etichetta": true},
+  {"k": "In birrificio", "da": 571, "a": 675, "etichetta": false}
+ ],
+ "v1-p9-3": [
+  {"k": "Grist", "da": 0, "a": 169, "etichetta": false},
+  {"k": "Ammostamento", "da": 170, "a": 307, "etichetta": false},
+  {"k": "Zuccheri e gusto", "da": 308, "a": 471, "etichetta": false},
+  {"k": "Temperatura finale", "da": 472, "a": 627, "etichetta": false},
+  {"k": "Bollitura", "da": 628, "a": 826, "etichetta": false}
+ ],
+ "v1-p9-4": [
+  {"k": "Fermentazione primaria", "da": 0, "a": 228, "etichetta": false},
+  {"k": "Maturazione a freddo", "da": 229, "a": 339, "etichetta": false},
+  {"k": "Rifermentazione in bottiglia", "da": 340, "a": 575, "etichetta": false}
+ ],
+ "v1-p9-5": [
+  {"k": "Fasi più importanti", "da": 0, "a": 190, "etichetta": true},
+  {"k": "Artigianale e industriale", "da": 191, "a": 318, "etichetta": false},
+  {"k": "Pastorizzazione", "da": 319, "a": 494, "etichetta": true},
+  {"k": "Lattine e bottiglie", "da": 495, "a": 600, "etichetta": false},
+  {"k": "Consumo", "da": 601, "a": 741, "etichetta": false}
+ ],
+ "v1-p9-6": [
+  {"k": "Norma", "da": 0, "a": 347, "etichetta": false},
+  {"k": "Sostituzione del malto", "da": 348, "a": 498, "etichetta": false},
+  {"k": "Classificazione", "da": 499, "a": 620, "etichetta": false},
+  {"k": "Grado Plato", "da": 621, "a": 770, "etichetta": false},
+  {"k": "Etichetta", "da": 771, "a": 971, "etichetta": false},
+  {"k": "Analcolica e leggera", "da": 972, "a": 1092, "etichetta": false}
+ ],
+ "v1-p9-7": [
+  {"k": "Tre gruppi", "da": 0, "a": 102, "etichetta": false},
+  {"k": "Lager e Ale", "da": 103, "a": 285, "etichetta": false},
+  {"k": "Maturazione, in genere", "da": 286, "a": 413, "etichetta": true},
+  {"k": "Fermentazione spontanea", "da": 414, "a": 635, "etichetta": false},
+  {"k": "Lambic e Gueuze", "da": 636, "a": 746, "etichetta": false}
+ ],
+ "v1-p9-8-3": [
+  {"k": "Sequenza", "da": 0, "a": 154, "etichetta": false},
+  {"k": "Schiuma", "da": 155, "a": 292, "etichetta": false},
+  {"k": "Olfatto", "da": 293, "a": 386, "etichetta": false},
+  {"k": "Difetti principali", "da": 387, "a": 638, "etichetta": true},
+  {"k": "Eccezioni tollerate", "da": 639, "a": 798, "etichetta": false},
+  {"k": "Amaro e dolce", "da": 799, "a": 969, "etichetta": false}
+ ],
+ "v1-p9-9": [
+  {"k": "Spillatura belga", "da": 0, "a": 155, "etichetta": true},
+  {"k": "Spillatura tedesca", "da": 156, "a": 316, "etichetta": true},
+  {"k": "Temperature", "da": 317, "a": 467, "etichetta": true}
+ ],
+ "v1-p9-10": [
+  {"k": "Calice stretto", "da": 0, "a": 113, "etichetta": false},
+  {"k": "Forma troncoconica", "da": 114, "a": 262, "etichetta": false},
+  {"k": "Cono rovesciato", "da": 263, "a": 426, "etichetta": false},
+  {"k": "Calice ufficiale", "da": 427, "a": 536, "etichetta": false}
+ ],
+ "v1-p9-11": [
+  {"k": "Tre principi", "da": 0, "a": 98, "etichetta": false},
+  {"k": "Struttura del piatto", "da": 99, "a": 186, "etichetta": false},
+  {"k": "Durezze e dolcezza", "da": 187, "a": 357, "etichetta": false},
+  {"k": "Valorizzazione", "da": 358, "a": 601, "etichetta": false}
+ ]
+}
