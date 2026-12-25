@@ -1,0 +1,384 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La scheda - tipologia, modello, categoria",
+ "riga": "La Degustazione, vol. 2 - Cap. 1 Analisi organolettica - Parte 2 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "1.3",
+   "titolo": "La scheda",
+   "pagine": "pp. 14-15",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La scheda analitico-descrittiva dell'Associazione Italiana Sommelier ha quattro parti: esame visivo, esame olfattivo, esame gusto-olfattivo, considerazioni finali. I termini sono raggruppati in scale di valutazione: in alcuni casi descrivono, in altri quantificano una sensazione a prescindere dalla tipologia di vino. Qualità olfattiva, qualità gusto-olfattiva, equilibrio, armonia e qualità complessiva coinvolgono direttamente l'esperienza del degustatore e richiedono parametri di riferimento: tipologia, modello e soprattutto categoria. La consistenza vale solo per i vini fermi, l'effervescenza solo per spumanti e frizzanti. Le tre qualità si esprimono con accettabile, buono, distinto, ottimo, eccellente."
+  },
+  {
+   "ref": "1.4",
+   "titolo": "Tipologia, modello, categoria",
+   "pagine": "pp. 16-18",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria i tre livelli; approfondimento l'elenco delle tipologie in tabella.",
+   "ricordare": "Il valore di un vino si individua all'interno della sua categoria di prodotto o di appartenenza. La tipologia nasce da una macro suddivisione e classificazione in gruppi su base enologico-produttiva e offre elementi oggettivi comuni necessari per una sommaria valutazione. Il modello indica spazio geografico e vitigni, in molti casi sintetizzati dalle Denominazioni di Origine. La categoria corrisponde alla modalità produttiva, cioè a come il vino è stato prodotto. Una tipologia contiene differenti modelli e categorie: usati come punti di riferimento, permettono di definire con la degustazione, in modo più preciso, il valore del vino. Esempio: Brunello di Montalcino Riserva, vino rosso strutturato e maturato in legno (tipologia), esclusivamente da sangiovese nel comune di Montalcino (modello)."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Nella scheda AIS i termini sono raggruppati in scale di valutazione, diverse secondo l'elemento esaminato.",
+   "a": true,
+   "e": "La scheda analitico-descrittiva permette così di raccontare con una terminologia appropriata ciò che i sensi percepiscono.",
+   "w": "1.3, A che cosa serve; Le scale di valutazione",
+   "u": [
+    "V2.1.3-001",
+    "V2.1.3-002",
+    "V2.1.3-003"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina gli elementi della scheda al modo in cui funzionano.",
+   "p": [
+    [
+     "Colore e limpidezza",
+     "I termini descrivono un aspetto della fase visiva"
+    ],
+    [
+     "Livelli di una sensazione",
+     "Valgono a prescindere dalla tipologia di vino"
+    ],
+    [
+     "Equilibrio, armonia e voci di qualità",
+     "Coinvolgono direttamente l'esperienza di chi degusta"
+    ]
+   ],
+   "e": "Alcuni termini descrivono, altri quantificano. Per cinque voci serve una considerazione diversa, perché entra in gioco l'esperienza.",
+   "w": "1.3, Le scale di valutazione; Le voci che chiedono esperienza",
+   "u": [
+    "V2.1.3-004",
+    "V2.1.3-005",
+    "V2.1.3-006",
+    "V2.1.3-007",
+    "V2.1.3-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali parametri di riferimento servono per definire il valore degli esami e quello complessivo?",
+   "o": [
+    "Limpidezza, colore e consistenza",
+    "I parametri di legge e i reagenti",
+    "Tipologia, modello e soprattutto categoria",
+    "Il gusto personale e i premi ricevuti"
+   ],
+   "a": 2,
+   "e": "Sono gli elementi espressi dalla combinazione vitigno/territorio e dalla modalità produttiva: danno un riferimento al giudizio.",
+   "w": "1.3, Le voci che chiedono esperienza; I parametri di riferimento",
+   "u": [
+    "V2.1.3-009",
+    "V2.1.3-010",
+    "V2.1.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale parte della scheda si valuta la consistenza dei vini fermi?",
+   "o": [
+    "Esame visivo",
+    "Esame olfattivo",
+    "Esame gusto-olfattivo",
+    "Considerazioni finali"
+   ],
+   "a": 0,
+   "e": "L'esame visivo è la prima delle quattro parti della scheda. La consistenza vale solo per i vini fermi, l'effervescenza solo per spumanti e frizzanti.",
+   "w": "1.3, Com'è fatta la scheda; Esame visivo",
+   "u": [
+    "V2.1.3-016",
+    "V2.1.3-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Stato evolutivo e armonia sono voci dell'esame gusto-olfattivo.",
+   "a": false,
+   "e": "Appartengono alle considerazioni finali, insieme alla qualità complessiva.",
+   "w": "1.3, Considerazioni finali",
+   "u": [
+    "V2.1.3-042",
+    "V2.1.3-043",
+    "V2.1.3-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la scala delle tre voci di qualità, in ordine?",
+   "o": [
+    "Accettabile, buono, ottimo, distinto, eccellente",
+    "Accettabile, buono, distinto, ottimo, eccellente",
+    "Accettabile, distinto, buono, ottimo, eccellente",
+    "Buono, accettabile, distinto, eccellente, ottimo"
+   ],
+   "a": 1,
+   "e": "Qualità olfattiva, gusto-olfattiva e complessiva usano la stessa serie: distinto viene dopo buono e prima di ottimo.",
+   "w": "1.3, Le scale che si ripetono",
+   "u": [
+    "V2.1.3-029",
+    "V2.1.3-041",
+    "V2.1.3-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il valore di un vino va individuato all'interno della sua categoria di prodotto o di appartenenza.",
+   "a": true,
+   "e": "Paragonare un rosso da macerazione carbonica a uno strutturato maturato in legno è come mettere a confronto crudité di gamberi e lasagna.",
+   "w": "1.4, Due vini rossi a confronto; Il valore si giudica dentro la categoria",
+   "u": [
+    "V2.1.4-001",
+    "V2.1.4-003",
+    "V2.1.4-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il livello di classificazione alla sua definizione.",
+   "p": [
+    [
+     "Tipologia",
+     "Gruppo su base enologico-produttiva"
+    ],
+    [
+     "Modello",
+     "Spazio geografico e vitigni"
+    ],
+    [
+     "Categoria",
+     "Modalità produttiva, cioè come il vino è stato prodotto"
+    ]
+   ],
+   "e": "Il modello è in molti casi sintetizzato dalle Denominazioni di Origine. Più dettagli si hanno, più si è autorevoli nei passaggi qualitativi.",
+   "w": "1.4, La tipologia; Il modello; La categoria; Perché i dettagli contano",
+   "u": [
+    "V2.1.4-012",
+    "V2.1.4-015",
+    "V2.1.4-016",
+    "V2.1.4-022",
+    "V2.1.4-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per un Brunello di Montalcino Riserva, quale informazione corrisponde al modello?",
+   "o": [
+    "Vino rosso strutturato e maturato in legno",
+    "Fermentazione con lieviti selezionati",
+    "Solo sangiovese, nel comune di Montalcino",
+    "Maturazione in barrique o in legno grande"
+   ],
+   "a": 2,
+   "e": "Il modello indica vitigno e luogo ed è il riferimento che pesa di più nel corso di secondo livello. Il rosso strutturato e maturato in legno è la tipologia.",
+   "w": "1.4, L'esempio del Brunello",
+   "u": [
+    "V2.1.4-019",
+    "V2.1.4-020",
+    "V2.1.4-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra le tipologie di riferimento, i vini ottenuti con macerazione carbonica stanno nel gruppo dei rosé.",
+   "a": false,
+   "e": "Stanno tra i vini rossi, con i giovani di semplice struttura e gli strutturati destinati a una lunga evoluzione.",
+   "w": "1.4, Alcune tipologie di riferimento",
+   "u": [
+    "V2.1.4-043",
+    "V2.1.4-044",
+    "V2.1.4-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scheda all'elemento dell'esame visivo.",
+   "p": [
+    [
+     "Verdolino",
+     "Colore dei bianchi"
+    ],
+    [
+     "Peonia",
+     "Colore dei rosé"
+    ],
+    [
+     "Carminio",
+     "Colore dei rossi"
+    ],
+    [
+     "Scorrevole",
+     "Consistenza"
+    ]
+   ],
+   "e": "Il colore ha tre serie di termini, una per i bianchi, una per i rosé e una per i rossi. Scorrevole apre la scala della consistenza.",
+   "w": "1.3, Esame visivo",
+   "u": [
+    "V2.1.3-018",
+    "V2.1.3-019",
+    "V2.1.3-020",
+    "V2.1.3-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scheda alla voce dell'esame gusto-olfattivo.",
+   "p": [
+    [
+     "Vibrante",
+     "Acidità"
+    ],
+    [
+     "Tenace",
+     "Tannicità"
+    ],
+    [
+     "Vellutato",
+     "Rotondità"
+    ],
+    [
+     "Saporito",
+     "Sapidità"
+    ]
+   ],
+   "e": "In tutte e quattro le scale questi termini occupano il quarto posto, prima di acidulo, astringente, pastoso e salato.",
+   "w": "1.3, Esame gusto-olfattivo",
+   "u": [
+    "V2.1.3-031",
+    "V2.1.3-033",
+    "V2.1.3-034",
+    "V2.1.3-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi termini è un descrittore dell'esame olfattivo?",
+   "o": [
+    "Ampio",
+    "Robusto",
+    "Cristallino",
+    "Empireumatico"
+   ],
+   "a": 3,
+   "e": "I descrittori sono nove, da aromatico a empireumatico. Ampio riguarda la complessità, robusto la struttura, cristallino la limpidezza.",
+   "w": "1.3, Esame visivo; Esame olfattivo; Esame gusto-olfattivo",
+   "u": [
+    "V2.1.3-017",
+    "V2.1.3-027",
+    "V2.1.3-028",
+    "V2.1.3-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale termine chiude la scala dell'alcolicità nella scheda?",
+   "o": [
+    "Molto caldo",
+    "Alcolico",
+    "Caldo",
+    "Pastoso"
+   ],
+   "a": 1,
+   "e": "La scala è: poco caldo, moderatamente caldo, caldo, molto caldo, alcolico.",
+   "w": "1.3, Esame gusto-olfattivo",
+   "u": [
+    "V2.1.3-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La grana delle bollicine è uno dei quattro aspetti con cui l'esame visivo valuta l'effervescenza.",
+   "a": true,
+   "e": "Gli altri tre sono il numero delle catenelle, la velocità di ascesa e la persistenza delle bollicine.",
+   "w": "1.3, Esame visivo",
+   "u": [
+    "V2.1.3-022",
+    "V2.1.3-023",
+    "V2.1.3-024",
+    "V2.1.3-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Riconoscere la categoria di un vino è semplice e immediato anche per chi è all'esordio della formazione.",
+   "a": false,
+   "e": "Lo è per chi ha un buon bagaglio conoscitivo, frutto di numerosi assaggi. Chi comincia deve lasciarsi guidare da chi ha più esperienza.",
+   "w": "1.3, Riconoscere la categoria",
+   "u": [
+    "V2.1.3-012",
+    "V2.1.3-013",
+    "V2.1.3-014",
+    "V2.1.3-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi fu Émile Peynaud?",
+   "o": [
+    "Un enologo e docente, autore di «Le goût du vin»",
+    "L'ideatore della scheda analitico-descrittiva dell'AIS",
+    "Un produttore di Brunello di Montalcino Riserva",
+    "L'inventore del metodo di macerazione carbonica"
+   ],
+   "a": 0,
+   "e": "Fu enologo, ricercatore, docente e consulente, tra le personalità che hanno segnato la storia moderna della degustazione.",
+   "w": "1.4, Émile Peynaud",
+   "u": [
+    "V2.1.4-007",
+    "V2.1.4-008",
+    "V2.1.4-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale domanda serve a identificare la categoria di un Brunello di Montalcino Riserva?",
+   "o": [
+    "Da quale vitigno è ottenuto?",
+    "In quale comune è prodotto?",
+    "È un rosso strutturato?",
+    "È maturato in cemento, legno grande o barrique?"
+   ],
+   "a": 3,
+   "e": "La categoria chiede anche se la fermentazione è spontanea o con lieviti selezionati. Vitigno e comune appartengono al modello.",
+   "w": "1.4, L'esempio del Brunello; Le domande della categoria",
+   "u": [
+    "V2.1.4-021",
+    "V2.1.4-024",
+    "V2.1.4-027",
+    "V2.1.4-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Si può certificare la qualità di un vino con convinzione e autorevolezza anche senza approfondirne la categoria.",
+   "a": false,
+   "e": "Senza questo approfondimento non è mai possibile, anche se le sfaccettature da considerare possono essere moltissime.",
+   "w": "1.4, Perché approfondire la categoria",
+   "u": [
+    "V2.1.4-029",
+    "V2.1.4-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una stessa tipologia di vino contiene al proprio interno modelli e categorie differenti.",
+   "a": true,
+   "e": "Usati come punti di riferimento, precisano il valore del vino. Sono utili ogni volta che si deve definire la piacevolezza o il valore.",
+   "w": "1.4, Quando servono i tre concetti; I tre livelli insieme",
+   "u": [
+    "V2.1.4-011",
+    "V2.1.4-031",
+    "V2.1.4-032"
+   ]
+  }
+ ]
+}

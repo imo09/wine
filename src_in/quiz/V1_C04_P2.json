@@ -1,0 +1,466 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Dall'uva al mosto - trattamenti e microrganismi",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 2 di 6 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "4.1",
+   "titolo": "Dall'uva al mosto",
+   "pagine": "pp. 88-90",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "In linea generale, con la maturazione aumenta la concentrazione di zuccheri e composti polifenolici e diminuisce gradualmente la componente acida. La maturità è tecnologica (zuccheri, quadro acido, pH), fenolica (componente polifenolica) e aromatica. La pigiatura schiaccia l'uva, la diraspa-pigiatura, per uve di maggior pregio, allontana prima i raspi. Le sole pigiatrici sono sempre più abbandonate, salvo per l'uva vendemmiata meccanicamente, perché il raspo schiacciato rilascia sostanze poco desiderate. In bianco il mosto non resta a contatto con le bucce; in rosso la fermentazione a contatto con le parti solide si chiama macerazione. Per gli spumanti di solito si pressa l'uva intera."
+  },
+  {
+   "ref": "4.2",
+   "titolo": "Il mosto",
+   "pagine": "pp. 91-94",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il mosto è per il 70-80% acqua; la resa è tra il 55 e il 75% in peso rispetto all'uva raccolta, considerando il raspo. Glucosio e fruttosio sono gli zuccheri fermentescibili di interesse enologico; con uve da appassimento gli zuccheri possono raggiungere i 400 g/l. Il tartarico è l'acido preponderante, il malico il secondo per quantità e rilevanza. Acidità fissa e acidità volatile, quest'ultima assente nel mosto, formano l'acidità totale o titolabile del vino. I non-flavonoidi stanno soprattutto nella polpa; i flavonoidi caratterizzano di più i vini con macerazione delle bucce. Tirosinasi (dall'uva) e laccasi (dai funghi) portano all'imbrunimento di mosti e/o vini."
+  },
+  {
+   "ref": "4.3",
+   "titolo": "Trattamenti e correzioni del mosto",
+   "pagine": "pp. 95-98",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "I principali effetti dell'anidride solforosa sono antiossidante, antiossidasico, battericida e solubilizzante. Nei vini «senza solfiti aggiunti» non si può aggiungere al mosto e il limite deve essere inferiore a 10 mg/l come solforosa totale. La legge italiana vieta di aggiungere zucchero (saccarosio) al mosto, esclusi i vini liquorosi e speciali. Il Mosto Concentrato ha un grado zuccherino di circa 3 volte maggiore del normale; per i vini DOP o IGP si può utilizzare l'MCR, con solo glucosio e fruttosio. L'evaporazione a freddo sottovuoto opera intorno ai 25 °C, l'osmosi inversa con 40-60 atm sul mosto. Il grado zuccherino si riduce soltanto con tagli con mosti meno ricchi in zucchero."
+  },
+  {
+   "ref": "4.4",
+   "titolo": "I microrganismi del mosto",
+   "pagine": "pp. 98-99",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria i dati; da capire il resto.",
+   "ricordare": "Louis Pasteur introdusse l'ipotesi biologica della fermentazione nel 1866. I lieviti sono funghi unicellulari, con più di sessanta specie diverse, comunemente indicate come «apiculati». Il responsabile della fermentazione alcolica dei mosti è il Saccharomyces cerevisiae, che si riproduce per gemmazione. I S. cerevisiae più utilizzati prediligono per lo più 16-32 °C e pH tra 3,00 e 3,5; i S. bayanus esigono temperature e pH più bassi e per questo ben si prestano a spumanti e bianchi. Oggi nella maggior parte dei casi si usano lieviti selezionati, venduti come Lievito Secco Attivo (LSA)."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina la macchina al suo modo di lavorare.",
+   "p": [
+    [
+     "Vendemmiatrice",
+     "Con un movimento oscillatorio stacca l'acino dal raspo"
+    ],
+    [
+     "Pigiatrice",
+     "Due rulli dentati che girano in senso opposto"
+    ],
+    [
+     "Diraspa-pigiatrice",
+     "Prima allontana i raspi, poi schiaccia l'acino"
+    ],
+    [
+     "Pressa pneumatica",
+     "Un polmone gonfiandosi preme l'uva contro la parete forata"
+    ]
+   ],
+   "e": "La diraspa-pigiatura riguarda le uve di maggior pregio. Il lavoro delicato della pressa dà un mosto povero di impurità, mentre con la vendemmia meccanica il raspo resta sulla pianta.",
+   "w": "4.1, La vendemmia meccanica; La pigiatura; La diraspa-pigiatura; Come lavora la pressa pneumatica",
+   "u": [
+    "V1.4.1-018",
+    "V1.4.1-019",
+    "V1.4.1-023",
+    "V1.4.1-024",
+    "V1.4.1-025",
+    "V1.4.1-039",
+    "V1.4.1-040",
+    "V1.4.1-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché le sole pigiatrici sono sempre più abbandonate?",
+   "o": [
+    "Separano troppo presto il mosto dalle bucce",
+    "Il raspo schiacciato libera sostanze poco gradevoli",
+    "Non riescono a lavorare l'uva vendemmiata a macchina",
+    "Ossidano i composti fenolici presenti nella polpa"
+   ],
+   "a": 1,
+   "e": "Liquido di vegetazione, tannini acerbi e aromi vegetali possono abbassare la qualità del mosto. Fa eccezione l'uva vendemmiata meccanicamente, il cui raspo è rimasto sulla pianta.",
+   "w": "4.1, L'abbandono delle sole pigiatrici; La vendemmia meccanica",
+   "u": [
+    "V1.4.1-019",
+    "V1.4.1-032",
+    "V1.4.1-033",
+    "V1.4.1-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i vini spumanti di solito si mette nelle presse l'uva intera, con acini e raspi.",
+   "a": true,
+   "e": "Si vuole estrarre solo il mosto ricco di acidi e di zuccheri, ma povero di composti polifenolici. In alternativa alle presse si usano torchi verticali.",
+   "w": "4.1, I vini spumanti",
+   "u": [
+    "V1.4.1-043",
+    "V1.4.1-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La resa in mosto è del 55-75% in peso rispetto all'uva raccolta, considerando il raspo.",
+   "a": true,
+   "e": "Il mosto è la frazione liquida ricavata con la pigiatura o la pressatura. Per il 70-80% è acqua, nella quale sono solubilizzati diversi composti.",
+   "w": "4.2, Che cos'è e quanto rende",
+   "u": [
+    "V1.4.2-001",
+    "V1.4.2-002",
+    "V1.4.2-003",
+    "V1.4.2-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché glucosio e fruttosio sono detti esosi?",
+   "o": [
+    "Perché a maturità sono in rapporto di circa 1/0,9",
+    "Perché derivano dalla scissione del saccarosio",
+    "Perché hanno 6 atomi di carbonio",
+    "Perché sono gli unici zuccheri usati dai batteri"
+   ],
+   "a": 2,
+   "e": "Hanno interesse enologico perché sono fermentescibili. I pentosi, molto meno concentrati, non sono fermentati dai lieviti, ma i batteri li possono utilizzare.",
+   "w": "4.2, Glucosio e fruttosio; I pentosi",
+   "u": [
+    "V1.4.2-017",
+    "V1.4.2-018",
+    "V1.4.2-024",
+    "V1.4.2-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa è formata l'acidità totale, o titolabile, del vino?",
+   "o": [
+    "Soltanto dagli acidi organici dell'uva",
+    "Soltanto dagli acidi volatili",
+    "Dal solo acido tartarico e dai suoi sali",
+    "Dall'acidità fissa e da quella volatile"
+   ],
+   "a": 3,
+   "e": "La fissa viene dagli acidi organici, con un contributo infinitesimale di quelli inorganici. La volatile nel mosto non è presente, mentre il nome titolabile viene dalla titolazione acido-base usata per misurare la totale.",
+   "w": "4.2, Acidità fissa, volatile e totale",
+   "u": [
+    "V1.4.2-027",
+    "V1.4.2-028",
+    "V1.4.2-029",
+    "V1.4.2-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acido tartarico cala soprattutto perché i batteri lo trasformano in acido lattico.",
+   "a": false,
+   "e": "A farlo diminuire sono soprattutto le precipitazioni tartariche. È l'acido malico, secondo per quantità, che può essere degradato in acido lattico.",
+   "w": "4.2, L'acido tartarico; L'acido malico",
+   "u": [
+    "V1.4.2-032",
+    "V1.4.2-033",
+    "V1.4.2-034",
+    "V1.4.2-036"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sostanza del mosto al suo effetto.",
+   "p": [
+    [
+     "Sostanze azotate",
+     "Utili a vitalità, sopravvivenza e metabolismo dei lieviti"
+    ],
+    [
+     "Pectine, mucillagini e gomme",
+     "Formano la maggior parte delle fecce"
+    ],
+    [
+     "Carenza di sali minerali e vitamine",
+     "Più composti solforati, sensazioni di uova marce"
+    ],
+    [
+     "Polifenolo-ossidasi",
+     "Imbrunimento di mosti e vini"
+    ]
+   ],
+   "e": "Le fecce dei mosti bianchi e rosati si eliminano con la sfecciatura prima della fermentazione. Le polifenolo-ossidasi degradano i fenoli formando composti bruni.",
+   "w": "4.2, Le sostanze azotate; Le sostanze pectiche e le fecce; I sali minerali e le vitamine; Le polifenolo-ossidasi",
+   "u": [
+    "V1.4.2-043",
+    "V1.4.2-059",
+    "V1.4.2-061",
+    "V1.4.2-062",
+    "V1.4.2-063",
+    "V1.4.2-064",
+    "V1.4.2-065",
+    "V1.4.2-069",
+    "V1.4.2-072"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini senza solfiti aggiunti la solforosa totale deve essere inferiore a 10 mg/l.",
+   "a": true,
+   "e": "Solo in questo caso non è possibile aggiungere anidride solforosa al mosto. Negli altri si aggiunge alle uve appena pressate o pigiate, in forma gassosa, liquida o solida.",
+   "w": "4.3, L'anidride solforosa",
+   "u": [
+    "V1.4.3-004",
+    "V1.4.3-005",
+    "V1.4.3-007",
+    "V1.4.3-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale effetto della solforosa consiste nel bloccare enzimi come le polifenolo-ossidasi?",
+   "o": [
+    "Antiossidante",
+    "Antiossidasico",
+    "Battericida",
+    "Solubilizzante"
+   ],
+   "a": 1,
+   "e": "Fermando gli enzimi si evita l'imbrunimento di mosto e vino. L'effetto antiossidante blocca invece le reazioni di ossidazione, soprattutto perché la solforosa reagisce con i radicali liberi.",
+   "w": "4.3, Gli effetti della solforosa",
+   "u": [
+    "V1.4.3-009",
+    "V1.4.3-010",
+    "V1.4.3-012",
+    "V1.4.3-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La legge italiana permette di aggiungere saccarosio al mosto di qualsiasi vino.",
+   "a": false,
+   "e": "È vietato, esclusi i vini liquorosi e speciali. L'aggiunta è permessa in altri paesi UE dal clima più freddo, dove la vite non riesce a sintetizzare abbastanza zuccheri.",
+   "w": "4.3, Il divieto di aggiungere zucchero",
+   "u": [
+    "V1.4.3-041",
+    "V1.4.3-042",
+    "V1.4.3-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si può ridurre il grado zuccherino di un mosto?",
+   "o": [
+    "Con l'osmosi inversa",
+    "Soltanto con tagli con mosti meno zuccherini",
+    "Con resine a scambio ionico, in particolare cationico",
+    "Con l'evaporazione a freddo sottovuoto"
+   ],
+   "a": 1,
+   "e": "La correzione diminutiva serve quando il clima sempre più caldo dà uve troppo zuccherine. Osmosi inversa ed evaporazione sottraggono acqua, quindi fanno aumentare gli zuccheri.",
+   "w": "4.3, Ridurre il grado zuccherino; Correggere il grado zuccherino; Concentrare il mosto togliendo acqua",
+   "u": [
+    "V1.4.3-040",
+    "V1.4.3-050",
+    "V1.4.3-051",
+    "V1.4.3-064"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tecnica al suo risultato sul mosto.",
+   "p": [
+    [
+     "Osmosi inversa",
+     "Con 40-60 atm l'acqua del mosto attraversa la membrana"
+    ],
+    [
+     "Resine a scambio cationico",
+     "Meno potassio e calcio, il pH diminuisce"
+    ],
+    [
+     "Decantazione o flottazione",
+     "Allontana pectine e gomme dal mosto bianco"
+    ],
+    [
+     "Mosto concentrato rettificato",
+     "Arricchisce con solo glucosio e fruttosio"
+    ]
+   ],
+   "e": "Le resine acidificano senza aggiungere composti esogeni, a differenza dell'addizione di acido tartarico, lattico o malico. L'MCR si può utilizzare per vini DOP o IGP.",
+   "w": "4.3, L'osmosi inversa; Le resine a scambio ionico; Correggere l'acidità; Pulire il mosto bianco; MC e MCR",
+   "u": [
+    "V1.4.3-024",
+    "V1.4.3-025",
+    "V1.4.3-047",
+    "V1.4.3-048",
+    "V1.4.3-059",
+    "V1.4.3-060",
+    "V1.4.3-066",
+    "V1.4.3-068",
+    "V1.4.3-069",
+    "V1.4.3-070"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sui Saccharomyces cerevisiae più utilizzati è corretta?",
+   "o": [
+    "Prediligono per lo più 16-32 °C e pH tra 3,00 e 3,5",
+    "Esigono temperature e pH più bassi rispetto ai S. bayanus",
+    "Si riproducono per scissione in due cellule uguali",
+    "Sono funghi pluricellulari che vivono di pruina"
+   ],
+   "a": 0,
+   "e": "Sono funghi unicellulari, responsabili della fermentazione alcolica dei mosti, e si riproducono per gemmazione. Sono i S. bayanus a esigere temperature e pH più bassi, per questo adatti a spumanti e bianchi.",
+   "w": "4.4, Le condizioni di S. cerevisiae e S. bayanus; Il Saccharomyces cerevisiae; Che cosa sono i lieviti",
+   "u": [
+    "V1.4.4-004",
+    "V1.4.4-006",
+    "V1.4.4-008",
+    "V1.4.4-021",
+    "V1.4.4-022",
+    "V1.4.4-023",
+    "V1.4.4-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pied de cuve è il lievito secco attivo ancora liofilizzato, così come viene venduto.",
+   "a": false,
+   "e": "È la popolazione adeguata che si ottiene reidratando gradualmente l'LSA e facendolo moltiplicare. Con essa si affronta la fermentazione degli zuccheri del mosto.",
+   "w": "4.4, I lieviti selezionati",
+   "u": [
+    "V1.4.4-012",
+    "V1.4.4-013",
+    "V1.4.4-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ciò che si valuta prima della vendemmia ai parametri da controllare.",
+   "p": [
+    [
+     "Maturità tecnologica",
+     "Concentrazione zuccherina, quadro acido e pH"
+    ],
+    [
+     "Maturità fenolica",
+     "Componente polifenolica"
+    ],
+    [
+     "Maturità aromatica",
+     "Componente aromatica"
+    ],
+    [
+     "Stato sanitario",
+     "Malattie fungine o altri danni visibili sui grappoli"
+    ]
+   ],
+   "e": "La data si fissa con controlli visivi, degustazione degli acini e analisi di laboratorio. In linea generale, con la maturazione crescono zuccheri e polifenoli e cala gradualmente la componente acida.",
+   "w": "4.1, Le tre maturità; Quando vendemmiare; La maturazione dell'acino",
+   "u": [
+    "V1.4.1-003",
+    "V1.4.1-005",
+    "V1.4.1-007",
+    "V1.4.1-008",
+    "V1.4.1-009",
+    "V1.4.1-010",
+    "V1.4.1-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina gli enzimi al loro ruolo.",
+   "p": [
+    [
+     "Pectolitici",
+     "Rendono il mosto-vino più limpido"
+    ],
+    [
+     "Proteasi",
+     "Facilitano la filtrazione degradando le proteine"
+    ],
+    [
+     "B-liasi o glucosidasi",
+     "Liberano i composti aromatici legati"
+    ],
+    [
+     "Laccasi",
+     "Viene dai funghi che attaccano l'uva"
+    ]
+   ],
+   "e": "Gli aromi liberi si percepiscono già nell'uva, quelli legati solo dopo l'intervento di enzimi, lieviti, batteri o processi chimici. La polifenolo-ossidasi dell'uva stessa si chiama invece tirosinasi.",
+   "w": "4.2, Gli enzimi principali; Gli enzimi che liberano gli aromi; Le polifenolo-ossidasi; Aromi liberi e aromi legati",
+   "u": [
+    "V1.4.2-056",
+    "V1.4.2-057",
+    "V1.4.2-058",
+    "V1.4.2-067",
+    "V1.4.2-068",
+    "V1.4.2-070",
+    "V1.4.2-071",
+    "V1.4.2-073"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove si trovano soprattutto i composti fenolici non-flavonoidi?",
+   "o": [
+    "Nei vinaccioli",
+    "Nel raspo",
+    "Nella polpa",
+    "Nella pruina"
+   ],
+   "a": 2,
+   "e": "Per questo sono nei vini in bianco, fatti senza macerazione con le bucce. I flavonoidi caratterizzano di più i vini con macerazione e danno sensazioni amare, tanniche e di flavour.",
+   "w": "4.2, Non-flavonoidi e flavonoidi",
+   "u": [
+    "V1.4.2-047",
+    "V1.4.2-048",
+    "V1.4.2-049",
+    "V1.4.2-050",
+    "V1.4.2-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché in un mosto muto la fermentazione non parte?",
+   "o": [
+    "La solforosa in dosi elevate blocca i lieviti",
+    "Il raffreddamento a 10-15 °C ferma tutti gli enzimi",
+    "L'osmosi inversa ha tolto tutta l'acqua",
+    "Il taglio ha azzerato gli zuccheri"
+   ],
+   "a": 0,
+   "e": "Si sfrutta l'effetto battericida, così il mosto si trasporta lontano e si conserva a lungo. Si usa per vini di medio-bassa qualità, perché poi va desolfitato con attrezzature specifiche o tagliato con altri mosti.",
+   "w": "4.3, I mosti muti",
+   "u": [
+    "V1.4.3-016",
+    "V1.4.3-017",
+    "V1.4.3-018",
+    "V1.4.3-019",
+    "V1.4.3-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le correzioni del mosto sono regolate dal regolamento delegante 933 del 2019 e dal regolamento 1308 del 2013.",
+   "a": true,
+   "e": "Sono norme europee, sulle quali si basano le leggi nazionali. Riguardano piccole correzioni della concentrazione zuccherina e del quadro acido.",
+   "w": "4.3, Le correzioni e le norme",
+   "u": [
+    "V1.4.3-034",
+    "V1.4.3-035",
+    "V1.4.3-036",
+    "V1.4.3-037"
+   ]
+  }
+ ]
+}

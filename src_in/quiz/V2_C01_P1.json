@@ -1,0 +1,376 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Analisi organolettica - stimoli e ambiente",
+ "riga": "La Degustazione, vol. 2 - Cap. 1 Analisi organolettica - Parte 1 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 9",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "L'indagine chimico-strumentale e l'analisi organolettica sono diverse ma complementari. La prima quantifica i componenti e la loro rispondenza ai parametri di legge; la seconda usa gli apparati sensoriali e non indaga il contenuto molecolare. L'analisi organolettica è efficace e affidabile quando si applicano metodologie precise e si riduce al minimo la soggettività intesa come gusto o preferenze personali. La soggettività è positiva quando fa parte dell'esperienza sensoriale del degustatore: è l'esperienza che permette di definire piacevolezza, eleganza, espressività o carattere e valore organolettico."
+  },
+  {
+   "ref": "1.1",
+   "titolo": "Stimoli, sensazioni, percezioni",
+   "pagine": "p. 10",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Lo stimolo, dovuto a colori e molecole, sollecita i recettori; attraverso terminazioni e fibre nervose arriva al cervello come sensazione; con l'esperienza e la memorizzazione la sensazione diventa percezione consapevole. Il processo si compie solo se lo stimolo iniziale ha una determinata intensità. Il valore di soglia, o soglia d'identificazione o di percezione, è la quantità minima di sostanza necessaria a interagire con i recettori e a creare la sollecitazione sensoriale: differisce da persona a persona. Per diventare abili degustatori servono massima attenzione e allenamento costante; sono di aiuto vini di territori e momenti evolutivi diversi e l'assaggio per confronto."
+  },
+  {
+   "ref": "1.2",
+   "titolo": "L'ambiente e lo stato psicofisico",
+   "pagine": "pp. 12-13",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Ambiente: illuminazione ottimale, pareti e piani di appoggio bianchi o quantomeno chiari, luogo arieggiato, niente odori estranei né rumori. Degustatore: riposato fisicamente e mentalmente, possibilmente al mattino, lontano dall'assunzione di cibo, senza profumi, creme o saponi profumati; in prossimità dell'assaggio niente fumo né cibi o bevande dai sapori forti e persistenti. Temperatura: più bassa mette in evidenza le sensazioni più aggressive, più alta quelle più morbide. Ordine: per intensità organolettica crescente. Con numerosi campioni è opportuno espellere il vino e fare una pausa ogni dieci, dodici campioni. Soprattutto nelle fasi iniziali è bene degustare alla cieca, per ridurre al minimo i condizionamenti."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina ciò che si usa per valutare un vino a ciò che permette di fare.",
+   "p": [
+    [
+     "Indagine chimico-strumentale",
+     "Quantificare ogni componente e verificare i parametri di legge"
+    ],
+    [
+     "Analisi organolettica",
+     "Identificare, quantificare e qualificare le caratteristiche con i sensi"
+    ],
+    [
+     "Esperienza del degustatore",
+     "Definire piacevolezza, eleganza, espressività o carattere"
+    ]
+   ],
+   "e": "Il laboratorio quantifica i componenti, i sensi descrivono il vino senza indagarne il contenuto molecolare. Piacevolezza ed eleganza si definiscono con l'esperienza.",
+   "w": "Intro, L'indagine chimico-strumentale; L'analisi organolettica; La soggettività positiva",
+   "u": [
+    "V2.1.0-003",
+    "V2.1.0-005",
+    "V2.1.0-006",
+    "V2.1.0-007",
+    "V2.1.0-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'analisi organolettica la soggettività intesa come preferenza personale va ridotta al minimo con metodologie precise.",
+   "a": true,
+   "e": "Le metodologie precise rendono l'analisi efficace e affidabile perché limitano il peso del gusto personale di chi assaggia.",
+   "w": "Intro, Quando è affidabile",
+   "u": [
+    "V2.1.0-008",
+    "V2.1.0-009",
+    "V2.1.0-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la sequenza corretta descritta dal libro?",
+   "o": [
+    "Sensazione, stimolo, percezione",
+    "Stimolo, percezione, sensazione",
+    "Stimolo, sensazione, percezione",
+    "Percezione, stimolo, sensazione"
+   ],
+   "a": 2,
+   "e": "Lo stimolo sollecita i recettori e giunge al cervello come sensazione. Quando questa diventa consapevole si parla di percezione.",
+   "w": "1.1, Lo stimolo; La sensazione; La percezione",
+   "u": [
+    "V2.1.1-003",
+    "V2.1.1-004",
+    "V2.1.1-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il valore di soglia, o soglia di percezione, è uguale per tutti i degustatori.",
+   "a": false,
+   "e": "È la quantità minima di sostanza che crea la sollecitazione sensoriale e cambia da persona a persona.",
+   "w": "1.1, Il valore di soglia",
+   "u": [
+    "V2.1.1-011",
+    "V2.1.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa trasforma una sensazione in percezione?",
+   "o": [
+    "Le fibre nervose, che portano lo stimolo al cervello",
+    "L'esperienza e la memorizzazione, che permettono di riconoscerla",
+    "Una quantità maggiore di sostanza nel bicchiere",
+    "La sensibilità dei recettori, che è uguale in tutti"
+   ],
+   "a": 1,
+   "e": "Con esperienza e memorizzazione la sensazione si riconosce, si quantifica e si descrive: diventa così una percezione consapevole.",
+   "w": "1.1, La percezione",
+   "u": [
+    "V2.1.1-007",
+    "V2.1.1-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La capacità di usare la terminologia della degustazione nasce dal confronto tra i vini.",
+   "a": true,
+   "e": "Per questo è utile degustare comparando: cogliere le differenze fissa i parametri di riferimento per alcune definizioni di valore.",
+   "w": "1.1, La degustazione comparata",
+   "u": [
+    "V2.1.1-018",
+    "V2.1.1-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono le ore migliori per degustare?",
+   "o": [
+    "Quelle del mattino",
+    "Quelle subito dopo pranzo",
+    "Quelle del tardo pomeriggio",
+    "Quelle della sera"
+   ],
+   "a": 0,
+   "e": "Dopo la distensione notturna l'organismo è in piena efficienza e i sensi sono più ricettivi.",
+   "w": "1.2, Riposo e orario",
+   "u": [
+    "V2.1.2-010",
+    "V2.1.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una temperatura di servizio più bassa fa risaltare le sensazioni più morbide del vino.",
+   "a": false,
+   "e": "A temperatura più bassa si colgono di più le sensazioni aggressive, alzandola quelle morbide. Cambia anche la percezione di alcune molecole odorose.",
+   "w": "1.2, La temperatura",
+   "u": [
+    "V2.1.2-016",
+    "V2.1.2-017",
+    "V2.1.2-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che ordine si assaggiano i vini di una serie?",
+   "o": [
+    "Per intensità organolettica decrescente",
+    "In ordine casuale, per evitare aspettative",
+    "Per intensità organolettica crescente",
+    "Dal più strutturato al più delicato"
+   ],
+   "a": 2,
+   "e": "Un vino potente impressiona a lungo i recettori: in quello delicato assaggiato dopo non si riconosce quasi nulla.",
+   "w": "1.2, L'ordine di assaggio",
+   "u": [
+    "V2.1.2-039",
+    "V2.1.2-019",
+    "V2.1.2-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la situazione all'indicazione del libro.",
+   "p": [
+    [
+     "Molti campioni da valutare",
+     "Espellere il vino e fare una pausa ogni dieci, dodici"
+    ],
+    [
+     "Produttore noto o vino premiato",
+     "Attenzione al rischio di farsi condizionare"
+    ],
+    [
+     "Fasi iniziali",
+     "Degustare alla cieca"
+    ],
+    [
+     "Sala di degustazione",
+     "Luce ottimale, superfici chiare, niente odori estranei"
+    ]
+   ],
+   "e": "Le indicazioni riguardano il luogo, l'organizzazione dell'assaggio e l'aspetto psicologico, che può influenzare lo svolgimento della degustazione.",
+   "w": "1.2, L'ambiente; Molti campioni; L'aspetto psicologico; La degustazione alla cieca",
+   "u": [
+    "V2.1.2-001",
+    "V2.1.2-002",
+    "V2.1.2-004",
+    "V2.1.2-021",
+    "V2.1.2-023",
+    "V2.1.2-025",
+    "V2.1.2-027",
+    "V2.1.2-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'indagine chimico-strumentale e l'analisi organolettica sono diverse tra loro ma complementari.",
+   "a": true,
+   "e": "Sono i due modi con cui si può analizzare il vino, come ogni bevanda o alimento, e l'uno completa l'altro.",
+   "w": "Intro, Due analisi per lo stesso vino",
+   "u": [
+    "V2.1.0-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Sul piano produttivo, a che cosa serve l'indagine chimico-strumentale?",
+   "o": [
+    "A definire eleganza ed espressività del vino",
+    "A stabilire l'ordine di assaggio dei campioni",
+    "A ridurre le preferenze personali del degustatore",
+    "A indirizzare scelte enologiche e processi produttivi"
+   ],
+   "a": 3,
+   "e": "Quantificare i componenti permette di orientare correttamente le scelte in cantina. Eleganza ed espressività restano fuori dalla sua portata.",
+   "w": "Intro, L'indagine chimico-strumentale; La soggettività positiva",
+   "u": [
+    "V2.1.0-004",
+    "V2.1.0-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale condizione serve perché si compia il processo dallo stimolo alla percezione?",
+   "o": [
+    "Lo stimolo iniziale deve avere una certa intensità",
+    "Lo stimolo deve essere solo di tipo chimico",
+    "Il degustatore deve conoscere il vino",
+    "Il vino deve avere una temperatura elevata"
+   ],
+   "a": 0,
+   "e": "Occorre almeno la quantità di sostanza capace di interagire con i recettori: sotto quel livello la sollecitazione sensoriale non si crea.",
+   "w": "1.1, Il valore di soglia",
+   "u": [
+    "V2.1.1-009",
+    "V2.1.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per allenarsi conviene assaggiare vini di territori differenti, ma sempre nello stesso momento evolutivo.",
+   "a": false,
+   "e": "I vini vanno assaggiati nei vari momenti della loro evoluzione. Con attenzione e allenamento costante si diventa abili degustatori.",
+   "w": "1.1, L'allenamento del degustatore",
+   "u": [
+    "V2.1.1-014",
+    "V2.1.1-015",
+    "V2.1.1-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'indicazione al motivo per cui si segue.",
+   "p": [
+    [
+     "Arieggiare l'ambiente",
+     "Non affaticare i sensi"
+    ],
+    [
+     "Evitare caffè, alcolici e cibi piccanti prima dell'assaggio",
+     "Non modificare o inibire i recettori olfattivi e gustativi"
+    ],
+    [
+     "Non usare profumi, creme e saponi profumati",
+     "Non interferire nella percezione olfattiva"
+    ],
+    [
+     "Espellere il vino",
+     "Evitare gli effetti inebrianti"
+    ]
+   ],
+   "e": "Ogni precauzione protegge i sensi o la capacità di valutazione di chi degusta.",
+   "w": "1.2, L'ambiente; Fumo, cibi e bevande; Profumi e odori addosso; Molti campioni",
+   "u": [
+    "V2.1.2-003",
+    "V2.1.2-005",
+    "V2.1.2-006",
+    "V2.1.2-007",
+    "V2.1.2-012",
+    "V2.1.2-014",
+    "V2.1.2-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di queste voci il libro mette tra le cose da evitare?",
+   "o": [
+    "Distanziare i campioni numerosi",
+    "Farsi condizionare dal packaging",
+    "Degustare i vini alla temperatura idonea",
+    "Essere in perfetto stato di salute"
+   ],
+   "a": 1,
+   "e": "Packaging e notorietà del vino o del produttore condizionano chi assaggia. Le altre tre voci sono invece opportune.",
+   "w": "1.2, Che cosa fare e che cosa evitare",
+   "u": [
+    "V2.1.2-036",
+    "V2.1.2-038",
+    "V2.1.2-040",
+    "V2.1.2-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una corretta analisi sensoriale si esegue lontano dall'assunzione di cibo.",
+   "a": true,
+   "e": "Prima dell'assaggio è da evitare ingerire cibi o bevande in genere, specialmente se dal sapore pronunciato e persistente.",
+   "w": "1.2, Fumo, cibi e bevande; Che cosa fare e che cosa evitare",
+   "u": [
+    "V2.1.2-008",
+    "V2.1.2-042"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può accadere se l'attesa verso un campione è particolarmente alta?",
+   "o": [
+    "Che i recettori diventino più sensibili",
+    "Che il valore di soglia si abbassi",
+    "Che si riconosca subito il produttore",
+    "Che prevalga la delusione"
+   ],
+   "a": 3,
+   "e": "Per questo è opportuno non avere aspettative. All'opposto, chi è prevenuto può enfatizzare qualcosa di semplice e normale.",
+   "w": "1.2, L'aspetto psicologico",
+   "u": [
+    "V2.1.2-026",
+    "V2.1.2-029",
+    "V2.1.2-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "A parità di stimolo, la sensazione che ne nasce è la stessa in ogni individuo.",
+   "a": false,
+   "e": "Lo stimolo provoca nel recettore una reazione, cioè un riflesso, ma la sensazione dipende dalla sensibilità, differente in ogni individuo.",
+   "w": "1.1, La sensazione",
+   "u": [
+    "V2.1.1-005",
+    "V2.1.1-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Degustare alla cieca significa assaggiare i vini con gli occhi bendati.",
+   "a": false,
+   "e": "Significa assaggiarli senza conoscerne l'identità, così da ridurre al minimo i condizionamenti.",
+   "w": "1.2, La degustazione alla cieca",
+   "u": [
+    "V2.1.2-033",
+    "V2.1.2-034"
+   ]
+  }
+ ]
+}

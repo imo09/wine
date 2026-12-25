@@ -1,0 +1,414 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Leggi europee e italiane, classificazione e piramide",
+ "riga": "Il Sommelier, vol. 1 - Cap. 8 Il vino e le sue leggi - Parte 1 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: perché servono leggi",
+   "pagine": "p. 241",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "I più antichi reperti conosciuti sulla vite e sul vino risalgono a oltre 10.000 anni fa. Nel 92 d.C. l'editto di Domiziano bloccò i nuovi impianti in Italia e impose (probabilmente) il dimezzamento dei vigneti negli altri territori dell'impero. La prima legge italiana sulle DO è la 930/1963, costruita sul modello delle AOC francesi. Nei decenni successivi la normativa da nazionale è diventata comunitaria."
+  },
+  {
+   "ref": "8.1",
+   "titolo": "La normativa comunitaria",
+   "pagine": "pp. 242-244",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da capire; fuori programma ma utile i numeri dei regolamenti.",
+   "ricordare": "Le fonti comunitarie sono tre: regolamenti, direttive e decisioni. Il regolamento prevale in ogni caso sulla legge ordinaria. La direttiva obbliga gli stati membri a un risultato e lascia al legislatore nazionale la scelta dei mezzi. La decisione vincola soltanto i soggetti destinatari. La riforma dell'OCM Vino è del 2008: con i reg. CE 479/2008 e 441/09 si parla di DOP e IGP anche per il vino. Il piano triennale di espianto dei vigneti non più remunerativi ha portato all'estirpo di circa 175.000 ettari nell'Unione Europea."
+  },
+  {
+   "ref": "8.2",
+   "titolo": "La classificazione dei vini",
+   "pagine": "pp. 245-247",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Dalla campagna 2009-2010 i vini comunitari si dividono in vini a Denominazione di Origine (DOP e IGP), con specifici disciplinari, e vini senza Denominazione di Origine, corrispondenti ai Vini da Tavola di prima della riforma. Il vino si ottiene esclusivamente dalla fermentazione alcolica totale o parziale di uve fresche, pigiate o no, o di mosti di uve. Il titolo effettivo minimo è 8,5% in volume se le uve vengono esclusivamente dalle zone A e B, 9% nelle altre zone, 4,5% vol in deroga per DOP e IGP. Il titolo totale massimo è 15% vol; in deroga, e solo senza alcun arricchimento, può raggiungere 20% vol per i vini di alcune superfici viticole della Comunità e può superare 15% vol per le DOP. L'acidità totale minima è 3,5 g/l in acido tartarico, salve eventuali deroghe. L'Italia ricade nelle zone C I b, C II e C III."
+  },
+  {
+   "ref": "8.3",
+   "titolo": "La normativa italiana",
+   "pagine": "pp. 246-249",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria la piramide; fuori programma ma utile l'elenco delle leggi.",
+   "ricordare": "La legge 930 del 1963 introdusse la zona di produzione delimitata e intangibile per ogni DOC e il disciplinare di produzione. La l. 164/92 creò una sorta di «piramide della qualità»: Vini da Tavola, IGT, DOC, DOCG, menzioni aggiuntive e, all'apice, la vigna. Il d. lgs. 61/2010 ha riformato la 164/92 con soli perfezionamenti e ha chiamato MGA le microzone. DOC e DOCG sono diventate DOP, le IGT sono diventate IGP. Il d. lgs. 61/2010 è confluito nel Testo Unico della Vite e del Vino, l. 238/2016. Alla base della piramide i vini generici o varietali non sono disciplinati; salendo, la DOCG ha disciplinari più rigorosi e la sottozona regole più rigorose e restrittive."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "In che anno arriva la prima legge italiana sulle denominazioni d'origine?",
+   "o": [
+    "1932",
+    "1992",
+    "1963",
+    "2010"
+   ],
+   "a": 2,
+   "e": "È la legge 930, che seguiva la falsariga delle AOC francesi. Per la prima volta il settore ebbe regole chiare a tutela delle produzioni di qualità.",
+   "w": "Intro, La nascita delle Denominazioni d'Origine",
+   "u": [
+    "V1.8.0-013",
+    "V1.8.0-014",
+    "V1.8.0-015",
+    "V1.8.0-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'editto di Domiziano del 92 d.C. fu abolito circa duecento anni dopo dall'imperatore Probo.",
+   "a": true,
+   "e": "L'editto bloccava i nuovi impianti in Italia e, probabilmente, obbligava a dimezzare i vigneti negli altri territori dell'impero.",
+   "w": "Intro, L'esempio di Domiziano",
+   "u": [
+    "V1.8.0-008",
+    "V1.8.0-009",
+    "V1.8.0-010",
+    "V1.8.0-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fonte del diritto europeo al suo effetto.",
+   "p": [
+    [
+     "Regolamenti",
+     "Prevalgono in ogni caso sulla legge ordinaria"
+    ],
+    [
+     "Direttive",
+     "Obbligano a un risultato, i mezzi li sceglie lo Stato"
+    ],
+    [
+     "Decisioni",
+     "Vincolano solo i soggetti destinatari"
+    ]
+   ],
+   "e": "I regolamenti sono una fonte primaria dentro gli ordinamenti nazionali. Le direttive lasciano i mezzi al legislatore nazionale, le decisioni hanno l'ambito più ristretto.",
+   "w": "8.1, Le tre fonti comunitarie",
+   "u": [
+    "V1.8.1-004",
+    "V1.8.1-007",
+    "V1.8.1-008",
+    "V1.8.1-009",
+    "V1.8.1-010",
+    "V1.8.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale regolamento ha riformato l'OCM Vino nel 2008, portando DOP e IGP anche al vino?",
+   "o": [
+    "Reg. CE 479/2008",
+    "Reg. UE 1308/2013",
+    "Reg. 934/2019",
+    "Reg. 251/2014"
+   ],
+   "a": 0,
+   "e": "Lo ha seguito il reg. CE 441/09. Il 1308/2013 è invece l'OCM Unica, il 934/2019 contiene il Codice Enologico e il 251/2014 riguarda i vini aromatizzati.",
+   "w": "8.1, La riforma del 2008; Le modifiche successive; Le norme per vini aromatizzati e biologici",
+   "u": [
+    "V1.8.1-019",
+    "V1.8.1-020",
+    "V1.8.1-021",
+    "V1.8.1-034",
+    "V1.8.1-038",
+    "V1.8.1-040"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il piano triennale di espianto della riforma 2008 ha estirpato nell'UE circa 175.000 ettari di vigneti non più remunerativi.",
+   "a": true,
+   "e": "Lo scopo era ridurre il potenziale viticolo. Accanto agli espianti c'erano programmi nazionali di sostegno, con misure scelte dai singoli stati.",
+   "w": "8.1, Sostegno ed espianti",
+   "u": [
+    "V1.8.1-031",
+    "V1.8.1-032",
+    "V1.8.1-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi svolge i controlli ufficiali sui vini DOP e IGP?",
+   "o": [
+    "I Consorzi di Tutela",
+    "La Commissione Europea direttamente",
+    "Le singole cantine, con autocertificazione",
+    "Organismi terzi e indipendenti autorizzati dal ministero"
+   ],
+   "a": 3,
+   "e": "Il reg. CE 479/2008 esclude gli organismi interni alla filiera, cioè i Consorzi. Dal 1° agosto 2009 i controlli spettano solo a organizzazioni competenti autorizzate dal ministero.",
+   "w": "8.2, Chi svolge procedure e controlli",
+   "u": [
+    "V1.8.2-011",
+    "V1.8.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale titolo alcolometrico effettivo minimo deve avere un vino prodotto solo con uve delle zone A e B?",
+   "o": [
+    "4,5% vol",
+    "8,5% vol",
+    "9% vol",
+    "15% vol"
+   ],
+   "a": 1,
+   "e": "Nelle altre zone viticole il minimo sale a 9%. Per i vini DOP e IGP c'è una deroga: non possono scendere sotto 4,5% vol.",
+   "w": "8.2, La definizione di vino",
+   "u": [
+    "V1.8.2-019",
+    "V1.8.2-020",
+    "V1.8.2-021",
+    "V1.8.2-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per legge un vino deve avere, salvo deroghe, un'acidità totale di almeno 3,5 g/l in acido tartarico.",
+   "a": true,
+   "e": "Il valore corrisponde a 46,6 milliequivalenti per litro. Restano possibili eventuali deroghe.",
+   "w": "8.2, La definizione di vino",
+   "u": [
+    "V1.8.2-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale zona viticola europea stanno la Valle d'Aosta e le province di Sondrio, Bolzano, Trento e Belluno?",
+   "o": [
+    "B",
+    "C II",
+    "C I b",
+    "C III"
+   ],
+   "a": 2,
+   "e": "Le zone sono distinte in base al clima. In C III ci sono Calabria, Basilicata, Puglia, Sardegna e Sicilia; il resto d'Italia, Campania compresa, è in C II.",
+   "w": "8.2, Le zone viticole europee; L'Italia nelle zone viticole",
+   "u": [
+    "V1.8.2-026",
+    "V1.8.2-035",
+    "V1.8.2-037",
+    "V1.8.2-041"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la legge italiana a ciò che introduce.",
+   "p": [
+    [
+     "L. 930/1963",
+     "Zona di produzione delimitata e intangibile"
+    ],
+    [
+     "L. 164/92",
+     "Piramide della qualità"
+    ],
+    [
+     "D. lgs. 61/2010",
+     "Menzioni Geografiche Aggiuntive"
+    ],
+    [
+     "L. 238/2016",
+     "Testo Unico della Vite e del Vino"
+    ]
+   ],
+   "e": "La 930/1963 porta anche il disciplinare di produzione. Il d. lgs. 61/2010 riforma la 164/92 con soli perfezionamenti e poi confluisce nel Testo Unico.",
+   "w": "8.3, La legge 930 del 1963; La legge 164/92 e la piramide della qualità; Il decreto legislativo 61/2010; Il Testo Unico della Vite e del Vino",
+   "u": [
+    "V1.8.3-001",
+    "V1.8.3-002",
+    "V1.8.3-003",
+    "V1.8.3-005",
+    "V1.8.3-011",
+    "V1.8.3-012",
+    "V1.8.3-013",
+    "V1.8.3-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con il passaggio alle categorie europee DOC e DOCG sono diventate IGP.",
+   "a": false,
+   "e": "DOC e DOCG sono diventate DOP; sono le IGT a essere diventate IGP. Per questo il d. lgs. 61/2010 ha dovuto adeguare le norme italiane.",
+   "w": "8.3, Il decreto legislativo 61/2010",
+   "u": [
+    "V1.8.3-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa sta al vertice della piramide della classificazione italiana?",
+   "o": [
+    "Le DOP con sottozona, fino alla vigna",
+    "Le DOCG senza alcuna altra indicazione geografica",
+    "Le IGT con il nome del vitigno",
+    "Le DOC con il nome del vitigno"
+   ],
+   "a": 0,
+   "e": "Questo livello, con Comune, Frazione, Fattoria, Podere e Vigna, ha la migliore qualità e le regole più restrittive. Già la l. 164/92 metteva la vigna all'apice, e le IGT tra i Vini da Tavola e le DOC.",
+   "w": "8.3, La piramide della classificazione; La legge 164/92 e la piramide della qualità",
+   "u": [
+    "V1.8.3-007",
+    "V1.8.3-009",
+    "V1.8.3-010",
+    "V1.8.3-024",
+    "V1.8.3-035",
+    "V1.8.3-036",
+    "V1.8.3-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le IGT si chiamano Vin de pays in Valle d'Aosta e Landwein in Alto Adige.",
+   "a": true,
+   "e": "Hanno un disciplinare di produzione, indicano un territorio ampio e possono riportare il nome del vitigno.",
+   "w": "8.3, La piramide della classificazione",
+   "u": [
+    "V1.8.3-026",
+    "V1.8.3-027",
+    "V1.8.3-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale idea, da cui nascerà il concetto di terroir, risale alle popolazioni elleniche?",
+   "o": [
+    "Il vino migliora sempre con l'invecchiamento in anfora sigillata",
+    "Varietà, qualità del vino e ambiente sono strettamente legati",
+    "La vite va coltivata solo vicino al mare",
+    "Ogni regione deve avere un solo vitigno"
+   ],
+   "a": 1,
+   "e": "Dall'evoluzione di questa idea derivano il terroir vitivinicolo e la denominazione d'origine. La viticoltura era partita dal Sud del Caucaso e dal Medio Oriente, per poi raggiungere tutto il Mediterraneo.",
+   "w": "Intro, L'idea del legame con l'ambiente; Le origini della vite e del vino",
+   "u": [
+    "V1.8.0-002",
+    "V1.8.0-003",
+    "V1.8.0-005",
+    "V1.8.0-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il regolamento europeo al suo argomento.",
+   "p": [
+    [
+     "Reg. CE 555/2008",
+     "Modalità applicative della riforma OCM"
+    ],
+    [
+     "Reg. delegato 273/2018",
+     "Schedario viticolo, dichiarazioni e registri"
+    ],
+    [
+     "Reg. 251/2014",
+     "Vini aromatizzati"
+    ],
+    [
+     "Reg. 848/2018",
+     "Vino biologico"
+    ]
+   ],
+   "e": "Il 555/2008 è in vigore dal 1° agosto 2008. Il 273/2018 tratta anche pratiche enologiche ed etichettatura. Il regolamento sul biologico è entrato in vigore solo nel 2022.",
+   "w": "8.1, I regolamenti attuativi; Le norme per vini aromatizzati e biologici",
+   "u": [
+    "V1.8.1-026",
+    "V1.8.1-027",
+    "V1.8.1-028",
+    "V1.8.1-029",
+    "V1.8.1-030",
+    "V1.8.1-040",
+    "V1.8.1-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono i due scopi di una Organizzazione Comune di Mercato (OCM)?",
+   "o": [
+    "Eliminare i Consorzi e centralizzare i controlli",
+    "Vietare gli scambi con i paesi terzi e aumentare gli impianti di vigneti nell'Unione Europea",
+    "Fissare i vitigni ammessi e il loro numero per regione",
+    "Dare sbocchi e redditi stabili agli agricoltori e cibo a prezzi ragionevoli ai consumatori"
+   ],
+   "a": 3,
+   "e": "È un insieme di misure con cui l'Unione gestisce il mercato di un prodotto agricolo. Tra gli strumenti ci sono prezzi unici, aiuti, controllo della produzione e regole sugli scambi con i paesi terzi.",
+   "w": "8.1, Che cos'è l'OCM; Che cosa permettono le OCM",
+   "u": [
+    "V1.8.1-012",
+    "V1.8.1-013",
+    "V1.8.1-014",
+    "V1.8.1-016",
+    "V1.8.1-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vini senza Denominazione di Origine devono seguire uno specifico disciplinare di produzione.",
+   "a": false,
+   "e": "Nessun particolare disciplinare li vincola e non vantano un legame specifico con il territorio: sono gli ex Vini da Tavola. Il disciplinare regola invece i vini a Denominazione di Origine, cioè DOP e IGP.",
+   "w": "8.2, Le due grandi tipologie",
+   "u": [
+    "V1.8.2-002",
+    "V1.8.2-003",
+    "V1.8.2-005",
+    "V1.8.2-006",
+    "V1.8.2-007",
+    "V1.8.2-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quale condizione un vino DOP può superare il titolo alcolometrico totale di 15% vol?",
+   "o": [
+    "Se viene dalle zone A e B",
+    "Se è prodotto senza alcun arricchimento",
+    "Se è uno spumante di qualità aromatico",
+    "Se l'acidità totale supera 9 g/l"
+   ],
+   "a": 1,
+   "e": "Il limite generale è 15% vol. La stessa condizione vale per i vini di alcune superfici viticole della Comunità, che possono arrivare fino a 20% vol.",
+   "w": "8.2, La definizione di vino",
+   "u": [
+    "V1.8.2-022",
+    "V1.8.2-023",
+    "V1.8.2-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Mosti di uve e aceto di vino restano fuori dalle categorie di prodotti vitivinicoli del reg. CE 479/2008.",
+   "a": false,
+   "e": "L'Allegato IV comprende anche mosti e aceto, oltre a vino, vino liquoroso, spumanti, frizzanti e vini da uve appassite o stramature. Alcuni derivati non si immettono al consumo come tali.",
+   "w": "8.2, Le categorie di prodotti",
+   "u": [
+    "V1.8.2-015",
+    "V1.8.2-016",
+    "V1.8.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In materia agroalimentare gli stati membri dell'UE fanno leggi soprattutto per recuperare quote di mercato.",
+   "a": false,
+   "e": "Lo scopo è soprattutto tutelare il consumatore sulla qualità, oltre a evitare frodi e a salvaguardare la salute. Recuperare quote di mercato era uno degli obiettivi della riforma dell'OCM Vino.",
+   "w": "8.1, Perché si legifera sul cibo e sul vino; Gli obiettivi della riforma",
+   "u": [
+    "V1.8.1-001",
+    "V1.8.1-023"
+   ]
+  }
+ ]
+}

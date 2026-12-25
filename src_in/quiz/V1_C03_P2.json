@@ -1,0 +1,419 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Profumi e sapori della buccia: riconoscere il vitigno",
+ "riga": "Il Sommelier, vol. 1 - Cap. 3 L'uva - Parte 2 di 3 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "3.2.2",
+   "titolo": "Profumi e sapori della buccia e caratterizzazione varietale",
+   "pagine": "pp. 67-72",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "fuori programma ma utile; conviene ricordare almeno le quattro categorie dello schema.",
+   "ricordare": "I vitigni aromatici, come moscati, malvasie aromatiche bianche e rosse, brachetti e gewürztraminer, hanno già nell'uva, presente e riconoscibile, la nota olfattiva caratteristica del vino. Riesling renano e sauvignon danno invece uve non profumate: il primo diventa ben riconoscibile dopo l'affinamento in bottiglia, per i profumi di idrocarburi (TDN); il secondo esprime dopo la fermentazione le note dei suoi composti tiolici. Le sensazioni «verdi» che si possono talora trovare nei cabernet vengono dalle metossipirazine, il pepe nero della syrah dal rotundone. L'uva del pinot nero è del tutto inodore: il profumo compare soltanto dopo la fermentazione alcolica. Il müller-thurgau è a metà strada tra aromatici veri e non aromatici. La maggior parte delle varietà non ha aromi primari in quantità significativa, ma in molte una specifica tipologia olfattiva postfermentativa rende spesso possibile il riconoscimento."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "L'uva del pinot nero è del tutto inodore, anche masticando la buccia: il profumo si manifesta soltanto dopo la fermentazione alcolica.",
+   "a": true,
+   "e": "È dopo la fermentazione che compaiono i delicati sentori di lampone, fragoline di bosco, ciliegia, ribes e mirtillo che ne caratterizzano l'aroma.",
+   "w": "3.2.2, Un profumo che nasce con la fermentazione",
+   "u": [
+    "V1.3.2.2-048",
+    "V1.3.2.2-049",
+    "V1.3.2.2-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il gewürztraminer è una mutazione aromatica del riesling.",
+   "a": false,
+   "e": "È una mutazione aromatica del traminer, o savagnin. Il suo profumo floreale è inconfondibile, con accenti di fiori d'arancio, geranio, petali di rose e mughetto.",
+   "w": "3.2.2, Il gewürztraminer",
+   "u": [
+    "V1.3.2.2-026",
+    "V1.3.2.2-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo zibibbo, detto anche moscato di Alessandria, è figlio del moscato giallo.",
+   "a": false,
+   "e": "È figlio del moscato bianco. Si coltiva ad alberello interrato al Sud, in particolare a Pantelleria, e i suoi passiti profumano di miele, uva passa, agrumi canditi e fichi secchi.",
+   "w": "3.2.2, Lo zibibbo",
+   "u": [
+    "V1.3.2.2-013",
+    "V1.3.2.2-014",
+    "V1.3.2.2-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella vespolina la concentrazione di rotundone è 20-30 volte superiore alla soglia di percezione.",
+   "a": true,
+   "e": "Il rotundone, che dà il pepe nero alla syrah, caratterizza anche vespolina, pelaverga piccolo e schioppettino. Completa inoltre il profilo di cannonau, corvina, montepulciano, nerello mascalese e primitivo.",
+   "w": "3.2.2, Il rotundone in altre varietà; La syrah",
+   "u": [
+    "V1.3.2.2-065",
+    "V1.3.2.2-067",
+    "V1.3.2.2-068",
+    "V1.3.2.2-069"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il vino da nebbiolo diventa presto granato e nel tempo passa a chiare sfumature aranciate.",
+   "a": true,
+   "e": "Dipende dalla particolare composizione in sostanze coloranti. L'evoluzione del profumo è invece lenta, per via della struttura tannica: il vino deve maturare a lungo per raggiungere l'equilibrio.",
+   "w": "3.2.2, Il nebbiolo; Perché il nebbiolo evolve lentamente",
+   "u": [
+    "V1.3.2.2-112",
+    "V1.3.2.2-115"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si può riscontrare già nell'uva la presenza dei composti tiolici del sauvignon?",
+   "o": [
+    "Annusando a lungo il grappolo intero",
+    "Osservando il colore della buccia",
+    "Assaggiando il mosto appena pigiato",
+    "Masticando un acino maturo"
+   ],
+   "a": 3,
+   "e": "La saliva, con la sua attività enzimatica, libera gli aromi: dopo alcuni secondi si percepiscono bene per via retrolfattiva. Nel vino le note caratteristiche si esprimono dopo la fermentazione.",
+   "w": "3.2.2, Il sauvignon",
+   "u": [
+    "V1.3.2.2-037",
+    "V1.3.2.2-039",
+    "V1.3.2.2-040",
+    "V1.3.2.2-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il müller-thurgau sta a metà strada tra vitigni aromatici veri e non aromatici?",
+   "o": [
+    "Perché ha terpeni molto abbondanti, ma in forma legata",
+    "Perché ha pochissimi terpeni, ma tutti in forma libera",
+    "Perché ha aromi liberi soltanto nella polpa",
+    "Perché profuma soltanto dopo l'affinamento in bottiglia"
+   ],
+   "a": 0,
+   "e": "I terpeni legati liberano con lentezza i profumi che lo caratterizzano. Il vitigno nasce dall'incrocio tra riesling e madeleine royale.",
+   "w": "3.2.2, Il müller-thurgau",
+   "u": [
+    "V1.3.2.2-074",
+    "V1.3.2.2-075",
+    "V1.3.2.2-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vitigno bianco ha note vicine a quelle del riesling renano in tutte le fasi dell'evoluzione?",
+   "o": [
+    "Falanghina",
+    "Verdicchio",
+    "Timorasso",
+    "Glera"
+   ],
+   "a": 2,
+   "e": "I vini giovani di timorasso hanno soprattutto pesca, erbe aromatiche e agrumi, con l'affinamento in bottiglia arrivano gli idrocarburi (TDN). In Piemonte lo si è riscoperto da pochi decenni.",
+   "w": "3.2.2, I vini bianchi",
+   "u": [
+    "V1.3.2.2-089",
+    "V1.3.2.2-090",
+    "V1.3.2.2-091",
+    "V1.3.2.2-092"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale profumo distingue il moscato giallo?",
+   "o": [
+    "Miele, uva passa e fichi secchi",
+    "Fiori d'arancio",
+    "Rose, fragoline di bosco e lamponi",
+    "Geranio, pesca bianca e albicocca"
+   ],
+   "a": 1,
+   "e": "Le altre note appartengono allo zibibbo passito, al moscato rosa e al moscato bianco dell'Astigiano. Il moscato bianco è il più conosciuto del gruppo.",
+   "w": "3.2.2, I moscati; Lo zibibbo",
+   "u": [
+    "V1.3.2.2-006",
+    "V1.3.2.2-009",
+    "V1.3.2.2-010",
+    "V1.3.2.2-011",
+    "V1.3.2.2-012",
+    "V1.3.2.2-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vitigno è il più diffuso in Italia, con viola mammola, rosa e iris nel profumo?",
+   "o": [
+    "Aglianico",
+    "Barbera",
+    "Lagrein",
+    "Sangiovese"
+   ],
+   "a": 3,
+   "e": "Deve il primato, soprattutto nelle regioni centrali, a buone doti di adattabilità. Al vino dà una bella ricchezza in tannino e, con l'evoluzione, note di agrumi essiccati, fiori secchi, caffè e tabacco.",
+   "w": "3.2.2, Il sangiovese",
+   "u": [
+    "V1.3.2.2-122",
+    "V1.3.2.2-123",
+    "V1.3.2.2-124",
+    "V1.3.2.2-125"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno al momento in cui il suo profumo caratteristico diventa percepibile.",
+   "p": [
+    [
+     "Moscato bianco",
+     "Già nell'uva"
+    ],
+    [
+     "Cabernet franc",
+     "Masticando gli acini"
+    ],
+    [
+     "Merlot",
+     "Dopo la fermentazione"
+    ],
+    [
+     "Riesling renano",
+     "Dopo l'affinamento in bottiglia"
+    ]
+   ],
+   "e": "I vitigni aromatici, tra i più riconoscibili, hanno già nell'uva la nota del vino. Nei cabernet le metossipirazine si rivelano per via retrolfattiva, il merlot non possiede aromi primari, il riesling renano, da uve non profumate, deve al TDN i suoi idrocarburi.",
+   "w": "3.2.2, I vitigni aromatici; I cabernet; Il merlot; Il riesling renano",
+   "u": [
+    "V1.3.2.2-002",
+    "V1.3.2.2-003",
+    "V1.3.2.2-004",
+    "V1.3.2.2-033",
+    "V1.3.2.2-035",
+    "V1.3.2.2-036",
+    "V1.3.2.2-045",
+    "V1.3.2.2-062"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno a bacca bianca alle sue note.",
+   "p": [
+    [
+     "Falanghina",
+     "Menta, eucalipto e pino marittimo"
+    ],
+    [
+     "Fiano",
+     "Balsamico, muschio e affumicato"
+    ],
+    [
+     "Glera e garganega",
+     "Mela, pera, fiori di glicine e ginestra"
+    ],
+    [
+     "Verdicchio",
+     "Lime e pompelmo, poi tiglio e camomilla"
+    ]
+   ],
+   "e": "Queste note si aggiungono a quelle fruttate e floreali fresche dei bianchi. Arneis, grechetto e vermentino, con salvia e frutto della passione, ricordano invece alcuni caratteri del sauvignon.",
+   "w": "3.2.2, I vini bianchi",
+   "u": [
+    "V1.3.2.2-082",
+    "V1.3.2.2-083",
+    "V1.3.2.2-084",
+    "V1.3.2.2-085",
+    "V1.3.2.2-087",
+    "V1.3.2.2-088",
+    "V1.3.2.2-093",
+    "V1.3.2.2-094"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno alle note che compaiono con l'evoluzione del vino.",
+   "p": [
+    [
+     "Aglianico",
+     "Pepe, noce moscata, liquirizia e cuoio"
+    ],
+    [
+     "Lagrein",
+     "Vegetali e balsamiche, a volte cioccolato"
+    ],
+    [
+     "Sagrantino",
+     "Confettura di ciliegie e prugne, balsamiche"
+    ],
+    [
+     "Nero d'Avola",
+     "Floreali persistenti e odori salmastri"
+    ]
+   ],
+   "e": "Nell'aglianico le note fruttate restano, ma si fanno più mature. La grafite può comparire sia nel lagrein sia nel nero d'Avola.",
+   "w": "3.2.2, L'aglianico; Il lagrein; Il sagrantino; Il nero d'Avola",
+   "u": [
+    "V1.3.2.2-100",
+    "V1.3.2.2-107",
+    "V1.3.2.2-118",
+    "V1.3.2.2-121"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vitigno a bacca nera al suo profumo.",
+   "p": [
+    [
+     "Merlot",
+     "Mirtillo, ribes nero e mora"
+    ],
+    [
+     "Cannonau",
+     "Fragola, viola e rosa nei vini giovani"
+    ],
+    [
+     "Barbera",
+     "Rose su fondo di ciliegia e amarena"
+    ],
+    [
+     "Lambruschi",
+     "Note fruttate e floreali freschissime"
+    ]
+   ],
+   "e": "Nel cannonau i profumi giovani sono legati alla buona dotazione in terpeni e poi lasciano il posto alle spezie. Nella barbera l'amarena si lega alla potente forza acida della varietà.",
+   "w": "3.2.2, Il merlot; Il cannonau; La barbera; I lambruschi",
+   "u": [
+    "V1.3.2.2-063",
+    "V1.3.2.2-072",
+    "V1.3.2.2-073",
+    "V1.3.2.2-103",
+    "V1.3.2.2-104",
+    "V1.3.2.2-109"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali profumi ci si aspettano da uno chardonnay coltivato in una zona calda?",
+   "o": [
+    "Mela, pera e scorza di limone",
+    "Salvia, bosso e foglia di pomodoro",
+    "Pesca gialla matura, miele e fiori di ginestra",
+    "Banana, menta e pepe nero"
+   ],
+   "a": 2,
+   "e": "Nelle zone più calde ci sono anche albicocca e fiori d'acacia, con un clima più fresco mela, pera, banana e scorza di limone. La grande adattabilità ha diffuso lo chardonnay in quasi tutte le aree viticole del mondo.",
+   "w": "3.2.2, Lo chardonnay",
+   "u": [
+    "V1.3.2.2-054",
+    "V1.3.2.2-055",
+    "V1.3.2.2-056",
+    "V1.3.2.2-057"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni gruppo di vitigni aromatici alla sua descrizione.",
+   "p": [
+    [
+     "Malvasia delle Lipari",
+     "Ha molti nomi, come greco di Bianco e malvasia di Bosa"
+    ],
+    [
+     "Malvasie di Brindisi e di Lecce",
+     "Spesso in uvaggi per vini fermi secchi"
+    ],
+    [
+     "Malvasie di Casorzo e di Castelnuovo Don Bosco",
+     "Vini e spumanti piacevoli e profumati"
+    ],
+    [
+     "Brachetti",
+     "Bacca nera o rosa, aroma moscato e di frutti di bosco"
+    ]
+   ],
+   "e": "Le malvasie aromatiche hanno bacca bianca o nera e spesso un legame genetico con i moscati. Le due di Casorzo e Castelnuovo Don Bosco e i brachetti si coltivano in Piemonte.",
+   "w": "3.2.2, Le malvasie aromatiche; Come si usano le malvasie rosse; I brachetti",
+   "u": [
+    "V1.3.2.2-016",
+    "V1.3.2.2-017",
+    "V1.3.2.2-018",
+    "V1.3.2.2-019",
+    "V1.3.2.2-022",
+    "V1.3.2.2-023",
+    "V1.3.2.2-024",
+    "V1.3.2.2-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le sensazioni verdi dei vini da cabernet sauvignon e cabernet franc sono dovute ai tioli.",
+   "a": false,
+   "e": "Sono opera delle metossipirazine, molecole che si trovano già nell'uva. Talora possono dominare odori di peperone verde, foglia di pomodoro, pepe verde ed eucalipto.",
+   "w": "3.2.2, I cabernet",
+   "u": [
+    "V1.3.2.2-042",
+    "V1.3.2.2-043",
+    "V1.3.2.2-044",
+    "V1.3.2.2-045"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La maggior parte delle varietà da vino possiede aromi primari in quantità significativa.",
+   "a": false,
+   "e": "La maggior parte non ne ha in quantità significativa. In molte varietà, però, buccia e polpa fanno emergere una specifica tipologia olfattiva postfermentativa, che spesso permette di riconoscerle.",
+   "w": "3.2.2, Le varietà senza aromi primari significativi",
+   "u": [
+    "V1.3.2.2-078",
+    "V1.3.2.2-079",
+    "V1.3.2.2-080"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale colore del vino aiuta spesso a riconoscere il pinot nero?",
+   "o": [
+    "Rubino delicato e poco profondo",
+    "Blu scuro, ricco e profondo",
+    "Amaranto molto vivace",
+    "Granato con sfumature aranciate"
+   ],
+   "a": 0,
+   "e": "Dipende dalla composizione antocianica. Il pinot nero non è aromatico in senso stretto, ma anche le note profumate lo rendono sempre individuabile. Non è l'unica varietà non aromatica che lascia nel vino il segno della propria personalità.",
+   "w": "3.2.2, Il pinot nero; Altre varietà con personalità",
+   "u": [
+    "V1.3.2.2-046",
+    "V1.3.2.2-047",
+    "V1.3.2.2-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'aroma di fragola dura a lungo nel vino da aglianico?",
+   "o": [
+    "Perché la buccia blu scuro protegge l'aroma dalla luce",
+    "Perché l'uva contiene precursori abbondanti di quell'aroma",
+    "Perché il vino ha un'acidità molto potente",
+    "Perché l'aroma è già libero nella polpa"
+   ],
+   "a": 1,
+   "e": "I precursori dell'aroma di fragola sono una caratteristica del vitigno. La buccia blu scuro, ricca di polifenoli, si ritrova invece nel colore ricco e profondo e nella trama tannica.",
+   "w": "3.2.2, L'aglianico",
+   "u": [
+    "V1.3.2.2-097",
+    "V1.3.2.2-098",
+    "V1.3.2.2-101"
+   ]
+  }
+ ]
+}

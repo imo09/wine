@@ -1,0 +1,398 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Il ciclo della vite",
+ "riga": "Il Sommelier, vol. 1 - Cap. 1 La vite - Parte 2 di 3 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "1.3",
+   "titolo": "Il ciclo della vite",
+   "pagine": "pp. 17-20",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le età del vigneto e le fasi del ciclo annuale con i mesi.",
+   "ricordare": "Età del vigneto: improduttivo fino ai 2-3 anni; produzione che comincia a crescere tra il 4° e il 7°-8° anno; piuttosto costante a partire dall'8°-10°, per 20-25 anni; massima produttività in genere fino ai 35-40 anni; senescenza che può iniziare verso i 35-45. Vieilles vignes: in genere viti di oltre 40 anni, senza una regolamentazione specifica in Europa; altrove, come in Australia, un disciplinare distingue old vines più di 35 anni, survivors più di 70, centenarians almeno 100, ancestors oltre i 125. Sottociclo vegetativo: inizio in genere tra fine febbraio e inizio marzo, inizio del germogliamento tra metà marzo e metà aprile, in funzione dell'andamento stagionale e della varietà, agostamento in genere da agosto, defogliazione in genere in novembre-dicembre. Sottociclo produttivo: primi grappolini tra aprile e maggio, fioritura tra la seconda metà di maggio e la prima metà di giugno, poi allegagione, invaiatura tra la metà di luglio e la prima settimana di agosto a seconda delle varietà, maturazione che può concludersi tra la metà di agosto e la fine di ottobre, a seconda della varietà e dell'obiettivo enologico. La vite può superare periodi invernali prolungati a -15 °C (alcune varietà anche -20 °C), ma in primavera i giovani germogli possono essere gravemente danneggiati se si arriva a -2 °C."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "I giovani germogli primaverili, pieni d'acqua, sopportano senza gravi danni temperature fino a -15 °C.",
+   "a": false,
+   "e": "In primavera possono essere gravemente danneggiati se si arriva a -2 °C. I -15 °C sono il freddo che la vite può superare in periodi invernali prolungati; alcune varietà reggono anche -20 °C.",
+   "w": "1.3.2, Quanto freddo sopporta la vite",
+   "u": [
+    "V1.1.3.2-012",
+    "V1.1.3.2-013",
+    "V1.1.3.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La caduta delle foglie comincia in genere dalla metà di novembre, quando il tralcio è ormai diventato legnoso.",
+   "a": true,
+   "e": "Il tralcio matura pian piano fino alla caduta delle foglie. La defogliazione, in genere in novembre-dicembre, è contemporanea all'inizio della fase di riposo.",
+   "w": "1.3.2, L'agostamento; La defogliazione e il riposo",
+   "u": [
+    "V1.1.3.2-021",
+    "V1.1.3.2-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'allegagione è una fase del sottociclo vegetativo della vite.",
+   "a": false,
+   "e": "Fa parte del sottociclo produttivo, che si svolge nello stesso arco di tempo di quello vegetativo: nei fiori fecondati si formano i semi e l'ovario, ingrossandosi, dà gli acini.",
+   "w": "1.3.2, Due sottocicli; L'allegagione",
+   "u": [
+    "V1.1.3.2-001",
+    "V1.1.3.2-024",
+    "V1.1.3.2-032",
+    "V1.1.3.2-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dall'8°-10° anno la produzione della vite diventa piuttosto costante. Per quanto tempo, secondo il testo?",
+   "o": [
+    "Per 4-8 anni",
+    "Per 8-10 anni",
+    "Per 20-25 anni",
+    "Per 35-40 anni"
+   ],
+   "a": 2,
+   "e": "In questo periodo le variazioni dipendono da vitigno, sistema di allevamento, sfruttamento della pianta e andamento climatico delle annate. I 35-40 anni sono invece l'età fino a cui dura in genere la massima produttività.",
+   "w": "1.3.1, Il periodo costante; La piena maturità",
+   "u": [
+    "V1.1.3.1-006",
+    "V1.1.3.1-007",
+    "V1.1.3.1-008",
+    "V1.1.3.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa succede durante l'agostamento?",
+   "o": [
+    "Si aprono le gemme e si distendono le prime foglie",
+    "Il tralcio matura e la pianta comincia ad accumulare riserve",
+    "Il germoglio cresce molto in fretta, più che in primavera",
+    "Il tralcio perde le foglie ed entra in riposo"
+   ],
+   "a": 1,
+   "e": "L'agostamento comincia in genere in agosto e accompagna la maturazione dell'uva: il tralcio diventa pian piano legnoso e le sostanze elaborate si accantonano come riserve.",
+   "w": "1.3.2, La crescita del germoglio; L'agostamento",
+   "u": [
+    "V1.1.3.2-018",
+    "V1.1.3.2-019",
+    "V1.1.3.2-020",
+    "V1.1.3.2-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è l'acinellatura del grappolo?",
+   "o": [
+    "La crescita dell'acino per divisione e distensione delle cellule",
+    "Il cambiamento di colore dell'acino quando comincia a maturare",
+    "La trasformazione dell'ovario in acino dopo la fecondazione",
+    "La presenza di acini senza vinaccioli, verdi e immaturi"
+   ],
+   "a": 3,
+   "e": "Nasce da una fecondazione imperfetta: gli acini senza vinaccioli non si sviluppano. Per fecondare serve bel tempo, perché freddo e vento intralciano gli insetti pronubi.",
+   "w": "1.3.2, La fioritura; L'acinellatura",
+   "u": [
+    "V1.1.3.2-029",
+    "V1.1.3.2-030",
+    "V1.1.3.2-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa a ogni età del vigneto che cosa succede.",
+   "p": [
+    [
+     "Fino ai 2-3 anni",
+     "La vite sviluppa le radici ed è improduttiva"
+    ],
+    [
+     "Tra il 4° e il 7°-8° anno",
+     "La produzione comincia a crescere in quantità e qualità"
+    ],
+    [
+     "In genere fino ai 35-40 anni",
+     "Piena maturità, con la massima quantità e qualità delle uve"
+    ],
+    [
+     "Verso i 35-45 anni",
+     "Può iniziare la senescenza"
+    ]
+   ],
+   "e": "Prima la vite si prepara, poi la produzione cresce e raggiunge la piena maturità. Con la vecchiaia le quantità non sono più adeguate e il vigneto va rinnovato.",
+   "w": "1.3, Il ciclo vitale - 1.3.1, Gli anni improduttivi; La produzione comincia a crescere; La piena maturità; La senescenza",
+   "u": [
+    "V1.1.3-003",
+    "V1.1.3-004",
+    "V1.1.3.1-002",
+    "V1.1.3.1-003",
+    "V1.1.3.1-004",
+    "V1.1.3.1-011",
+    "V1.1.3.1-012",
+    "V1.1.3.1-013",
+    "V1.1.3.1-014"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa a ogni fase fenologica del ciclo annuale il suo periodo.",
+   "p": [
+    [
+     "Pianto della vite",
+     "In genere tra fine febbraio e inizio marzo"
+    ],
+    [
+     "Inizio del germogliamento",
+     "Tra metà marzo e metà aprile"
+    ],
+    [
+     "Fioritura",
+     "Tra la seconda metà di maggio e la prima metà di giugno"
+    ],
+    [
+     "Invaiatura",
+     "Tra la metà di luglio e la prima settimana di agosto"
+    ]
+   ],
+   "e": "Prima risale la linfa, poi si aprono le gemme, quindi i fiori vengono fecondati e infine l'acino cambia colore. I periodi variano con la varietà e, per il germogliamento, con la stagione.",
+   "w": "1.3, Il ciclo annuale - 1.3.2, Sottociclo vegetativo: il risveglio; Il pianto della vite; Il germogliamento; La fioritura; L'invaiatura",
+   "u": [
+    "V1.1.3-005",
+    "V1.1.3.2-002",
+    "V1.1.3.2-004",
+    "V1.1.3.2-005",
+    "V1.1.3.2-006",
+    "V1.1.3.2-027",
+    "V1.1.3.2-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la menzione «Vigna» molte DOCG italiane chiedono che il vigneto abbia almeno 7 anni di vita.",
+   "a": true,
+   "e": "È un esempio del periodo tra il 4° e il 7°-8° anno, in cui la produzione comincia a crescere in quantità e qualità.",
+   "w": "1.3.1, La produzione comincia a crescere",
+   "u": [
+    "V1.1.3.1-004",
+    "V1.1.3.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi vitigni è un po' meno fertile o più irregolare degli altri?",
+   "o": [
+    "Nebbiolo",
+    "Montepulciano",
+    "Cortese",
+    "Merlot"
+   ],
+   "a": 0,
+   "e": "Con il nebbiolo il libro cita cabernet sauvignon e picolit. Trebbiano, montepulciano, cortese e merlot hanno invece una produttività molto abbondante e costante.",
+   "w": "1.3.1, La produttività dei vitigni",
+   "u": [
+    "V1.1.3.1-009",
+    "V1.1.3.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In Europa, che valore ha la dicitura «vieilles vignes» in etichetta?",
+   "o": [
+    "Un disciplinare europeo la riserva ai vigneti con almeno 100 anni di vita",
+    "È riservata per legge alle viti a piede franco",
+    "Indica in genere viti di oltre 40 anni, ma senza una regola specifica",
+    "Certifica che il vigneto è esente dalla fillossera"
+   ],
+   "a": 2,
+   "e": "Senza una regolamentazione specifica, l'uso della dicitura resta di fatto alla libera scelta del vignaiolo. Le viti così vecchie danno meno frutti, ma di grande qualità.",
+   "w": "1.3.1, Un caso particolare: le vieilles vignes; In Europa nessuna regolamentazione specifica",
+   "u": [
+    "V1.1.3.1-016",
+    "V1.1.3.1-017",
+    "V1.1.3.1-018",
+    "V1.1.3.1-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni categoria australiana di vigneto all'età minima.",
+   "p": [
+    [
+     "Old vines",
+     "Più di 35 anni"
+    ],
+    [
+     "Survivors",
+     "Più di 70 anni"
+    ],
+    [
+     "Centenarians",
+     "Almeno 100 anni"
+    ],
+    [
+     "Ancestors",
+     "Oltre i 125 anni"
+    ]
+   ],
+   "e": "Fuori dall'Europa, come in Australia, un disciplinare divide i vigneti in quattro categorie secondo l'età.",
+   "w": "1.3.1, La classificazione fuori dall'Europa",
+   "u": [
+    "V1.1.3.1-020",
+    "V1.1.3.1-021",
+    "V1.1.3.1-022",
+    "V1.1.3.1-023",
+    "V1.1.3.1-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una vite innestata è di solito più longeva di una vite a piede franco.",
+   "a": false,
+   "e": "È il contrario: di solito vive più a lungo la vite a piede franco, che si trova nelle zone esenti dalla fillossera.",
+   "w": "1.3.1, Zone senza fillossera e piede franco",
+   "u": [
+    "V1.1.3.1-025",
+    "V1.1.3.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa fa partire il sottociclo vegetativo a fine inverno?",
+   "o": [
+    "La fine della maturazione del tralcio, che libera le riserve",
+    "La potatura, che fa uscire la linfa dai tagli",
+    "Le piogge, che riportano acqua alle radici",
+    "Le giornate più lunghe, che riscaldano via via il terreno"
+   ],
+   "a": 3,
+   "e": "Con più ore di sole il terreno si riscalda in modo progressivo e la linfa comincia a risalire lungo il tronco. Il pianto dai punti potati ne è il segno visibile.",
+   "w": "1.3.2, Sottociclo vegetativo: il risveglio; Il pianto della vite",
+   "u": [
+    "V1.1.3.2-003",
+    "V1.1.3.2-004",
+    "V1.1.3.2-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con un tempo primaverile bello e tiepido la vite cresce in modo regolare e resiste più facilmente ai parassiti.",
+   "a": true,
+   "e": "I bruschi cali di temperatura possono invece danneggiare i germogli più giovani e addirittura farli morire.",
+   "w": "1.3.2, Il tempo in primavera",
+   "u": [
+    "V1.1.3.2-009",
+    "V1.1.3.2-010",
+    "V1.1.3.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il germoglio cresce molto in fretta ad aprile e rallenta a maggio e giugno.",
+   "a": false,
+   "e": "Ad aprile, mese di solito fresco, la crescita è in genere lenta. A maggio e giugno è molto rapida, poi rallenta nei periodi più caldi e asciutti.",
+   "w": "1.3.2, La crescita del germoglio",
+   "u": [
+    "V1.1.3.2-015",
+    "V1.1.3.2-016",
+    "V1.1.3.2-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Subito dopo l'allegagione, che cosa rende possibili la divisione e la distensione delle cellule dell'acino?",
+   "o": [
+    "Gli impulsi ormonali che partono dai vinaccioli",
+    "L'accumulo di zuccheri nella polpa",
+    "Le sostanze polifenoliche accumulate nella buccia",
+    "Le riserve accantonate nel tralcio"
+   ],
+   "a": 0,
+   "e": "Grazie a questi impulsi gli acini crescono di peso e di volume, anche se restano ancora verdi e molto duri.",
+   "w": "1.3.2, L'allegagione",
+   "u": [
+    "V1.1.3.2-034",
+    "V1.1.3.2-035",
+    "V1.1.3.2-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dall'invaiatura si accumulano nella buccia sostanze polifenoliche. Che effetto e che compito hanno?",
+   "o": [
+    "Ammorbidiscono la polpa e nutrono il seme",
+    "Le danno il colore giallo o viola e proteggono acino e seme",
+    "Concentrano lo zucchero e richiamano gli insetti pronubi",
+    "Fermano la crescita dell'acino e ne riducono l'acqua"
+   ],
+   "a": 1,
+   "e": "La difesa è contro gli attacchi esterni. Intanto l'acino ingrossa solo per la distensione delle cellule, accumula acqua e concentra zucchero e sostanze estrattive.",
+   "w": "1.3.2, Che cosa succede nell'acino",
+   "u": [
+    "V1.1.3.2-039",
+    "V1.1.3.2-040",
+    "V1.1.3.2-041",
+    "V1.1.3.2-042"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia è formata da due vitigni precoci?",
+   "o": [
+    "Nebbiolo e chardonnay",
+    "Montepulciano e pinot nero",
+    "Pinot bianco e chardonnay",
+    "Nero d'Avola e cannonau"
+   ],
+   "a": 2,
+   "e": "Precoci e tardivi si distinguono per l'epoca di maturazione. Precoci sono i pinot nero, bianco e grigio e lo chardonnay; tardivi montepulciano, nero d'Avola, nebbiolo, cannonau e negro amaro.",
+   "w": "1.3.2, Vitigni precoci e tardivi",
+   "u": [
+    "V1.1.3.2-045",
+    "V1.1.3.2-046",
+    "V1.1.3.2-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni momento del sottociclo produttivo a ciò che accade.",
+   "p": [
+    [
+     "Comparsa dei primi grappolini",
+     "Inizia la differenziazione di polline e ovuli"
+    ],
+    [
+     "Fioritura",
+     "I raspi si caricano di infiorescenze e ha luogo la fecondazione"
+    ],
+    [
+     "Invaiatura",
+     "Il cambiamento di colore avvia la maturazione degli acini"
+    ],
+    [
+     "Fine della maturazione",
+     "Dipende da varietà e obiettivo enologico"
+    ]
+   ],
+   "e": "I primi grappolini compaiono tra aprile e maggio. La maturazione può concludersi tra la metà di agosto e la fine di ottobre, anche secondo il vino voluto: spumante, giovane o da invecchiamento.",
+   "w": "1.3.2, Sottociclo produttivo: i primi grappolini; La fioritura; L'invaiatura; La maturazione dei grappoli",
+   "u": [
+    "V1.1.3.2-025",
+    "V1.1.3.2-026",
+    "V1.1.3.2-028",
+    "V1.1.3.2-038",
+    "V1.1.3.2-043",
+    "V1.1.3.2-044"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "v1-c10-s4": [
+  {"k": "Distillazione e fermentazione", "da": 0, "a": 210, "etichetta": false},
+  {"k": "Acquaviti", "da": 211, "a": 297, "etichetta": false}
+ ],
+ "v1-p10-1": [
+  {"k": "Etimologia", "da": 0, "a": 104, "etichetta": false},
+  {"k": "Prime tracce", "da": 105, "a": 176, "etichetta": false},
+  {"k": "Scuola Salernitana", "da": 177, "a": 270, "etichetta": false},
+  {"k": "Arnaldo da Villanova", "da": 271, "a": 347, "etichetta": false},
+  {"k": "Sistema a colonna", "da": 348, "a": 573, "etichetta": false}
+ ],
+ "v1-p10-2": [
+  {"k": "Temperature", "da": 0, "a": 246, "etichetta": false},
+  {"k": "Altitudine e sottovuoto", "da": 247, "a": 352, "etichetta": false}
+ ],
+ "v1-p10-3": [
+  {"k": "Fasi", "da": 0, "a": 76, "etichetta": false},
+  {"k": "Frutta, cereali, patate", "da": 77, "a": 221, "etichetta": false},
+  {"k": "Lieviti", "da": 222, "a": 339, "etichetta": false},
+  {"k": "Concentrazione", "da": 340, "a": 395, "etichetta": false}
+ ],
+ "v1-p10-4-2": [
+  {"k": "Discontinua e continua", "da": 0, "a": 127, "etichetta": false},
+  {"k": "Alambicco discontinuo", "da": 128, "a": 235, "etichetta": false},
+  {"k": "Fuoco, bagnomaria, vapore", "da": 236, "a": 347, "etichetta": false},
+  {"k": "Teste, cuore, code", "da": 348, "a": 422, "etichetta": false},
+  {"k": "Confronto", "da": 423, "a": 646, "etichetta": false}
+ ],
+ "v1-p10-5": [
+  {"k": "Riduzione del grado", "da": 0, "a": 138, "etichetta": false},
+  {"k": "Alcolometro", "da": 139, "a": 252, "etichetta": false},
+  {"k": "Stabilizzazione", "da": 253, "a": 335, "etichetta": false},
+  {"k": "Aggiunte consentite", "da": 336, "a": 472, "etichetta": false},
+  {"k": "Termini", "da": 473, "a": 611, "etichetta": false},
+  {"k": "Apporto del legno", "da": 612, "a": 764, "etichetta": false}
+ ],
+ "v1-p10-6": [
+  {"k": "Naso", "da": 0, "a": 72, "etichetta": false},
+  {"k": "Esame visivo", "da": 73, "a": 295, "etichetta": false},
+  {"k": "Avvicinamento per fasi", "da": 296, "a": 544, "etichetta": false},
+  {"k": "In bocca", "da": 545, "a": 710, "etichetta": false},
+  {"k": "Temperature di servizio", "da": 711, "a": 849, "etichetta": false}
+ ],
+ "v1-p10-7": [
+  {"k": "Origine", "da": 0, "a": 161, "etichetta": false},
+  {"k": "Vino e vinacce", "da": 162, "a": 272, "etichetta": false},
+  {"k": "Vodka", "da": 273, "a": 385, "etichetta": false},
+  {"k": "Jenever", "da": 386, "a": 438, "etichetta": false},
+  {"k": "Agave e canna", "da": 439, "a": 587, "etichetta": false}
+ ],
+ "v1-p10-8-2": [
+  {"k": "Cognac", "da": 0, "a": 193, "etichetta": false},
+  {"k": "Alcol e invecchiamento", "da": 194, "a": 355, "etichetta": false},
+  {"k": "Fine Champagne", "da": 356, "a": 466, "etichetta": false},
+  {"k": "Categorie del Cognac", "da": 467, "a": 608, "etichetta": false},
+  {"k": "Armagnac", "da": 609, "a": 979, "etichetta": false},
+  {"k": "Confronto", "da": 980, "a": 1061, "etichetta": false}
+ ],
+ "v1-p10-8-4": [
+  {"k": "Brandy", "da": 0, "a": 152, "etichetta": false},
+  {"k": "Le sigle spagnole", "da": 153, "a": 286, "etichetta": true},
+  {"k": "Metodo Solera", "da": 287, "a": 444, "etichetta": false},
+  {"k": "Limite degli zuccheri", "da": 445, "a": 522, "etichetta": false},
+  {"k": "Brandy italiano", "da": 523, "a": 688, "etichetta": false},
+  {"k": "Pisco", "da": 689, "a": 850, "etichetta": false}
+ ],
+ "v1-p10-9-2": [
+  {"k": "Definizione", "da": 0, "a": 132, "etichetta": false},
+  {"k": "Vinacce", "da": 133, "a": 267, "etichetta": false},
+  {"k": "Per invecchiamento", "da": 268, "a": 413, "etichetta": true},
+  {"k": "Monovitigno, zucchero, caramello", "da": 414, "a": 660, "etichetta": false},
+  {"k": "Servizio", "da": 661, "a": 932, "etichetta": false},
+  {"k": "Acquavite d'uva", "da": 933, "a": 1240, "etichetta": false}
+ ],
+ "v1-p10-10-1": [
+  {"k": "Whisky", "da": 0, "a": 229, "etichetta": false},
+  {"k": "Grafia", "da": 230, "a": 306, "etichetta": false},
+  {"k": "Single Malt", "da": 307, "a": 521, "etichetta": false},
+  {"k": "Torba", "da": 522, "a": 667, "etichetta": false},
+  {"k": "Irish Whiskey", "da": 668, "a": 798, "etichetta": false},
+  {"k": "Bourbon e altri", "da": 799, "a": 897, "etichetta": false}
+ ],
+ "v1-p10-10-3": [
+  {"k": "Vodka", "da": 0, "a": 177, "etichetta": false},
+  {"k": "Gin", "da": 178, "a": 313, "etichetta": false},
+  {"k": "Macerazione e infusione", "da": 314, "a": 563, "etichetta": false},
+  {"k": "Compound G", "da": 564, "a": 660, "etichetta": false},
+  {"k": "London Gin", "da": 661, "a": 792, "etichetta": false},
+  {"k": "Sloe Gin", "da": 793, "a": 880, "etichetta": false}
+ ],
+ "v1-p10-11-3": [
+  {"k": "Calvados", "da": 0, "a": 402, "etichetta": false},
+  {"k": "Rum", "da": 403, "a": 575, "etichetta": false},
+  {"k": "Invecchiamento del rum", "da": 576, "a": 781, "etichetta": false},
+  {"k": "Tequila", "da": 782, "a": 1016, "etichetta": false},
+  {"k": "Mezcal", "da": 1017, "a": 1295, "etichetta": false}
+ ]
+}

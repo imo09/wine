@@ -1,0 +1,451 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Limpidezza, colore ed esame olfattivo",
+ "riga": "La Degustazione, vol. 2 - Cap. 7 Frizzanti e spumanti - Parte 2 di 3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "7.2.4",
+   "titolo": "Limpidezza",
+   "pagine": "p. 169",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Limpidezza: velato, abbastanza limpido, limpido, cristallino, brillante. Il velato può comparire nei vini con deposito fine in sospensione e va considerato un indice negativo se è dovuto a fenomeni non desiderati. Cristallino è il termine per la maggior parte di frizzanti e spumanti, bianchi e rosé; la brillantezza richiede insieme eccellente trasparenza e adeguata quantità di materia colorante."
+  },
+  {
+   "ref": "7.2.5",
+   "titolo": "Colore",
+   "pagine": "pp. 170-175",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "I termini del colore indicano la tonalità, non la tipologia. Gialli: perla, verdolino, paglierino, dorato, oro rosa. Rosa: fiore di pesco, ramato, salmone, corallo, peonia. Rossi: rosso lampone, amaranto, rubino, carminio, granato. Il dorato è positivo solo se accompagnato da vivacità cromatica; il granato è negativo nei prodotti eccessivamente evoluti."
+  },
+  {
+   "ref": "7.3",
+   "titolo": "L'esame olfattivo",
+   "pagine": "pp. 176-177",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la scala; da capire il ruolo delle bollicine.",
+   "ricordare": "L'anidride carbonica è preziosa anche nell'analisi olfattiva: le bollicine portano in superficie le molecole odorose e, collassando, ne enfatizzano la percezione. Per questo non è necessario roteare il calice. Una roteazione leggera e delicata talvolta non è negativa, soprattutto se serve a diminuire l'impatto esuberante dell'anidride carbonica di uno spumante giovane o comunque a favorire la percezione dei profumi in un vino ancora poco espresso; è normalmente da evitare con riserve o prodotti evoluti. Intensità: moderatamente intenso, intenso, molto intenso (raramente riscontrabile in queste categorie)."
+  },
+  {
+   "ref": "7.3.1",
+   "titolo": "Intensità",
+   "pagine": "pp. 176-177",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.4",
+   "titolo": "I descrittori",
+   "pagine": "pp. 178-181",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le famiglie e le scale; approfondimento il riquadro sul profumo di lievito.",
+   "ricordare": "I descrittori sono: aromatico, varietale, fruttato, floreale, vegetale, fragrante, speziato, pasticceria/panificazione, empireumatico, più altri riconoscimenti che non devono per forza appartenere a una famiglia. Fragrante si identifica solo per via nasale diretta. Il pane in lievitazione è frequente soprattutto negli spumanti rifermentati in autoclave o con brevi maturazioni sui lieviti. Complessità: moderatamente complesso, complesso, ampio; il complesso si riscontra di rado nei frizzanti, l'ampio contraddistingue i più grandi spumanti metodo classico elaborati a partire da assemblaggi particolarmente complessi. Qualità olfattiva: accettabile, buono, distinto, ottimo, eccellente. L'anidride carbonica aumenta la percezione dei profumi, ma quando è irruente tende a creare un pizzicore che disturba o maschera le sfumature, soprattutto le più delicate."
+  },
+  {
+   "ref": "7.4.1",
+   "titolo": "Complessità",
+   "pagine": "p. 180",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.4.2",
+   "titolo": "Qualità olfattiva",
+   "pagine": "pp. 180-181",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Nei vini frizzanti e spumanti la limpidezza si valuta prima dell'effervescenza.",
+   "a": false,
+   "e": "È il contrario: la parte liquida si valuta a conclusione dell'analisi dell'effervescenza. Gestualità e terminologia sono quelle della scheda base del Corso AIS.",
+   "w": "7.2.4, Dall'effervescenza al liquido",
+   "u": [
+    "V2.7.2.4-001",
+    "V2.7.2.4-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali vini può comparire il velato senza essere per forza un indice negativo?",
+   "o": [
+    "Negli spumanti bianchi serviti a bassa temperatura",
+    "Nei frizzanti rossi ricchi di materia colorante",
+    "Nei vini col fondo e negli spumanti non sboccati",
+    "Negli spumanti con numerose catenelle"
+   ],
+   "a": 2,
+   "e": "In questi vini, come nel Metodo Ancestrale, il deposito fine torna in sospensione. Il velato è negativo se dipende da fenomeni non desiderati, confermati da riscontri anomali all'olfatto o al gusto.",
+   "w": "7.2.4, Velato",
+   "u": [
+    "V2.7.2.4-003",
+    "V2.7.2.4-005",
+    "V2.7.2.4-006",
+    "V2.7.2.4-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Negli spumanti la presenza di numerose bollicine può talvolta favorire la brillantezza.",
+   "a": true,
+   "e": "Un vino brillante riflette la luce, oltre a essere lucente. Servono insieme un'eccellente trasparenza e un'adeguata quantità di materia colorante, necessaria al riverbero.",
+   "w": "7.2.4, Brillante",
+   "u": [
+    "V2.7.2.4-016",
+    "V2.7.2.4-017",
+    "V2.7.2.4-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indicano i termini del colore di frizzanti e spumanti?",
+   "o": [
+    "La tonalità che si riscontra nel vino",
+    "La tipologia, come blanc de noirs o rosé",
+    "Il metodo con cui il vino è prodotto",
+    "La quantità di zucchero nel vino"
+   ],
+   "a": 0,
+   "e": "Per questo si parla di tonalità del giallo, del rosa e del rosso, e non di vino bianco, rosé o rosso. Blanc de blancs, blanc de noirs e rosé sono invece tipologie.",
+   "w": "7.2.5, Tonalità, non tipologia",
+   "u": [
+    "V2.7.2.5-003",
+    "V2.7.2.5-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tonalità ai vini in cui si riscontra.",
+   "p": [
+    [
+     "Perla",
+     "Frizzanti e spumanti rifermentati in autoclave"
+    ],
+    [
+     "Oro rosa",
+     "Spumanti prevalentemente da vitigni a bacca nera"
+    ],
+    [
+     "Rosso lampone",
+     "Frizzanti da vitigni con ridotta dotazione colorante"
+    ],
+    [
+     "Amaranto",
+     "Rossi frizzanti molto colorati, a inizio percorso"
+    ]
+   ],
+   "e": "Il perla è un giallo tenue dovuto alla scarsa saturazione pigmentante, l'oro rosa un dorato pallido con rosa antico. Il rosso lampone è chiaro con richiami al rosa, nell'amaranto domina il viola.",
+   "w": "7.2.5, Perla; Oro rosa; Rosso lampone; Amaranto",
+   "u": [
+    "V2.7.2.5-006",
+    "V2.7.2.5-007",
+    "V2.7.2.5-008",
+    "V2.7.2.5-020",
+    "V2.7.2.5-022",
+    "V2.7.2.5-039",
+    "V2.7.2.5-040",
+    "V2.7.2.5-042",
+    "V2.7.2.5-043"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In uno spumante eccessivamente evoluto il granato è una tonalità positiva.",
+   "a": false,
+   "e": "In quel caso è negativa. Il granato è difficilmente riscontrabile in queste tipologie e, in alternativa, nasce da rare vinificazioni, come la spumantizzazione di icewine o di vini da uve scure appassite.",
+   "w": "7.2.5, Granato",
+   "u": [
+    "V2.7.2.5-049",
+    "V2.7.2.5-050"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale termine non fa parte delle cinque tonalità del giallo previste per frizzanti e spumanti?",
+   "o": [
+    "Verdolino",
+    "Perla",
+    "Oro rosa",
+    "Ambrato"
+   ],
+   "a": 3,
+   "e": "I gialli sono perla, verdolino, paglierino, dorato e oro rosa. Il verdolino ha una dominante verde e caratterizza i frizzanti giovani, il paglierino è la tonalità di molti spumanti.",
+   "w": "7.2.5, Le tonalità del giallo; Verdolino; Paglierino",
+   "u": [
+    "V2.7.2.5-006",
+    "V2.7.2.5-009",
+    "V2.7.2.5-011",
+    "V2.7.2.5-013",
+    "V2.7.2.5-014",
+    "V2.7.2.5-016",
+    "V2.7.2.5-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per cogliere i profumi di uno spumante non è necessario roteare il calice?",
+   "o": [
+    "Perché i profumi di uno spumante si colgono soltanto al palato",
+    "Perché le bollicine portano in superficie le molecole odorose",
+    "Perché la bassa temperatura blocca i profumi nel liquido",
+    "Perché la spuma trattiene i profumi fino al primo sorso"
+   ],
+   "a": 1,
+   "e": "Quando collassano, le bollicine spargono minute goccioline ricche di molecole profumate e ne enfatizzano la percezione. Agiscono al posto nostro ed evitano la dispersione del gas.",
+   "w": "7.3, Come agiscono le bollicine; Perché non serve roteare",
+   "u": [
+    "V2.7.3-003",
+    "V2.7.3-004",
+    "V2.7.3-005",
+    "V2.7.3-006",
+    "V2.7.3-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una roteazione leggera può servire a diminuire l'impatto esuberante dell'anidride carbonica di uno spumante giovane.",
+   "a": true,
+   "e": "Può anche favorire i profumi di un vino ancora poco espresso. Con le riserve e i prodotti evoluti la roteazione è invece normalmente da evitare.",
+   "w": "7.3, Quando una roteazione è ammessa; Quando evitarla",
+   "u": [
+    "V2.7.3-008",
+    "V2.7.3-009",
+    "V2.7.3-010",
+    "V2.7.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale intensità olfattiva ha la maggior parte degli spumanti rifermentati in bottiglia?",
+   "o": [
+    "Moderatamente intensa, lieve e contenuta",
+    "Molto intensa, avvertibile già da una certa distanza",
+    "Intensa, con impatto deciso, netto e pieno",
+    "Appena percepibile, anche insistendo"
+   ],
+   "a": 2,
+   "e": "Intensi sono anche i frizzanti e gli spumanti da uve aromatiche. Il moderatamente intenso riguarda vini piuttosto semplici, il molto intenso si riscontra raramente in queste categorie.",
+   "w": "7.3.1, scala dei termini",
+   "u": [
+    "V2.7.3.1-001",
+    "V2.7.3.1-002",
+    "V2.7.3.1-003",
+    "V2.7.3.1-004",
+    "V2.7.3.1-005",
+    "V2.7.3.1-007",
+    "V2.7.3.1-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il profumo di lievito, spesso insieme a una sensazione di bubble gum, è indice di vini semplici.",
+   "a": true,
+   "e": "Deriva da molecole fermentative, che di norma restano nel vino per poco tempo. Potrebbe trattarsi di vini fermi appena fermentati o di spumanti rifermentati in autoclave.",
+   "w": "7.4, Profumo di lievito: da dove viene; Profumo di lievito: che cosa indica",
+   "u": [
+    "V2.7.4-039",
+    "V2.7.4-041",
+    "V2.7.4-042",
+    "V2.7.4-043"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine di complessità ai vini che descrive più spesso.",
+   "p": [
+    [
+     "Moderatamente complesso",
+     "Frizzanti e spumanti giovani"
+    ],
+    [
+     "Complesso",
+     "Spumanti con lunghe maturazioni sui lieviti"
+    ],
+    [
+     "Ampio",
+     "I più grandi metodo classico da assemblaggi complessi"
+    ]
+   ],
+   "e": "Nel primo caso i profumi riconosciuti sono pochi, nel secondo si colgono con facilità più gruppi di descrittori. L'ampio abbraccia tutta la gamma, con una buona presenza di profumi terziari.",
+   "w": "7.4.1, scala dei termini",
+   "u": [
+    "V2.7.4.1-001",
+    "V2.7.4.1-002",
+    "V2.7.4.1-004",
+    "V2.7.4.1-006",
+    "V2.7.4.1-007",
+    "V2.7.4.1-008",
+    "V2.7.4.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale modo una CO2 irruente può penalizzare l'espressione olfattiva?",
+   "o": [
+    "Provoca un pizzicore che maschera le sfumature",
+    "Trascina via i profumi prima dell'esame olfattivo",
+    "Raffredda il vino e ne blocca gli aromi",
+    "Forma una spuma che copre il vino"
+   ],
+   "a": 0,
+   "e": "Quando si avvicina il naso al calice il pizzicore è quasi anestetizzante e disturba soprattutto i profumi più delicati. Dall'altra parte, però, il gas aumenta la percezione dei profumi.",
+   "w": "7.4.2, Il doppio effetto dell'anidride carbonica",
+   "u": [
+    "V2.7.4.2-001",
+    "V2.7.4.2-002",
+    "V2.7.4.2-003",
+    "V2.7.4.2-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tonalità del rosa a come si riconosce.",
+   "p": [
+    [
+     "Fiore di pesco",
+     "Dal bianco venato di rosa a un rosa poco più accentuato"
+    ],
+    [
+     "Ramato",
+     "Rosa tenue e sfumato d'arancio"
+    ],
+    [
+     "Corallo",
+     "Rosa scuro e profondo, con dominante rossa"
+    ],
+    [
+     "Peonia",
+     "Dal rosa pastello a uno più intenso, con presenza violacea"
+    ]
+   ],
+   "e": "La quinta tonalità è il salmone, rosa antico con più arancio, che si incontra molto raramente. Il ramato lascia presagire una certa evoluzione, il fiore di pesco un rapido consumo.",
+   "w": "7.2.5, Le tonalità del rosa; Fiore di pesco; Ramato; Salmone; Corallo; Peonia",
+   "u": [
+    "V2.7.2.5-024",
+    "V2.7.2.5-026",
+    "V2.7.2.5-027",
+    "V2.7.2.5-029",
+    "V2.7.2.5-030",
+    "V2.7.2.5-031",
+    "V2.7.2.5-032",
+    "V2.7.2.5-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un frizzante rosso è perfettamente pulito, ma ha molto colore e poca trasparenza. Quale termine si usa?",
+   "o": [
+    "Abbastanza limpido",
+    "Cristallino",
+    "Brillante",
+    "Limpido"
+   ],
+   "a": 3,
+   "e": "Il limpido è il termine dei vini puliti con ricchezza cromatica. Il cristallino richiede anche luminosità e ottima trasparenza e descrive la maggior parte dei frizzanti e spumanti bianchi e rosé.",
+   "w": "7.2.4, Limpido; Cristallino",
+   "u": [
+    "V2.7.2.4-011",
+    "V2.7.2.4-012",
+    "V2.7.2.4-013",
+    "V2.7.2.4-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando un vino si definisce aromatico?",
+   "o": [
+    "Quando i suoi profumi sono numerosi e molto intensi",
+    "Quando vi si riconoscono i profumi dell'uva, detti primari",
+    "Quando prevalgono i profumi nati con la fermentazione",
+    "Quando ricorda erbe aromatiche e note balsamiche"
+   ],
+   "a": 1,
+   "e": "Le varietà d'uva con questo carattere sono pochissime e se ne colgono indicazioni già annusando o masticando gli acini. Un esempio sono gli spumanti da moscato bianco dell'astigiano.",
+   "w": "7.4, Aromatico",
+   "u": [
+    "V2.7.4-001",
+    "V2.7.4-002",
+    "V2.7.4-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il carattere fragrante si identifica solo per via nasale diretta.",
+   "a": true,
+   "e": "Esprime la forza e la freschezza di un profumo, soprattutto di frutta fresca o di fiori freschi. Nei vini giovani può essere un carattere distintivo e di pregio.",
+   "w": "7.4, Fragrante",
+   "u": [
+    "V2.7.4-013",
+    "V2.7.4-014",
+    "V2.7.4-015",
+    "V2.7.4-016",
+    "V2.7.4-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa sono spesso dovuti i descrittori empireumatici?",
+   "o": [
+    "Al tempo che il vino trascorre in barrique",
+    "Alla rifermentazione del vino in autoclave",
+    "Alla raccolta di uve ancora poco mature",
+    "Alla presenza di un residuo zuccherino"
+   ],
+   "a": 0,
+   "e": "Evocano gli odori della combustione, come cenere, legno tostato e fumo di tabacco. Più è intensa la tostatura delle doghe, più elevata può essere la loro percezione.",
+   "w": "7.4, Empireumatico",
+   "u": [
+    "V2.7.4-027",
+    "V2.7.4-028",
+    "V2.7.4-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il richiamo al pane in lievitazione è frequente soprattutto negli spumanti con lunghe maturazioni sui lieviti.",
+   "a": false,
+   "e": "È frequente soprattutto negli spumanti rifermentati in autoclave o con brevi maturazioni sui lieviti. È un sentore semplice e netto, legato al lievito.",
+   "w": "7.4, Il legame con il lievito",
+   "u": [
+    "V2.7.4-024",
+    "V2.7.4-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino di qualità olfattiva «accettabile» presenta difetti tecnici.",
+   "a": false,
+   "e": "È tecnicamente corretto, ma scarso di espressività e senza caratteri ben definiti. La scala prosegue con buono, distinto, ottimo ed eccellente.",
+   "w": "7.4.2, scala dei termini",
+   "u": [
+    "V2.7.4.2-005",
+    "V2.7.4.2-006",
+    "V2.7.4.2-008",
+    "V2.7.4.2-009",
+    "V2.7.4.2-011"
+   ]
+  }
+ ]
+}

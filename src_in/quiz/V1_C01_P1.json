@@ -1,0 +1,421 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La Vitis vinifera e La nascita del vigneto",
+ "riga": "Il Sommelier, vol. 1 - Cap. 1 La vite - Parte 1 di 3 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "1.1",
+   "titolo": "La Vitis vinifera",
+   "pagine": "pp. 14-15",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le date e i tre parassiti americani; da capire perché la vite europea non aveva difese.",
+   "ricordare": "Dalla Vitis vinifera sbsp. sylvestris, evoluta intorno al Mediterraneo a partire dal Quaternario, la selezione ha portato alla sbsp. sativa, la «vite europea» di domesticazione mediorientale. Segnalazioni: oidio per la prima volta nel 1845 (serra londinese), peronospora per la prima volta nel 1868, fillossera già segnalata in Europa intorno al 1863-68; primi risultati della poltiglia bordolese pubblicati da Millardet nel 1885. La vite europea non ha geni di resistenza a oidio e peronospora perché si è evoluta in un ambiente diverso da quello dei patogeni. La fillossera compie il ciclo sulle foglie delle specie nordamericane e sulle radici della vite europea: la soluzione è l'innesto su piante americane resistenti all'insetto. La fillossera è ancora presente nella maggior parte delle aree viticole, ma non fa più danni. Le principali varietà coltivate sono solo una cinquantina, quelle conosciute sono migliaia, spesso presenti solo nei campi di conservazione del germoplasma viticolo."
+  },
+  {
+   "ref": "1.2",
+   "titolo": "La nascita del vigneto",
+   "pagine": "pp. 15-17",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria talea, innesto, barbatella e le due tecniche di innesto; da capire perché il piede franco è stato abbandonato.",
+   "ricordare": "La talea è un pezzo di tralcio di un anno con almeno 2 gemme e dà viti «a piede franco»; l'innesto unisce due pezzi di tralcio, uno di specie resistenti alla fillossera e uno di varietà europea con almeno una gemma. Il piede franco è stato abbandonato, salvo pochissime eccezioni in suoli esenti dalla fillossera, perché la vite europea le resiste poco. Marza: parte fuori terra, della varietà scelta; portainnesto: parte nel terreno. Al tavolo (la modalità più usata nelle regioni a inverno freddo): doppio spacco inglese o omega, barbatella un anno in vivaio, impianto a partire dall'inverno successivo all'innesto. In campo (regioni più calde): portainnesti americani innestati al secondo anno, a spacco in genere in inverno, a gemma in gennaio-febbraio o a giugno. Il tavolo dà tagli più precisi; il campo dà uno sviluppo più rapido e senza crisi di trapianto, ma con un rischio più elevato di non attecchire bene, soprattutto in inverno."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Dei tre parassiti arrivati dal Nord America nell'Ottocento, l'insetto è la peronospora.",
+   "a": false,
+   "e": "L'insetto è la fillossera. L'oidio, detto anche mal bianco della vite, è causato da un fungo; la peronospora è una malattia causata da un patogeno.",
+   "w": "1.1, La svolta dell'Ottocento; L'oidio; La peronospora; L'effetto indesiderato: la fillossera",
+   "u": [
+    "V1.1.1-015",
+    "V1.1.1-016",
+    "V1.1.1-019",
+    "V1.1.1-020",
+    "V1.1.1-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'introduzione in massa di viti americane, da incrociare con la vite europea contro peronospora e oidio, favorì la diffusione della fillossera.",
+   "a": true,
+   "e": "Le specie americane dovevano accrescere la resistenza della vite europea alle due malattie, ma il loro arrivo massiccio aiutò a diffondersi l'insetto.",
+   "w": "1.1, La prima risposta: incrociare con le viti americane; L'effetto indesiderato: la fillossera",
+   "u": [
+    "V1.1.1-023",
+    "V1.1.1-025",
+    "V1.1.1-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La talea è un pezzo di tralcio di un anno con almeno una gemma, piantato in verticale.",
+   "a": false,
+   "e": "Per la talea servono almeno 2 gemme: dalla parte inferiore escono le radici, da quella superiore un germoglio.",
+   "w": "1.2, La talea",
+   "u": [
+    "V1.1.2-014",
+    "V1.1.2-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Delle due modalità di produrre viti innestate, l'innesto al tavolo è la più usata nelle regioni calde, come il Sud Italia e le isole.",
+   "a": false,
+   "e": "È la più usata dove l'inverno è freddo, come nel Centro-Nord italiano. Nelle regioni più calde si innesta direttamente in campo.",
+   "w": "1.2, Due modi di produrre viti innestate; Prima modalità: l'innesto al tavolo; Seconda modalità: l'innesto in campo",
+   "u": [
+    "V1.1.2-023",
+    "V1.1.2-024",
+    "V1.1.2-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'innesto direttamente in campo si piantano prima i portainnesti americani, che al secondo anno vengono innestati sul posto.",
+   "a": true,
+   "e": "Il portainnesto è già ben radicato, quindi lo sviluppo è più rapido e senza crisi di trapianto. Il taglio manuale, meno perfetto, aumenta però il rischio che l'innesto non attecchisca bene.",
+   "w": "1.2, Seconda modalità: l'innesto in campo; Limiti e pregi dell'innesto in campo",
+   "u": [
+    "V1.1.2-033",
+    "V1.1.2-039",
+    "V1.1.2-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la vite europea non aveva difese contro l'oidio e la peronospora?",
+   "o": [
+    "Le glaciazioni ne avevano ridotto via via l'areale",
+    "Le tecniche di coltivazione di Greci e Romani l'avevano indebolita",
+    "Si era evoluta in un ambiente diverso dal loro e non aveva geni di resistenza",
+    "La domesticazione in Medio Oriente le aveva tolto i geni di resistenza"
+   ],
+   "a": 2,
+   "e": "Patogeni e vite europea si erano evoluti in ambienti diversi: nel suo corredo genetico mancavano i geni di resistenza, e le due malattie si propagarono in breve con danni molto gravi.",
+   "w": "1.1, Perché la vite europea era indifesa",
+   "u": [
+    "V1.1.1-021",
+    "V1.1.1-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove compie il suo ciclo di sviluppo la fillossera, rispettivamente sulle specie nordamericane e sulla vite europea?",
+   "o": [
+    "Sulle radici nelle nordamericane, sulle foglie nell'europea",
+    "Sulle foglie nelle nordamericane, sulle radici nell'europea",
+    "Sulle foglie in entrambe",
+    "Sulle radici in entrambe"
+   ],
+   "a": 1,
+   "e": "Per questo la soluzione fu innestare le varietà europee su piante americane resistenti all'insetto: ne nasce un nuovo individuo, resistente al parassita.",
+   "w": "1.1, La soluzione: l'innesto",
+   "u": [
+    "V1.1.1-032",
+    "V1.1.1-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Le varietà di vite conosciute sono migliaia. Quante sono oggi le principali varietà di V. vinifera coltivate nei vari continenti?",
+   "o": [
+    "Una decina",
+    "Circa cinquecento",
+    "Qualche migliaio",
+    "Una cinquantina"
+   ],
+   "a": 3,
+   "e": "Dopo la fillossera molte varietà non furono più moltiplicate, perché poco adatte all'innesto o meno produttive. Spesso si trovano solo nei campi di conservazione del germoplasma viticolo.",
+   "w": "1.1, Le varietà perdute e quelle rimaste",
+   "u": [
+    "V1.1.1-039",
+    "V1.1.1-040",
+    "V1.1.1-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali tipi di innesto si eseguono al tavolo, con tagli precisi che permettono un'unione precisa dei tessuti?",
+   "o": [
+    "A doppio spacco inglese o a omega",
+    "A spacco o a gemma",
+    "A margotta o a propaggine",
+    "A gemma o a omega"
+   ],
+   "a": 0,
+   "e": "La precisione dei tagli è un pregio dell'innesto al tavolo. Lo spacco e la gemma sono invece i tipi di innesto che si fanno in campo.",
+   "w": "1.2, Prima modalità: l'innesto al tavolo; Seconda modalità: l'innesto in campo; Pregi dell'innesto al tavolo",
+   "u": [
+    "V1.1.2-025",
+    "V1.1.2-034",
+    "V1.1.2-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la tecnica che dà viti a piede franco è stata abbandonata?",
+   "o": [
+    "La pianta che nasce non conserva la varietà della madre",
+    "La pianta soffre una crisi di trapianto che ne frena la crescita",
+    "La vite europea resiste poco alla fillossera",
+    "Le radici non scendono abbastanza in profondità a cercare acqua"
+   ],
+   "a": 2,
+   "e": "Le viti a piede franco si ottengono per talea. Oggi le giovani viti sono per lo più innestate su un piede resistente, salvo pochissime eccezioni in suoli esenti dalla fillossera.",
+   "w": "1.2, Il piede franco e perché è stato abbandonato; Le viti dei nuovi impianti",
+   "u": [
+    "V1.1.2-017",
+    "V1.1.2-019",
+    "V1.1.2-020",
+    "V1.1.2-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni data all'avvenimento corrispondente.",
+   "p": [
+    [
+     "1845",
+     "Oidio segnalato per la prima volta, in una serra londinese"
+    ],
+    [
+     "Intorno al 1863-68",
+     "Fillossera già segnalata in Europa"
+    ],
+    [
+     "1868",
+     "Peronospora segnalata per la prima volta"
+    ],
+    [
+     "1885",
+     "Primi risultati della poltiglia bordolese pubblicati da Millardet"
+    ]
+   ],
+   "e": "L'oidio è il primo segnalato. Fillossera e peronospora compaiono più o meno nello stesso periodo; la poltiglia bordolese arriva dopo, quando i mezzi di lotta erano pochi e poco efficaci.",
+   "w": "1.1, L'oidio; La peronospora; La prima risposta: incrociare con le viti americane; L'effetto indesiderato: la fillossera",
+   "u": [
+    "V1.1.1-017",
+    "V1.1.1-020",
+    "V1.1.1-023",
+    "V1.1.1-024",
+    "V1.1.1-027",
+    "V1.1.1-028"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine alla sua definizione.",
+   "p": [
+    [
+     "Vinacciolo",
+     "Il seme, frutto della riproduzione sessuata"
+    ],
+    [
+     "Marza",
+     "Parte fuori terra della vite innestata, che darà il frutto"
+    ],
+    [
+     "Portainnesto",
+     "Parte della vite innestata che sta nel terreno"
+    ],
+    [
+     "Barbatella",
+     "Nuovo individuo innestato al tavolo, che passa un anno in vivaio"
+    ]
+   ],
+   "e": "L'innesto unisce due pezzi di tralcio: uno di specie resistenti alla fillossera e uno, con almeno una gemma, di varietà europea. La barbatella si mette a dimora a partire dall'inverno successivo.",
+   "w": "1.2, La riproduzione per seme; L'innesto; Prima modalità: l'innesto al tavolo; Le due parti della pianta innestata",
+   "u": [
+    "V1.1.2-007",
+    "V1.1.2-016",
+    "V1.1.2-026",
+    "V1.1.2-027",
+    "V1.1.2-028",
+    "V1.1.2-029",
+    "V1.1.2-030",
+    "V1.1.2-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni tappa dell'origine della vite alla sua descrizione.",
+   "p": [
+    [
+     "Prime Vitaceae",
+     "Risalgono a circa 100 milioni di anni fa"
+    ],
+    [
+     "Grandi glaciazioni",
+     "Riducono via via l'areale delle Vitaceae"
+    ],
+    [
+     "Sottospecie sylvestris",
+     "Si evolve nell'area mediterranea, a cominciare dal Quaternario"
+    ],
+    [
+     "Sottospecie sativa",
+     "Nasce per selezione ed è chiamata «vite europea»"
+    ]
+   ],
+   "e": "Dalla sylvestris si è arrivati per selezione alla sativa, la vite da vino di oggi. Il nome «vite europea» è improprio, perché la domesticazione è mediorientale.",
+   "w": "1.1, Le origini remote; La sylvestris del Mediterraneo; Dalla sylvestris alla sativa",
+   "u": [
+    "V1.1.1-001",
+    "V1.1.1-003",
+    "V1.1.1-004",
+    "V1.1.1-005",
+    "V1.1.1-008",
+    "V1.1.1-009",
+    "V1.1.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale fascia si sono differenziate le varietà di V. vinifera, adattandosi a climi e terreni diversi?",
+   "o": [
+    "Tra il 20° e il 40° parallelo Nord",
+    "Tra il 30° e il 50° parallelo Nord",
+    "Tra il 30° e il 50° parallelo Sud",
+    "Tra il 40° e il 60° parallelo Nord"
+   ],
+   "a": 1,
+   "e": "In questa fascia dell'emisfero Nord, nel corso dei secoli, ogni varietà si è evoluta adeguandosi al clima e al terreno del luogo.",
+   "w": "1.1, L'area di diffusione e l'adattamento",
+   "u": [
+    "V1.1.1-011",
+    "V1.1.1-012"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per migliaia di anni la gestione del vigneto è rimasta quasi uguale, sul modello delle tecniche colturali di Greci e Romani.",
+   "a": true,
+   "e": "Ci furono solo minime variazioni. La viticoltura moderna nasce con la rivoluzione di metà Ottocento.",
+   "w": "1.1, Una viticoltura rimasta uguale per millenni; La svolta dell'Ottocento",
+   "u": [
+    "V1.1.1-013",
+    "V1.1.1-014",
+    "V1.1.1-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la rapida espansione della fillossera poteva segnare la fine della viticoltura europea?",
+   "o": [
+    "Danneggiava foglie e grappoli, togliendo ogni qualità all'uva da vino e da tavola",
+    "Rendeva sterile il terreno, che non si poteva più usare per nuovi vigneti",
+    "Attaccava soltanto le varietà più produttive, le uniche usate per il vino",
+    "Uccideva in breve tempo la V. vinifera, da cui derivano tutte le varietà da uva"
+   ],
+   "a": 3,
+   "e": "L'insetto danneggia gravemente l'apparato radicale e la pianta muore in breve tempo. Dalla V. vinifera vengono tutte le varietà usate per l'uva, sia da vino sia da tavola.",
+   "w": "1.1, I danni della fillossera",
+   "u": [
+    "V1.1.1-029",
+    "V1.1.1-030",
+    "V1.1.1-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale effetto dell'innesto permise di piantare una varietà anche in terreni diversi da quelli d'origine?",
+   "o": [
+    "Cambia l'adattamento della vite al suolo",
+    "Aumenta il numero di gemme della marza",
+    "Allunga la vita della pianta",
+    "Rende la vite europea resistente a oidio e peronospora"
+   ],
+   "a": 0,
+   "e": "Grazie a questo la viticoltura riprese a crescere in fretta e raggiunse tutte le aree climaticamente adatte, comprese quelle dove prima la vite non si poteva coltivare, come il Nord America.",
+   "w": "1.1, Le conseguenze dell'innesto",
+   "u": [
+    "V1.1.1-034",
+    "V1.1.1-035",
+    "V1.1.1-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Oggi la fillossera è scomparsa dalla maggior parte delle aree viticole.",
+   "a": false,
+   "e": "Vive ancora nella maggior parte delle aree viticole, anche se non fa più danni. Per questo si continua a innestare su portainnesti di origine americana.",
+   "w": "1.1, La fillossera oggi",
+   "u": [
+    "V1.1.1-037",
+    "V1.1.1-038"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni tipo di innesto alla sua descrizione.",
+   "p": [
+    [
+     "Alla maiorchina",
+     "Un cuneo con una gemma entra in un'incisione del fusto ed è fermato da una legatura"
+    ],
+    [
+     "A doppio spacco inglese",
+     "Due pezzi con taglio obliquo e fenditura si uniscono a incastro"
+    ],
+    [
+     "A spacco",
+     "In campo, in genere in inverno, con la pianta in riposo vegetativo"
+    ],
+    [
+     "A gemma",
+     "In vigneto, in gennaio-febbraio oppure a giugno"
+    ]
+   ],
+   "e": "I primi due sono i disegni del libro; il doppio spacco inglese si esegue al tavolo. Spacco e gemma sono i due tipi di innesto in campo.",
+   "w": "1.2, Seconda modalità: l'innesto in campo; I disegni del libro",
+   "u": [
+    "V1.1.2-034",
+    "V1.1.2-035",
+    "V1.1.2-036",
+    "V1.1.2-041",
+    "V1.1.2-042",
+    "V1.1.2-043",
+    "V1.1.2-044",
+    "V1.1.2-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni elemento alla funzione che svolge per la vite.",
+   "p": [
+    [
+     "Sostegno",
+     "Permette alla pianta di salire e ricevere al meglio la luce"
+    ],
+    [
+     "Radici",
+     "Ancorano la pianta e le procurano nutrimento e acqua"
+    ],
+    [
+     "Acqua",
+     "Fa da veicolo alle sostanze nutritive"
+    ],
+    [
+     "Propagazione vegetativa",
+     "Conserva nel tempo le caratteristiche di una varietà"
+    ]
+   ],
+   "e": "La vite è rampicante e la luce le serve per la fotosintesi. Dove l'acqua scarseggia le radici possono scendere fino a 5-6 metri. Chi nasce da seme può invece essere molto diverso dalla pianta madre.",
+   "w": "1.2, Una pianta che ha bisogno di sostegno; Le radici; La riproduzione per seme; La propagazione vegetativa",
+   "u": [
+    "V1.1.2-001",
+    "V1.1.2-004",
+    "V1.1.2-005",
+    "V1.1.2-006",
+    "V1.1.2-009",
+    "V1.1.2-010"
+   ]
+  }
+ ]
+}

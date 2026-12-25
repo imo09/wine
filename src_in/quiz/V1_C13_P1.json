@@ -1,0 +1,459 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "L'acqua e gli attrezzi del sommelier",
+ "riga": "Il Sommelier - Cap. 13 Il servizio - Parte 1 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "13.1",
+   "titolo": "Acqua: l'immancabile",
+   "pagine": "pp. 465-467",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da sapere a memoria le classi e il servizio.",
+   "ricordare": "L'acqua si propone come prima cosa all'arrivo dei clienti. Quattro classi secondo il residuo fisso a 180 °C: minimamente mineralizzate entro 50 mg/l, oligominerali tra 50 e 500, medio minerali tra 500 e 1500, ricche di sali minerali oltre 1500. Le più diffuse sono le oligominerali: oltre il 60% delle fonti italiane. Il pH si aggira in media intorno al 7: sotto l'acqua appare più acida, sopra più morbida e meno pungente. Le piatte dovrebbero essere servite a 8-9 °C in bicchieri dalla bocca ampia, tendente a svasare verso l'esterno; le effervescenti possono essere servite a temperatura leggermente superiore, in un bicchiere che si restringe verso l'apertura."
+  },
+  {
+   "ref": "13.2",
+   "titolo": "Gli attrezzi del sommelier",
+   "pagine": "pp. 468-477",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da sapere a memoria il calice; il resto da capire.",
+   "ricordare": "Il calice ha tre parti, bevante (la cui bocca è detta anche centellino), stelo e base di appoggio, e risponde a tre variabili: forma, dimensioni e diametro. È cristallo il vetro con almeno il 24% di ossido di piombo; nel vetro sonoro superiore l'ossido di piombo è minore o del tutto assente. Il contenuto determina la forma e la forma fa la differenza: un calice che si apre porta il rosso di una certa gioventù, ricco di acidità e struttura, sulla punta della lingua; uno più ampio, che tende a richiudersi, porta quello robusto e con forte tannicità verso il centro. I calici si maneggiano il meno possibile, si prendono solo per lo stelo e si tengono in posizione verticale, al riparo da polvere e aromi intensi. Il cavatappi a leva fu brevettato per la prima volta a Rostock nel 1882; il tastevin, simbolo della sommellerie, è ormai puramente ornamentale. Nel secchiello la bottiglia dovrebbe essere immersa fino alla spalla, o almeno fino a 3/4 della sua altezza."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina la classe di acqua al residuo fisso a 180 °C.",
+   "p": [
+    [
+     "Minimamente mineralizzata",
+     "Entro 50 mg/l"
+    ],
+    [
+     "Oligominerale",
+     "Tra 50 e 500 mg/l"
+    ],
+    [
+     "Medio minerale",
+     "Da 500 a 1500 mg/l"
+    ],
+    [
+     "Ricca di sali minerali",
+     "Oltre 1500 mg/l"
+    ]
+   ],
+   "e": "Le minimamente mineralizzate sono molto delicate e adatte anche ai neonati, le ricche di sali sono gustose e spesso considerate curative. Le più diffuse sono le oligominerali, oltre il 60% delle fonti italiane.",
+   "w": "13.1, Le quattro classi per residuo fisso",
+   "u": [
+    "V1.13.1-014",
+    "V1.13.1-015",
+    "V1.13.1-016",
+    "V1.13.1-017",
+    "V1.13.1-018",
+    "V1.13.1-019",
+    "V1.13.1-020",
+    "V1.13.1-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il magnesio disciolto dà all'acqua note amaricanti.",
+   "a": true,
+   "e": "Il sapore dipende anche da quali minerali sono presenti, non solo dal residuo fisso. I carbonati di calcio danno invece sensazioni più morbide e dolci.",
+   "w": "13.1, I minerali e il sapore",
+   "u": [
+    "V1.13.1-022",
+    "V1.13.1-023",
+    "V1.13.1-024",
+    "V1.13.1-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che temperatura e in che bicchiere si dovrebbe servire l'acqua piatta?",
+   "o": [
+    "4-5 °C, bicchiere che si restringe verso l'apertura",
+    "8-9 °C, bicchiere a bocca ampia che tende a svasare",
+    "12-14 °C, calice stretto dallo stelo lungo",
+    "Temperatura ambiente, bicchiere alto e cilindrico"
+   ],
+   "a": 1,
+   "e": "La bocca ampia fa assaporare tutte le delicate percezioni saline. Il bicchiere dell'acqua è spesso senza stelo, perché si presuppone che non si faccia roteare e che resti in mano il minimo indispensabile.",
+   "w": "13.1, Temperatura e bicchieri; Con o senza stelo",
+   "u": [
+    "V1.13.1-038",
+    "V1.13.1-039",
+    "V1.13.1-040",
+    "V1.13.1-043",
+    "V1.13.1-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'effervescenza dell'acqua attenua la sensazione di acidità.",
+   "a": false,
+   "e": "La rafforza: dalla CO2 disciolta si forma acido carbonico, che rinforza l'effetto pungente.",
+   "w": "13.1, L'effetto dell'effervescenza",
+   "u": [
+    "V1.13.1-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto ossido di piombo deve contenere almeno un vetro per chiamarsi cristallo?",
+   "o": [
+    "5%",
+    "12%",
+    "40%",
+    "24%"
+   ],
+   "a": 3,
+   "e": "L'ossido di piombo dà al vetro straordinaria trasparenza, requisito richiesto a ogni calice per l'esame visivo, ma lo rende fragile. Il vetro sonoro superiore ne ha meno o non ne ha affatto: ha brillantezza del tutto simile, peso più contenuto e maggiore resistenza agli urti.",
+   "w": "13.2.1, Il cristallo; Il vetro sonoro superiore; Il materiale",
+   "u": [
+    "V1.13.2.1-009",
+    "V1.13.2.1-010",
+    "V1.13.2.1-011",
+    "V1.13.2.1-012",
+    "V1.13.2.1-013",
+    "V1.13.2.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo stelo del calice serve a tenere lontano dal bevante il palmo della mano.",
+   "a": true,
+   "e": "Così la mano non interferisce con la temperatura del vino e non porta aromi estranei. Le altre due parti del calice sono il bevante e la base di appoggio.",
+   "w": "13.2.1, Le tre parti",
+   "u": [
+    "V1.13.2.1-015",
+    "V1.13.2.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si chiama la bocca del bevante?",
+   "o": [
+    "Centellino",
+    "Cercine",
+    "Baga",
+    "Spalla"
+   ],
+   "a": 0,
+   "e": "Il centellino può richiudersi come un bocciolo di tulipano oppure aprirsi come un fiore che sboccia.",
+   "w": "13.2.1, Le tre parti; L'apertura del centellino",
+   "u": [
+    "V1.13.2.1-017",
+    "V1.13.2.1-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un calice troppo ampio è inutile per un vino dal limitato corredo aromatico?",
+   "o": [
+    "Il vino si scalda oltre la sua temperatura",
+    "I tannini diventano più astringenti",
+    "Le sue poche molecole aromatiche svaniscono in pochi istanti",
+    "Le note più dolci e fruttate coprono la sua naturale acidità"
+   ],
+   "a": 2,
+   "e": "Agitando il vino si liberano i composti volatili, e una superficie ampia ne fa liberare di più. Se il vino ne ha pochi, si disperdono subito e non desta più interesse.",
+   "w": "13.2.1, Superficie e profumi",
+   "u": [
+    "V1.13.2.1-025",
+    "V1.13.2.1-026",
+    "V1.13.2.1-027"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la forma del calice al vino a cui è destinato.",
+   "p": [
+    [
+     "Flûte dalle forme affusolate e allungate",
+     "Spumanti Charmat o Martinotti"
+    ],
+    [
+     "Leggermente svasato o quasi cilindrico",
+     "Bianchi giovani e ricchi di aromi, o con notevole acidità"
+    ],
+    [
+     "Più ampio, tende a richiudersi",
+     "Rossi robusti e con forte tannicità"
+    ],
+    [
+     "Più minuto",
+     "Vini dolci passiti o liquorosi"
+    ]
+   ],
+   "e": "Il flûte fa partire l'effervescenza da un unico punto; il calice quasi cilindrico porta sulla punta della lingua le note dolci e fruttate. Quello ampio fa convergere il vino verso il centro della lingua per equilibrare tannini, frutto e freschezza.",
+   "w": "13.2.1, Sette esempi di calice; La figura del libro",
+   "u": [
+    "V1.13.2.1-040",
+    "V1.13.2.1-041",
+    "V1.13.2.1-042",
+    "V1.13.2.1-045",
+    "V1.13.2.1-046",
+    "V1.13.2.1-050",
+    "V1.13.2.1-051",
+    "V1.13.2.1-052",
+    "V1.13.2.1-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da un'idea di chi nasce il cavatappi a leva, brevettato per la prima volta a Rostock nel 1882?",
+   "o": [
+    "Raymond Dumay",
+    "Karl F.A. Wienke",
+    "Anthelme Brillat-Savarin",
+    "Giovanni Della Casa"
+   ],
+   "a": 1,
+   "e": "In inglese è il Waiter's o Butler's Friend: si ripiegava con facilità e, lungo appena 11,5 cm, stava in tasca. Da allora è rimasto pressoché identico, anche se oggi i più gettonati sono quelli a doppia leva, con un doppio punto di appoggio.",
+   "w": "13.2.2, Il cavatappi a leva; Il cavatappi oggi",
+   "u": [
+    "V1.13.2.2-009",
+    "V1.13.2.2-010",
+    "V1.13.2.2-011",
+    "V1.13.2.2-013",
+    "V1.13.2.2-014",
+    "V1.13.2.2-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Oggi il tastevin ha un uso puramente ornamentale, perché la sua forma molto aperta non riesce a concentrare gli aromi.",
+   "a": true,
+   "e": "È il simbolo della sommellerie e risale all'inizio del XVI secolo. Nervature, bolla di livello, perle in rilievo e parti concave servivano ciascuna a valorizzare una componente del vino.",
+   "w": "13.2.2, Il tastevin",
+   "u": [
+    "V1.13.2.2-017",
+    "V1.13.2.2-018",
+    "V1.13.2.2-020",
+    "V1.13.2.2-021",
+    "V1.13.2.2-022",
+    "V1.13.2.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale strumento è molto utile per i tappi indeboliti dal tempo?",
+   "o": [
+    "Il cavatappi a scatto",
+    "La pinza per spumanti",
+    "Il drop stop",
+    "L'estrattore a lame"
+   ],
+   "a": 3,
+   "e": "Le due lame si infilano tra sughero e vetro e si spingono verso il basso, poi la rotazione stacca il tappo. Il verme di un cavatappi tradizionale tenderebbe a romperlo.",
+   "w": "13.2.2, L'estrattore",
+   "u": [
+    "V1.13.2.2-025",
+    "V1.13.2.2-026",
+    "V1.13.2.2-027",
+    "V1.13.2.2-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel secchiello la bottiglia dovrebbe stare immersa fino alla spalla, o almeno fino a 3/4 della sua altezza.",
+   "a": true,
+   "e": "Solo così il contenuto si raffredda in maniera adeguata. Il secchiello si riempie a metà di acqua, si immerge la bottiglia e si aggiunge ghiaccio fino a pochi centimetri dall'orlo.",
+   "w": "13.2.2, Il secchiello con acqua e ghiaccio",
+   "u": [
+    "V1.13.2.2-047",
+    "V1.13.2.2-048"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sulle acque minerali naturali è corretta?",
+   "o": [
+    "La composizione cambia sensibilmente da un anno all'altro",
+    "L'unico intervento ammesso è l'eventuale aggiunta di anidride carbonica",
+    "Possono essere imbottigliate anche in stabilimenti lontani dalla sorgente",
+    "Diventano batteriologicamente pure solo dopo il trattamento"
+   ],
+   "a": 1,
+   "e": "Per legge hanno origine da una falda o da un giacimento sotterraneo, dopo un processo di formazione lento e lungo, e sono pure all'origine. Composizione e caratteristiche restano costanti e si imbottigliano in prossimità della sorgente.",
+   "w": "13.1, La definizione di legge; Purezza e costanza; Come nasce un'acqua minerale",
+   "u": [
+    "V1.13.1-008",
+    "V1.13.1-009",
+    "V1.13.1-010",
+    "V1.13.1-011",
+    "V1.13.1-012",
+    "V1.13.1-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni acqua alla sua caratteristica.",
+   "p": [
+    [
+     "Con pH inferiore a 7",
+     "Appare più acida"
+    ],
+    [
+     "Con pH superiore a 7",
+     "Sembra più morbida e meno pungente"
+    ],
+    [
+     "Effervescente naturale",
+     "Ha già una moderata CO2 quando sgorga"
+    ],
+    [
+     "Addizionata",
+     "Riceve il gas prima dell'imbottigliamento"
+    ]
+   ],
+   "e": "Il pH medio è intorno a 7, valore neutro, e da esso dipende la percezione di acidità e salinità. Le acque piatte, dette «naturali» sulle bottiglie, hanno anidride carbonica solo in tracce.",
+   "w": "13.1, Il pH; Piatte ed effervescenti",
+   "u": [
+    "V1.13.1-026",
+    "V1.13.1-027",
+    "V1.13.1-028",
+    "V1.13.1-029",
+    "V1.13.1-031",
+    "V1.13.1-032",
+    "V1.13.1-033",
+    "V1.13.1-034",
+    "V1.13.1-035"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni caratteristica del calice all'effetto che produce.",
+   "p": [
+    [
+     "Bordo sottile",
+     "Riduce la sensazione di contatto con il vetro"
+    ],
+    [
+     "Tipo di apertura del centellino",
+     "Può anticipare o ritardare una certa sensazione"
+    ],
+    [
+     "Forma che agevola l'afflusso sulla lingua",
+     "Guida il primo contatto, da cui dipende l'impressione generale"
+    ],
+    [
+     "Due forme diverse per lo stesso vino",
+     "Danno differenze sensoriali minime o talvolta significative"
+    ]
+   ],
+   "e": "I calici rispondono a tre variabili: forma, dimensioni e diametro. Per questo il contenuto determina la forma e la forma fa la differenza.",
+   "w": "13.2.1, Il bordo; L'apertura del centellino; Il primo contatto con la lingua; Tre variabili e due principi",
+   "u": [
+    "V1.13.2.1-018",
+    "V1.13.2.1-019",
+    "V1.13.2.1-020",
+    "V1.13.2.1-023",
+    "V1.13.2.1-024",
+    "V1.13.2.1-028",
+    "V1.13.2.1-029",
+    "V1.13.2.1-031",
+    "V1.13.2.1-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale comportamento è corretto per la cura dei calici in casa?",
+   "o": [
+    "Acqua molto calda, detergente neutro, due panni per asciugare",
+    "Acqua tiepida, detergente profumato, asciugatura all'aria",
+    "Lavaggio con poco risciacquo, un solo strofinaccio di spugna",
+    "Asciugatura tenendo saldo il calice per la base, poi capovolto"
+   ],
+   "a": 0,
+   "e": "Si usano due panni in lino o in tessuti tecnici, uno per mano, e gli steli lunghi non si tengono per la base perché potrebbero spezzarsi. I calici si conservano in verticale, lontano da polvere e aromi intensi, e si prendono solo per lo stelo.",
+   "w": "13.2.1, Lavaggio e cura dei calici; Il lavaggio in casa; Conservarli e maneggiarli",
+   "u": [
+    "V1.13.2.1-064",
+    "V1.13.2.1-071",
+    "V1.13.2.1-072",
+    "V1.13.2.1-073",
+    "V1.13.2.1-074",
+    "V1.13.2.1-075",
+    "V1.13.2.1-076"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo strumento alla sua funzione.",
+   "p": [
+    [
+     "Drop stop",
+     "Taglia il flusso del vino ed evita il gocciolamento"
+    ],
+    [
+     "Imbuto per decantazione",
+     "Blocca i sedimenti con un filtro interno"
+    ],
+    [
+     "Cestello portabottiglie",
+     "Tiene la bottiglia in posizione simile a quella di cantina"
+    ],
+    [
+     "Spirale con manico",
+     "Tiene il tappo mentre si inserisce anche l'estrattore a lame"
+    ]
+   ],
+   "e": "Il cestello di tipo chiuso blocca la bottiglia durante il servizio; quello aperto permette di estrarla in qualsiasi istante senza smuovere troppo i sedimenti.",
+   "w": "13.2.2, I drop stop; L'imbuto per decantazione; Il cestello portabottiglie; La spirale con manico",
+   "u": [
+    "V1.13.2.2-029",
+    "V1.13.2.2-030",
+    "V1.13.2.2-062",
+    "V1.13.2.2-063",
+    "V1.13.2.2-064",
+    "V1.13.2.2-065",
+    "V1.13.2.2-066",
+    "V1.13.2.2-067",
+    "V1.13.2.2-068",
+    "V1.13.2.2-071",
+    "V1.13.2.2-072"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La pinza per gli spumanti e il termometro fanno parte della routine quotidiana del sommelier.",
+   "a": false,
+   "e": "Fanno parte della routine il cavatappi professionale, che con il tempo diventa una naturale estensione del corpo, e i frangini, con cui si asciugano le gocce. Pinza, termometro, caraffe e decanter entrano in gioco secondo la bottiglia o la pratica di servizio.",
+   "w": "13.2, Indispensabili e occasionali - 13.2.2, Il cavatappi",
+   "u": [
+    "V1.13.2-001",
+    "V1.13.2-002",
+    "V1.13.2-003",
+    "V1.13.2.2-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è considerato il progenitore del cavatappi?",
+   "o": [
+    "Il tastevin",
+    "La pinza per spumanti",
+    "Il cavapallottole",
+    "Il Port tongs"
+   ],
+   "a": 2,
+   "e": "Aveva un'elica montata su un manico e toglieva le pallottole inceppate nelle canne di pistole e fucili. I primi brevetti del cavatappi sono del 1795 in Inghilterra e del 1802 in Francia; i primi modelli erano detti «a scatto».",
+   "w": "13.2.2, Le origini",
+   "u": [
+    "V1.13.2.2-003",
+    "V1.13.2.2-004",
+    "V1.13.2.2-005",
+    "V1.13.2.2-006",
+    "V1.13.2.2-007",
+    "V1.13.2.2-008"
+   ]
+  }
+ ]
+}

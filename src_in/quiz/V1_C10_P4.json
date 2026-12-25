@@ -1,0 +1,395 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Brandy, Pisco, grappa e acquavite d'uva",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 4 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "10.8",
+   "titolo": "Distillati di vino",
+   "pagine": "pp. 341-357",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria Cognac e Armagnac; il resto da capire.",
+   "ricordare": "Brandy è la dizione generica del distillato di vino; in Spagna ha due IG, Jerez e Penedès, e nessun disciplinare, spagnolo o italiano, limita i vitigni. Le sigle spagnole: Reserva, invecchiamento medio superiore a 1 anno; Gran Reserva, superiore a 3 anni; Extra Or, superiore ai 5 anni. Nel metodo Solera, usato per alcuni brandy spagnoli, il distillato entra nella sobretala, in alto, scende per le criadera e si preleva dalla solera, a terra. Il limite degli zuccheri è di 35 g/l a Jerez, 20 g/l nel Penedès e in Italia. Il brandy italiano è stato sancito dal punto di vista legislativo solo nel 1951 e può venire anche solo da distillazione continua, con un massimo del 94,8% in alcol. Il Pisco, prodotto in Perù e in Cile, nasce dal vino o dal mosto verde; quello peruviano è soltanto da distillazione discontinua, quello cileno anche in colonna."
+  },
+  {
+   "ref": "10.9",
+   "titolo": "Distillati di origine vitivinicola: dalle vinacce e dall'uva",
+   "pagine": "pp. 358-362",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La grappa è un distillato di vinacce da uve prodotte e vinificate in Italia, e si può distillare solo in Italia e nel Canton Ticino. Le vinacce sono vergini (vinificazione in bianco), semifermentate o semivergini (come in rosato), fermentate (vinificazioni in rosso). Per invecchiamento: giovane o bianca, di solito 3-6 mesi in acciaio; vecchia o invecchiata, minimo 12 mesi in legno; stravecchia, minimo 18 mesi. È monovitigno con almeno l'85% del vitigno nominato; lo zucchero invertito o saccarosio ha un massimo di 20 g/l, mentre il 2% in volume di caramello o altre sostanze autorizzate vale solo per grappe con invecchiamento dichiarato di almeno 1 anno. Si serve nel calice a tulipano stretto: più è giovane, più bassa può essere la temperatura, comunque non inferiore agli 8-10 °C per un prodotto di buona qualità; si arriva a 16-18 °C per grappe molto evolute, da distillazione attenta e destinata a prodotti di alta gamma. L'acquavite d'uva sta esattamente a metà tra brandy e grappa: viene da mosti fermentati o parzialmente fermentati, con il concorso della buccia degli acini. Il d.m. 20 ottobre 1984 parla di mosto fermentato di uve fresche in presenza delle parti solide dei grappoli e la classifica nei distillati di frutta."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quali sono le due Indicazioni Geografiche del brandy spagnolo?",
+   "o": [
+    "Jerez e Rioja",
+    "Jerez e Penedès",
+    "Penedès e Cava",
+    "Montilla e Málaga"
+   ],
+   "a": 1,
+   "e": "Jerez è la più conosciuta e blasonata. Il Penedès, meno noto, è considerato il precursore dei distillati di vino in Spagna e risale ad Arnaldo da Villanova.",
+   "w": "10.8.3, Le due IG spagnole; Le origini nel Penedès",
+   "u": [
+    "V1.10.8.3-004",
+    "V1.10.8.3-005",
+    "V1.10.8.3-010",
+    "V1.10.8.3-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la parte della piramide di botti del metodo Solera al suo ruolo.",
+   "p": [
+    [
+     "Solera",
+     "Fila a terra, da cui si preleva per imbottigliare"
+    ],
+    [
+     "Criadera",
+     "Fila intermedia, che riceve dalla fila sopra"
+    ],
+    [
+     "Sobretala",
+     "Fila in cima, dove entra il distillato"
+    ]
+   ],
+   "e": "Il distillato scende di fila in fila in un moto perpetuo, che colma di continuo quanto si preleva. Il risultato è un blend di distillazioni di anni diversi.",
+   "w": "10.8.3, Il metodo Solera; La piramide di botti; Come si muove il distillato",
+   "u": [
+    "V1.10.8.3-031",
+    "V1.10.8.3-033",
+    "V1.10.8.3-034",
+    "V1.10.8.3-036",
+    "V1.10.8.3-037",
+    "V1.10.8.3-038",
+    "V1.10.8.3-040"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il brandy italiano è stato sancito sul piano legislativo solo nel 1951.",
+   "a": true,
+   "e": "In contemporanea si attuava il patto di tutela del Cognac e scompariva il «Cognac Italiano». Divennero di prassi nomi come «Vecchia Romagna» e «Stravecchio».",
+   "w": "10.8.3, Il 1951; I nomi diventati di prassi",
+   "u": [
+    "V1.10.8.3-051",
+    "V1.10.8.3-052",
+    "V1.10.8.3-053",
+    "V1.10.8.3-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa serve per indicare il periodo preciso di affinamento di un brandy italiano?",
+   "o": [
+    "Distillarlo soltanto in colonna",
+    "Edulcorarlo con almeno 20 g/l di zucchero",
+    "Usare solo botti nuove del Limousin",
+    "Invecchiarlo solo in magazzini daziali"
+   ],
+   "a": 3,
+   "e": "Sono locali interdetti a chiunque, titolare compreso, sotto il controllo dell'Intendenza di Finanza. Nessuna norma obbliga però a riportare l'invecchiamento in etichetta.",
+   "w": "10.8.3, I magazzini daziali; L'invecchiamento in etichetta",
+   "u": [
+    "V1.10.8.3-065",
+    "V1.10.8.3-067",
+    "V1.10.8.3-068"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il calice di un'acquavite di vino si può scaldare artificialmente per liberare gli aromi.",
+   "a": false,
+   "e": "È una pratica da bandire: alcol e aromi evaporano in pochi secondi e la complessità si perde. Basta il calice balloon a stelo corto, con il bevante sul palmo della mano.",
+   "w": "10.8.3, La degustazione; Il riscaldamento artificiale e violento",
+   "u": [
+    "V1.10.8.3-072",
+    "V1.10.8.3-073",
+    "V1.10.8.3-075",
+    "V1.10.8.3-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si distilla il Pisco peruviano?",
+   "o": [
+    "Solo in discontinuo, in genere in una fase",
+    "Solo in colonna, fino al 94,8%",
+    "Sempre in due fasi, come il Cognac",
+    "In colonna o in discontinuo, a scelta del produttore"
+   ],
+   "a": 0,
+   "e": "L'alcol è tra i più bassi, circa il 48-50%, e non si può aggiungere acqua distillata. In Cile è ammessa anche la colonna.",
+   "w": "10.8.4, Il Pisco peruviano; Il Pisco cileno",
+   "u": [
+    "V1.10.8.4-017",
+    "V1.10.8.4-020",
+    "V1.10.8.4-022",
+    "V1.10.8.4-023",
+    "V1.10.8.4-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Pisco acholado viene da un solo vitigno.",
+   "a": false,
+   "e": "L'acholado nasce da un blend di vitigni, aromatici e non. A venire da un solo vitigno, riportato in etichetta, è il puro.",
+   "w": "10.8.4, La classificazione",
+   "u": [
+    "V1.10.8.4-024",
+    "V1.10.8.4-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è la grappa?",
+   "o": [
+    "Il distillato di mosto fermentato con le bucce",
+    "Il distillato di vinacce da uve di qualsiasi paese dell'Unione Europea",
+    "Il distillato di vinacce da uve prodotte e vinificate in Italia",
+    "Il distillato di vino invecchiato in Italia"
+   ],
+   "a": 2,
+   "e": "La distillazione può avvenire solo in Italia e nel Canton Ticino. Di grappa si parla solo dalla fine dell'Ottocento, in Francia il distillato analogo si chiama Marc.",
+   "w": "10.9.1, Che cos'è; La grappa oggi; Quando nasce il nome",
+   "u": [
+    "V1.10.9.1-012",
+    "V1.10.9.1-001",
+    "V1.10.9.1-002",
+    "V1.10.9.1-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di vinacce alla sua origine.",
+   "p": [
+    [
+     "Vergini",
+     "Vinificazione in bianco, ancora da far fermentare"
+    ],
+    [
+     "Semifermentate",
+     "Fermentazione in parte avviata, come nei rosati"
+    ],
+    [
+     "Fermentate",
+     "Vinificazione in rosso, dopo fermentazione e spremitura"
+    ]
+   ],
+   "e": "Le semifermentate sono rare, perché si producono pochi rosati. Le vergini mantengono integri molti aromi varietali, ma danno pochissimo alcol.",
+   "w": "10.9.1, Le vinacce da vinificazione in bianco; I tre tipi di vinacce",
+   "u": [
+    "V1.10.9.1-025",
+    "V1.10.9.1-026",
+    "V1.10.9.1-027",
+    "V1.10.9.1-028",
+    "V1.10.9.1-029",
+    "V1.10.9.1-030",
+    "V1.10.9.1-031",
+    "V1.10.9.1-032",
+    "V1.10.9.1-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La grappa distillata in colonna arriva di solito all'86% di alcol.",
+   "a": true,
+   "e": "È il livello della distillazione continua. Le discontinue, più rare, arrivano al 70-72%.",
+   "w": "10.9.1, Le tecniche di distillazione",
+   "u": [
+    "V1.10.9.1-037",
+    "V1.10.9.1-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è l'invecchiamento minimo di una grappa stravecchia?",
+   "o": [
+    "6 mesi",
+    "18 mesi",
+    "12 mesi",
+    "24 mesi"
+   ],
+   "a": 1,
+   "e": "Per la vecchia o invecchiata bastano 12 mesi in legno. La giovane sta di solito 3-6 mesi in acciaio.",
+   "w": "10.9.1, La classificazione per invecchiamento",
+   "u": [
+    "V1.10.9.1-044",
+    "V1.10.9.1-050",
+    "V1.10.9.1-051"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In una grappa monovitigno almeno l'85% del prodotto di base viene dal vitigno nominato.",
+   "a": true,
+   "e": "La soglia dell'85% vale anche per l'acquavite d'uva, se in etichetta si dichiara il monovitigno.",
+   "w": "10.9.1, La classificazione per prodotto o luogo - 10.9.2, I due limiti dell'85%",
+   "u": [
+    "V1.10.9.1-055",
+    "V1.10.9.2-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è l'acquavite d'uva?",
+   "o": [
+    "Una grappa resa più morbida con l'aggiunta di zucchero",
+    "Il distillato di vino non invecchiato",
+    "Il distillato di sole vinacce vergini",
+    "Il distillato di mosto fermentato con le parti solide"
+   ],
+   "a": 3,
+   "e": "Così la definisce il d.m. 20 ottobre 1984, che la classifica nei distillati di frutta. Sta esattamente a metà tra brandy e grappa.",
+   "w": "10.9.2, La norma; A metà tra brandy e grappa",
+   "u": [
+    "V1.10.9.2-001",
+    "V1.10.9.2-004",
+    "V1.10.9.2-016",
+    "V1.10.9.2-017",
+    "V1.10.9.2-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sigla del brandy spagnolo all'invecchiamento.",
+   "p": [
+    [
+     "Reserva",
+     "Medio, superiore a 1 anno"
+    ],
+    [
+     "Gran Reserva",
+     "Superiore a 3 anni"
+    ],
+    [
+     "Extra Or",
+     "Superiore ai 5 anni"
+    ]
+   ],
+   "e": "Per alcuni di questi brandy vige il metodo continuo, o Solera, che fonde distillazioni di anni diversi. Nel brandy italiano nessuna norma obbliga a dichiarare l'invecchiamento in etichetta.",
+   "w": "10.8.3, Le sigle dell'invecchiamento; Il metodo Solera; L'invecchiamento in etichetta",
+   "u": [
+    "V1.10.8.3-026",
+    "V1.10.8.3-027",
+    "V1.10.8.3-028",
+    "V1.10.8.3-029",
+    "V1.10.8.3-031",
+    "V1.10.8.3-065"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il brandy ai vitigni usati o ritenuti adatti.",
+   "p": [
+    [
+     "Jerez",
+     "Soprattutto airén, a volte palomino"
+    ],
+    [
+     "Penedès",
+     "Xarel-lo, maccabeo e parellada"
+    ],
+    [
+     "Italia",
+     "Trebbiani, sull'esempio del Cognac"
+    ]
+   ],
+   "e": "Sono scelte dei produttori: i disciplinari non pongono limiti ai vitigni. Quelli del Penedès sono gli stessi del Cava.",
+   "w": "10.8.3, I vitigni nel disciplinare; I vitigni di Jerez; I vitigni del Penedès; I vitigni in Italia",
+   "u": [
+    "V1.10.8.3-014",
+    "V1.10.8.3-017",
+    "V1.10.8.3-018",
+    "V1.10.8.3-021",
+    "V1.10.8.3-022",
+    "V1.10.8.3-049",
+    "V1.10.8.3-050"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il limite di zuccheri aggiunti per il brandy di Jerez?",
+   "o": [
+    "15 g/l",
+    "20 g/l",
+    "35 g/l",
+    "100 g/l"
+   ],
+   "a": 2,
+   "e": "Per il brandy del Penedès e per quello italiano il limite è più basso, 20 g/l. Il caramello è consentito sia a Jerez sia in Italia.",
+   "w": "10.8.3, Caramello e zuccheri in Spagna; Caramello e zuccheri in Italia",
+   "u": [
+    "V1.10.8.3-041",
+    "V1.10.8.3-042",
+    "V1.10.8.3-043",
+    "V1.10.8.3-063",
+    "V1.10.8.3-064"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quali grappe si può usare il caramello, fino al 2% in volume?",
+   "o": [
+    "In quelle con almeno 1 anno di invecchiamento dichiarato",
+    "In quelle giovani, tenute solo in acciaio per un periodo di 3-6 mesi",
+    "In tutte, senza distinzione di invecchiamento",
+    "Solo in quelle da vitigni aromatici"
+   ],
+   "a": 0,
+   "e": "Per lo zucchero invertito o saccarosio il massimo è invece di 20 g/l. Sono correzioni consentite dopo gli invecchiamenti e la riduzione del grado.",
+   "w": "10.9.1, Colore e zuccheri",
+   "u": [
+    "V1.10.9.1-057",
+    "V1.10.9.1-058",
+    "V1.10.9.1-059"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Come il Cognac, il brandy italiano deve venire da distillazione discontinua.",
+   "a": false,
+   "e": "Può venire anche solo da distillazione continua, con un massimo del 94,8% di alcol. Il Cognac ammette il solo discontinuo, in Spagna è sottinteso almeno il 50%.",
+   "w": "10.8.3, La distillazione del brandy italiano",
+   "u": [
+    "V1.10.8.3-058",
+    "V1.10.8.3-059",
+    "V1.10.8.3-060",
+    "V1.10.8.3-061",
+    "V1.10.8.3-062"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Pisco si può ottenere anche da un mosto in cui la fermentazione non è stata conclusa.",
+   "a": true,
+   "e": "È il mosto verde, ancora ricco di sostanze aromatiche e zuccherine. Il puro è invece un vino con l'alcol tutto svolto.",
+   "w": "10.8.4, Dal vino o dal mosto verde; La classificazione",
+   "u": [
+    "V1.10.8.4-010",
+    "V1.10.8.4-011",
+    "V1.10.8.4-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Più la grappa è giovane, più alta deve essere la temperatura di servizio.",
+   "a": false,
+   "e": "Può essere più bassa, comunque non sotto gli 8-10 °C per un prodotto di buona qualità. A 16-18 °C si arriva con le grappe molto evolute.",
+   "w": "10.9.1, La temperatura di servizio",
+   "u": [
+    "V1.10.9.1-063",
+    "V1.10.9.1-064"
+   ]
+  }
+ ]
+}

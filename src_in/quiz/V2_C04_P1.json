@@ -1,0 +1,424 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "L'apparato gustativo, dolcezza e alcolicità",
+ "riga": "La Degustazione, vol. 2 - Cap. 4 Il gusto - Parte 1 di 4 - Lezione L07 Gusto",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: l'apparato gustativo",
+   "pagine": "pp. 99-100",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "approfondimento; da capire i tempi di latenza.",
+   "ricordare": "Fungiformi, foliate e circumvallate (o caliciformi) sono responsabili delle percezioni saporifere; le filiformi, le più diffuse, sono prive di recettori gustativi e amplificano gli stimoli tattili. I gusti si percepiscono sull'intera lingua, con zone di diversa sensibilità. Tempi di latenza: dolce 1 secondo circa, acido e sapido 2, amaro 3. Percorso dello stimolo: molecola saporifera, microvilli, stimolo biochimico, segnale elettrico, corteccia cerebrale."
+  },
+  {
+   "ref": "4.1",
+   "titolo": "L'esame gusto-olfattivo",
+   "pagine": "pp. 101-103",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Percezioni gustative citate per il vino dal punto di vista didattico: dolce, acido, salato, amaro; a queste si aggiungono quelle aromatiche (via retronasale) e tattili, e l'insieme è il sapore o flavour. Morbidezze: eventuale dolcezza, percezione pseudocalorica, avvolgenza o rotondità; durezze: acidità, astringenza, salato, pizzicore, amaro. Le componenti dello stesso gruppo si rafforzano, quelle di gruppi opposti si mascherano. Temperature di servizio piuttosto basse rafforzano le componenti «aggressive», temperature più elevate mettono in evidenza le morbidezze; solo l'acidità non cambia, ma le eventuali parti morbide possono mascherarla. Tra gli assaggi di vini dotati di astringenza servono pause di qualche minuto. Quantità ottimale: 10-12 ml, circa un cucchiaio da tavola."
+  },
+  {
+   "ref": "4.2",
+   "titolo": "Dolcezza",
+   "pagine": "p. 104",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Gli zuccheri eventualmente presenti nel vino, soprattutto glucosio e fruttosio, sono quelli che i lieviti non hanno trasformato, normalmente per precise scelte produttive. Qualche grammo contribuisce solo alla rotondità e per la maggior parte dei degustatori resta sotto la soglia di identificazione. Scala: secco (nessuna dolcezza percepita), poco dolce (lieve, delicata, sfumata), moderatamente dolce (chiara e riconoscibile, di livello medio), dolce (netta, piena, decisa), molto dolce (particolarmente marcata e potente, paragonabile al miele). Stucchevole è la dolcezza univoca e dominante, negativa e rarissima."
+  },
+  {
+   "ref": "4.3",
+   "titolo": "Alcolicità",
+   "pagine": "p. 107",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'alcolicità si valuta con lo pseudocalore, sensazione tattile di calore crescente, correlata solo in parte al titolo alcolometrico. Alcune componenti, come gli acidi, possono influenzarlo: provocano una salivazione rinfrescante e riducono l'effetto asciugante. Si attende qualche secondo dopo la deglutizione e si cerca il calore soprattutto in fondo al cavo orale. Scala: poco caldo, moderatamente caldo, caldo, molto caldo, alcolico. Alcolico, con un gradevole inizio di pseudobruciore, è una situazione normale, anche se non scontata, ad esempio nei vini fortificati."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Le papille filiformi, le più diffuse, non hanno recettori gustativi ma amplificano la percezione degli stimoli tattili.",
+   "a": true,
+   "e": "Hanno forma stretta e allungata e sono riccamente innervate. Attraverso di esse si avvertono nel vino consistenza e avvolgenza, variare della temperatura, astringenza e pungenza.",
+   "w": "Intro, Le papille filiformi",
+   "u": [
+    "V2.4.0-010",
+    "V2.4.0-011",
+    "V2.4.0-012",
+    "V2.4.0-013",
+    "V2.4.0-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il gusto amaro si percepisce soltanto sul fondo della lingua.",
+   "a": false,
+   "e": "I gusti si percepiscono sull'intera lingua. Cambia solo la sensibilità: in alcune zone un determinato sapore viene riconosciuto leggermente in anticipo e in maniera più incisiva.",
+   "w": "Intro, Niente mappa dei sapori",
+   "u": [
+    "V2.4.0-016",
+    "V2.4.0-017",
+    "V2.4.0-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra vini dotati di astringenza servono pause di qualche minuto, perché la percezione si trasferisce agli assaggi successivi.",
+   "a": true,
+   "e": "La stimolazione astringente ripetuta sensibilizza i recettori. È l'opposto dell'assuefazione, a cui possono portare gli stimoli prolungati con alcune percezioni gustative e con l'olfatto.",
+   "w": "4.1, Assuefazione e sensibilizzazione",
+   "u": [
+    "V2.4.1-013",
+    "V2.4.1-014",
+    "V2.4.1-015",
+    "V2.4.1-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La saliva mantiene deterse le strutture recettoriali e conserva l'equilibrio interno della cavità orale.",
+   "a": true,
+   "e": "Ha un pH costante e un'azione antisettica e lubrificante. Può aumentare di quantità e variare per composizione e densità, anche a causa di sostanze come acidi e sali.",
+   "w": "4.1, Il ruolo della saliva",
+   "u": [
+    "V2.4.1-031",
+    "V2.4.1-032",
+    "V2.4.1-033",
+    "V2.4.1-034",
+    "V2.4.1-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acidità rientra tra le morbidezze del vino.",
+   "a": false,
+   "e": "È una durezza, come astringenza, salato, pizzicore e amaro, tutte più energiche e dinamiche. Le morbidezze, tendenzialmente piacevoli, sono l'eventuale dolcezza, la percezione pseudocalorica e l'avvolgenza o rotondità.",
+   "w": "4.1, Morbidezze e durezze",
+   "u": [
+    "V2.4.1-017",
+    "V2.4.1-018",
+    "V2.4.1-019",
+    "V2.4.1-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una dolcezza univoca e dominante si definisce stucchevole ed è molto frequente nei vini.",
+   "a": false,
+   "e": "È rarissima da individuare. È considerata negativa e non lascia cogliere gli altri effetti gustativi del vino.",
+   "w": "4.2, La dolcezza stucchevole",
+   "u": [
+    "V2.4.2-025",
+    "V2.4.2-026",
+    "V2.4.2-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali papille gustative si trovano in fondo alla lingua, disposte a V rovesciata?",
+   "o": [
+    "Fungiformi",
+    "Foliate",
+    "Filiformi",
+    "Circumvallate"
+   ],
+   "a": 3,
+   "e": "Si chiamano anche caliciformi e si vedono bene. Le fungiformi occupano la parte anteriore e anterolaterale della lingua, le foliate i lati della mucosa dorsale verso la faringe.",
+   "w": "Intro, Le papille dei sapori",
+   "u": [
+    "V2.4.0-005",
+    "V2.4.0-007",
+    "V2.4.0-008",
+    "V2.4.0-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa comprende il sapore, o flavour?",
+   "o": [
+    "Soltanto i gusti dolce, acido, salato e amaro",
+    "Gusti, aromi per via retronasale e percezioni tattili",
+    "Soltanto gli aromi colti per via retronasale",
+    "Gusti, percezioni tattili e colore osservato nel calice"
+   ],
+   "a": 1,
+   "e": "È l'insieme di questi stimoli o sensazioni e delle percezioni collegate. Possono influire anche effetti termici, dolorifici e cinestetici, trasmessi dal nervo trigemino e dalle sue diramazioni.",
+   "w": "4.1, Le percezioni gustative; Che cosa si rileva in questa fase; Il nervo trigemino",
+   "u": [
+    "V2.4.1-001",
+    "V2.4.1-004",
+    "V2.4.1-005",
+    "V2.4.1-006",
+    "V2.4.1-007",
+    "V2.4.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale sensazione non cambia al variare della temperatura, anche se può essere mascherata?",
+   "o": [
+    "L'acidità",
+    "La dolcezza",
+    "Il pizzicore",
+    "L'astringenza"
+   ],
+   "a": 0,
+   "e": "Temperature piuttosto basse rafforzano le componenti «aggressive», temperature più elevate fanno emergere le morbidezze. L'acidità resta uguale, ma le eventuali parti morbide, accentuate dal caldo, possono mascherarla.",
+   "w": "4.1, L'effetto della temperatura",
+   "u": [
+    "V2.4.1-027",
+    "V2.4.1-028",
+    "V2.4.1-029",
+    "V2.4.1-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il cervello reagisce subito all'acido e valuta la salinità con più calma?",
+   "o": [
+    "Perché la salinità segnala gli alimenti calorici, sempre graditi",
+    "Perché l'acido si avverte più tardi della salinità",
+    "Perché l'aggressione acida è un pericolo da affrontare subito",
+    "Perché la salinità è sempre più intensa dell'acido"
+   ],
+   "a": 2,
+   "e": "L'acido è una sentinella del gusto, che può segnalare cibi avariati o non maturi, come l'amaro può essere indizio di alcaloidi tossici. La salinità è una presenza estranea non prioritaria.",
+   "w": "4.1, Le sentinelle del gusto",
+   "u": [
+    "V2.4.1-042",
+    "V2.4.1-043",
+    "V2.4.1-044",
+    "V2.4.1-045",
+    "V2.4.1-046",
+    "V2.4.1-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale descrizione corrisponde a un assaggio corretto?",
+   "o": [
+    "2-3 ml, con ingresso rapido e deglutizione immediata",
+    "10-12 ml, con ingresso lento e vino trattenuto e riscaldato",
+    "30 ml, trattenuti a lungo senza muoverli tra lingua e palato",
+    "10-12 ml, deglutiti subito per cogliere l'alcol"
+   ],
+   "a": 1,
+   "e": "La quantità è circa quella di un cucchiaio da tavola. Se è eccessiva provoca un immediato riflesso di espulsione o deglutizione, se è scarsa potrebbe non sollecitare adeguatamente tutti i recettori.",
+   "w": "4.1, Quanto vino mettere in bocca; Come si assaggia",
+   "u": [
+    "V2.4.1-054",
+    "V2.4.1-055",
+    "V2.4.1-056",
+    "V2.4.1-057",
+    "V2.4.1-058",
+    "V2.4.1-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale affermazione sullo pseudocalore è corretta?",
+   "o": [
+    "Corrisponde sempre al titolo alcolometrico",
+    "È sempre un difetto del vino",
+    "È correlato solo in parte al titolo alcolometrico",
+    "Si avverte soltanto sulla parte anteriore della lingua"
+   ],
+   "a": 2,
+   "e": "È una sensazione tattile di calore crescente, che altre componenti possono influenzare. Gli acidi, per esempio, provocano una salivazione rinfrescante e riducono l'effetto asciugante.",
+   "w": "4.3, Lo pseudocalore",
+   "u": [
+    "V2.4.3-005",
+    "V2.4.3-006",
+    "V2.4.3-007",
+    "V2.4.3-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo stimolo al suo tempo di latenza.",
+   "p": [
+    [
+     "Dolce",
+     "1 secondo circa"
+    ],
+    [
+     "Acido e sapido",
+     "2 secondi"
+    ],
+    [
+     "Amaro",
+     "3 secondi"
+    ]
+   ],
+   "e": "Il tempo di risposta dipende dallo stimolo. La sequenza descrittiva della degustazione si fonda sui tempi di latenza e sulla diversa sensibilità delle zone della lingua.",
+   "w": "Intro, I tempi di latenza",
+   "u": [
+    "V2.4.0-019",
+    "V2.4.0-020",
+    "V2.4.0-021",
+    "V2.4.0-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sensazione a ciò da cui dipende.",
+   "p": [
+    [
+     "Dolcezza",
+     "Zuccheri che i lieviti non hanno trasformato"
+    ],
+    [
+     "Sensazione pseudocalorica",
+     "Alcol"
+    ],
+    [
+     "Astringenza",
+     "Presenza dei tannini"
+    ],
+    [
+     "Pizzicore",
+     "Anidride carbonica"
+    ]
+   ],
+   "e": "Le ultime tre sono sensazioni tattili, insieme a consistenza gustativa e avvolgenza o rotondità. Gli zuccheri restano nel vino normalmente per precise scelte produttive.",
+   "w": "4.1, Le sensazioni tattili del vino - 4.2, Perché restano nel vino",
+   "u": [
+    "V2.4.1-009",
+    "V2.4.1-010",
+    "V2.4.1-011",
+    "V2.4.1-012",
+    "V2.4.2-007",
+    "V2.4.2-008"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scala della dolcezza alla percezione.",
+   "p": [
+    [
+     "Secco",
+     "Nessuna dolcezza"
+    ],
+    [
+     "Poco dolce",
+     "Lieve, delicata, sfumata"
+    ],
+    [
+     "Dolce",
+     "Netta, piena, decisa"
+    ],
+    [
+     "Molto dolce",
+     "Potente, paragonabile al miele"
+    ]
+   ],
+   "e": "Tra poco dolce e dolce sta moderatamente dolce. Indica una dolcezza di livello medio, chiara e riconoscibile.",
+   "w": "4.2, La scala della dolcezza",
+   "u": [
+    "V2.4.2-018",
+    "V2.4.2-019",
+    "V2.4.2-020",
+    "V2.4.2-021",
+    "V2.4.2-022",
+    "V2.4.2-023",
+    "V2.4.2-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Il falso calore è in pieno rilievo e comincia un gradevole pseudobruciore. Quale termine si usa?",
+   "o": [
+    "Caldo",
+    "Molto caldo",
+    "Moderatamente caldo",
+    "Alcolico"
+   ],
+   "a": 3,
+   "e": "È una situazione normale, anche se non scontata, per esempio nei vini fortificati. Con molto caldo il falso calore è in rilievo e si espande in fondo al cavo orale, di norma in vini ricchi di alcol ed estratto.",
+   "w": "4.3, La scala dell'alcolicità",
+   "u": [
+    "V2.4.3-012",
+    "V2.4.3-021",
+    "V2.4.3-022",
+    "V2.4.3-023",
+    "V2.4.3-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accade quando una molecola saporifera tocca i microvilli?",
+   "o": [
+    "Nasce uno stimolo biochimico, trasdotto in segnale elettrico",
+    "Nasce un segnale elettrico, trasdotto in stimolo biochimico",
+    "La molecola raggiunge direttamente la corteccia cerebrale",
+    "Le papille filiformi riconoscono il sapore al tatto"
+   ],
+   "a": 0,
+   "e": "Il segnale raggiunge in tempi rapidissimi la corteccia cerebrale, dove viene identificato. I microvilli fanno parte delle gemme gustative, o bottoni, che si aprono verso l'esterno con un poro.",
+   "w": "Intro, Dalla papilla ai microvilli; Dallo stimolo alla percezione",
+   "u": [
+    "V2.4.0-025",
+    "V2.4.0-026",
+    "V2.4.0-031",
+    "V2.4.0-032",
+    "V2.4.0-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando in un vino le morbidezze sono più d'una, il loro riconoscimento aumenta.",
+   "a": true,
+   "e": "Si crea un'interazione sensoriale, e anche le durezze si rafforzano tra loro. Tra i due gruppi succede il contrario: le parti morbide mascherano le durezze, e viceversa.",
+   "w": "4.1, Come agiscono tra loro",
+   "u": [
+    "V2.4.1-022",
+    "V2.4.1-023",
+    "V2.4.1-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con l'avanzare della maturazione dell'uva il rapporto tra glucosio e fruttosio si sposta a favore del glucosio.",
+   "a": false,
+   "e": "Si sposta a favore del fruttosio. Al dolce concorrono anche altri monosaccaridi o disaccaridi, tra cui saccarosio, maltosio, arabinosio e xilosio, con un diverso potere dolcificante.",
+   "w": "4.2, Quali zuccheri",
+   "u": [
+    "V2.4.2-001",
+    "V2.4.2-002",
+    "V2.4.2-003",
+    "V2.4.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si valuta l'alcolicità di un vino?",
+   "o": [
+    "Si preme il vino contro il palato e si valuta la resistenza che oppone",
+    "Si deglutisce, si aspetta e si cerca il calore in fondo al cavo orale",
+    "Si conta quanto durano gli aromi dopo la deglutizione",
+    "Si espelle subito il vino e si osserva la salivazione"
+   ],
+   "a": 1,
+   "e": "Prima il vino si tiene in bocca, perché l'alcol possa agire. Sulla mucosa risulta caustico: dà una leggera azione anestetica e un evidente effetto asciugante.",
+   "w": "4.3, Che cosa provoca in bocca; Come si valuta",
+   "u": [
+    "V2.4.3-003",
+    "V2.4.3-004",
+    "V2.4.3-009",
+    "V2.4.3-010",
+    "V2.4.3-011"
+   ]
+  }
+ ]
+}

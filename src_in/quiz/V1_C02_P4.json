@@ -1,0 +1,241 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La vendemmia",
+ "riga": "Il Sommelier, vol. 1 - Cap. 2 La vigna - Parte 4 di 4 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "2.4",
+   "titolo": "La vendemmia",
+   "pagine": "pp. 53-55",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "2. La vigna",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Vendemmia manuale: la più delicata, permette di scegliere i grappoli perfettamente maturi e di portarli in cantina in piccoli contenitori senza schiacciarli. Vendemmia meccanica: rapida e, se ben fatta, può dare un prodotto di buon livello qualitativo; in molte aree viticole italiane varietà, forma di allevamento e terreno ripido e irregolare ne rendono ancora complessa la diffusione. Il momento si decide su rapporto zuccheri/acidi, concentrazione polifenolica e aromatica, sanità dell'uva. Si preferisce anticipare un po' con zona o annata molto calde, se si vuole un vino con un buon contenuto in acidità o destinato a spumanti; si ritarda un po' per vini più strutturati, più ricchi di alcol etilico e di aromi primari. Vendemmia tardiva: posticipata di alcune settimane o mesi, con sovramaturazione nella vigna e spesso con Botrytis cinerea in forma di marciume nobile. Fruttai: nelle aree in cui l'andamento climatico rende problematico tenere a lungo l'uva sulla pianta, gli zuccheri si concentrano in questi locali, opportunamente aerati e adatti a conservare i grappoli per mesi."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "In alcune zone molto calde si vendemmia di notte, alla luce di lampade, per raccogliere l'uva a temperatura più bassa.",
+   "a": true,
+   "e": "Il rischio di alterazioni legato agli acini danneggiati aumenta con la temperatura: raccogliere al fresco serve a limitarlo al minimo.",
+   "w": "2.4, La vendemmia di notte",
+   "u": [
+    "V1.2.4-012",
+    "V1.2.4-013",
+    "V1.2.4-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il momento della vendemmia si decide guardando soltanto il contenuto di zuccheri dell'uva.",
+   "a": false,
+   "e": "Si valutano il rapporto zuccheri/acidi, la concentrazione polifenolica e aromatica e la sanità dell'uva, rispetto alla tipologia di vino desiderata.",
+   "w": "2.4, Come si decide quando vendemmiare",
+   "u": [
+    "V1.2.4-023",
+    "V1.2.4-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Anticipare un po' la vendemmia favorisce la presenza di acidi organici e di precursori d'aroma.",
+   "a": true,
+   "e": "È la scelta preferita con zona o annata molto calde, se si cerca un vino con buona acidità o destinato agli spumanti. Favorisce anche la successiva formazione di aromi di fermentazione.",
+   "w": "2.4, Anticipare un po' la vendemmia",
+   "u": [
+    "V1.2.4-025",
+    "V1.2.4-026",
+    "V1.2.4-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa rende ancora complessa la diffusione della vendemmia meccanica in molte aree italiane?",
+   "o": [
+    "Il divieto contenuto nei disciplinari di produzione",
+    "La qualità sempre scarsa del prodotto, anche quando il lavoro è ben fatto",
+    "La carenza di mano d'opera nelle campagne",
+    "La varietà, la forma di allevamento e il terreno ripido e irregolare"
+   ],
+   "a": 3,
+   "e": "Non tutte le varietà si adattano bene a questo tipo di raccolta. La carenza di mano d'opera è invece un problema che la macchina aiuta a ridurre.",
+   "w": "2.4, Gli ostacoli in Italia; I vantaggi della vendemmia meccanica",
+   "u": [
+    "V1.2.4-019",
+    "V1.2.4-020",
+    "V1.2.4-021",
+    "V1.2.4-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Se durante la raccolta si danneggiano acini di uva bianca, come sarà il mosto?",
+   "o": [
+    "Più ricco di profumi, più chiaro, con meno acidi volatili",
+    "Più povero di profumi, più scuro, con più acidi volatili",
+    "Più povero di profumi, più chiaro, con meno acidi volatili",
+    "Più ricco di profumi, più scuro, con più acidi volatili"
+   ],
+   "a": 1,
+   "e": "Per le uve bianche il danno è molto grave: per questo contano la raccolta delicata e, nelle zone molto calde, le temperature più basse.",
+   "w": "2.4, Il danno per le uve bianche; La vendemmia di notte; La vendemmia manuale",
+   "u": [
+    "V1.2.4-003",
+    "V1.2.4-010",
+    "V1.2.4-011",
+    "V1.2.4-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si cerca ritardando un po' la vendemmia?",
+   "o": [
+    "Più zuccheri, polifenoli e terpeni, per vini strutturati e ricchi di alcol",
+    "Più acidi organici e precursori d'aroma, per vini destinati alla spumantizzazione",
+    "Più aromi di fermentazione e meno aromi primari",
+    "Meno zuccheri e polifenoli, per vini più leggeri"
+   ],
+   "a": 0,
+   "e": "La formazione di sostanze polifenoliche e terpeni è legata al metabolismo degli zuccheri: con il ritardo aumenta la loro concentrazione, e i vini sono più ricchi anche di aromi primari.",
+   "w": "2.4, Ritardare un po' la vendemmia",
+   "u": [
+    "V1.2.4-028",
+    "V1.2.4-029",
+    "V1.2.4-030"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni strategia alla sua descrizione.",
+   "p": [
+    [
+     "Vendemmia tardiva",
+     "Raccolta posticipata di settimane o mesi, con sovramaturazione in vigna"
+    ],
+    [
+     "Fruttai",
+     "Locali aerati in cui i grappoli si conservano per mesi"
+    ],
+    [
+     "Vini di ghiaccio",
+     "Raccolta in gennaio, con i grappoli in una camicia di ghiaccio"
+    ]
+   ],
+   "e": "Ai fruttai si ricorre dove l'andamento climatico rende problematico lasciare a lungo l'uva sulla pianta. I vini di ghiaccio si chiamano Eiswein o Icewine.",
+   "w": "2.4, La vendemmia tardiva; I fruttai; I vini di ghiaccio",
+   "u": [
+    "V1.2.4-032",
+    "V1.2.4-033",
+    "V1.2.4-035",
+    "V1.2.4-036",
+    "V1.2.4-037",
+    "V1.2.4-038",
+    "V1.2.4-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si svolge la vendemmia manuale?",
+   "o": [
+    "Si scuote la pianta e si raccolgono gli acini in grandi vasche",
+    "Si raccolgono insieme tutti i grappoli in grandi contenitori, poi in cantina si scelgono quelli maturi",
+    "Si tagliano i grappoli maturi con le forbici e si portano in cantina in piccoli contenitori",
+    "Si tagliano i tralci interi e si lasciano asciugare tra i filari"
+   ],
+   "a": 2,
+   "e": "È la vendemmia più delicata: chi raccoglie sceglie i grappoli perfettamente maturi, e cassette, ceste o bins evitano che vengano schiacciati.",
+   "w": "2.4, La vendemmia manuale",
+   "u": [
+    "V1.2.4-003",
+    "V1.2.4-004",
+    "V1.2.4-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La vendemmia meccanica si è diffusa prima in Italia e solo da qualche anno in Francia.",
+   "a": false,
+   "e": "È il contrario: era diffusa in Francia e soprattutto negli altri continenti, mentre in Italia si sta diffondendo da qualche anno.",
+   "w": "2.4, La diffusione della vendemmia meccanica",
+   "u": [
+    "V1.2.4-015",
+    "V1.2.4-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale giudizio sulla vendemmia meccanica è corretto?",
+   "o": [
+    "È la più delicata, perché sceglie e raccoglie soltanto i grappoli perfettamente maturi",
+    "È lenta, ma dà sempre una qualità superiore a quella manuale",
+    "È rapida, ma adatta soltanto alle uve bianche",
+    "È rapida e, se ben fatta, può dare un prodotto di buon livello qualitativo"
+   ],
+   "a": 3,
+   "e": "Permette anche di ridurre i problemi dovuti alla carenza di mano d'opera.",
+   "w": "2.4, I vantaggi della vendemmia meccanica",
+   "u": [
+    "V1.2.4-017",
+    "V1.2.4-018",
+    "V1.2.4-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con la vendemmia tardiva si sviluppa spesso la Botrytis cinerea, nella forma di marciume nobile.",
+   "a": true,
+   "e": "La raccolta posticipata di alcune settimane o mesi porta le uve alla sovramaturazione in vigna, e spesso comporta anche lo sviluppo di questo marciume.",
+   "w": "2.4, La vendemmia tardiva",
+   "u": [
+    "V1.2.4-032",
+    "V1.2.4-033",
+    "V1.2.4-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I lieviti selvaggi, che si trovano sulle bucce, possono agire sul succo zuccherino uscito dagli acini danneggiati.",
+   "a": true,
+   "e": "Il succo ricco di zuccheri favorisce anche lo sviluppo di batteri e l'avvio di processi di ossidazione.",
+   "w": "2.4, Che cosa succede se gli acini si danneggiano",
+   "u": [
+    "V1.2.4-006",
+    "V1.2.4-007",
+    "V1.2.4-008",
+    "V1.2.4-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Dopo la cura dedicata allo sviluppo della vite, momento e modalità della vendemmia richiedono meno attenzione.",
+   "a": false,
+   "e": "Ne richiedono altrettanta: anche alla raccolta si arriva seguendo con grande cura la vite e la maturazione dei grappoli in ogni momento.",
+   "w": "2.4, Il momento della raccolta",
+   "u": [
+    "V1.2.4-001",
+    "V1.2.4-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, soprattutto nelle zone più fresche, sono nate strategie per concentrare gli zuccheri dell'uva?",
+   "o": [
+    "Per portare l'uva a un giusto livello di maturazione",
+    "Per rispettare i limiti di produzione dei disciplinari",
+    "Per raccogliere l'uva a temperatura più bassa",
+    "Per conservare più acidi organici"
+   ],
+   "a": 0,
+   "e": "Una strategia è posticipare la raccolta di alcune settimane o mesi; dove il clima lo rende problematico, la concentrazione avviene nei fruttai.",
+   "w": "2.4, Concentrare gli zuccheri; La vendemmia tardiva; I fruttai",
+   "u": [
+    "V1.2.4-031",
+    "V1.2.4-032",
+    "V1.2.4-035"
+   ]
+  }
+ ]
+}

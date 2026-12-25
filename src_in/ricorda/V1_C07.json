@@ -1,0 +1,46 @@
+{
+ "v1-p7-1": [
+  {"k": "Produzione", "da": 0, "a": 179, "etichetta": false},
+  {"k": "Esportazione", "da": 180, "a": 266, "etichetta": false},
+  {"k": "DOCG e DOC", "da": 267, "a": 296, "etichetta": false},
+  {"k": "Vitigni registrati", "da": 297, "a": 402, "etichetta": false},
+  {"k": "Primi per superficie", "da": 403, "a": 579, "etichetta": true},
+  {"k": "Internazionali", "da": 580, "a": 652, "etichetta": false}
+ ],
+ "v1-p7-2-2": [
+  {"k": "Suoli", "da": 0, "a": 173, "etichetta": false},
+  {"k": "Latitudine", "da": 174, "a": 304, "etichetta": false},
+  {"k": "Le tipologie climatiche", "da": 305, "a": 641, "etichetta": true},
+  {"k": "Montagne", "da": 642, "a": 731, "etichetta": false},
+  {"k": "Masse d'acqua", "da": 732, "a": 826, "etichetta": false},
+  {"k": "Altitudine", "da": 827, "a": 928, "etichetta": false},
+  {"k": "Annata", "da": 929, "a": 1029, "etichetta": false}
+ ],
+ "v1-p7-3-7": [
+  {"k": "Valle d'Aosta", "da": 0, "a": 214, "etichetta": false},
+  {"k": "Piemonte", "da": 215, "a": 457, "etichetta": false},
+  {"k": "Lombardia", "da": 458, "a": 663, "etichetta": false},
+  {"k": "Trentino-Alto Adige", "da": 664, "a": 876, "etichetta": false},
+  {"k": "Veneto", "da": 877, "a": 1042, "etichetta": false},
+  {"k": "Friuli-Venezia Giulia", "da": 1043, "a": 1259, "etichetta": false},
+  {"k": "Liguria", "da": 1260, "a": 1466, "etichetta": false}
+ ],
+ "v1-p7-3-14": [
+  {"k": "Emilia-Romagna", "da": 0, "a": 290, "etichetta": false},
+  {"k": "Toscana", "da": 291, "a": 505, "etichetta": false},
+  {"k": "Marche", "da": 506, "a": 770, "etichetta": false},
+  {"k": "Umbria", "da": 771, "a": 925, "etichetta": false},
+  {"k": "Lazio", "da": 926, "a": 1113, "etichetta": false},
+  {"k": "Abruzzo", "da": 1114, "a": 1294, "etichetta": false},
+  {"k": "Molise", "da": 1295, "a": 1418, "etichetta": false}
+ ],
+ "v1-c07-s29": [
+  {"k": "Campania", "da": 0, "a": 242, "etichetta": false},
+  {"k": "Puglia", "da": 243, "a": 470, "etichetta": false},
+  {"k": "Basilicata", "da": 471, "a": 604, "etichetta": false},
+  {"k": "Calabria", "da": 605, "a": 705, "etichetta": false},
+  {"k": "Sicilia", "da": 706, "a": 960, "etichetta": false},
+  {"k": "Sardegna", "da": 961, "a": 1164, "etichetta": false},
+  {"k": "Numeri", "da": 1165, "a": 1331, "etichetta": false}
+ ]
+}

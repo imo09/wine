@@ -1,0 +1,405 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Liquori: storia, legge, tecniche e classificazione",
+ "riga": "Il Sommelier - Cap. 11 I liquori - Parte 1 di 3 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "11.1",
+   "titolo": "La storia della liquoristica",
+   "pagine": "pp. 405-406",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "I liquori nascono per la cura delle persone, non per un fine voluttuario. Prime estrazioni: mondo arabo, intorno al 700 d.C. Arnaldo da Villanova prepara per Bonifacio VIII un infuso di erbe e alcol, nel primo giubileo (1300). La Chartreuse Verte del frate Jérôme Maubec, primi decenni del Settecento, orienta la liquoristica verso consumi più comuni e familiari. Verso la fine del Settecento i liquori voluttuari, dolci, cominciano a separarsi dai medicamenti, quasi del tutto amari."
+  },
+  {
+   "ref": "11.2",
+   "titolo": "La normativa: bevande spiritose e liquori",
+   "pagine": "pp. 406-407",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Norma di riferimento: regolamento UE 2019/787 del 17 aprile 2019. Titolo alcolometrico minimo: 15% vol. Tenore minimo di edulcoranti, in zucchero invertito: 70 g/l ciliegia, 80 g/l genziana o assenzio, 100 g/l tutti gli altri. Liquori e amari sono un'unica categoria: li distingue il gusto. Creme di liquori: da 200 a 500 g/l di zuccheri."
+  },
+  {
+   "ref": "11.3",
+   "titolo": "Le tecniche di estrazione degli aromi",
+   "pagine": "p. 408",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Le tecniche sono sei: macerazione a freddo, infusione, decozione, percolazione, distillazione diretta, miscelazione diretta. A freddo si lavora a temperatura ambiente e a lungo, a caldo si riscalda la soluzione per estrarre meglio e più in fretta. La decozione prolunga l'infusione, poco sotto l'ebollizione. La percolazione funziona come la macchina da caffè napoletana. Nella distillazione diretta l'aromatizzante è con l'acquavite oppure sopra il liquido, nel percorso dei vapori."
+  },
+  {
+   "ref": "11.4",
+   "titolo": "La classificazione dei liquori",
+   "pagine": "pp. 408-409",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "11. I liquori",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Per numero di elementi: naturali o semplici (una sostanza, o una dominante) e composti o di fantasia (molti elementi). Gruppi ipotetici: amari ed elisir, bitter, liquori italiani ed esteri, rosoli e ratafià. Amari da piante officinali, elisir come concentrati di china e rabarbaro. Bitter: aperitivi di origine anglosassone, in genere rossi o arancioni. Rosoli da spezie, ratafià da frutti e dolcissimi."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Le prime estrazioni di essenze da fiori, erbe e miele vengono dal mondo arabo, intorno al 700 d.C.",
+   "a": true,
+   "e": "Le estrazioni più antiche, fatte per ottenere profumi ed essenze, si collocano nel mondo arabo intorno al 700 d.C.",
+   "w": "11.1, Il mondo arabo",
+   "u": [
+    "V1.11.1-008",
+    "V1.11.1-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Arnaldo da Villanova curò papa Bonifacio VIII con un infuso di erbe e alcol durante il giubileo del 1300.",
+   "a": true,
+   "e": "Accadde durante il primo giubileo. Da quell'infuso in poi si cominciarono a codificare le ricette e nacquero nuovi studi.",
+   "w": "11.1, Arnaldo da Villanova",
+   "u": [
+    "V1.11.1-016",
+    "V1.11.1-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale liquore, creato da un frate certosino nei primi decenni del Settecento, orienta la liquoristica verso consumi più comuni?",
+   "o": [
+    "Bénédictine",
+    "Chartreuse Verte",
+    "Alchermes",
+    "Petrus"
+   ],
+   "a": 1,
+   "e": "Jérôme Maubec dà vita alla Chartreuse Verte, un liquore amaro destinato a diventare una bevanda voluttuaria.",
+   "w": "11.1, La Chartreuse Verte",
+   "u": [
+    "V1.11.1-021",
+    "V1.11.1-022",
+    "V1.11.1-023",
+    "V1.11.1-024",
+    "V1.11.1-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il titolo alcolometrico minimo di una bevanda spiritosa, salvo casi speciali, e anche del liquore?",
+   "o": [
+    "12% vol",
+    "18% vol",
+    "37,5% vol",
+    "15% vol"
+   ],
+   "a": 3,
+   "e": "Il regolamento UE 2019/787 fissa il 15% per le bevande spiritose, con eccezioni per casi speciali, e lo stesso minimo per il liquore.",
+   "w": "11.2, Che cos'è una bevanda spiritosa; Il grado alcolico",
+   "u": [
+    "V1.11.2-006",
+    "V1.11.2-007",
+    "V1.11.2-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di liquore al tenore minimo di edulcoranti.",
+   "p": [
+    [
+     "Di ciliegia, con alcol solo da acquavite di ciliegie",
+     "70 g/l"
+    ],
+    [
+     "Aromatizzato solo con genziana, piante simili o assenzio",
+     "80 g/l"
+    ],
+    [
+     "Tutti gli altri casi",
+     "100 g/l"
+    ]
+   ],
+   "e": "Il minimo cambia con il tipo di liquore e si esprime in zucchero invertito. Le soglie di 70 e 80 g/l valgono solo alle condizioni indicate.",
+   "w": "11.2, La definizione di liquore",
+   "u": [
+    "V1.11.2-014",
+    "V1.11.2-015",
+    "V1.11.2-016",
+    "V1.11.2-017",
+    "V1.11.2-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la legge liquori e amari sono due categorie diverse.",
+   "a": false,
+   "e": "Formano un'unica categoria di bevande spiritose, divisa per marketing e posizionamento. La differenza la fa il gusto.",
+   "w": "11.2, Liquori e amari: una sola categoria",
+   "u": [
+    "V1.11.2-027",
+    "V1.11.2-028",
+    "V1.11.2-029",
+    "V1.11.2-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanti zuccheri contengono le creme di liquori?",
+   "o": [
+    "Da 200 a 500 g/l",
+    "Da 70 a 100 g/l",
+    "Da 100 a 150 g/l",
+    "Oltre 600 g/l"
+   ],
+   "a": 0,
+   "e": "Dal punto di vista merceologico le creme di liquori sono bevande spiritose con 200-500 g/l di zuccheri.",
+   "w": "11.2, Le creme di liquori",
+   "u": [
+    "V1.11.2-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In che cosa consiste la decozione?",
+   "o": [
+    "Macerazione a temperatura ambiente, abbastanza lunga da estrarre gli aromi",
+    "Passaggio ripetuto della soluzione idroalcolica attraverso un filtro di aromatizzanti",
+    "Infusione prolungata fino a sfibrare l'aromatizzante, poco sotto l'ebollizione",
+    "Miscelazione di acquavite e preparato aromatizzante"
+   ],
+   "a": 2,
+   "e": "La decozione prolunga l'infusione quanto basta per sfibrare del tutto l'aromatizzante, a una temperatura poco sotto l'ebollizione.",
+   "w": "11.3, Decozione",
+   "u": [
+    "V1.11.3-009",
+    "V1.11.3-010",
+    "V1.11.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa paragona il libro la percolazione?",
+   "o": [
+    "Al riscaldamento a bagnomaria",
+    "Alla macchina da caffè napoletana",
+    "Ai travasi del metodo solera",
+    "All'aggiunta di luppolo a freddo"
+   ],
+   "a": 1,
+   "e": "La soluzione idroalcolica attraversa un filtro di aromatizzanti, come l'acqua bollente attraversa la polvere di caffè. Nella percolazione multipla il passaggio si ripete.",
+   "w": "11.3, Percolazione e percolazione multipla",
+   "u": [
+    "V1.11.3-012",
+    "V1.11.3-013",
+    "V1.11.3-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La distillazione con l'aromatizzante attraversato dai vapori serve, in alcuni casi, a ottenere gin di grande qualità e carattere.",
+   "a": true,
+   "e": "È la variante della distillazione diretta: gli aromatizzanti stanno sopra il liquido in caldaia e i vapori idroalcolici li attraversano.",
+   "w": "11.3, Distillazione diretta",
+   "u": [
+    "V1.11.3-017",
+    "V1.11.3-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I liquori naturali o semplici nascono da molteplici elementi aromatici.",
+   "a": false,
+   "e": "I naturali o semplici partono da un'unica sostanza, o da una dominante su altre in piccole proporzioni. Molteplici elementi hanno i composti o di fantasia.",
+   "w": "11.4, In base al numero di elementi; Liquori naturali o semplici; Liquori composti o di fantasia",
+   "u": [
+    "V1.11.4-001",
+    "V1.11.4-002",
+    "V1.11.4-003",
+    "V1.11.4-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Nella suddivisione ipotetica dei liquori, abbina il gruppo al suo tratto.",
+   "p": [
+    [
+     "Amari ed elisir",
+     "Discendenti diretti della farmacopea"
+    ],
+    [
+     "Bitter",
+     "Aperitivi anglosassoni, in genere rossi o arancioni"
+    ],
+    [
+     "Liquori italiani e liquori esteri",
+     "Frutto di grandi tradizioni territoriali"
+    ],
+    [
+     "Rosoli",
+     "Macerati di spezie"
+    ]
+   ],
+   "e": "I gruppi sono quattro. I rosoli stanno insieme ai ratafià, che invece si ottengono da macerazioni di frutti.",
+   "w": "11.4, Una seconda suddivisione; Amari ed elisir; Bitter; Liquori italiani e liquori esteri; Rosoli e ratafià",
+   "u": [
+    "V1.11.4-011",
+    "V1.11.4-013",
+    "V1.11.4-014",
+    "V1.11.4-023",
+    "V1.11.4-024",
+    "V1.11.4-026",
+    "V1.11.4-028",
+    "V1.11.4-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa nascono i ratafià?",
+   "o": [
+    "Da macerazioni di spezie, con poco zucchero",
+    "Da infusioni di erbe alpine, soprattutto artemisia",
+    "Da distillazione di vino e scorze di agrumi",
+    "Da macerazioni di frutti, soprattutto ciliegie"
+   ],
+   "a": 3,
+   "e": "I ratafià si ottengono da macerazioni di frutti e sono dolcissimi. I più conosciuti sono di ciliegie, ma si possono usare altri frutti.",
+   "w": "11.4, Rosoli e ratafià",
+   "u": [
+    "V1.11.4-032",
+    "V1.11.4-038",
+    "V1.11.4-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Liquori e distillati sono disciplinati da due regolamenti europei diversi.",
+   "a": false,
+   "e": "Il regolamento UE 2019/787 del 17 aprile 2019 disciplina i liquori, in quanto bevande spiritose, e anche la produzione dei distillati.",
+   "w": "11.2, Il regolamento",
+   "u": [
+    "V1.11.2-001",
+    "V1.11.2-002",
+    "V1.11.2-003"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acqua aggiunta nella preparazione di una bevanda spiritosa deve rispettare titoli di conformità fissati dal regolamento.",
+   "a": true,
+   "e": "Il regolamento non riguarda solo alcol e zuccheri: anche l'acqua eventualmente aggiunta deve rispettare i titoli di conformità che esso specifica.",
+   "w": "11.2, L'acqua",
+   "u": [
+    "V1.11.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Secondo alcune interpretazioni si chiamano amari i prodotti con zuccheri superiori a 100 g/l.",
+   "a": false,
+   "e": "È il contrario: in questa lettura gli amari restano sotto i 100 g/l e i liquori li superano.",
+   "w": "11.2, Il limite dei 100 g/l",
+   "u": [
+    "V1.11.2-032",
+    "V1.11.2-033",
+    "V1.11.2-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale base alcolica si può usare per ottenere un liquore?",
+   "o": [
+    "Alcol o distillato di origine agricola, bevande spiritose o una loro combinazione",
+    "Soltanto acquavite di vino o di frutta, mai in combinazione con altre basi",
+    "Soltanto alcol etilico di origine agricola, senza altre bevande spiritose",
+    "Un prodotto fermentato e non distillato, purché superi il 15% vol"
+   ],
+   "a": 0,
+   "e": "La norma ammette più basi, anche combinate. La base viene poi edulcorata e addizionata di aromi, prodotti di origine agricola o prodotti alimentari.",
+   "w": "11.2, Base alcolica e aggiunte",
+   "u": [
+    "V1.11.2-019",
+    "V1.11.2-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Lasciando da parte la divisione basata sugli zuccheri, come si definisce il liquore?",
+   "o": [
+    "Un distillato puro a cui si aggiunge soltanto acqua",
+    "Un fermentato aromatizzato con erbe e spezie amaricanti",
+    "Una soluzione alcolica zuccherina ricavata da acquaviti, con acqua, zucchero ed essenze",
+    "Un infuso acquoso di frutti e fiori, addizionato di zucchero invertito e senza basi distillate"
+   ],
+   "a": 2,
+   "e": "La base è una soluzione alcolica zuccherina ricavata da acquaviti. Le essenze aggiunte provengono da frutti, fiori, piante aromatiche e spezie.",
+   "w": "11.2, La definizione generale",
+   "u": [
+    "V1.11.2-036",
+    "V1.11.2-037",
+    "V1.11.2-038"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il luogo, i testi o il periodo a ciò che accade nella storia della liquoristica.",
+   "p": [
+    [
+     "Scuola Salernitana",
+     "Le culture arabe ed ebraiche si fondono con quelle greco-latine"
+    ],
+    [
+     "Monasteri del Medioevo",
+     "Si sviluppa lo studio di erbe e spezie"
+    ],
+    [
+     "Testi del Seicento",
+     "Compaiono i primi cenni allo zucchero nei liquori"
+    ],
+    [
+     "Metà dell'Ottocento",
+     "Nascono le prime fabbriche di medicinali"
+    ]
+   ],
+   "e": "Dalla fusione di culture a Salerno prende avvio la medicina moderna. I testi del Seicento spiegavano che lo zucchero rende apprezzabili anche gli amari.",
+   "w": "11.1, La Scuola Salernitana; Monasteri e Americhe; Lo zucchero; L'Ottocento",
+   "u": [
+    "V1.11.1-010",
+    "V1.11.1-019",
+    "V1.11.1-027",
+    "V1.11.1-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tecnica di estrazione al modo in cui si lavora.",
+   "p": [
+    [
+     "Macerazione a freddo",
+     "Piante a bagno in acqua e alcol, a temperatura vicina a quella dell'ambiente"
+    ],
+    [
+     "Infusione o macerazione a caldo",
+     "Soluzione idroalcolica riscaldata, per fibre vegetali ostiche"
+    ],
+    [
+     "Miscelazione diretta",
+     "Acquaviti unite a un preparato aromatizzante"
+    ]
+   ],
+   "e": "A freddo serve un periodo lungo, mentre il calore ottimizza e velocizza l'estrazione. La miscelazione diretta unisce invece le acquaviti a un preparato aromatizzante.",
+   "w": "11.3, Macerazione a freddo; Infusione o macerazione a caldo; Miscelazione diretta",
+   "u": [
+    "V1.11.3-003",
+    "V1.11.3-004",
+    "V1.11.3-006",
+    "V1.11.3-007",
+    "V1.11.3-008",
+    "V1.11.3-019"
+   ]
+  }
+ ]
+}

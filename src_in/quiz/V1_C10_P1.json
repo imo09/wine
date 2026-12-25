@@ -1,0 +1,440 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Storia, basi e tecniche della distillazione",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 1 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 317",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La distillazione è un procedimento fisico che separa le componenti di un fermentato sfruttando, con il calore, i diversi punti di ebollizione; la fermentazione è invece un processo biochimico dovuto ai lieviti. Acquaviti è un termine usato correttamente per indicare in modo generico i distillati."
+  },
+  {
+   "ref": "10.1",
+   "titolo": "Storia della distillazione",
+   "pagine": "pp. 318-320",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Distillazione viene dal latino stilla, goccia; alambicco dall'arabo al-ambiq, alcol dall'arabo al-kohol. Le prime tracce della distillazione sono tra il VII e il VI secolo a.C. La Scuola Salernitana è la prima vera istituzione medica universitaria del mondo occidentale. Arnaldo da Villanova studiò la possibilità di ricavare medicamenti dal vino. Il primo sistema a colonna, primordiale, è l'Idra a Sette Teste di Giovanni Battista Della Porta; nel mondo anglosassone la colonna continua si chiama Coffey still, e la macchina fu messa a punto dall'irlandese Aeneas Coffey."
+  },
+  {
+   "ref": "10.2",
+   "titolo": "Le basi della distillazione",
+   "pagine": "pp. 320-321",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il metanolo bolle a circa 64 °C e va eliminato prima; l'alcol etilico evapora a 78,4 °C e l'acqua a 100 °C. In questo intervallo, in cui devono entrare in gioco tutte le componenti aromatiche, è possibile ottenere il prodotto di migliore qualità. Maggiore è l'altitudine, minore è il punto di ebollizione; il sottovuoto funziona sullo stesso principio."
+  },
+  {
+   "ref": "10.3",
+   "titolo": "Le fasi della produzione di un distillato",
+   "pagine": "pp. 321-322",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Le fasi sono la preparazione del mosto, la fermentazione e la distillazione. Dalla frutta si ottiene subito un succo ricco di zuccheri semplici; cereali e patate, ricchissimi di amido, richiedono prima l'azione di enzimi. In un range di temperatura determinato i lieviti trasformano gli zuccheri in alcol etilico e numerose altre sostanze. La distillazione concentra l'alcol dal 5-15% al 60-94%."
+  },
+  {
+   "ref": "10.4",
+   "titolo": "Le principali tecniche di distillazione",
+   "pagine": "pp. 325-329",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La distillazione può essere discontinua, con l'alambicco, e continua, con due colonne di acciaio: analizzatore e rettificatore. L'alambicco discontinuo ha caldaia (di solito in rame), bruciatore, capitello, collo di cigno e serpentina. Si scalda a fuoco diretto (fermentato liquido), a bagnomaria (zuccheri residui) o a vapore (componenti solide). Il mastro distillatore separa le teste, preleva il cuore e scarta le code. La discontinua dà un carattere personale e non replicabile; la continua è più veloce e dà un distillato senza difetti, ma appiattito e privo di carattere. Una settimana di continua equivale ad almeno un mese di discontinua."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Da dove viene la parola «alcol»?",
+   "o": [
+    "Dal latino destillatio, il ricavare gocce da una sostanza",
+    "Dall'arabo al-kohol, la polvere per truccare gli occhi",
+    "Dall'arabo al-ambiq, il vaso che condensa i vapori",
+    "Dal gaelico uisce beata, acqua di vita"
+   ],
+   "a": 1,
+   "e": "Al-kohol era una polvere finissima e impalpabile con cui le donne si truccavano gli occhi. Stilla ha dato invece «distillazione» e al-ambiq «alambicco».",
+   "w": "10.1, L'origine della parola alcol; L'origine della parola distillazione; L'origine della parola alambicco",
+   "u": [
+    "V1.10.1-009",
+    "V1.10.1-004",
+    "V1.10.1-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra il XIV e il XV secolo l'alcol era considerato il quinto elemento vitale della terra.",
+   "a": true,
+   "e": "Si affiancava ad acqua, aria, terra e fuoco: da qui la «quinta essenza». Si chiamò invece «spirito» l'elemento estratto e concentrato dalla distillazione.",
+   "w": "10.1, La quintessenza; Lo spirito",
+   "u": [
+    "V1.10.1-040",
+    "V1.10.1-041",
+    "V1.10.1-042",
+    "V1.10.1-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il primo sistema a colonna, ancora primordiale, è l'Idra a Sette Teste di Giovanni Battista Della Porta.",
+   "a": true,
+   "e": "Le prime apparizioni degli antenati della colonna risalgono al 1609. Oltre duecento anni dopo l'irlandese Aeneas Coffey mise a punto la macchina da cui viene il nome Coffey still.",
+   "w": "10.1, Verso la colonna; La Coffey still",
+   "u": [
+    "V1.10.1-052",
+    "V1.10.1-053",
+    "V1.10.1-055",
+    "V1.10.1-056"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sostanza alla sua temperatura di ebollizione.",
+   "p": [
+    [
+     "Metanolo",
+     "Circa 64 °C"
+    ],
+    [
+     "Alcol etilico",
+     "78,4 °C"
+    ],
+    [
+     "Acqua",
+     "100 °C"
+    ]
+   ],
+   "e": "Tra le ultime due temperature si può ottenere il prodotto di migliore qualità, con le componenti aromatiche. Il metanolo, molto più volatile, va eliminato prima.",
+   "w": "10.2, L'intervallo utile; Il metanolo",
+   "u": [
+    "V1.10.2-002",
+    "V1.10.2-003",
+    "V1.10.2-004",
+    "V1.10.2-007",
+    "V1.10.2-008",
+    "V1.10.2-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La distillazione è un processo biochimico, come la fermentazione.",
+   "a": false,
+   "e": "Biochimica è la fermentazione, opera dei lieviti sul mosto. La distillazione è un procedimento fisico: con il calore separa le componenti di un fermentato.",
+   "w": "Intro, Che cos'è la distillazione; Fermentare e distillare - 10.2, Il principio",
+   "u": [
+    "V1.10.0-001",
+    "V1.10.0-003",
+    "V1.10.0-006",
+    "V1.10.2-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché si distilla sottovuoto?",
+   "o": [
+    "Per aumentare il grado alcolico del cuore",
+    "Per trattenere il metanolo nella caldaia",
+    "Per evitare al mastro distillatore il taglio delle teste",
+    "Per far evaporare gli elementi con meno calore"
+   ],
+   "a": 3,
+   "e": "Nel contenitore stagno la pressione si riduce e con essa il gradiente di evaporazione degli elementi. Serve quindi un minore apporto di calore.",
+   "w": "10.2, Il sottovuoto - 10.4.1, Il sottovuoto",
+   "u": [
+    "V1.10.2-014",
+    "V1.10.4.1-015",
+    "V1.10.4.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Di quanto la distillazione concentra l'alcol del fermentato?",
+   "o": [
+    "Dal 5-15% al 60-94%",
+    "Dal 12-15% al 40%",
+    "Dal 5-8% al 37,5%",
+    "Dal 20% al 100%"
+   ],
+   "a": 0,
+   "e": "Lo scopo è concentrare l'alcol del fermentato di base. Intanto si scartano le sostanze sgradevoli e si catturano quelle pregiate, che danno il carattere.",
+   "w": "10.3, La distillazione",
+   "u": [
+    "V1.10.3-021",
+    "V1.10.3-022",
+    "V1.10.3-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Cereali e patate richiedono l'azione di enzimi prima di poter fermentare.",
+   "a": true,
+   "e": "Sono ricchissimi di amido, un polisaccaride complesso che gli enzimi scindono. La frutta dà invece subito un succo ricco di zuccheri semplici.",
+   "w": "10.3, La preparazione da cereali e patate; La preparazione dalla frutta",
+   "u": [
+    "V1.10.3-002",
+    "V1.10.3-003",
+    "V1.10.3-004",
+    "V1.10.3-005"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la parte dell'alambicco discontinuo alla sua funzione.",
+   "p": [
+    [
+     "Caldaia",
+     "Accoglie il fermentato"
+    ],
+    [
+     "Capitello",
+     "Convoglia i vapori verso l'uscita"
+    ],
+    [
+     "Collo di cigno",
+     "Trasporta i vapori al refrigeratore"
+    ],
+    [
+     "Serpentina",
+     "Fa ricondensare i vapori nella zona fredda"
+    ]
+   ],
+   "e": "La caldaia è di solito in rame e sta sul bruciatore, la fonte di calore. Dopo la serpentina il liquido passa dall'alcolometro, o provetta di saggio, e finisce nella vasca di raccolta.",
+   "w": "10.4.1, elenco delle parti dell'alambicco",
+   "u": [
+    "V1.10.4.1-004",
+    "V1.10.4.1-006",
+    "V1.10.4.1-007",
+    "V1.10.4.1-008",
+    "V1.10.4.1-009",
+    "V1.10.4.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale metodo di riscaldamento è necessario per i fermentati con componenti solide, come la vinaccia?",
+   "o": [
+    "Fuoco diretto",
+    "Bagnomaria",
+    "Vapore",
+    "Sottovuoto"
+   ],
+   "a": 2,
+   "e": "La corrente di vapore entra a diretto contatto con il fermentato. Il fuoco diretto è adatto a un fermentato liquido, il bagnomaria a un liquido con zuccheri residui.",
+   "w": "10.4.1, elenco dei tre modi di riscaldare",
+   "u": [
+    "V1.10.4.1-011",
+    "V1.10.4.1-012",
+    "V1.10.4.1-013",
+    "V1.10.4.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le code non possono mai essere riutilizzate.",
+   "a": false,
+   "e": "A volte si reimmettono nella «cotta» successiva oppure si ridistillano a parte, perché possono arricchire gli aromi. A non essere riutilizzate sono le teste, conferite all'industria.",
+   "w": "10.4.1, La coda; La testa",
+   "u": [
+    "V1.10.4.1-034",
+    "V1.10.4.1-035",
+    "V1.10.4.1-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel rettificatore della colonna le teste si condensano in basso.",
+   "a": false,
+   "e": "Le teste, più volatili, si condensano in alto. In basso si concentrano le code, più pesanti, e nella parte centrale il cuore.",
+   "w": "10.4.2, Testa, cuore e coda nella colonna",
+   "u": [
+    "V1.10.4.2-012",
+    "V1.10.4.2-013",
+    "V1.10.4.2-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la colonna continua è adatta a prodotti come il gin?",
+   "o": [
+    "Lascia al distillato la firma esclusiva e non replicabile della casa",
+    "Dà un alcol senza carattere, e il gusto viene dalle botaniche",
+    "Tiene a lungo il fermentato a contatto con il rame",
+    "Permette al mastro distillatore tagli diversi a ogni cotta"
+   ],
+   "a": 1,
+   "e": "Il distillato continuo è senza difetti ma appiattito. Va bene quindi per i distillati più semplici, per i blend e per i gin.",
+   "w": "10.4.2, I limiti e gli usi della continua",
+   "u": [
+    "V1.10.4.2-028",
+    "V1.10.4.2-029",
+    "V1.10.4.2-030",
+    "V1.10.4.2-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il personaggio o l'istituzione a ciò che lo lega alla distillazione.",
+   "p": [
+    [
+     "Diosporide",
+     "Distillare è imitare il sole, che fa evaporare le acque"
+    ],
+    [
+     "San Patrizio",
+     "Secondo alcune tesi portò l'alambicco in Irlanda"
+    ],
+    [
+     "Scuola Salernitana",
+     "Macerazione e distillazione delle erbe del suo orto"
+    ],
+    [
+     "Taddeo Alderotti",
+     "Raffreddamento con recupero totale dei vapori"
+    ]
+   ],
+   "e": "Diosporide ne scriveva nel III secolo a.C. La Scuola Salernitana fu la prima vera istituzione medica universitaria dell'Occidente, Alderotti insegnava a Bologna.",
+   "w": "10.1, Le prime tracce e Diosporide; Le ipotesi sul viaggio dell'alambicco; La Scuola Salernitana; Verso la colonna",
+   "u": [
+    "V1.10.1-017",
+    "V1.10.1-018",
+    "V1.10.1-033",
+    "V1.10.1-034",
+    "V1.10.1-029",
+    "V1.10.1-030",
+    "V1.10.1-050",
+    "V1.10.1-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si cercava di ottenere distillando nell'antichità?",
+   "o": [
+    "Acquaviti da bere nei riti religiosi",
+    "Farmaci per i soldati",
+    "Ciprie, profumi e colori",
+    "Oro, a partire dal mercurio"
+   ],
+   "a": 2,
+   "e": "Si usavano i residui rimasti a fine processo, senza davvero sfruttare il passaggio da liquido a gas. Farmaci e medicamenti arrivarono più tardi, con l'alchimia delle erbe.",
+   "w": "10.1, A che cosa serviva all'inizio; Dai metalli ai medicamenti",
+   "u": [
+    "V1.10.1-013",
+    "V1.10.1-014",
+    "V1.10.1-015",
+    "V1.10.1-023",
+    "V1.10.1-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Più cresce l'altitudine, più si alza il punto di ebollizione degli elementi.",
+   "a": false,
+   "e": "Si abbassa, perché sulla temperatura influisce la pressione atmosferica. A 3000 m il punto di ebollizione dell'acqua scende di 30 °C.",
+   "w": "10.2, L'effetto della pressione e dell'altitudine",
+   "u": [
+    "V1.10.2-010",
+    "V1.10.2-011",
+    "V1.10.2-012"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la frazione della distillazione a ciò che contiene.",
+   "p": [
+    [
+     "Teste",
+     "Acetaldeidi, altri acetati e una parte di metanolo"
+    ],
+    [
+     "Cuore",
+     "La maggior parte delle sostanze aromatiche"
+    ],
+    [
+     "Code",
+     "Composti pesanti, che evaporano a temperature elevate"
+    ]
+   ],
+   "e": "Il cuore è anche la parte più abbondante. Il mastro distillatore smette di prelevarlo quando la concentrazione di alcol si abbassa rapidamente.",
+   "w": "10.4.1, Il mastro distillatore; Il cuore; La testa; La coda",
+   "u": [
+    "V1.10.4.1-025",
+    "V1.10.4.1-026",
+    "V1.10.4.1-027",
+    "V1.10.4.1-028",
+    "V1.10.4.1-029",
+    "V1.10.4.1-030",
+    "V1.10.4.1-031",
+    "V1.10.4.1-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa nasce il carattere personale di un distillato discontinuo?",
+   "o": [
+    "Dal lungo contatto del fermentato con il rame dell'alambicco",
+    "Dalla rapidità con cui i vapori attraversano le piastre forate",
+    "Dall'assenza di interruzioni tra una partita e l'altra",
+    "Dal passaggio dei vapori in due colonne di acciaio"
+   ],
+   "a": 0,
+   "e": "Il contatto con caldaia, capitello e collo di cigno innesca reazioni proprie di ogni singolo alambicco. È una firma della casa, non replicabile.",
+   "w": "10.4.2, Perché si usa ancora la discontinua",
+   "u": [
+    "V1.10.4.2-024",
+    "V1.10.4.2-025",
+    "V1.10.4.2-026",
+    "V1.10.4.2-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una settimana di distillazione continua equivale ad almeno un mese di distillazione discontinua.",
+   "a": true,
+   "e": "La continua non prevede interruzioni né pulizia della macchina. La discontinua procede invece per operazioni successive: si svuota, si pulisce e si ricarica.",
+   "w": "10.4, Una scelta che resta - 10.4.1, Un procedimento a cicli - 10.4.2, I vantaggi della continua",
+   "u": [
+    "V1.10.4-002",
+    "V1.10.4.1-001",
+    "V1.10.4.1-002",
+    "V1.10.4.2-020",
+    "V1.10.4.2-021",
+    "V1.10.4.2-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accade nell'analizzatore quando fermentato e vapore si incontrano?",
+   "o": [
+    "Il vapore si condensa e le code escono dall'alto",
+    "Il fermentato si raffredda e l'alcol resta sul fondo della colonna",
+    "L'acqua evapora e il fermentato sale verso la cima",
+    "Il fermentato si scalda e il vapore si arricchisce di alcol"
+   ],
+   "a": 3,
+   "e": "Il fermentato tracima verso il basso sulle piastre forate di rame, il vapore sale in direzione opposta. Il vapore porta l'alcol in cima e da lì passa nella seconda colonna, il rettificatore.",
+   "w": "10.4.2, Due colonne al posto della caldaia; Nell'analizzatore; Nel rettificatore",
+   "u": [
+    "V1.10.4.2-002",
+    "V1.10.4.2-003",
+    "V1.10.4.2-004",
+    "V1.10.4.2-005",
+    "V1.10.4.2-006",
+    "V1.10.4.2-007",
+    "V1.10.4.2-008"
+   ]
+  }
+ ]
+}

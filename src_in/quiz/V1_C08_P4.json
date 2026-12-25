@@ -1,0 +1,402 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Ingredienti, imballaggi, recipienti e contrassegno",
+ "riga": "Il Sommelier, vol. 1 - Cap. 8 Il vino e le sue leggi - Parte 4 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "8.6.4",
+   "titolo": "Elenco ingredienti",
+   "pagine": "pp. 266-267",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Dal dicembre 2023 l'etichetta dei vini deve indicare elenco degli ingredienti e dichiarazione nutrizionale, che solo a determinate condizioni possono stare in un'e-label; sull'etichetta fisica resta comunque obbligatorio indicare la presenza di sostanze allergeniche e il valore energetico di 100 ml di vino o di vino aromatizzato. Tra additivi e coadiuvanti tecnologici, solo gli additivi sono soggetti a etichettatura."
+  },
+  {
+   "ref": "8.6.5",
+   "titolo": "Indicazioni per lo smaltimento dell'imballaggio",
+   "pagine": "p. 268",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Dal 1° gennaio 2022 ogni componente dell'imballaggio, primario o secondario, deve riportare almeno la codifica UNI del materiale e le indicazioni di raccolta."
+  },
+  {
+   "ref": "8.6.6",
+   "titolo": "Recipienti e contrassegno",
+   "pagine": "pp. 269-271",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il contrassegno è una fascetta di carta dell'Istituto Poligrafico e Zecca dello Stato, con serie e numero, applicata sulla chiusura: obbligatoria per i vini DOCG confezionati e destinati all'immissione al consumo, per i DOC qualora prevista dal piano dei controlli. Il tappo a fungo è riservato agli spumanti, salvo deroghe giustificate dalla tradizione per i frizzanti, che comportino comunque un confezionamento diverso da quello degli spumanti della stessa origine. Capacità: fino a 1500 ml soltanto i valori previsti dalle norme vigenti; DOCG non oltre 6 litri, salvo le eccezioni dei disciplinari; DOC non oltre 60 litri."
+  },
+  {
+   "ref": "8.6.7",
+   "titolo": "Le etichette di esempio",
+   "pagine": "pp. 272-273",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quali informazioni sono obbligatorie per i vini dal dicembre 2023?",
+   "o": [
+    "Annata e nome del vitigno",
+    "Codice del materiale e tipo di raccolta",
+    "Elenco degli ingredienti e dichiarazione nutrizionale",
+    "Data di imbottigliamento e temperatura di servizio"
+   ],
+   "a": 2,
+   "e": "A determinate condizioni si possono dare con una e-label. Sull'etichetta fisica restano obbligatori gli allergeni e il valore energetico di 100 ml.",
+   "w": "8.6.4, L'obbligo dal dicembre 2023; L'etichetta elettronica e quella fisica",
+   "u": [
+    "V1.8.6.4-005",
+    "V1.8.6.4-006",
+    "V1.8.6.4-007",
+    "V1.8.6.4-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'obbligo di etichettatura riguarda sia gli additivi sia i coadiuvanti tecnologici.",
+   "a": false,
+   "e": "Il reg. UE 2019/934 divide le pratiche enologiche nelle due categorie, ma soltanto gli additivi vanno in etichetta.",
+   "w": "8.6.4, Additivi e coadiuvanti tecnologici",
+   "u": [
+    "V1.8.6.4-011",
+    "V1.8.6.4-012"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'additivo al suo gruppo.",
+   "p": [
+    [
+     "Acido tartarico",
+     "Correttori di acidità"
+    ],
+    [
+     "Anidride solforosa",
+     "Conservanti e antiossidanti"
+    ],
+    [
+     "Gomma arabica",
+     "Stabilizzanti"
+    ],
+    [
+     "Argon",
+     "Gas e gas di imballaggio"
+    ]
+   ],
+   "e": "Esistono anche alternative fisiche: per esempio resine cationiche per l'acidità, microfiltrazione tangenziale al posto dei conservanti, elettrodialisi per la stabilità.",
+   "w": "8.6.4, Gli additivi ammessi; Le alternative fisiche",
+   "u": [
+    "V1.8.6.4-013",
+    "V1.8.6.4-014",
+    "V1.8.6.4-015",
+    "V1.8.6.4-016",
+    "V1.8.6.4-018",
+    "V1.8.6.4-019",
+    "V1.8.6.4-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da quando è obbligatorio etichettare gli imballaggi con materiale e raccolta?",
+   "o": [
+    "Dal 1° gennaio 2022",
+    "Dal 13 dicembre 2014",
+    "Dal 1° agosto 2009",
+    "Dal dicembre 2023"
+   ],
+   "a": 0,
+   "e": "Lo prevede il d. lgs. 116/2020, secondo le norme tecniche UNI. Lo scopo è facilitare raccolta, riutilizzo, recupero e riciclaggio e informare i consumatori.",
+   "w": "8.6.5, Le norme e la decorrenza; Gli scopi",
+   "u": [
+    "V1.8.6.5-001",
+    "V1.8.6.5-002",
+    "V1.8.6.5-003",
+    "V1.8.6.5-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella bottiglia per spumante di esempio l'etichetta, non staccabile a mano, non ha bisogno di indicazioni proprie per lo smaltimento.",
+   "a": true,
+   "e": "Le indicazioni servono invece su bottiglia, capsula, gabbietta e tappo, ciascuno con la codifica UNI del materiale e il tipo di raccolta.",
+   "w": "8.6.5, Il caso dell'etichetta; Che cosa va indicato; Un esempio: la bottiglia per spumante",
+   "u": [
+    "V1.8.6.5-007",
+    "V1.8.6.5-008",
+    "V1.8.6.5-010",
+    "V1.8.6.5-011",
+    "V1.8.6.5-012",
+    "V1.8.6.5-013",
+    "V1.8.6.5-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il componente della bottiglia per spumante al suo codice.",
+   "p": [
+    [
+     "Bottiglia",
+     "GL71"
+    ],
+    [
+     "Capsula",
+     "ALU 41"
+    ],
+    [
+     "Gabbietta",
+     "FE 40"
+    ],
+    [
+     "Tappo",
+     "FOR 51"
+    ]
+   ],
+   "e": "Codice, materiale e tipo di raccolta sono necessari; il nome del componente è solo altamente consigliato. L'invito a verificare le regole del Comune è consigliato.",
+   "w": "8.6.5, Un esempio: la bottiglia per spumante; Tre livelli di indicazioni",
+   "u": [
+    "V1.8.6.5-010",
+    "V1.8.6.5-011",
+    "V1.8.6.5-012",
+    "V1.8.6.5-013",
+    "V1.8.6.5-014",
+    "V1.8.6.5-015",
+    "V1.8.6.5-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il tappo a fungo con fermaglio è riservato agli spumanti, con deroghe per i frizzanti giustificate dalla tradizione.",
+   "a": true,
+   "e": "Anche in deroga deve restare una differenza di confezionamento tra spumanti e frizzanti della stessa origine.",
+   "w": "8.6.6, Il tappo a fungo",
+   "u": [
+    "V1.8.6.6-002",
+    "V1.8.6.6-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi stampa il contrassegno dei vini DOC e DOCG?",
+   "o": [
+    "Il Consorzio di Tutela",
+    "L'imbottigliatore",
+    "L'organismo di controllo",
+    "L'Istituto Poligrafico e Zecca dello Stato"
+   ],
+   "a": 3,
+   "e": "È una fascetta di carta che certifica l'autenticità del prodotto. Porta un'indicazione di serie e un numero identificativo.",
+   "w": "8.6.6, Il contrassegno",
+   "u": [
+    "V1.8.6.6-004",
+    "V1.8.6.6-005",
+    "V1.8.6.6-006",
+    "V1.8.6.6-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per quali vini confezionati la fascetta è sempre obbligatoria?",
+   "o": [
+    "Per gli IGT",
+    "Per i DOCG",
+    "Per i DOC",
+    "Per tutti gli spumanti"
+   ],
+   "a": 1,
+   "e": "L'obbligo vale per i DOCG destinati all'immissione al consumo. Per i DOC la fascetta si usa qualora la preveda il piano dei controlli.",
+   "w": "8.6.6, Quando la fascetta è obbligatoria",
+   "u": [
+    "V1.8.6.6-010",
+    "V1.8.6.6-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il caso alla regola sulla capacità dei recipienti.",
+   "p": [
+    [
+     "Vini DOCG",
+     "Non oltre 6 litri, salvo eccezioni dei disciplinari"
+    ],
+    [
+     "Vini DOC",
+     "Non oltre 60 litri"
+    ],
+    [
+     "Recipienti fino a 1500 ml",
+     "Solo i valori previsti dalle norme vigenti"
+    ]
+   ],
+   "e": "Per i formati più piccoli i valori ammessi per ogni categoria di vino sono nell'Allegato I del d. lgs. 12/2010.",
+   "w": "8.6.6, Le capacità ammesse",
+   "u": [
+    "V1.8.6.6-033",
+    "V1.8.6.6-034",
+    "V1.8.6.6-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali bottiglie si possono usare per gli spumanti, anche senza DOP o IGP?",
+   "o": [
+    "Di vetro o ceramica",
+    "Di qualsiasi materiale",
+    "Solo di vetro",
+    "Di vetro o plastica"
+   ],
+   "a": 2,
+   "e": "Per gli altri vini DOP sono ammessi anche ceramica, porcellana e legno, senza vincoli di colore.",
+   "w": "8.6.6, Le bottiglie disciplinate; I materiali per i vini DOP",
+   "u": [
+    "V1.8.6.6-027",
+    "V1.8.6.6-028",
+    "V1.8.6.6-032"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'etichetta di esempio del Chianti Classico l'annata è segnata come facoltativa.",
+   "a": false,
+   "e": "Il Chianti Classico è una DOCG e la sua annata, 2009, è segnata come obbligatoria. È facoltativa nell'altro esempio, il Bianco Rubicone IGP.",
+   "w": "8.6.7, L'annata nei due esempi; L'etichetta dei vini a Denominazione di Origine Protetta; L'etichetta dei vini a Indicazione Geografica Protetta (IGP)",
+   "u": [
+    "V1.8.6.7-005",
+    "V1.8.6.7-011",
+    "V1.8.6.7-020",
+    "V1.8.6.7-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando una sostanza usata nella preparazione di un alimento è un ingrediente?",
+   "o": [
+    "Se supera l'1% del peso",
+    "Se è ancora presente nel prodotto finito",
+    "Se è di origine naturale",
+    "Se è stata aggiunta prima della fermentazione"
+   ],
+   "a": 1,
+   "e": "La definizione comprende anche aromi, additivi ed enzimi alimentari. Si trova nel reg. UE 1169/2011.",
+   "w": "8.6.4, Che cos'è un ingrediente",
+   "u": [
+    "V1.8.6.4-009",
+    "V1.8.6.4-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tra i correttori di acidità la produzione biologica non ammette l'acido malico.",
+   "a": true,
+   "e": "Tra gli additivi il biologico esclude anche, per esempio, sorbato di potassio, lisozima e carbossimetilcellulosa. Non ammette neppure pratiche fisiche come l'elettrodialisi e le resine cationiche.",
+   "w": "8.6.4, I divieti nella produzione biologica",
+   "u": [
+    "V1.8.6.4-023",
+    "V1.8.6.4-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi è un imballaggio secondario?",
+   "o": [
+    "La bottiglia",
+    "Il bag in box",
+    "Il tetrapack",
+    "La scatola di cartone"
+   ],
+   "a": 3,
+   "e": "L'imballaggio secondario contiene i contenitori del vino. Bottiglia, bag in box e tetrapack sono invece imballaggi primari.",
+   "w": "8.6.5, Imballaggio primario e secondario",
+   "u": [
+    "V1.8.6.5-005",
+    "V1.8.6.5-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le fascette si possono ritirare solo per la quantità di vino già certificato.",
+   "a": false,
+   "e": "Si può considerare anche il vino atto a divenire a DO effettivamente detenuto dall'imbottigliatore. Le spese le anticipano organismi di controllo o consorzi, poi le ditte che chiedono le fascette le rimborsano.",
+   "w": "8.6.6, Quante fascette si ritirano; Le spese",
+   "u": [
+    "V1.8.6.6-016",
+    "V1.8.6.6-017",
+    "V1.8.6.6-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i vini DOC e IGT i consorzi possono usare un sistema telematico di tracciabilità, basato su un codice univoco.",
+   "a": true,
+   "e": "Il codice è alfanumerico e non seriale, si chiede all'organismo di controllo e identifica in modo univoco il recipiente che lo porta.",
+   "w": "8.6.6, Il sistema alternativo",
+   "u": [
+    "V1.8.6.6-023",
+    "V1.8.6.6-024",
+    "V1.8.6.6-025",
+    "V1.8.6.6-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la fascetta si mette sui sistemi di chiusura del recipiente?",
+   "o": [
+    "Per impedirne il riutilizzo",
+    "Per proteggere il tappo dall'umidità",
+    "Per lasciare spazio all'etichetta",
+    "Per rendere visibile l'annata"
+   ],
+   "a": 0,
+   "e": "La fascetta rafforza anche la tracciabilità del vino, già garantita dal lotto d'imbottigliamento.",
+   "w": "8.6.6, Il contrassegno",
+   "u": [
+    "V1.8.6.6-008",
+    "V1.8.6.6-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Il vetro scuro nasconde il marchio impresso sul tappo. Dove va riportato?",
+   "o": [
+    "Sul fondo della bottiglia",
+    "Sulla scatola di cartone",
+    "Sulla capsula, sul rivestimento o sul collarino",
+    "Nel registro dematerializzato"
+   ],
+   "a": 2,
+   "e": "Sul tappo si possono marchiare a fuoco nome, sigla o marchio dell'imbottigliatore. Se il vetro o la capsula li nascondono, devono comparire anche all'esterno.",
+   "w": "8.6.6, Il marchio sul tappo",
+   "u": [
+    "V1.8.6.6-036",
+    "V1.8.6.6-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il reg. UE 1169/2011 imponeva già l'elenco degli ingredienti per le bevande alcoliche.",
+   "a": false,
+   "e": "Per queste bevande l'elenco non era richiesto; la Commissione Europea avrebbe dovuto riferire su come informare i consumatori. L'obbligo per i vini arriva con il reg. UE 2021/2117.",
+   "w": "8.6.4, La situazione con il regolamento del 2011; L'obbligo dal dicembre 2023",
+   "u": [
+    "V1.8.6.4-001",
+    "V1.8.6.4-002",
+    "V1.8.6.4-003",
+    "V1.8.6.4-004",
+    "V1.8.6.4-005"
+   ]
+  }
+ ]
+}

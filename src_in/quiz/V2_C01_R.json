@@ -1,0 +1,697 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Analisi organolettica",
+ "riga": "La Degustazione, vol. 2 - Cap. 1 Analisi organolettica - Parti P1-P3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 9",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "L'indagine chimico-strumentale e l'analisi organolettica sono diverse ma complementari. La prima quantifica i componenti e la loro rispondenza ai parametri di legge; la seconda usa gli apparati sensoriali e non indaga il contenuto molecolare. L'analisi organolettica è efficace e affidabile quando si applicano metodologie precise e si riduce al minimo la soggettività intesa come gusto o preferenze personali. La soggettività è positiva quando fa parte dell'esperienza sensoriale del degustatore: è l'esperienza che permette di definire piacevolezza, eleganza, espressività o carattere e valore organolettico."
+  },
+  {
+   "ref": "1.1",
+   "titolo": "Stimoli, sensazioni, percezioni",
+   "pagine": "p. 10",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Lo stimolo, dovuto a colori e molecole, sollecita i recettori; attraverso terminazioni e fibre nervose arriva al cervello come sensazione; con l'esperienza e la memorizzazione la sensazione diventa percezione consapevole. Il processo si compie solo se lo stimolo iniziale ha una determinata intensità. Il valore di soglia, o soglia d'identificazione o di percezione, è la quantità minima di sostanza necessaria a interagire con i recettori e a creare la sollecitazione sensoriale: differisce da persona a persona. Per diventare abili degustatori servono massima attenzione e allenamento costante; sono di aiuto vini di territori e momenti evolutivi diversi e l'assaggio per confronto."
+  },
+  {
+   "ref": "1.2",
+   "titolo": "L'ambiente e lo stato psicofisico",
+   "pagine": "pp. 12-13",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Ambiente: illuminazione ottimale, pareti e piani di appoggio bianchi o quantomeno chiari, luogo arieggiato, niente odori estranei né rumori. Degustatore: riposato fisicamente e mentalmente, possibilmente al mattino, lontano dall'assunzione di cibo, senza profumi, creme o saponi profumati; in prossimità dell'assaggio niente fumo né cibi o bevande dai sapori forti e persistenti. Temperatura: più bassa mette in evidenza le sensazioni più aggressive, più alta quelle più morbide. Ordine: per intensità organolettica crescente. Con numerosi campioni è opportuno espellere il vino e fare una pausa ogni dieci, dodici campioni. Soprattutto nelle fasi iniziali è bene degustare alla cieca, per ridurre al minimo i condizionamenti."
+  },
+  {
+   "ref": "1.3",
+   "titolo": "La scheda",
+   "pagine": "pp. 14-15",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La scheda analitico-descrittiva dell'Associazione Italiana Sommelier ha quattro parti: esame visivo, esame olfattivo, esame gusto-olfattivo, considerazioni finali. I termini sono raggruppati in scale di valutazione: in alcuni casi descrivono, in altri quantificano una sensazione a prescindere dalla tipologia di vino. Qualità olfattiva, qualità gusto-olfattiva, equilibrio, armonia e qualità complessiva coinvolgono direttamente l'esperienza del degustatore e richiedono parametri di riferimento: tipologia, modello e soprattutto categoria. La consistenza vale solo per i vini fermi, l'effervescenza solo per spumanti e frizzanti. Le tre qualità si esprimono con accettabile, buono, distinto, ottimo, eccellente."
+  },
+  {
+   "ref": "1.4",
+   "titolo": "Tipologia, modello, categoria",
+   "pagine": "pp. 16-18",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria i tre livelli; approfondimento l'elenco delle tipologie in tabella.",
+   "ricordare": "Il valore di un vino si individua all'interno della sua categoria di prodotto o di appartenenza. La tipologia nasce da una macro suddivisione e classificazione in gruppi su base enologico-produttiva e offre elementi oggettivi comuni necessari per una sommaria valutazione. Il modello indica spazio geografico e vitigni, in molti casi sintetizzati dalle Denominazioni di Origine. La categoria corrisponde alla modalità produttiva, cioè a come il vino è stato prodotto. Una tipologia contiene differenti modelli e categorie: usati come punti di riferimento, permettono di definire con la degustazione, in modo più preciso, il valore del vino. Esempio: Brunello di Montalcino Riserva, vino rosso strutturato e maturato in legno (tipologia), esclusivamente da sangiovese nel comune di Montalcino (modello)."
+  },
+  {
+   "ref": "1.5",
+   "titolo": "Linguaggio e gestualità",
+   "pagine": "pp. 18-19",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Il degustatore deve saper individuare il termine che più rappresenta ciò che percepisce: usarne uno al posto di un altro può penalizzare o enfatizzare il profilo sensoriale. La terminologia è il linguaggio del racconto sensoriale del vino, necessario per comunicarlo e per confrontarsi tra degustatori. L'eleganza dei movimenti contraddistingue il sommelier degustatore, mentre lo stesso tipo di comportamento garantisce un approccio metodico, con cui le varie voci si rilevano restando uniformi e precisi. Descrizioni ed esempi sono solo indicativi. Davanti al campione ogni premessa viene azzerata da un valido degustatore, forte del suo bagaglio di esperienze."
+  },
+  {
+   "ref": "1.6",
+   "titolo": "Il bicchiere per la degustazione",
+   "pagine": "pp. 20-21",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "1. Analisi organolettica",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il calice da degustazione, di cui l'ISO ha proposto e determinato le misure, si può usare per tutti i vini e permette di analizzare le componenti visive, olfattive e gustative. Quello adottato dall'AIS è leggermente più grande, ne conserva tutte le peculiarità e risulta più performante nel mettere in evidenza le caratteristiche sensoriali del vino. Le parti sono bordo, bevante, stelo, base o piedino. Il bevante deve essere perfettamente trasparente e incolore, almeno di vetro cristallino con piombo del 9%, e avere la pancia più grande del bordo. Il vetro a contatto con le labbra deve essere molto sottile, circa un millimetro, e perfettamente regolare. Uno stelo di sufficiente lunghezza permette di tenere la mano distante dalla parte che contiene il vino. Per valutare l'effervescenza degli spumanti serve un fondo a «V» abbastanza pronunciato."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa può definire l'analisi organolettica e non l'analisi di laboratorio?",
+   "o": [
+    "La rispondenza di ogni componente ai parametri di legge",
+    "Piacevolezza, eleganza, espressività o carattere",
+    "La quantità di ogni singolo componente",
+    "Il contenuto molecolare del vino"
+   ],
+   "a": 1,
+   "e": "Sono aspetti che si definiscono correttamente con l'esperienza del degustatore, insieme al valore organolettico.",
+   "w": "Intro, La soggettività positiva",
+   "u": [
+    "V2.1.0-012",
+    "V2.1.0-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'analisi organolettica la soggettività ha sempre un significato negativo.",
+   "a": false,
+   "e": "Va ridotta quella intesa come gusto personale. Diventa positiva quando fa parte dell'esperienza sensoriale del degustatore.",
+   "w": "Intro, Quando è affidabile; La soggettività positiva",
+   "u": [
+    "V2.1.0-009",
+    "V2.1.0-010",
+    "V2.1.0-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due degustatori percepiscono in modo diverso la stessa sostanza, presente in piccola quantità. Perché?",
+   "o": [
+    "Uno usa il calice ISO, l'altro quello AIS",
+    "Uno dei due non ha memorizzato la terminologia",
+    "Il valore di soglia cambia da persona a persona",
+    "La sostanza agisce solo per via fisica"
+   ],
+   "a": 2,
+   "e": "La soglia è la quantità minima di sostanza che serve per interagire con i recettori e creare la sollecitazione sensoriale.",
+   "w": "1.1, Il valore di soglia",
+   "u": [
+    "V2.1.1-010",
+    "V2.1.1-011",
+    "V2.1.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale allenamento arricchisce di più la memoria sensoriale?",
+   "o": [
+    "Riassaggiare sempre lo stesso vino",
+    "Studiare i soli dati di laboratorio",
+    "Assaggiare più volte vini dello stesso territorio e della stessa età",
+    "Assaggiare vini di territori e momenti evolutivi diversi"
+   ],
+   "a": 3,
+   "e": "La varietà degli assaggi accresce l'esperienza e rende più corretti e precisi nel definire il valore del vino.",
+   "w": "1.1, L'allenamento del degustatore",
+   "u": [
+    "V2.1.1-015",
+    "V2.1.1-016",
+    "V2.1.1-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In una serie ci sono un bianco delicato e un rosso potente. In che ordine si assaggiano?",
+   "o": [
+    "Prima il bianco delicato",
+    "Prima il rosso potente",
+    "L'ordine è indifferente",
+    "Alternandoli più volte"
+   ],
+   "a": 0,
+   "e": "Si segue l'aumento dell'intensità organolettica: dopo il vino potente, di quello delicato non si riconoscerebbe quasi nulla.",
+   "w": "1.2, L'ordine di assaggio",
+   "u": [
+    "V2.1.2-019",
+    "V2.1.2-020",
+    "V2.1.2-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Servire un vino a temperatura più bassa ne fa risaltare le sensazioni più aggressive.",
+   "a": true,
+   "e": "Alzando la temperatura emergono invece quelle più morbide. La temperatura condiziona anche la percezione di alcune molecole odorose.",
+   "w": "1.2, La temperatura",
+   "u": [
+    "V2.1.2-016",
+    "V2.1.2-017",
+    "V2.1.2-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una sala ha pareti scure, luce soffusa e candele profumate. Che cosa va cambiato?",
+   "o": [
+    "Nulla: l'atmosfera aiuta la concentrazione",
+    "Solo le candele: la luce soffusa va bene",
+    "Luce, colore delle pareti e odori estranei",
+    "Solo le pareti: il profumo non incide"
+   ],
+   "a": 2,
+   "e": "Servono illuminazione ottimale, pareti e piani bianchi o quantomeno chiari, nessun odore estraneo che distolga l'attenzione.",
+   "w": "1.2, L'ambiente",
+   "u": [
+    "V2.1.2-001",
+    "V2.1.2-002",
+    "V2.1.2-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Conoscere in anticipo produttore e premi aiuta a dare una valutazione più precisa.",
+   "a": false,
+   "e": "Ci si fa condizionare facilmente e si rischia una valutazione imprecisa: per questo, soprattutto all'inizio, è bene degustare alla cieca.",
+   "w": "1.2, L'aspetto psicologico; La degustazione alla cieca",
+   "u": [
+    "V2.1.2-027",
+    "V2.1.2-028",
+    "V2.1.2-032",
+    "V2.1.2-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché chi è all'esordio fatica a definire il valore di un vino con la scheda?",
+   "o": [
+    "Perché identifica meno facilmente la categoria di riferimento",
+    "Perché le voci di qualità richiedono strumenti di laboratorio",
+    "Perché le scale di valutazione cambiano per ogni degustatore",
+    "Perché la scheda è riservata ai corsi avanzati"
+   ],
+   "a": 0,
+   "e": "Il valore si definisce con parametri di riferimento, soprattutto la categoria: chi comincia si lascia guidare da chi ha più esperienza.",
+   "w": "1.3, Le voci che chiedono esperienza; I parametri di riferimento; Riconoscere la categoria",
+   "u": [
+    "V2.1.3-009",
+    "V2.1.3-010",
+    "V2.1.3-014",
+    "V2.1.3-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce della scheda alla parte in cui si valuta.",
+   "p": [
+    [
+     "Consistenza",
+     "Esame visivo"
+    ],
+    [
+     "Complessità",
+     "Esame olfattivo"
+    ],
+    [
+     "Persistenza",
+     "Esame gusto-olfattivo"
+    ],
+    [
+     "Stato evolutivo",
+     "Considerazioni finali"
+    ]
+   ],
+   "e": "Sono le quattro parti della scheda. Lo stato evolutivo si esprime con due soli termini, pronto e maturo.",
+   "w": "1.3, Com'è fatta la scheda; Esame visivo; Esame olfattivo; Esame gusto-olfattivo; Considerazioni finali",
+   "u": [
+    "V2.1.3-016",
+    "V2.1.3-021",
+    "V2.1.3-028",
+    "V2.1.3-040",
+    "V2.1.3-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'effervescenza compare sia nell'esame visivo sia in quello gusto-olfattivo.",
+   "a": true,
+   "e": "Alla vista se ne valutano numero di catenelle, velocità di ascesa, grana e persistenza. In bocca la scala va da delicata a incisiva.",
+   "w": "1.3, Esame visivo; Esame gusto-olfattivo",
+   "u": [
+    "V2.1.3-022",
+    "V2.1.3-023",
+    "V2.1.3-024",
+    "V2.1.3-025",
+    "V2.1.3-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accomuna qualità olfattiva, equilibrio, armonia e qualità complessiva?",
+   "o": [
+    "Si valutano solo negli spumanti",
+    "Hanno tutte la stessa scala di termini",
+    "Coinvolgono direttamente l'esperienza del degustatore",
+    "Appartengono tutte alle considerazioni finali"
+   ],
+   "a": 2,
+   "e": "Insieme alla qualità gusto-olfattiva sono le voci che richiedono una considerazione diversa dalle altre.",
+   "w": "1.3, Le voci che chiedono esperienza",
+   "u": [
+    "V2.1.3-007",
+    "V2.1.3-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso da macerazione carbonica e un rosso strutturato maturato in legno: come se ne individua il valore?",
+   "o": [
+    "Confrontandoli tra loro con gli stessi criteri",
+    "Giudicando ciascuno nella propria categoria",
+    "Premiando sempre il più strutturato",
+    "Affidandosi alla sola analisi chimica"
+   ],
+   "a": 1,
+   "e": "Per Émile Peynaud saper apprezzare, quindi valutare, ogni vino nella propria categoria è una delle più grandi difficoltà in degustazione.",
+   "w": "1.4, Due vini rossi a confronto; Il valore si giudica dentro la categoria; Émile Peynaud",
+   "u": [
+    "V2.1.4-001",
+    "V2.1.4-004",
+    "V2.1.4-010"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Per un Brunello di Montalcino Riserva, abbina il livello all'informazione.",
+   "p": [
+    [
+     "Tipologia",
+     "Vino rosso strutturato e maturato in legno"
+    ],
+    [
+     "Modello",
+     "Solo sangiovese, comune di Montalcino"
+    ],
+    [
+     "Categoria",
+     "Zona precisa all'interno del comune"
+    ]
+   ],
+   "e": "La tipologia orienta i giudizi nel primo livello del corso, il modello pesa di più nel secondo, la categoria aggiunge altri dettagli.",
+   "w": "1.4, L'esempio del Brunello; Le domande della categoria",
+   "u": [
+    "V2.1.4-019",
+    "V2.1.4-020",
+    "V2.1.4-021",
+    "V2.1.4-023",
+    "V2.1.4-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In molti casi il modello di un vino è sintetizzato dalla Denominazione di Origine.",
+   "a": true,
+   "e": "Il modello colloca il vino in uno spazio geografico e ne rende noti i vitigni.",
+   "w": "1.4, Il modello",
+   "u": [
+    "V2.1.4-015",
+    "V2.1.4-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Fermentazione spontanea o con lieviti selezionati, maturazione in cemento o in barrique: a quale livello appartengono queste informazioni?",
+   "o": [
+    "Alla tipologia",
+    "Al modello",
+    "Alla Denominazione di Origine",
+    "Alla categoria"
+   ],
+   "a": 3,
+   "e": "Identificare la categoria significa identificare la modalità produttiva, cioè come il vino è stato prodotto.",
+   "w": "1.4, La categoria; Le domande della categoria",
+   "u": [
+    "V2.1.4-025",
+    "V2.1.4-027",
+    "V2.1.4-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale gruppo delle tipologie di riferimento stanno il Metodo Classico e il «col fondo»?",
+   "o": [
+    "Vini bianchi",
+    "Vini spumanti",
+    "Vini dolci - vini liquorosi",
+    "Vini rosé"
+   ],
+   "a": 1,
+   "e": "Il Metodo Classico rifermenta in bottiglia. Nello stesso gruppo ci sono i vini frizzanti e gli spumanti con rifermentazione in autoclave.",
+   "w": "1.4, Alcune tipologie di riferimento",
+   "u": [
+    "V2.1.4-035",
+    "V2.1.4-046",
+    "V2.1.4-048",
+    "V2.1.4-049",
+    "V2.1.4-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le descrizioni e gli esempi dei termini vanno usati come un elenco vincolante.",
+   "a": false,
+   "e": "Sono solo indicativi: servono a facilitare la comprensione e l'utilizzo dei termini, che si scelgono poi fase per fase.",
+   "w": "1.5, Quanto valgono descrizioni ed esempi; Di fronte al campione",
+   "u": [
+    "V2.1.5-012",
+    "V2.1.5-013",
+    "V2.1.5-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un degustatore impugna il calice per il bevante. Che cosa rischia?",
+   "o": [
+    "Di viziare l'esame del colore e alterare la temperatura del vino",
+    "Di indirizzare troppi profumi verso il naso",
+    "Di rendere continue le roteazioni discontinue",
+    "Nulla: conta solo lo spessore del bordo"
+   ],
+   "a": 0,
+   "e": "Il calore corporeo potrebbe variare di colpo la temperatura e incidere sulle percezioni: lo stelo serve a tenere distante la mano.",
+   "w": "1.6, Perché conta la lunghezza dello stelo",
+   "u": [
+    "V2.1.6-020",
+    "V2.1.6-021",
+    "V2.1.6-022",
+    "V2.1.6-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un bevante con incisioni decorative va bene per degustare, purché il vetro sia trasparente.",
+   "a": false,
+   "e": "Deve essere trasparente e incolore ma anche privo di irregolarità, striature e incisioni.",
+   "w": "1.6, Il vetro del bevante",
+   "u": [
+    "V2.1.6-012",
+    "V2.1.6-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la caratteristica del calice alla sua funzione.",
+   "p": [
+    [
+     "Vetro di circa un millimetro alle labbra",
+     "Non distrarre l'attenzione sensoriale"
+    ],
+    [
+     "Bordo più stretto della pancia",
+     "Indirizzare le sostanze odorose verso il naso"
+    ],
+    [
+     "Presa nella parte bassa dello stelo",
+     "Imprimere facilmente le roteazioni"
+    ]
+   ],
+   "e": "Le roteazioni sono necessarie per l'espressione dei profumi, che il restringimento del bordo non lascia disperdere nell'aria.",
+   "w": "1.6, La presa e le roteazioni; La forma del bevante; Lo spessore del vetro",
+   "u": [
+    "V2.1.6-024",
+    "V2.1.6-025",
+    "V2.1.6-026",
+    "V2.1.6-027",
+    "V2.1.6-028",
+    "V2.1.6-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il degustatore deve memorizzare la terminologia?",
+   "o": [
+    "Serve a interpretare i risultati delle analisi di laboratorio",
+    "Sostituisce il confronto tra i vini",
+    "È il linguaggio per comunicare il vino e confrontarsi",
+    "Permette di saltare l'esame visivo"
+   ],
+   "a": 2,
+   "e": "È il linguaggio del racconto sensoriale. La capacità di usarla nasce dal confronto tra i vini.",
+   "w": "1.5, Conoscere e memorizzare i termini - 1.1, La degustazione comparata",
+   "u": [
+    "V2.1.5-005",
+    "V2.1.5-006",
+    "V2.1.5-007",
+    "V2.1.1-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La conoscenza di stimoli e riflessi comincia già nel grembo materno.",
+   "a": true,
+   "e": "Per diventare abili degustatori servono però la massima attenzione e un allenamento costante.",
+   "w": "1.1, L'allenamento del degustatore",
+   "u": [
+    "V2.1.1-013",
+    "V2.1.1-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un produttore vuole quantificare un componente del vino per orientare le scelte enologiche. A quale analisi ricorre?",
+   "o": [
+    "All'indagine chimico-strumentale",
+    "All'analisi organolettica",
+    "Alla degustazione alla cieca",
+    "Alla degustazione comparata"
+   ],
+   "a": 0,
+   "e": "Con apparecchiature di laboratorio e reagenti si quantifica ogni componente. L'analisi organolettica non indaga il contenuto molecolare.",
+   "w": "Intro, L'indagine chimico-strumentale; L'analisi organolettica",
+   "u": [
+    "V2.1.0-002",
+    "V2.1.0-003",
+    "V2.1.0-004",
+    "V2.1.0-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un caffè bevuto poco prima dell'assaggio: su quale elemento del processo sensoriale agisce?",
+   "o": [
+    "Sulla memorizzazione delle percezioni",
+    "Sulla sensibilità dei recettori",
+    "Sull'intensità organolettica del vino",
+    "Sul significato dei termini"
+   ],
+   "a": 1,
+   "e": "I sapori forti e persistenti possono modificare o inibire i recettori olfattivi e gustativi, cioè quelli che gli stimoli devono sollecitare.",
+   "w": "1.1, Lo stimolo - 1.2, Fumo, cibi e bevande",
+   "u": [
+    "V2.1.1-003",
+    "V2.1.2-005",
+    "V2.1.2-006",
+    "V2.1.2-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Ci sono venti campioni da valutare. Come conviene organizzarsi?",
+   "o": [
+    "Assaggiarli tutti di seguito, senza interruzioni",
+    "Cominciare dai più intensi, a sensi riposati",
+    "Deglutire il vino soltanto nei campioni più delicati",
+    "Espellere il vino e fare una pausa a metà serie"
+   ],
+   "a": 3,
+   "e": "La pausa è opportuna ogni dieci, dodici campioni. Espellere il vino evita effetti inebrianti che inibiscono la capacità di valutazione.",
+   "w": "1.2, Molti campioni",
+   "u": [
+    "V2.1.2-021",
+    "V2.1.2-022",
+    "V2.1.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale preparazione alla degustazione è corretta?",
+   "o": [
+    "Lavarsi le mani con un sapone profumato",
+    "Informarsi sulle valutazioni precedenti del vino",
+    "Arrivare riposati, al mattino, lontano dai pasti",
+    "Fumare solo poco prima dell'assaggio"
+   ],
+   "a": 2,
+   "e": "Il riposo fisico e mentale è indispensabile e al mattino i sensi sono più ricettivi. Le altre scelte interferiscono con i sensi o con il giudizio.",
+   "w": "1.2, Fumo, cibi e bevande; Riposo e orario; Profumi e odori addosso",
+   "u": [
+    "V2.1.2-005",
+    "V2.1.2-008",
+    "V2.1.2-009",
+    "V2.1.2-010",
+    "V2.1.2-011",
+    "V2.1.2-012",
+    "V2.1.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I livelli che quantificano una sensazione cambiano secondo la tipologia di vino.",
+   "a": false,
+   "e": "Valgono a prescindere dalla tipologia: bianco, rosé, rosso o passito che sia.",
+   "w": "1.3, Le scale di valutazione",
+   "u": [
+    "V2.1.3-005",
+    "V2.1.3-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino è descritto come «cristallino, ampio, vibrante». A quali voci della scheda si riferiscono i termini?",
+   "o": [
+    "Limpidezza, complessità, acidità",
+    "Colore, intensità, sapidità",
+    "Limpidezza, struttura, effervescenza",
+    "Consistenza, complessità, alcolicità"
+   ],
+   "a": 0,
+   "e": "Cristallino è un termine della limpidezza, ampio chiude la scala della complessità, vibrante segue fresco in quella dell'acidità.",
+   "w": "1.3, Esame visivo; Esame olfattivo; Esame gusto-olfattivo",
+   "u": [
+    "V2.1.3-017",
+    "V2.1.3-028",
+    "V2.1.3-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tipologia al suo gruppo di riferimento.",
+   "p": [
+    [
+     "Ottenuti per macerazione",
+     "Vini bianchi"
+    ],
+    [
+     "Di maggior struttura e potenziale evolutivo",
+     "Vini rosé"
+    ],
+    [
+     "Ottenuti con macerazione carbonica",
+     "Vini rossi"
+    ],
+    [
+     "Vendemmie tardive da uve con muffa nobile",
+     "Vini dolci - vini liquorosi"
+    ]
+   ],
+   "e": "Con i vini spumanti i gruppi sono cinque. L'elenco riporta solo i casi principali, perché le sfaccettature produttive sono varie.",
+   "w": "1.4, Alcune tipologie di riferimento",
+   "u": [
+    "V2.1.4-033",
+    "V2.1.4-035",
+    "V2.1.4-038",
+    "V2.1.4-042",
+    "V2.1.4-045",
+    "V2.1.4-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la sola tipologia non basta per un giudizio preciso e attendibile?",
+   "o": [
+    "Perché indica il vitigno ma non il comune",
+    "Perché dipende dalle preferenze personali",
+    "Perché si applica soltanto ai vini spumanti",
+    "Perché consente una valutazione sommaria"
+   ],
+   "a": 3,
+   "e": "I suoi gruppi offrono elementi oggettivi comuni. Per la precisione la classificazione va affinata con il modello.",
+   "w": "1.4, La tipologia; Il modello",
+   "u": [
+    "V2.1.4-013",
+    "V2.1.4-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Applicare sempre lo stesso tipo di comportamento garantisce un approccio metodico.",
+   "a": true,
+   "e": "Permette di essere uniformi e precisi nel rilevare le varie voci. L'eleganza dei movimenti contraddistingue invece il sommelier degustatore.",
+   "w": "1.5, La gestualità",
+   "u": [
+    "V2.1.5-009",
+    "V2.1.5-010",
+    "V2.1.5-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per gli spumanti serve un bevante con il fondo a «V» abbastanza pronunciato?",
+   "o": [
+    "Per ridurre l'effetto del calore corporeo",
+    "Per valutare al meglio l'effervescenza",
+    "Per rendere il bordo più sottile",
+    "Per attenuare le sensazioni più aggressive"
+   ],
+   "a": 1,
+   "e": "La valutazione degli spumanti pone questa necessità specifica: il fondo piatto o leggermente concavo non è ottimale.",
+   "w": "1.6, Il bicchiere per gli spumanti",
+   "u": [
+    "V2.1.6-031",
+    "V2.1.6-032",
+    "V2.1.6-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa differenzia il calice da degustazione dai bicchieri per il servizio?",
+   "o": [
+    "Non deve rispettare requisiti di trasparenza",
+    "Ha un bordo più largo della pancia",
+    "È creato per una specifica categoria di vino",
+    "Si può usare per tutti i vini"
+   ],
+   "a": 3,
+   "e": "I bicchieri per il servizio hanno forme e dimensioni molto variabili, create per dare massima espressività a specifiche categorie.",
+   "w": "1.6, Il calice ISO; I bicchieri per il servizio",
+   "u": [
+    "V2.1.6-005",
+    "V2.1.6-034",
+    "V2.1.6-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il bicchiere adottato dall'AIS è leggermente più piccolo di quello ISO.",
+   "a": false,
+   "e": "È leggermente più grande, ne conserva tutte le peculiarità e risulta più performante nel mettere in evidenza le caratteristiche sensoriali.",
+   "w": "1.6, Il bicchiere dell'AIS",
+   "u": [
+    "V2.1.6-008",
+    "V2.1.6-009",
+    "V2.1.6-010"
+   ]
+  }
+ ]
+}

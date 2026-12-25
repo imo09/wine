@@ -1,0 +1,401 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Il sommelier: figura, requisiti, canali e funzioni",
+ "riga": "Il Sommelier - Cap. 12 Il sommelier - Parte 1 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "12.1",
+   "titolo": "La figura del sommelier",
+   "pagine": "pp. 425-427",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da capire; da sapere i ruoli in sala e la nascita dell'AIS.",
+   "ricordare": "Il sommelier conosce le tecniche di servizio del vino e le applica alla perfezione; di solito operava in cantine e ristoranti, oggi il termine copre più ruoli. In sala: commis (aiutante ai vini) e, se la brigata è ampia e i tavoli sono in numero significativo, Chef Sommelier per il proprio rango e Maître Sommelier per tutta la sala. AIS: fondata a Milano il 7 luglio 1965 da Gianfranco Botti (primo presidente), Jean Valenti, Leonardo Guerra ed Ernesto Rossi; riconoscimento giuridico con decreto pubblicato sulla Gazzetta Ufficiale del 15 settembre 1973; oltre 45.000 associati in quasi sessant'anni."
+  },
+  {
+   "ref": "12.2",
+   "titolo": "I requisiti del sommelier",
+   "pagine": "pp. 428-432",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria gli elenchi; da capire il rapporto con il cliente.",
+   "ricordare": "Requisiti personali: educazione e gentilezza, buona cultura generale, chiarezza espositiva e correttezza verbale e gestuale, intuito psicologico, classe e stile, umiltà, dinamismo, cultura ordinata e mente aperta, puntualità, autocontrollo e diplomazia, curiosità (il requisito basilare), voglia di imparare e crescere. Requisiti professionali: degustazione, tecniche produttive, enografia, legislazione e ampelografia, principali bevande alcoliche e non, abbinamento con i cibi, economia del reparto bevande, sistemi informatici, comunicazione efficace, lingue (almeno inglese e francese molto bene), arte dell'accoglienza. Regola aurea: mai abbandonare il cliente o lasciare inattese le sue richieste. All'inizio parole molto semplici; nel limite del possibile, famiglie generiche o descrittori facili da ritrovare nel quotidiano."
+  },
+  {
+   "ref": "12.3",
+   "titolo": "I diversi canali d'acquisto per il consumatore",
+   "pagine": "p. 433",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Le differenze di prezzo tra i canali, anche molto significative, dipendono dai costi di gestione e di servizio. Per ogni canale, pro e possibili contro. GDO: pro, prezzi competitivi; possibile contro, lunga sosta di alcune bottiglie sugli scaffali. Enoteche: pro, personale qualificato e bottiglie provenienti direttamente dal produttore; possibile contro, prezzi più elevati rispetto alla GDO. Wine-bar e locali con mescita: pro, servizio del vino professionale e possibilità di abbinamenti gastronomici; possibile contro, varietà abbastanza ridotta. Ristoranti: pro, varietà della proposta e cura nel servizio; possibile contro, prezzi più elevati. Vendita online: pro, velocità nella consegna; possibile contro, poca cura dei colli da parte di alcuni spedizionieri. Wine delivery: pro, velocità nella consegna e bottiglie pronte all'uso; possibile contro, costi leggermente più alti."
+  },
+  {
+   "ref": "12.4",
+   "titolo": "Le funzioni del sommelier",
+   "pagine": "pp. 435-436",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria la logica; l'elenco si ricostruisce dallo schema.",
+   "ricordare": "Il servizio in sala è solo la parte visibile: altrettanto importante è l'impostazione del comparto vino. Tra le competenze del sommelier: acquisto, stoccaggio e vendita dei vini e di tutti i materiali di consumo per il servizio, la cristalleria e il tovagliato. Ogni giorno: mise en place, accoglienza e servizio al tavolo, sbarazzo e riordino, scarico dei consumi. Suddivisione delle bottiglie in cantina, inventario e carta dei vini dovrebbero seguire lo stesso criterio."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Chi sovrintende al servizio dei vini di tutta la sala?",
+   "o": [
+    "Il commis ai vini",
+    "Il Maître Sommelier",
+    "Lo Chef Sommelier",
+    "Il food & beverage manager"
+   ],
+   "a": 1,
+   "e": "Il Maître Sommelier controlla l'intera sala, lo Chef Sommelier solo il proprio rango. Le due figure si aggiungono quando la brigata è ampia e i tavoli sono in numero significativo.",
+   "w": "12.1, La ristorazione e la carriera in sala; I compiti nel dettaglio",
+   "u": [
+    "V1.12.1-028",
+    "V1.12.1-029",
+    "V1.12.1-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il rango è l'insieme dei tavoli che uno Chef Sommelier deve curare.",
+   "a": true,
+   "e": "Nel proprio rango ogni Chef Sommelier dà consigli e serve i vini.",
+   "w": "12.1, I compiti nel dettaglio",
+   "u": [
+    "V1.12.1-029",
+    "V1.12.1-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando e dove è stata fondata l'AIS?",
+   "o": [
+    "A Roma, il 15 settembre 1973",
+    "A Torino, il 7 luglio 1973",
+    "A Milano, il 15 settembre 1965",
+    "A Milano, il 7 luglio 1965"
+   ],
+   "a": 3,
+   "e": "Il 15 settembre 1973 è invece la data della Gazzetta Ufficiale con il decreto che dà all'associazione il riconoscimento giuridico.",
+   "w": "12.1, Chi è AIS: la fondazione; Riconoscimento e crescita",
+   "u": [
+    "V1.12.1-047",
+    "V1.12.1-053"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per le aste e gli investimenti sul vino il sommelier stima il valore delle bottiglie e ne controlla lo stato di conservazione.",
+   "a": true,
+   "e": "Controlla sia il contenuto sia cassa, bottiglia, capsula ed etichetta. Valuta anche il potenziale di crescita economica di certe etichette di pregio.",
+   "w": "12.1, Aste e investimenti",
+   "u": [
+    "V1.12.1-038",
+    "V1.12.1-039",
+    "V1.12.1-040",
+    "V1.12.1-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale requisito personale deve essere quello basilare?",
+   "o": [
+    "La curiosità",
+    "L'umiltà",
+    "Il dinamismo",
+    "La puntualità"
+   ],
+   "a": 0,
+   "e": "Senza curiosità vengono meno gli stimoli a migliorarsi e a interagire con le nuove opportunità.",
+   "w": "12.2, Requisiti personali e umani",
+   "u": [
+    "V1.12.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le due lingue che il sommelier deve conoscere molto bene sono almeno l'inglese e il tedesco.",
+   "a": false,
+   "e": "Sono almeno l'inglese, lingua internazionale, e il francese, riconosciuto come lingua del vino. Le esigenze possono poi variare con la zona e con i paesi di origine dei clienti.",
+   "w": "12.2, Requisiti professionali",
+   "u": [
+    "V1.12.2-032",
+    "V1.12.2-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la regola aurea del servizio in sala?",
+   "o": [
+    "Servire i clienti gourmet prima di tutti gli altri",
+    "Presentare ogni vino con i suoi termini tecnici",
+    "Non abbandonare mai il cliente né lasciare inattese le sue richieste",
+    "Mascherare gli sbagli, in modo che il cliente non li scopra mai"
+   ],
+   "a": 2,
+   "e": "In cucina uno sbaglio si può mascherare, in sala ogni imprecisione è visibile a tutti. Per questo il cliente va sempre seguito.",
+   "w": "12.2, La regola aurea",
+   "u": [
+    "V1.12.2-046",
+    "V1.12.2-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di cliente al comportamento consigliato.",
+   "p": [
+    [
+     "Clientela d'affari",
+     "Un solo vino, consigliato in breve tempo"
+    ],
+    [
+     "Coppia di giovani per una ricorrenza",
+     "Un vino che richiami la festa, pochi convenevoli"
+    ],
+    [
+     "Clienti gourmet",
+     "Molte attenzioni, ma senza scordare gli altri tavoli"
+    ]
+   ],
+   "e": "Il pranzo di lavoro non va interrotto spesso e la coppia va lasciata tranquilla. Il gourmet invece cerca il dialogo e i dettagli.",
+   "w": "12.2, La clientela d'affari; La coppia che festeggia; I clienti gourmet",
+   "u": [
+    "V1.12.2-051",
+    "V1.12.2-052",
+    "V1.12.2-053",
+    "V1.12.2-054",
+    "V1.12.2-056",
+    "V1.12.2-057"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "All'inizio del dialogo conviene usare la microlingua tecnica del vino, per mostrare competenza.",
+   "a": false,
+   "e": "All'inizio servono parole molto semplici, perché non si sa chi si ha di fronte. Con termini improbabili il sommelier rischia di passare per saccente.",
+   "w": "12.2, Le parole da usare; I rischi del linguaggio tecnico",
+   "u": [
+    "V1.12.2-065",
+    "V1.12.2-069"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il canale di acquisto al suo punto di forza.",
+   "p": [
+    [
+     "GDO",
+     "Prezzi competitivi"
+    ],
+    [
+     "Enoteche",
+     "Personale qualificato e bottiglie dal produttore"
+    ],
+    [
+     "Ristoranti",
+     "Varietà della proposta e cura nel servizio"
+    ],
+    [
+     "Wine delivery",
+     "Bottiglia pronta all'uso, alla temperatura ideale"
+    ]
+   ],
+   "e": "Ogni canale ha anche un possibile contro. Per esempio enoteche e ristoranti hanno prezzi più elevati, il wine delivery costi leggermente più alti.",
+   "w": "12.3, tabella dei canali di acquisto; Wine delivery",
+   "u": [
+    "V1.12.3-003",
+    "V1.12.3-007",
+    "V1.12.3-008",
+    "V1.12.3-009",
+    "V1.12.3-015",
+    "V1.12.3-016",
+    "V1.12.3-027",
+    "V1.12.3-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali tre voci dovrebbero seguire lo stesso criterio, con le etichette nella stessa successione?",
+   "o": [
+    "Budget, menu e tipologie di clientela",
+    "Suddivisione in cantina, inventario e carta dei vini",
+    "Calici, decanter e secchielli",
+    "Mise en place, servizio e sbarazzo"
+   ],
+   "a": 1,
+   "e": "Così è più facile il lavoro di tutti quelli che hanno accesso agli spazi o agli inventari.",
+   "w": "12.4, Un solo criterio per tre strumenti",
+   "u": [
+    "V1.12.4-027",
+    "V1.12.4-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Mise en place, servizio, sbarazzo e scarico dei consumi sono funzioni di ogni giorno.",
+   "a": true,
+   "e": "Con lo scarico di vini e bevande si aggiorna l'inventario. Il budget per gli acquisti si determina invece una o più volte all'anno.",
+   "w": "12.4, Le principali funzioni",
+   "u": [
+    "V1.12.4-011",
+    "V1.12.4-021",
+    "V1.12.4-022",
+    "V1.12.4-023",
+    "V1.12.4-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'ambito di lavoro a ciò che vi fa il sommelier.",
+   "p": [
+    [
+     "Aziende di distribuzione",
+     "Forma gli addetti alle vendite e visita i clienti"
+    ],
+    [
+     "GDO",
+     "Assiste i consumatori nelle corsie del vino"
+    ],
+    [
+     "Locali che cercano un consulente",
+     "Struttura la carta e la tiene aggiornata"
+    ],
+    [
+     "Case produttrici",
+     "Collabora come brand ambassador"
+    ]
+   ],
+   "e": "Le competenze del sommelier sono aumentate, e oggi il termine copre più ruoli occupazionali rispetto a cantina e ristorante.",
+   "w": "12.1, Un termine che si allarga; Altri ambiti di lavoro",
+   "u": [
+    "V1.12.1-014",
+    "V1.12.1-019",
+    "V1.12.1-020",
+    "V1.12.1-022",
+    "V1.12.1-023"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la materia che il sommelier deve conoscere al suo contenuto.",
+   "p": [
+    [
+     "Enografia",
+     "Principali regioni vitivinicole del mondo"
+    ],
+    [
+     "Legislazione del vino",
+     "Nozioni normative"
+    ],
+    [
+     "Ampelografia",
+     "Vitigni"
+    ]
+   ],
+   "e": "Sono tre dei requisiti professionali, insieme alla degustazione e alla conoscenza delle tecniche produttive.",
+   "w": "12.2, Requisiti professionali",
+   "u": [
+    "V1.12.2-019",
+    "V1.12.2-020",
+    "V1.12.2-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché al sommelier serve una buona cultura generale?",
+   "o": [
+    "Perché deve tradurre le etichette dei vini stranieri",
+    "Perché deve gestire inventari e carte in forma informatizzata",
+    "Perché incontra persone di tutti i livelli culturali, anche i più elevati",
+    "Perché così può evitare di parlare di vino con chi non lo conosce"
+   ],
+   "a": 2,
+   "e": "Il lavoro si svolge spesso in ambienti di grande prestigio. Con il cliente si parla poi non solo di vino, ma anche di attualità.",
+   "w": "12.2, Requisiti personali e umani; La conversazione",
+   "u": [
+    "V1.12.2-005",
+    "V1.12.2-006",
+    "V1.12.2-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si mette a proprio agio un cliente appena entrato?",
+   "o": [
+    "Gli si va incontro, lo si saluta per primi e lo si guarda in volto",
+    "Lo si lascia accomodare e si aspetta che sia lui a chiamare",
+    "Gli si porta la carta dei vini prima ancora di salutarlo",
+    "Lo si saluta da lontano, per non sembrare invadenti"
+   ],
+   "a": 0,
+   "e": "Quando è possibile il saluto si personalizza con il nome o il titolo, in modo che la persona si senta importante e benvenuta.",
+   "w": "12.2, L'accoglienza",
+   "u": [
+    "V1.12.2-041",
+    "V1.12.2-042"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa sono determinate le differenze di prezzo tra i canali di acquisto?",
+   "o": [
+    "Dal numero di premi ottenuti dalle etichette",
+    "Dalla distanza tra il produttore e il consumatore",
+    "Dall'età media della clientela di ciascun canale",
+    "Dai costi di gestione e di servizio delle etichette"
+   ],
+   "a": 3,
+   "e": "Le differenze possono essere anche molto significative. Offrire posti a sedere, per esempio, comporta costi maggiori tra posateria e cristalleria.",
+   "w": "12.3, La scelta e i prezzi; Wine-bar e locali con mescita",
+   "u": [
+    "V1.12.3-002",
+    "V1.12.3-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il primo presidente dell'AIS è stato Jean Valenti.",
+   "a": false,
+   "e": "È stato Gianfranco Botti. Valenti è uno degli altri tre fondatori, con Leonardo Guerra ed Ernesto Rossi.",
+   "w": "12.1, Chi è AIS: la fondazione",
+   "u": [
+    "V1.12.1-048",
+    "V1.12.1-049"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando nasce l'AIS il mestiere del sommelier è fiorente in Francia e quasi inesistente in Italia.",
+   "a": false,
+   "e": "In Francia era in decadenza. I fondatori volevano rivalutare la professione e insieme valorizzare l'immagine del vino italiano.",
+   "w": "12.1, Gli obiettivi dei fondatori",
+   "u": [
+    "V1.12.1-050",
+    "V1.12.1-051",
+    "V1.12.1-052"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un sommelier esperto può diventare food & beverage manager perché conosce le bevande e anche la gastronomia in generale.",
+   "a": true,
+   "e": "È un incarico di direzione in un hotel o in grossi poli di ristorazione. Altri scelgono i vini per catene, compagnie aeree o di navigazione.",
+   "w": "12.1, I ruoli dirigenziali",
+   "u": [
+    "V1.12.1-032",
+    "V1.12.1-033",
+    "V1.12.1-034",
+    "V1.12.1-035"
+   ]
+  }
+ ]
+}

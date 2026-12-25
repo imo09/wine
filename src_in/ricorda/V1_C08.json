@@ -1,0 +1,62 @@
+{
+ "v1-c08-s4": [
+  {"k": "Reperti antichi", "da": 0, "a": 88, "etichetta": false},
+  {"k": "Editto di Domiziano", "da": 89, "a": 244, "etichetta": false},
+  {"k": "Prima legge", "da": 245, "a": 334, "etichetta": false},
+  {"k": "Evoluzione", "da": 335, "a": 408, "etichetta": false}
+ ],
+ "v1-p8-1": [
+  {"k": "Fonti comunitarie", "da": 0, "a": 66, "etichetta": false},
+  {"k": "Regolamento", "da": 67, "a": 125, "etichetta": false},
+  {"k": "Direttiva", "da": 126, "a": 233, "etichetta": false},
+  {"k": "Decisione", "da": 234, "a": 287, "etichetta": false},
+  {"k": "Riforma dell'OCM", "da": 288, "a": 397, "etichetta": false},
+  {"k": "Espianto", "da": 398, "a": 529, "etichetta": false}
+ ],
+ "v1-p8-2": [
+  {"k": "Classificazione", "da": 0, "a": 226, "etichetta": false},
+  {"k": "Definizione", "da": 227, "a": 356, "etichetta": false},
+  {"k": "Titolo effettivo minimo", "da": 357, "a": 506, "etichetta": false},
+  {"k": "Titolo totale massimo", "da": 507, "a": 701, "etichetta": false},
+  {"k": "Acidità minima", "da": 702, "a": 780, "etichetta": false},
+  {"k": "Zone dell'Italia", "da": 781, "a": 828, "etichetta": false}
+ ],
+ "v1-p8-3": [
+  {"k": "Legge 930", "da": 0, "a": 125, "etichetta": false},
+  {"k": "Piramide della qualità", "da": 126, "a": 258, "etichetta": false},
+  {"k": "Riforma", "da": 259, "a": 357, "etichetta": false},
+  {"k": "DOP e IGP", "da": 358, "a": 415, "etichetta": false},
+  {"k": "Testo Unico", "da": 416, "a": 498, "etichetta": false},
+  {"k": "Livelli della piramide", "da": 499, "a": 670, "etichetta": false}
+ ],
+ "v1-p8-4": [
+  {"k": "Definizione", "da": 0, "a": 180, "etichetta": false},
+  {"k": "Proposta", "da": 181, "a": 274, "etichetta": false},
+  {"k": "Contenuti", "da": 275, "a": 590, "etichetta": false},
+  {"k": "Elementi secondari", "da": 591, "a": 885, "etichetta": false}
+ ],
+ "v1-p8-5-5": [
+  {"k": "DOP e IGP", "da": 0, "a": 275, "etichetta": false},
+  {"k": "Suddivisione", "da": 276, "a": 405, "etichetta": false},
+  {"k": "Riconoscimento", "da": 406, "a": 1012, "etichetta": true},
+  {"k": "Certificazione", "da": 1013, "a": 1150, "etichetta": false},
+  {"k": "Riserva e Superiore", "da": 1151, "a": 1432, "etichetta": false},
+  {"k": "Novello", "da": 1433, "a": 1574, "etichetta": true}
+ ],
+ "v1-p8-6-3": [
+  {"k": "Campo visivo unico", "da": 0, "a": 147, "etichetta": false},
+  {"k": "Stesso campo visivo", "da": 148, "a": 338, "etichetta": false},
+  {"k": "Obbligatorie", "da": 339, "a": 757, "etichetta": true},
+  {"k": "Tolleranza", "da": 758, "a": 891, "etichetta": false},
+  {"k": "Zucchero", "da": 892, "a": 1204, "etichetta": false},
+  {"k": "Facoltative", "da": 1205, "a": 1418, "etichetta": false}
+ ],
+ "v1-p8-6-7": [
+  {"k": "Ingredienti e nutrizione", "da": 0, "a": 331, "etichetta": false},
+  {"k": "Additivi e coadiuvanti", "da": 332, "a": 420, "etichetta": false},
+  {"k": "Imballaggio", "da": 421, "a": 579, "etichetta": false},
+  {"k": "Contrassegno", "da": 580, "a": 845, "etichetta": false},
+  {"k": "Tappo a fungo", "da": 846, "a": 1048, "etichetta": false},
+  {"k": "Capacità", "da": 1049, "a": 1206, "etichetta": true}
+ ]
+}

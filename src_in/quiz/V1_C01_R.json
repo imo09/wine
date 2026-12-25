@@ -1,0 +1,732 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - La vite",
+ "riga": "Il Sommelier, vol. 1 - Cap. 1 La vite - Parti P1-P3 - Lezione L02 Viticoltura",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: la vite nel mondo",
+   "pagine": "pp. 11-12",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "fuori programma ma utile, salvo i concetti di domesticazione e di pianta monoica.",
+   "ricordare": "Domesticazione della vite: iniziata circa 11.000 anni fa nelle aree a sud del Caucaso e in Medio Oriente. La selezione dei semenzali più produttivi ha comportato anche il passaggio da piante dioiche (organi riproduttivi su due piante diverse) a monoiche (entrambi sulla stessa pianta, ma in fiori diversi). Vigneto mondiale: circa 7,5 milioni di ettari, poco più del 50% in Europa. Italia, Francia e Spagna: circa un terzo della superficie vitata mondiale e quasi il 50% della produzione vinicola. Produzione media annua: Italia, negli ultimi anni, intorno ai 50 milioni di hl, Francia 45, Spagna poco meno di 40, mondo circa 265."
+  },
+  {
+   "ref": "1.1",
+   "titolo": "La Vitis vinifera",
+   "pagine": "pp. 14-15",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le date e i tre parassiti americani; da capire perché la vite europea non aveva difese.",
+   "ricordare": "Dalla Vitis vinifera sbsp. sylvestris, evoluta intorno al Mediterraneo a partire dal Quaternario, la selezione ha portato alla sbsp. sativa, la «vite europea» di domesticazione mediorientale. Segnalazioni: oidio per la prima volta nel 1845 (serra londinese), peronospora per la prima volta nel 1868, fillossera già segnalata in Europa intorno al 1863-68; primi risultati della poltiglia bordolese pubblicati da Millardet nel 1885. La vite europea non ha geni di resistenza a oidio e peronospora perché si è evoluta in un ambiente diverso da quello dei patogeni. La fillossera compie il ciclo sulle foglie delle specie nordamericane e sulle radici della vite europea: la soluzione è l'innesto su piante americane resistenti all'insetto. La fillossera è ancora presente nella maggior parte delle aree viticole, ma non fa più danni. Le principali varietà coltivate sono solo una cinquantina, quelle conosciute sono migliaia, spesso presenti solo nei campi di conservazione del germoplasma viticolo."
+  },
+  {
+   "ref": "1.2",
+   "titolo": "La nascita del vigneto",
+   "pagine": "pp. 15-17",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria talea, innesto, barbatella e le due tecniche di innesto; da capire perché il piede franco è stato abbandonato.",
+   "ricordare": "La talea è un pezzo di tralcio di un anno con almeno 2 gemme e dà viti «a piede franco»; l'innesto unisce due pezzi di tralcio, uno di specie resistenti alla fillossera e uno di varietà europea con almeno una gemma. Il piede franco è stato abbandonato, salvo pochissime eccezioni in suoli esenti dalla fillossera, perché la vite europea le resiste poco. Marza: parte fuori terra, della varietà scelta; portainnesto: parte nel terreno. Al tavolo (la modalità più usata nelle regioni a inverno freddo): doppio spacco inglese o omega, barbatella un anno in vivaio, impianto a partire dall'inverno successivo all'innesto. In campo (regioni più calde): portainnesti americani innestati al secondo anno, a spacco in genere in inverno, a gemma in gennaio-febbraio o a giugno. Il tavolo dà tagli più precisi; il campo dà uno sviluppo più rapido e senza crisi di trapianto, ma con un rischio più elevato di non attecchire bene, soprattutto in inverno."
+  },
+  {
+   "ref": "1.3",
+   "titolo": "Il ciclo della vite",
+   "pagine": "pp. 17-20",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le età del vigneto e le fasi del ciclo annuale con i mesi.",
+   "ricordare": "Età del vigneto: improduttivo fino ai 2-3 anni; produzione che comincia a crescere tra il 4° e il 7°-8° anno; piuttosto costante a partire dall'8°-10°, per 20-25 anni; massima produttività in genere fino ai 35-40 anni; senescenza che può iniziare verso i 35-45. Vieilles vignes: in genere viti di oltre 40 anni, senza una regolamentazione specifica in Europa; altrove, come in Australia, un disciplinare distingue old vines più di 35 anni, survivors più di 70, centenarians almeno 100, ancestors oltre i 125. Sottociclo vegetativo: inizio in genere tra fine febbraio e inizio marzo, inizio del germogliamento tra metà marzo e metà aprile, in funzione dell'andamento stagionale e della varietà, agostamento in genere da agosto, defogliazione in genere in novembre-dicembre. Sottociclo produttivo: primi grappolini tra aprile e maggio, fioritura tra la seconda metà di maggio e la prima metà di giugno, poi allegagione, invaiatura tra la metà di luglio e la prima settimana di agosto a seconda delle varietà, maturazione che può concludersi tra la metà di agosto e la fine di ottobre, a seconda della varietà e dell'obiettivo enologico. La vite può superare periodi invernali prolungati a -15 °C (alcune varietà anche -20 °C), ma in primavera i giovani germogli possono essere gravemente danneggiati se si arriva a -2 °C."
+  },
+  {
+   "ref": "1.4",
+   "titolo": "La maturazione dell'uva",
+   "pagine": "pp. 21-24",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria le tre maturità e i valori di zuccheri e acidi; da capire perché non coincidono.",
+   "ricordare": "La maturazione inizia, per convenzione, all'invaiatura. Rapporto glucosio/fruttosio prossimo a 1 a maturazione fisiologica (seme maturo); nell'uva matura glucosio e fruttosio tra 150 e 250 g/l. Nelle uve è presente anche il saccarosio, a livelli non molto alti (tra 2 e 5 g/l). Acido malico: si ossida in fretta sopra i 30 °C; acido tartarico: diminuisce con maggior lentezza, fino a che non si superano i 35 °C. Maturità tecnologica (rapporto tra zuccheri e acidi), fenolica (componente fenolica, più concentrata nelle bucce e nei vinaccioli) e aromatica (in particolare accumulo degli aromi varietali): in genere si raggiungono tra la seconda metà di agosto e la fine di ottobre, ma non sempre coincidono, a causa di vitigno, ambiente pedoclimatico, andamento stagionale e tipologia di vino. All'inizio della sovramaturazione i tannini, in particolare quelli delle bucce, sono in genere alla massima disponibilità, mentre quella degli antociani tende a diminuire."
+  },
+  {
+   "ref": "1.5",
+   "titolo": "La gestione della salute del vigneto",
+   "pagine": "pp. 25-28",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "da sapere a memoria i nomi delle malattie e dei parassiti con le condizioni che li favoriscono; da capire il ruolo della nutrizione.",
+   "ricordare": "La vite europea soffre il freddo invernale eccessivo (oltre -18 °C), le gelate primaverili (oltre -1,5 °C), le temperature troppo elevate, la prolungata siccità e le piogge eccessive. Peronospora (Plasmopara viticola): più presente con clima umido e annate con molte piogge; oidio: predilige climi e annate meno piovosi, più caldi e afosi; malattie del legno, come il mal dell'esca: in quasi tutte le aree, in preoccupante aumento. Botrytis cinerea: in genere danneggia l'uva, ma in un particolare tipo di sviluppo e in condizioni climatiche adeguate contribuisce alla produzione di grandi vini da dessert e non solo (marciume nobile). Scaphoideus titanus: principale vettore dei fitoplasmi della flavescenza dorata; i nematodi possono trasmettere alcune delle principali virosi, come l'arricciamento fogliare. Le carenze nutrizionali sono da considerare vere e proprie malattie; anche gli eccessi fanno danni: troppo potassio, su varietà sensibili, può causare disseccamento del raspo, troppo azoto può causare eccessivo rigoglio vegetativo e maggiore sensibilità alle malattie."
+  },
+  {
+   "ref": "1.5.1",
+   "titolo": "Se vuoi approfondire: la lotta integrata, la coltivazione biologica e biodinamica",
+   "pagine": "pp. 27-28",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "1. La vite",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Il nome «vite europea» è improprio, perché la domesticazione della vite è avvenuta in Medio Oriente.",
+   "a": true,
+   "e": "La sottospecie sativa, la vite da vino di oggi, viene dalla selezione della sylvestris, evoluta intorno al Mediterraneo, ma la sua domesticazione è mediorientale.",
+   "w": "1.1, La sylvestris del Mediterraneo; Dalla sylvestris alla sativa",
+   "u": [
+    "V1.1.1-004",
+    "V1.1.1-008",
+    "V1.1.1-009",
+    "V1.1.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Italia la classifica regionale della produzione di vino è guidata dalla Puglia, davanti al Veneto.",
+   "a": false,
+   "e": "L'ordine è l'opposto: prima il Veneto, poi la Puglia, quindi Emilia-Romagna, Sicilia, Abruzzo, Piemonte e Toscana.",
+   "w": "Intro, Le regioni italiane",
+   "u": [
+    "V1.1.0-049"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nelle alberate, tra le prime forme di allevamento della vite, un albero faceva da sostegno alla pianta.",
+   "a": true,
+   "e": "La vite è rampicante e le serve un sostegno per salire verso la luce, necessaria alla fotosintesi: nelle alberate era «maritata» a un albero.",
+   "w": "1.2, Una pianta che ha bisogno di sostegno",
+   "u": [
+    "V1.1.2-001",
+    "V1.1.2-002"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Trebbiano e merlot sono vitigni con una produttività molto abbondante e costante.",
+   "a": true,
+   "e": "Lo stesso vale per montepulciano e cortese. Nebbiolo, cabernet sauvignon e picolit sono invece un po' meno fertili o più irregolari.",
+   "w": "1.3.1, La produttività dei vitigni",
+   "u": [
+    "V1.1.3.1-009",
+    "V1.1.3.1-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Mentre il tralcio matura e diventa legnoso, nel vigneto è in corso anche la maturazione dell'uva.",
+   "a": true,
+   "e": "L'agostamento accompagna la maturazione dell'uva: il sottociclo produttivo si svolge nello stesso arco di tempo di quello vegetativo.",
+   "w": "1.3.2, Due sottocicli; L'agostamento",
+   "u": [
+    "V1.1.3.2-019",
+    "V1.1.3.2-021",
+    "V1.1.3.2-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo chardonnay è un vitigno a maturazione tardiva, come il nebbiolo.",
+   "a": false,
+   "e": "Lo chardonnay è precoce, come i pinot nero, bianco e grigio. Tra i tardivi ci sono nebbiolo, montepulciano, nero d'Avola, cannonau e negro amaro.",
+   "w": "1.3.2, Vitigni precoci e tardivi",
+   "u": [
+    "V1.1.3.2-046",
+    "V1.1.3.2-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per convenzione la maturazione dell'uva comincia con l'allegagione.",
+   "a": false,
+   "e": "Comincia con l'invaiatura, il cambiamento di colore. L'allegagione viene prima: è il momento in cui l'ovario si ingrossa e si formano gli acini.",
+   "w": "1.3.2, L'allegagione; L'invaiatura - 1.4, Quando comincia",
+   "u": [
+    "V1.1.3.2-033",
+    "V1.1.3.2-038",
+    "V1.1.4-001"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le sostanze aromatiche della buccia tendono ad aumentare anche dopo la maturazione fisiologica.",
+   "a": false,
+   "e": "Tendono ad aumentare fino alla completa maturazione del seme, poi diminuiscono più o meno rapidamente. Il momento ideale per raccogliere è legato soprattutto all'obiettivo produttivo.",
+   "w": "1.4, Come variano gli aromi; Il momento ideale",
+   "u": [
+    "V1.1.4-066",
+    "V1.1.4-067",
+    "V1.1.4-069"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i vini biologici i regolamenti europei disciplinano soltanto la parte agricola della produzione.",
+   "a": false,
+   "e": "La parte agricola è regolata dal reg. UE 848/2018, su produzione ed etichettatura; il reg. UE 203/2012 tutela l'intero processo produttivo dei vini biologici.",
+   "w": "1.5.1, La coltivazione biologica",
+   "u": [
+    "V1.1.5.1-012",
+    "V1.1.5.1-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale sequenza di eventi nella storia della vite è in ordine cronologico?",
+   "o": [
+    "Domesticazione, diffusione in numerosi altri paesi, parassiti americani, calo della superficie vitata",
+    "Domesticazione, parassiti americani, calo della superficie vitata, diffusione in numerosi altri paesi",
+    "Domesticazione, calo della superficie vitata, parassiti americani, diffusione in numerosi altri paesi",
+    "Domesticazione, parassiti americani, diffusione in numerosi altri paesi, calo della superficie vitata"
+   ],
+   "a": 3,
+   "e": "La domesticazione comincia circa 11.000 anni fa, i parassiti arrivano a metà Ottocento, la diffusione in numerosi paesi parte dall'inizio del Novecento e il calo dagli anni '80.",
+   "w": "Intro, Una pianta antica, una domesticazione recente; Il cammino verso ovest; La superficie vitata dagli anni '50 a oggi - 1.1, La svolta dell'Ottocento",
+   "u": [
+    "V1.1.0-002",
+    "V1.1.0-012",
+    "V1.1.0-014",
+    "V1.1.1-015",
+    "V1.1.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per millenni, nella fascia tra 30° e 50° parallelo Nord, che cosa cambiò e che cosa restò quasi uguale?",
+   "o": [
+    "Le varietà si adattarono a climi e terreni diversi, la gestione del vigneto restò quasi identica",
+    "La gestione del vigneto cambiò con ogni clima, le varietà restarono quasi identiche",
+    "Le radici divennero resistenti ai parassiti, il numero di varietà restò quasi identico",
+    "La coltivazione passò dal seme all'innesto, le varietà restarono limitate a una cinquantina"
+   ],
+   "a": 0,
+   "e": "Ogni varietà si adeguò al clima e al terreno del luogo; la gestione, sul modello di Greci e Romani, ebbe solo minime variazioni fino alla rivoluzione dell'Ottocento.",
+   "w": "1.1, L'area di diffusione e l'adattamento; Una viticoltura rimasta uguale per millenni; La svolta dell'Ottocento",
+   "u": [
+    "V1.1.1-011",
+    "V1.1.1-012",
+    "V1.1.1-013",
+    "V1.1.1-014",
+    "V1.1.1-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché oidio e peronospora si propagarono in fretta in Europa, e quale rimedio aiutò poi la fillossera a diffondersi?",
+   "o": [
+    "La vite europea non aveva geni di resistenza; la poltiglia bordolese favorì la fillossera",
+    "La vite europea non aveva geni di resistenza; le viti americane importate per gli incroci favorirono la fillossera",
+    "La vite europea aveva perso le difese con le glaciazioni; l'innesto in campo favorì la fillossera",
+    "La vite europea era indebolita da tecniche rimaste identiche per millenni; la semina dei vinaccioli favorì la fillossera"
+   ],
+   "a": 1,
+   "e": "Patogeni e vite europea si erano evoluti in ambienti diversi. Le specie americane, cercate perché resistenti alle due malattie, arrivarono in massa e favorirono la diffusione dell'insetto.",
+   "w": "1.1, Perché la vite europea era indifesa; La prima risposta: incrociare con le viti americane; L'effetto indesiderato: la fillossera",
+   "u": [
+    "V1.1.1-021",
+    "V1.1.1-022",
+    "V1.1.1-025",
+    "V1.1.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oggi la fillossera non fa più danni: perché si continua comunque a innestare su portainnesti di origine americana?",
+   "o": [
+    "Perché solo le radici americane permettono alla pianta di fare la fotosintesi",
+    "Perché il portainnesto protegge foglie e grappoli dalle malattie fungine",
+    "Perché l'insetto vive ancora nella maggior parte delle aree viticole",
+    "Perché le radici europee non si adattano più a nessun tipo di terreno"
+   ],
+   "a": 2,
+   "e": "L'insetto non è sparito e la vite europea gli resiste poco: si innesta per non rivivere ciò che accadde a fine Ottocento.",
+   "w": "1.1, La fillossera oggi - 1.2, Il piede franco e perché è stato abbandonato",
+   "u": [
+    "V1.1.1-037",
+    "V1.1.1-038",
+    "V1.1.2-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vivaista semina i vinaccioli di un'uva pregiata per avere molte viti identiche alla madre. Che cosa deve aspettarsi?",
+   "o": [
+    "Copie identiche della madre, perché la vite coltivata è monoica e ha sulla stessa pianta entrambi gli organi riproduttivi",
+    "Piante identiche alla madre ma già resistenti alla fillossera, come i portainnesti",
+    "Piante anche molto diverse dalla madre: per conservare la varietà serve la propagazione vegetativa",
+    "Piante identiche solo se il seme viene piantato in un terreno uguale a quello d'origine"
+   ],
+   "a": 2,
+   "e": "Chi nasce da seme deriva da un incrocio naturale, e così il numero delle varietà si è moltiplicato nel tempo. Talea, margotta e propaggine conservano invece la varietà scelta.",
+   "w": "1.2, La riproduzione per seme; La propagazione vegetativa",
+   "u": [
+    "V1.1.2-007",
+    "V1.1.2-008",
+    "V1.1.2-009",
+    "V1.1.2-010",
+    "V1.1.2-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In una zona a inverno freddo un vivaista vuole tagli precisi e poter eliminare le piante non sane dal punto di vista vascolare. Che cosa sceglie?",
+   "o": [
+    "Innesto in campo a spacco, al secondo anno del portainnesto",
+    "Innesto al tavolo e poi un anno in vivaio per la barbatella",
+    "Talea a piede franco piantata direttamente nel vigneto",
+    "Innesto in campo a gemma su un portainnesto già radicato"
+   ],
+   "a": 1,
+   "e": "L'innesto al tavolo è il più usato dove l'inverno è freddo: i tagli e l'unione dei tessuti sono precisi e in vivaio si scartano le piante difettose. In campo il taglio manuale è imperfetto.",
+   "w": "1.2, Prima modalità: l'innesto al tavolo; Pregi dell'innesto al tavolo; Limiti e pregi dell'innesto in campo",
+   "u": [
+    "V1.1.2-024",
+    "V1.1.2-027",
+    "V1.1.2-037",
+    "V1.1.2-038",
+    "V1.1.2-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vigneto è stato piantato 5 anni fa. Quale descrizione è coerente con il ciclo vitale e con la regola di molte DOCG italiane?",
+   "o": [
+    "Non produce ancora nulla, perché fino agli 8 anni la vite è improduttiva e sviluppa soltanto le radici",
+    "È in piena maturità e ha già l'età sufficiente per la menzione «Vigna»",
+    "La produzione è in crescita, ma non ha ancora i 7 anni richiesti per la menzione «Vigna»",
+    "Produce in modo costante da diversi anni ed è vicino alla senescenza"
+   ],
+   "a": 2,
+   "e": "Fino ai 2-3 anni la vite è improduttiva; tra il 4° e il 7°-8° anno la produzione comincia a crescere in quantità e qualità. Per la menzione «Vigna» molte DOCG chiedono almeno 7 anni.",
+   "w": "1.3.1, Gli anni improduttivi; La produzione comincia a crescere",
+   "u": [
+    "V1.1.3.1-002",
+    "V1.1.3.1-004",
+    "V1.1.3.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "I vigneti australiani classificati per età possono superare i 125 anni. Quale fatto del capitolo si collega a questa longevità?",
+   "o": [
+    "Si trovano in genere in zone esenti dalla fillossera, con viti a piede franco",
+    "Sono in genere innestati al tavolo su portainnesti americani molto resistenti",
+    "Il disciplinare impone di limitare l'uva prodotta da ogni ceppo",
+    "Sono allevati ad alberata, con ogni vite sostenuta da un albero"
+   ],
+   "a": 0,
+   "e": "Una vite a piede franco è di solito più longeva di una innestata, e può esistere dove la fillossera manca.",
+   "w": "1.3.1, La classificazione fuori dall'Europa; Zone senza fillossera e piede franco",
+   "u": [
+    "V1.1.3.1-020",
+    "V1.1.3.1-024",
+    "V1.1.3.1-025",
+    "V1.1.3.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vigneto supera l'inverno a -12 °C senza danni, poi una gelata primaverile a -3 °C rovina i germogli. Perché?",
+   "o": [
+    "I giovani germogli sono già lignificati e per questo si spezzano con il gelo",
+    "Il danno è in realtà quello del freddo invernale, che si manifesta soltanto a primavera inoltrata",
+    "Il pianto della vite ha svuotato di linfa le radici, che smettono di resistere",
+    "I giovani germogli, pieni d'acqua, possono subire gravi danni se si arriva a -2 °C"
+   ],
+   "a": 3,
+   "e": "D'inverno la vite può superare periodi prolungati a -15 °C, in primavera i germogli no. Tra gli eccessi del clima il libro cita anche le gelate primaverili oltre -1,5 °C.",
+   "w": "1.3.2, Quanto freddo sopporta la vite - 1.5, Una pianta mediterranea",
+   "u": [
+    "V1.1.3.2-012",
+    "V1.1.3.2-014",
+    "V1.1.5-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Durante la fioritura fa freddo e tira forte vento. Quale rischio corre il raccolto?",
+   "o": [
+    "Allegagione particolarmente abbondante, con acini più grossi del normale",
+    "Acinellatura, con acini senza vinaccioli che restano verdi e immaturi",
+    "Invaiatura anticipata, con acini che cambiano colore già in primavera",
+    "Marciume nobile, con acini adatti a grandi vini da dessert"
+   ],
+   "a": 1,
+   "e": "Freddo e vento possono intralciare gli insetti pronubi. Se la fecondazione è imperfetta, gli acini senza vinaccioli non si sviluppano.",
+   "w": "1.3.2, La fioritura; L'acinellatura",
+   "u": [
+    "V1.1.3.2-029",
+    "V1.1.3.2-030",
+    "V1.1.3.2-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come cresce l'acino dopo l'allegagione e come cambia la sua crescita con l'invaiatura?",
+   "o": [
+    "Prima cresce soltanto per distensione delle cellule, poi sia per divisione sia per distensione",
+    "Prima cresce per divisione e distensione, poi solo per divisione delle cellule",
+    "Prima cresce per divisione e distensione delle cellule, poi solo per distensione",
+    "Prima cresce solo per accumulo di zuccheri, poi per divisione delle cellule"
+   ],
+   "a": 2,
+   "e": "All'inizio lo guidano gli impulsi ormonali dei vinaccioli e l'acino è verde e duro. Dall'invaiatura accumula acqua e concentra zucchero e sostanze estrattive.",
+   "w": "1.3.2, L'allegagione; Che cosa succede nell'acino",
+   "u": [
+    "V1.1.3.2-034",
+    "V1.1.3.2-035",
+    "V1.1.3.2-036",
+    "V1.1.3.2-039",
+    "V1.1.3.2-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In una zona calda un produttore vuole fare un vino base spumante. Quale scelta è coerente con il comportamento degli acidi?",
+   "o": [
+    "Vendemmiare tardi, perché il malico aumenta quando si superano i 30 °C",
+    "Vendemmiare tardi, perché il tartarico cala più in fretta del malico",
+    "Aspettare la sovramaturazione, per avere nello stesso momento più tannini nella buccia e più acido malico",
+    "Vendemmiare presto, per salvare in parte il malico, che sopra i 30 °C si ossida in fretta"
+   ],
+   "a": 3,
+   "e": "Per lo spumante si cerca un mosto più ricco di acidità. Il tartarico cala invece con maggior lentezza, finché non si superano i 35 °C.",
+   "w": "1.4, Gli acidi diminuiscono; La maturazione tecnologica",
+   "u": [
+    "V1.1.4-021",
+    "V1.1.4-023",
+    "V1.1.4-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "La maturità fenolica arriva prima di quella tecnologica. Che cosa rischia chi aspetta la piena maturità tecnologica?",
+   "o": [
+    "Di perdere un po' di antociani, e quindi di colore",
+    "Di ritrovarsi con troppo acido malico nel mosto",
+    "Di avere vini più colorati ma senza alcun tannino",
+    "Di fermare la formazione del fruttosio nell'acino"
+   ],
+   "a": 0,
+   "e": "I cambiamenti climatici rendono sempre più difficile la coincidenza delle due maturità, con il progressivo anticipo delle vendemmie, che tende ad anticipare la maturità fenolica.",
+   "w": "1.4, Il caso ideale: tecnologica e fenolica coincidono; Se la maturità fenolica arriva prima",
+   "u": [
+    "V1.1.4-052",
+    "V1.1.4-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vigneto ha ricevuto troppo azoto. Che cosa può succedere, e quali concimazioni si usano sempre più spesso?",
+   "o": [
+    "Disseccamento del raspo per carenza di calcio; si usano sempre più spesso concimi con potassio",
+    "Rigoglio vegetativo eccessivo e più sensibilità alle malattie; si usano sempre più spesso quelle organiche",
+    "Poca vegetazione e uva migliore; si usano sempre più spesso i concimi minerali",
+    "Asfissia delle radici anche senza piogge; si rinuncia sempre più spesso al sovescio"
+   ],
+   "a": 1,
+   "e": "L'eccesso di vegetazione va a discapito della qualità. Letame, sovesci e compost vegetale apportano molte sostanze nutritive e facilitano l'assorbimento dei minerali.",
+   "w": "1.5, Quando un elemento è in eccesso; Le concimazioni organiche",
+   "u": [
+    "V1.1.5-009",
+    "V1.1.5-010",
+    "V1.1.5-012",
+    "V1.1.5-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dopo settimane di piogge intense in un vigneto su terreno argilloso, quali due problemi sono da temere in modo particolare?",
+   "o": [
+    "Oidio e disseccamento del raspo",
+    "Oidio e asfissia radicale",
+    "Peronospora e asfissia radicale",
+    "Peronospora e arricciamento fogliare"
+   ],
+   "a": 2,
+   "e": "La peronospora è più presente con clima umido e molte piogge. Nei terreni in prevalenza argillosi le piogge eccessive possono causare asfissia radicale.",
+   "w": "1.5, Una pianta mediterranea; Le patologie fungine",
+   "u": [
+    "V1.1.5-005",
+    "V1.1.5-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni situazione alla risposta descritta nel capitolo.",
+   "p": [
+    [
+     "Varietà non più moltiplicate dopo la fillossera",
+     "Campi di conservazione del germoplasma"
+    ],
+    [
+     "Elemento scarso o bloccato nell'assorbimento",
+     "Integrazione mirata"
+    ],
+    [
+     "Parassiti oltre la soglia di dannosità",
+     "Trattamenti antiparassitari"
+    ],
+    [
+     "Cumulo compostato con i preparati che non si può spargere",
+     "Fladen"
+    ]
+   ],
+   "e": "Le varietà conservate sono un serbatoio di biodiversità genetica; le carenze sono vere e proprie malattie; i trattamenti sono spesso inquinanti e costosi; il Fladen stimola l'attività del suolo.",
+   "w": "1.1, Le varietà perdute e quelle rimaste; Una riserva per il futuro - 1.5, I concimi minerali - 1.5.1, I trattamenti e i loro limiti; I preparati e il Fladen",
+   "u": [
+    "V1.1.1-039",
+    "V1.1.1-041",
+    "V1.1.1-042",
+    "V1.1.5-015",
+    "V1.1.5-016",
+    "V1.1.5.1-001",
+    "V1.1.5.1-002",
+    "V1.1.5.1-029",
+    "V1.1.5.1-030"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni fase fenologica del ciclo annuale a ciò che si può osservare.",
+   "p": [
+    [
+     "Pianto della vite",
+     "Goccioline di linfa escono dai punti di potatura"
+    ],
+    [
+     "Germogliamento",
+     "Le gemme che non partono rivelano danni del freddo invernale"
+    ],
+    [
+     "Allegagione",
+     "L'ovario si ingrossa e si formano gli acini"
+    ],
+    [
+     "Defogliazione",
+     "Il tralcio perde le foglie mentre inizia il riposo"
+    ]
+   ],
+   "e": "Il ciclo parte con la risalita della linfa, prosegue con l'apertura delle gemme e la formazione degli acini, si chiude con il riposo e ricomincia l'anno dopo.",
+   "w": "1.3, Il ciclo annuale - 1.3.2, Il pianto della vite; Il germogliamento; L'allegagione; La defogliazione e il riposo",
+   "u": [
+    "V1.1.3-005",
+    "V1.1.3.2-004",
+    "V1.1.3.2-005",
+    "V1.1.3.2-007",
+    "V1.1.3.2-008",
+    "V1.1.3.2-022",
+    "V1.1.3.2-023",
+    "V1.1.3.2-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni categoria australiana di vigneto all'età delle viti.",
+   "p": [
+    [
+     "Old vines",
+     "Più di 35 anni"
+    ],
+    [
+     "Survivors",
+     "Più di 70 anni"
+    ],
+    [
+     "Centenarians",
+     "Almeno 100 anni"
+    ],
+    [
+     "Ancestors",
+     "Oltre i 125 anni"
+    ]
+   ],
+   "e": "In Australia un disciplinare fissa quattro categorie. In Europa manca invece una regolamentazione specifica per le «vieilles vignes», in genere viti di oltre 40 anni.",
+   "w": "1.3.1, Un caso particolare: le vieilles vignes; In Europa nessuna regolamentazione specifica; La classificazione fuori dall'Europa",
+   "u": [
+    "V1.1.3.1-016",
+    "V1.1.3.1-019",
+    "V1.1.3.1-020",
+    "V1.1.3.1-021",
+    "V1.1.3.1-022",
+    "V1.1.3.1-023",
+    "V1.1.3.1-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni avversità della vite alla sua descrizione.",
+   "p": [
+    [
+     "Botrytis cinerea",
+     "Di solito dannosa, in condizioni adeguate dà il marciume nobile"
+    ],
+    [
+     "Mal dell'esca",
+     "Una delle malattie fungine del legno, in preoccupante aumento"
+    ],
+    [
+     "Tignole",
+     "Le larve rovinano gli acini e possono favorire i marciumi"
+    ],
+    [
+     "Flavescenza dorata",
+     "Porta alla morte per occlusione dei vasi linfatici"
+    ]
+   ],
+   "e": "Le cause sono di natura diversa: funghi (Botrytis e mal dell'esca), insetti (tignole) e fitoplasmi (flavescenza dorata).",
+   "w": "1.5, Le patologie fungine; Botrytis cinerea: danno o risorsa; Le tignole; Scaphoideus titanus e flavescenza dorata",
+   "u": [
+    "V1.1.5-017",
+    "V1.1.5-022",
+    "V1.1.5-023",
+    "V1.1.5-024",
+    "V1.1.5-027",
+    "V1.1.5-028",
+    "V1.1.5-032",
+    "V1.1.5-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra i fattori che possono decidere il risultato finale c'è il momento della raccolta. Perché non si può fissare una volta per tutte?",
+   "o": [
+    "Ogni annata ha un andamento climatico diverso",
+    "Dipende soltanto dal portainnesto scelto",
+    "La data è stabilita dai regolamenti europei",
+    "Le varietà cambiano epoca di maturazione con l'età"
+   ],
+   "a": 0,
+   "e": "Le scelte di vendemmia vanno adeguate di anno in anno, in funzione degli obiettivi di cantina. Le modificazioni climatiche e la richiesta di qualità rendono le decisioni sempre più impegnative.",
+   "w": "Intro, Decisioni sempre più impegnative; I fattori da gestire; Come gestirli",
+   "u": [
+    "V1.1.0-051",
+    "V1.1.0-052",
+    "V1.1.0-053",
+    "V1.1.0-054",
+    "V1.1.0-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un vigneto maturità tecnologica e fenolica coincidono. Che cosa conferma questo caso ideale?",
+   "o": [
+    "Che l'uva è già in sovramaturazione e va raccolta subito",
+    "Che il vino sarà adatto solo a una base spumante",
+    "Che il vitigno è precoce e la stagione è stata fresca e piovosa",
+    "Che il vitigno è adatto all'ambiente e la stagione è stata ottima"
+   ],
+   "a": 3,
+   "e": "La coincidenza conferma il perfetto adattamento del vitigno all'ambiente pedoclimatico e un ottimo andamento stagionale. Di norma le variabili sono molte e i momenti non sempre coincidono.",
+   "w": "1.4, Tre maturità; Il caso ideale: tecnologica e fenolica coincidono",
+   "u": [
+    "V1.1.4-029",
+    "V1.1.4-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Fino a qualche decennio fa la vendemmia si decideva guardando solo zuccheri e acidi. Come cambiano durante la maturazione, secondo i grafici?",
+   "o": [
+    "Zuccheri e acidi aumentano insieme, soprattutto l'acido malico",
+    "Gli zuccheri aumentano e gli acidi calano, soprattutto il malico",
+    "Gli zuccheri aumentano e gli acidi calano, soprattutto il tartarico",
+    "Gli zuccheri restano stabili e gli acidi calano, soprattutto il malico"
+   ],
+   "a": 1,
+   "e": "Nel grafico il malico parte sopra il tartarico e finisce più in basso. Oggi per decidere si considerano anche le sostanze polifenoliche e quelle aromatiche.",
+   "w": "1.4, Come si decide la vendemmia; I due grafici sulla maturazione tecnologica",
+   "u": [
+    "V1.1.4-024",
+    "V1.1.4-025",
+    "V1.1.4-040",
+    "V1.1.4-072"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nel grafico degli antociani, che cosa si vede alla maturità tecnologica se quella fenolica arriva dopo?",
+   "o": [
+    "Gli antociani sono al massimo, il più alto delle tre curve",
+    "Gli antociani sono già in calo",
+    "Gli antociani stanno ancora crescendo",
+    "Gli antociani sono scomparsi"
+   ],
+   "a": 2,
+   "e": "Il massimo arriva dopo ed è il più basso delle tre curve. Se le due maturità coincidono il massimo cade alla maturità tecnologica; se la fenolica viene prima, la curva è già in calo.",
+   "w": "1.4, Il grafico sulla maturazione tecnologica e fenolica",
+   "u": [
+    "V1.1.4-056",
+    "V1.1.4-057",
+    "V1.1.4-058",
+    "V1.1.4-059"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando la presenza di Scaphoideus titanus in un vigneto diventa pericolosa per la flavescenza dorata?",
+   "o": [
+    "Quando ci sono già piante malate, da cui la malattia passa alle altre",
+    "Quando le sue larve bucano gli acini e favoriscono i marciumi del grappolo",
+    "Quando l'insetto depone le uova sulle radici europee",
+    "Quando il terreno è argilloso e le piogge sono eccessive"
+   ],
+   "a": 0,
+   "e": "La cicalina punge le foglie e succhia la linfa per nutrirsi: così può portare i fitoplasmi da una pianta all'altra. Insetti e acari possono fare danni diretti, ma anche trasmettere batteri, fitoplasmi e virus.",
+   "w": "1.5, I parassiti animali; Scaphoideus titanus e flavescenza dorata; Come si trasmette",
+   "u": [
+    "V1.1.5-025",
+    "V1.1.5-026",
+    "V1.1.5-032",
+    "V1.1.5-036",
+    "V1.1.5-037"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un'azienda conta solo sui trattamenti antiparassitari. Quale rischio corre negli anni successivi?",
+   "o": [
+    "Che il terreno perda del tutto la capacità di scambio",
+    "Che le radici scendano meno in profondità a cercare acqua",
+    "Che le uve maturino troppo presto e perdano gli aromi varietali",
+    "Che i parassiti diventino resistenti ad alcuni principi attivi"
+   ],
+   "a": 3,
+   "e": "Molti insetti, funghi e batteri possono sviluppare resistenza, e il rischio è che il parassita si sviluppi comunque. La maggior parte delle aziende aderisce alla lotta integrata, per usare gli antiparassitari in modo più razionale.",
+   "w": "1.5.1, I trattamenti e i loro limiti; La lotta integrata",
+   "u": [
+    "V1.1.5.1-003",
+    "V1.1.5.1-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un'azienda con allevamento di bestiame è la base ideale per un'unità biodinamica?",
+   "o": [
+    "Gli animali tengono bassa l'erba tra i filari e sostituiscono le lavorazioni",
+    "Gli animali danno un fertilizzante che, compostato, rende più vitale il terreno",
+    "Il regolamento europeo la impone a chi vuole il marchio «Demeter»",
+    "Gli animali eliminano gli insetti che trasmettono le malattie"
+   ],
+   "a": 1,
+   "e": "In biodinamica i fertilizzanti sintetici e i prodotti chimici sono aboliti: la fertilità si ottiene con mezzi naturali. Ne guadagnano la crescita delle piante e la diversificazione degli aromi.",
+   "w": "1.5.1, Come si lavora in biodinamica; Il ruolo degli animali",
+   "u": [
+    "V1.1.5.1-022",
+    "V1.1.5.1-024",
+    "V1.1.5.1-025",
+    "V1.1.5.1-026",
+    "V1.1.5.1-027"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,487 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Macerazione carbonica, rosati, bianco e legno",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 4 di 6 - Lezioni L03 Enologia 1 e L04 Enologia 2",
+ "argomenti": [
+  {
+   "ref": "4.9",
+   "titolo": "La macerazione carbonica e il vino novello",
+   "pagine": "pp. 109-110",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vino novello non è il «vino nuovo»: è una tipologia ottenuta con la macerazione carbonica. I grappoli interi macerano in vasche sature di anidride carbonica per 5-10 giorni a circa 30 °C. Il colore passa dalla buccia alla polpa, buona parte dell'acido malico si degrada e si formano aromi fruttati piuttosto intensi. È un vino da bere giovane, in commercio a partire dal 6 novembre dello stesso anno in cui si vendemmia. L'esempio più famoso è il Beaujolais Nouveau, da uve gamay."
+  },
+  {
+   "ref": "4.10",
+   "titolo": "I vini rosati",
+   "pagine": "p. 111",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Per i rosati si cercano in genere colorazioni rosa piuttosto tenui e brillanti. A seconda della varietà si fanno macerazioni brevi, in genere di alcune ore, oppure una pressatura diretta. Si possono vinificare insieme uve bianche e nere, ma è più difficile perché maturano in epoche diverse. I cerasuoli fanno eccezione: più vicini ai rossi per colorazione e struttura, si ottengono di solito con macerazioni un poco più prolungate."
+  },
+  {
+   "ref": "4.11",
+   "titolo": "La vinificazione in bianco",
+   "pagine": "pp. 111-114",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La vinificazione in bianco avviene senza le parti solide, perciò può partire sia da uve bianche sia da uve nere. Mancando gli antociani, che sono antiossidanti, i mosti vanno protetti con gas inerti e/o additivi e biotecnologie. La sequenza del testo è: pressatura molto soffice, chiarifica statica a freddo o flottazione, travaso, fermentazione in genere tra 15 e 18 °C. La sosta sui lieviti, con periodiche agitazioni che li rimettono in sospensione, protegge dalle ossidazioni e, con l'autolisi, contribuisce alla pienezza gustativa; in barrique questa pratica si chiama bâtonnage. Salvo alcune eccezioni la malolattica si evita, tenendo il vino sotto i 10 °C dalla fine della fermentazione alcolica all'imbottigliamento. Negli orange wines le uve bianche si trattano come nella vinificazione in rosso, con macerazioni più o meno prolungate."
+  },
+  {
+   "ref": "4.12",
+   "titolo": "Maturazione del vino",
+   "pagine": "pp. 113-120",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria contenitori e formati; da capire i fenomeni; fuori programma ma utile foreste e lavorazioni.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.1",
+   "titolo": "Il legno",
+   "pagine": "pp. 115-117",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.2",
+   "titolo": "Le foreste",
+   "pagine": "pp. 117-118",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.3",
+   "titolo": "Lavorazioni del legno",
+   "pagine": "pp. 118-120",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Acciaio, vetroresina e vetro si scelgono di solito per vini da consumare giovani, freschi e fruttati, con soste al massimo di alcuni mesi; legni, anfore e vasche in cemento servono per maturazioni più lunghe. Capacità: barrique bordolese 225 l, barrique della Borgogna 228 l, tonneau circa 500 l, pipe del Porto circa 550 l, pipe del Madeira circa 650 l; i formati più grossi si chiamano in genere botti. Nei formati più piccoli tutti i fenomeni evolutivi sono più accentuati. La polimerizzazione crea legami stabili tra tannini e antociani e migliora l'equilibrio gustativo: tannini meno astringenti e meno amari, colore più stabile. I legni nuovi cedono più tannini e sostanze aromatiche; a ogni uso successivo i tannini estraibili diminuiscono e l'impatto olfattivo è più attenuato. La stagionatura dura almeno 24-36 mesi e la tostatura può essere leggera, media o forte."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Per il novello i grappoli interi macerano in vasche sature di anidride carbonica per 5-10 giorni a circa 30 °C.",
+   "a": true,
+   "e": "È la macerazione carbonica, seguita da pressatura, inoculo dei lieviti e rapida stabilizzazione. Il novello più famoso è il Beaujolais Nouveau, da uve gamay.",
+   "w": "4.9, Come si fa la macerazione carbonica; Che cos'è il novello; Le fasi successive; Dove si produce",
+   "u": [
+    "V1.4.9-017",
+    "V1.4.9-018",
+    "V1.4.9-002",
+    "V1.4.9-003",
+    "V1.4.9-004",
+    "V1.4.9-005",
+    "V1.4.9-009",
+    "V1.4.9-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può succedere nell'uva durante la macerazione carbonica?",
+   "o": [
+    "L'acido tartarico precipita come sale",
+    "Gli antociani si legano ai tannini del legno",
+    "Il colore migra dalla buccia alla polpa",
+    "I lieviti cedono mannoproteine per autolisi"
+   ],
+   "a": 2,
+   "e": "Intanto si degrada buona parte dell'acido malico e si formano aromi fruttati piuttosto intensi.",
+   "w": "4.9, Che cosa succede nell'uva",
+   "u": [
+    "V1.4.9-006",
+    "V1.4.9-007",
+    "V1.4.9-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il vino novello migliora con qualche anno di invecchiamento.",
+   "a": false,
+   "e": "Sopporta male l'invecchiamento e va bevuto giovane, quando ha colore molto vivace, profumo fruttato intenso e tannini delicati. Per questo la vendita può iniziare già dal 6 novembre dell'anno di vendemmia.",
+   "w": "4.9, Consumo e commercio; Il profilo organolettico",
+   "u": [
+    "V1.4.9-011",
+    "V1.4.9-012",
+    "V1.4.9-013",
+    "V1.4.9-014",
+    "V1.4.9-015",
+    "V1.4.9-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si ottengono di solito i rosa tenui e brillanti dei vini rosati?",
+   "o": [
+    "Con macerazioni di alcune settimane",
+    "Con macerazioni di alcune ore o pressatura diretta",
+    "Con la macerazione carbonica a circa 30 °C per giorni",
+    "Con la sosta prolungata sulle fecce fini"
+   ],
+   "a": 1,
+   "e": "Si sceglie l'una o l'altra strada a seconda della varietà impiegata. L'obiettivo di colore segue i canoni moderni.",
+   "w": "4.10, Le tecniche; L'obiettivo di colore",
+   "u": [
+    "V1.4.10-003",
+    "V1.4.10-004",
+    "V1.4.10-005",
+    "V1.4.10-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I cerasuoli sono rosati che per colorazione e struttura stanno più vicino ai vini rossi.",
+   "a": true,
+   "e": "Sono un'eccezione tra i rosati, ottenuta di solito con macerazioni un poco più lunghe.",
+   "w": "4.10, L'eccezione dei cerasuoli",
+   "u": [
+    "V1.4.10-009",
+    "V1.4.10-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella vinificazione in bianco gli antociani proteggono il mosto dalle ossidazioni.",
+   "a": false,
+   "e": "Gli antociani sono antiossidanti naturali, ma qui mancano perché si lavora senza le parti solide. I mosti si proteggono con gas inerti e/o additivi e biotecnologie.",
+   "w": "4.11, La protezione dei mosti; La differenza dal rosso",
+   "u": [
+    "V1.4.11-001",
+    "V1.4.11-003",
+    "V1.4.11-004",
+    "V1.4.11-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quale temperatura fermentano in genere i vini bianchi?",
+   "o": [
+    "15-18 °C",
+    "22-30 °C",
+    "5-10 °C",
+    "30-32 °C"
+   ],
+   "a": 0,
+   "e": "È una scelta che serve a preservare gli aromi.",
+   "w": "4.11, La fermentazione alcolica",
+   "u": [
+    "V1.4.11-014",
+    "V1.4.11-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei bianchi, salvo alcune eccezioni, si fa in modo che la malolattica non avvenga.",
+   "a": true,
+   "e": "Il mezzo è il freddo: dalla fine della fermentazione alcolica all'imbottigliamento il vino resta sotto i 10 °C.",
+   "w": "4.11, La malolattica si evita",
+   "u": [
+    "V1.4.11-028",
+    "V1.4.11-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa sono gli orange wines?",
+   "o": [
+    "Rosati ottenuti con pressatura diretta",
+    "Bianchi affinati in barrique con bâtonnage",
+    "Rossi giovani ottenuti con macerazione carbonica",
+    "Vini da uve bianche vinificate come in rosso"
+   ],
+   "a": 3,
+   "e": "Le macerazioni più o meno prolungate danno tonalità aranciate. Spesso si fa svolgere anche la malolattica, e quindi l'acidità si riduce.",
+   "w": "4.11, Gli orange wines",
+   "u": [
+    "V1.4.11-031",
+    "V1.4.11-032",
+    "V1.4.11-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina contenitore o pratica all'effetto sul vino.",
+   "p": [
+    [
+     "Acciaio, vetroresina, vetro",
+     "Freschezza e aromi varietali integri"
+    ],
+    [
+     "Legni, anfore, cemento",
+     "Tempo e ossigeno esaltano complessità e shelf life"
+    ],
+    [
+     "Bâtonnage",
+     "Più struttura, dolcezza e resistenza all'ossidazione"
+    ],
+    [
+     "Tostatura del legno",
+     "Arricchimento dei profumi"
+    ]
+   ],
+   "e": "I primi contenitori si usano di solito per vini da bere giovani, con soste al massimo di alcuni mesi. I secondi servono per maturazioni più lunghe: il legno resta il principale per i vini di grande struttura, ma anfore e cemento sono stati riscoperti di recente.",
+   "w": "4.12, Acciaio, vetroresina e vetro; Legni, anfore e cemento; Il ritorno di anfore e cemento; I fenomeni fisico-chimici",
+   "u": [
+    "V1.4.12-004",
+    "V1.4.12-005",
+    "V1.4.12-008",
+    "V1.4.12-009",
+    "V1.4.12-010",
+    "V1.4.12-011",
+    "V1.4.12-015",
+    "V1.4.12-016",
+    "V1.4.12-020",
+    "V1.4.12-021"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il formato di legno alla sua capacità.",
+   "p": [
+    [
+     "Barrique bordolese",
+     "225 l"
+    ],
+    [
+     "Barrique della Borgogna",
+     "228 l"
+    ],
+    [
+     "Tonneau",
+     "Circa 500 l"
+    ],
+    [
+     "Pipe per il Madeira",
+     "Circa 650 l"
+    ]
+   ],
+   "e": "La pipe in cui invecchia il Porto è invece di circa 550 l. I formati più grossi si chiamano in genere botti.",
+   "w": "4.12.1, I formati",
+   "u": [
+    "V1.4.12.1-006",
+    "V1.4.12.1-007",
+    "V1.4.12.1-008",
+    "V1.4.12.1-009",
+    "V1.4.12.1-010",
+    "V1.4.12.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nei formati di legno più piccoli i fenomeni evolutivi sono più accentuati?",
+   "o": [
+    "Perché il legno è sempre nuovo",
+    "Perché la tostatura è più forte",
+    "Perché è maggiore il rapporto tra legno e vino",
+    "Perché il vino resta del tutto al riparo dall'ossigeno"
+   ],
+   "a": 2,
+   "e": "Conta la superficie del legno rispetto al volume di vino. Per questo le barrique si scelgono per vini di struttura, corpo e intensità, le botti di solito per vini di eleganza e freschezza.",
+   "w": "4.12.1, L'effetto della dimensione",
+   "u": [
+    "V1.4.12.1-012",
+    "V1.4.12.1-013",
+    "V1.4.12.1-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "A ogni uso successivo il legno cede al vino più tannini estraibili.",
+   "a": false,
+   "e": "I tannini calano e anche l'impatto olfattivo si attenua: è il legno nuovo a dare più struttura e concentrazione. I vini già ospitati dal contenitore si contano in passaggi.",
+   "w": "4.12.1, Legni nuovi e legni usati",
+   "u": [
+    "V1.4.12.1-022",
+    "V1.4.12.1-023",
+    "V1.4.12.1-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la provenienza del legno ai suoi caratteri.",
+   "p": [
+    [
+     "Foresta di Tronçais",
+     "Grana finissima, adatta a lunghe evoluzioni"
+    ],
+    [
+     "Limousin",
+     "Pori più grandi, molto usato per i Cognac"
+    ],
+    [
+     "Vosgi",
+     "Fine porosità e speziatura"
+    ],
+    [
+     "Quercus alba americana",
+     "Grana piuttosto grossa, accenti di cocco"
+    ]
+   ],
+   "e": "A Tronçais, nella Valle della Loira, cresce la Quercus sessilis. Nel Limousin gli aromi del legno rischiano di sovrastare la personalità del vino.",
+   "w": "4.12.2, Valle della Loira; Limousin e Poitou; Champagne, Alsazia, Lorena e Vosgi; La quercia americana",
+   "u": [
+    "V1.4.12.2-005",
+    "V1.4.12.2-006",
+    "V1.4.12.2-013",
+    "V1.4.12.2-014",
+    "V1.4.12.2-015",
+    "V1.4.12.2-018",
+    "V1.4.12.2-025",
+    "V1.4.12.2-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si stagionano di solito le doghe?",
+   "o": [
+    "In forni speciali, per qualche mese",
+    "All'aperto, per almeno 24-36 mesi",
+    "In cantina, a contatto con il vino",
+    "Con fuoco diretto dentro il contenitore"
+   ],
+   "a": 1,
+   "e": "Bagnature ed evaporazioni migliorano compattezza, robustezza e composizione tannica del legname. Il forno accorcia i tempi a scapito della qualità, mentre il fuoco diretto serve dopo, per la tostatura leggera, media o forte.",
+   "w": "4.12.3, La stagionatura; Assemblaggio e tostatura",
+   "u": [
+    "V1.4.12.3-023",
+    "V1.4.12.3-024",
+    "V1.4.12.3-025",
+    "V1.4.12.3-019",
+    "V1.4.12.3-020",
+    "V1.4.12.3-021",
+    "V1.4.12.3-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il legno alla sua composizione.",
+   "p": [
+    [
+     "Quercus peduncolata o robur",
+     "Ricca in polifenoli estraibili, abbastanza povera di odori"
+    ],
+    [
+     "Quercus petrae o sessilis",
+     "Elevato potenziale aromatico, pochi tannini"
+    ],
+    [
+     "Quercus alba",
+     "Povera in fenoli, ricca di aromi caratterizzanti"
+    ],
+    [
+     "Acacia",
+     "Aromi più delicati della quercia, per vini bianchi"
+    ]
+   ],
+   "e": "Le prime due sono quasi le sole usate per il rovere europeo, la terza è la quercia d'America. Frassino, ciliegio e gelso si incontrano più di rado.",
+   "w": "4.12.3, Le querce impiegate; Gli altri legni",
+   "u": [
+    "V1.4.12.3-004",
+    "V1.4.12.3-005",
+    "V1.4.12.3-006",
+    "V1.4.12.3-007",
+    "V1.4.12.3-009",
+    "V1.4.12.3-010",
+    "V1.4.12.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un bianco si può lasciare sui lieviti dopo la fermentazione?",
+   "o": [
+    "Per avviare la malolattica in anticipo",
+    "Per estrarre antociani dalle fecce",
+    "Per aumentare il grado alcolico",
+    "Per difenderlo dalle ossidazioni"
+   ],
+   "a": 3,
+   "e": "I lieviti consumano ossigeno e, con l'autolisi, liberano composti che contribuiscono alla pienezza gustativa. Periodiche agitazioni li rimettono in sospensione: in barrique la pratica si chiama bâtonnage.",
+   "w": "4.11, La sosta sui lieviti",
+   "u": [
+    "V1.4.11-021",
+    "V1.4.11-022",
+    "V1.4.11-024",
+    "V1.4.11-025",
+    "V1.4.11-026",
+    "V1.4.11-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con la maturazione in legno il giallo paglierino dei bianchi diventa dorato e ambrato.",
+   "a": true,
+   "e": "Nei rossi si va da amaranto o rubino verso granato e aranciato. È una conseguenza della polimerizzazione: con l'ossigeno che passa dai pori, antociani e tannini formano legami stabili.",
+   "w": "4.12.1, Come cambia il colore; L'ossigeno e la polimerizzazione",
+   "u": [
+    "V1.4.12.1-015",
+    "V1.4.12.1-016",
+    "V1.4.12.1-017",
+    "V1.4.12.1-019",
+    "V1.4.12.1-020",
+    "V1.4.12.1-021",
+    "V1.4.12.1-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'operazione della vinificazione in bianco al suo scopo.",
+   "p": [
+    [
+     "Pressatura molto soffice",
+     "Sgrondare il mosto senza danneggiare le bucce"
+    ],
+    [
+     "Chiarifica a freddo o flottazione",
+     "Rendere limpido il mosto"
+    ],
+    [
+     "Travaso del mosto",
+     "Dividerlo dalle fecce grossolane"
+    ],
+    [
+     "Stabilizzazioni e filtrazioni",
+     "Preparare il vino all'imbottigliamento"
+    ]
+   ],
+   "e": "La pressatura delicata evita anche un'eccessiva produzione di feccia. Stabilizzazioni e filtrazioni arrivano alla fine, dopo l'affinamento sulle fecce fini.",
+   "w": "4.11, La pressatura; L'illimpidimento; Verso la bottiglia",
+   "u": [
+    "V1.4.11-007",
+    "V1.4.11-008",
+    "V1.4.11-011",
+    "V1.4.11-012",
+    "V1.4.11-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il sentore di segatura nel vino segnala un legno di buona qualità.",
+   "a": false,
+   "e": "Si ha con legni di scarsa qualità. La maturazione in legno arricchisce il bouquet anche di sentori vanigliati, di cioccolata, cocco e tabacco, o più secchi, come mandorle, chiodi di garofano, caffè e cuoio.",
+   "w": "4.12.1, L'arricchimento del bouquet",
+   "u": [
+    "V1.4.12.1-026",
+    "V1.4.12.1-028",
+    "V1.4.12.1-029",
+    "V1.4.12.1-030"
+   ]
+  }
+ ]
+}

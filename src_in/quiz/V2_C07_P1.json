@@ -1,0 +1,447 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Bollicine, spuma e corona",
+ "riga": "La Degustazione, vol. 2 - Cap. 7 Frizzanti e spumanti - Parte 1 di 3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 155",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La descrizione organolettica di frizzanti e spumanti non può essere uguale a quella dei vini fermi. L'anidride carbonica incide su tutte le fasi sensoriali e le condiziona. Prima si analizzano bollicine e spuma, che sono fugaci, e solo dopo pulizia, luminosità e colore."
+  },
+  {
+   "ref": "7.1",
+   "titolo": "Lo sviluppo delle bollicine",
+   "pagine": "pp. 155-156",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "approfondimento; da capire che le bollicine nascono dalle impurità del calice.",
+   "ricordare": "Buona parte dell'anidride carbonica esce direttamente dalla superficie, una quantità inferiore forma le bollicine. Le bollicine hanno origine dalle impurità del calice, perlopiù fibre di cellulosa oblunghe e cave. Il degustatore guarda le bollicine in file continue e descrive il risultato della nucleazione omogenea, senza tener conto dei centri eterogenei sulle pareti. La catenella è una sorta di «treno» di bollicine allineate in maniera più o meno ordinata. L'esplosione della bollicina forma un getto liquido, o più propriamente vaporoso, che contribuisce a enfatizzare le percezioni olfattive e gusto-olfattive."
+  },
+  {
+   "ref": "7.2",
+   "titolo": "L'esame visivo",
+   "pagine": "pp. 158-175",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le voci della scheda; da capire perché la consistenza non si valuta.",
+   "ricordare": "Nei vini frizzanti e spumanti la consistenza non si valuta: non darebbe informazioni di particolare rilievo e, soprattutto, le roteazioni accentuerebbero la dispersione del gas. Si descrivono invece bollicine, catenelle, spuma e corona. Spuma: vivacità opaca, tersa o lucente; aspetto grossolana, media o cremosa; persistenza evanescente, leggera o persistente. Corona: assente, discontinua o continua. Bollicine: catenelle scarse, mediamente numerose o numerose; velocità rapida, media o lenta; grana grossolane, mediamente fini o fini; persistenza evanescenti, mediamente persistenti (almeno 20/30 secondi) o persistenti. Le descrizioni dell'effervescenza non possono definire il valore assoluto del vino: l'origine del suo sviluppo è condizionata da numerosi fattori non legati alle caratteristiche organolettiche."
+  },
+  {
+   "ref": "7.2.1",
+   "titolo": "Spuma",
+   "pagine": "pp. 161-162",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.2.2",
+   "titolo": "Corona",
+   "pagine": "pp. 162-164",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.2.3",
+   "titolo": "Bollicine",
+   "pagine": "pp. 164-167",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "7. Frizzanti e spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento il riquadro sull'altitudine.",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "La maggior parte dell'anidride carbonica lascia il vino direttamente dalla superficie, una quantità inferiore forma le bollicine.",
+   "a": true,
+   "e": "Le molecole di gas sono invisibili e diventano bollicine solo se, unendosi, raggiungono una determinata dimensione e superano la barriera energetica opposta dalle molecole del vino.",
+   "w": "7.1, Le due vie di uscita del gas; La barriera da superare",
+   "u": [
+    "V2.7.1-004",
+    "V2.7.1-005",
+    "V2.7.1-006",
+    "V2.7.1-007",
+    "V2.7.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali bollicine descrive il degustatore?",
+   "o": [
+    "Quelle che si staccano una a una dalle pareti",
+    "Quelle in file continue, da nucleazione omogenea",
+    "Quelle nate dai centri di nucleazione eterogenei",
+    "Quelle già formate nella bottiglia chiusa"
+   ],
+   "a": 1,
+   "e": "La nucleazione omogenea nasce dall'unione di più molecole di gas. I centri eterogenei danno bollicine piuttosto grossolane, che si staccano singolarmente dalle pareti e di cui non si tiene conto.",
+   "w": "7.1, I centri di nucleazione eterogenei; La nucleazione omogenea",
+   "u": [
+    "V2.7.1-009",
+    "V2.7.1-010",
+    "V2.7.1-012",
+    "V2.7.1-013",
+    "V2.7.1-014",
+    "V2.7.1-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'esplosione della bollicina in superficie provoca un getto che contribuisce a enfatizzare le percezioni olfattive e gusto-olfattive.",
+   "a": true,
+   "e": "Si chiama getto liquido, o più propriamente vaporoso. Somiglia allo schizzo che si alza quando una goccia cade in un contenitore pieno d'acqua.",
+   "w": "7.1, L'ascesa e l'esplosione; Il getto liquido",
+   "u": [
+    "V2.7.1-030",
+    "V2.7.1-031",
+    "V2.7.1-032",
+    "V2.7.1-033",
+    "V2.7.1-034",
+    "V2.7.1-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nei vini frizzanti e spumanti non si valuta la consistenza?",
+   "o": [
+    "La spuma impedisce di osservare gli archetti sul calice",
+    "La struttura di questi vini è sempre troppo leggera",
+    "La scheda la riserva ai soli vini dolci e fortificati",
+    "Darebbe poche informazioni e roteare disperderebbe il gas"
+   ],
+   "a": 3,
+   "e": "Il valore di queste tipologie sta soprattutto in complessità, eleganza, piacevolezza e lunghezza del sorso. Le roteazioni renderebbero più marcata la dispersione del gas e comprometterebbero la percezione corretta del vino.",
+   "w": "7.2, Primo motivo per non valutarla; Secondo motivo; Che cosa succede se si rotea il calice",
+   "u": [
+    "V2.7.2-004",
+    "V2.7.2-005",
+    "V2.7.2-006",
+    "V2.7.2-010",
+    "V2.7.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Uno spumante maturato a lungo sui lieviti si versa facendolo gorgogliare al centro del calice, per ottenere più spuma.",
+   "a": false,
+   "e": "La mescita avviene con calma, senza gorgogli. In questo caso può essere utile inclinare il calice e far scorrere il vino sulla parete interna, perché un'eccessiva perdita di gas condizionerebbe le percezioni successive.",
+   "w": "7.2, Come si serve",
+   "u": [
+    "V2.7.2-012",
+    "V2.7.2-013",
+    "V2.7.2-014",
+    "V2.7.2-015",
+    "V2.7.2-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce della spuma alla sua scala.",
+   "p": [
+    [
+     "Vivacità",
+     "Opaca, tersa, lucente"
+    ],
+    [
+     "Aspetto",
+     "Grossolana, media, cremosa"
+    ],
+    [
+     "Persistenza",
+     "Evanescente, leggera, persistente"
+    ]
+   ],
+   "e": "La vivacità riguarda la lucentezza, l'aspetto la dimensione e la regolarità delle bollicine, la persistenza la durata dello strato di spuma.",
+   "w": "7.2.1, La vivacità; L'aspetto; La persistenza",
+   "u": [
+    "V2.7.2.1-009",
+    "V2.7.2.1-010",
+    "V2.7.2.1-011",
+    "V2.7.2.1-012",
+    "V2.7.2.1-016",
+    "V2.7.2.1-017",
+    "V2.7.2.1-018",
+    "V2.7.2.1-024",
+    "V2.7.2.1-025",
+    "V2.7.2.1-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale di questi vini la spuma è più rapida nel dissolversi?",
+   "o": [
+    "Uno spumante con lunga maturazione alle spalle",
+    "Uno spumante giovane in cui il gas abbonda",
+    "Uno spumante con un residuo zuccherino",
+    "Un vino frizzante ricco di materia colorante"
+   ],
+   "a": 0,
+   "e": "Negli spumanti che hanno alle spalle lunghe maturazioni la spuma svanisce in fretta. Può invece resistere di più nei giovani ricchi di anidride carbonica, in quelli con residuo zuccherino e nei frizzanti ricchi di materia colorante.",
+   "w": "7.2.1, La persistenza",
+   "u": [
+    "V2.7.2.1-019",
+    "V2.7.2.1-020",
+    "V2.7.2.1-021",
+    "V2.7.2.1-022",
+    "V2.7.2.1-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini spumanti, anche rosé, la spuma è tendenzialmente incolore e prende i riflessi del vino.",
+   "a": true,
+   "e": "Nei frizzanti, soprattutto rossi, può invece assumere molteplici tinte: bianco, avorio, rosa, cipria, lilla, rosso scarlatto, prugna, malva, ruggine e altre.",
+   "w": "7.2.1, Il colore negli spumanti; Il colore nei frizzanti",
+   "u": [
+    "V2.7.2.1-006",
+    "V2.7.2.1-007",
+    "V2.7.2.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può far sparire la corona?",
+   "o": [
+    "Una temperatura di servizio troppo bassa",
+    "Un calice dal vetro molto sottile e dal bordo stretto",
+    "Particelle di grasso del cibo o di uno stick per labbra",
+    "Un numero elevato di catenelle che salgono veloci"
+   ],
+   "a": 2,
+   "e": "Il grasso tocca la membrana delle bolle e ne induce la rottura. Per questo in una degustazione professionale il vino sta ben lontano dal cibo.",
+   "w": "7.2.2, L'effetto del grasso",
+   "u": [
+    "V2.7.2.2-008",
+    "V2.7.2.2-009",
+    "V2.7.2.2-010",
+    "V2.7.2.2-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La corona si dice discontinua quando le bollicine formano schiuma lungo la totale circonferenza della superficie.",
+   "a": false,
+   "e": "Quella è la corona continua. Nella discontinua il bordo non è regolare, ha ampiezza diversa e in alcuni tratti è inesistente, mentre se è assente il colletto non si crea.",
+   "w": "7.2.2, Assente; Discontinua; Continua",
+   "u": [
+    "V2.7.2.2-013",
+    "V2.7.2.2-014",
+    "V2.7.2.2-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine delle bollicine al suo significato.",
+   "p": [
+    [
+     "Catenelle scarse",
+     "Due o tre punti di nucleazione al massimo"
+    ],
+    [
+     "Ascesa lenta",
+     "Salita pacata, che si segue a occhio nudo"
+    ],
+    [
+     "Bollicine grossolane",
+     "Come nelle bevande addizionate di gas carbonico"
+    ],
+    [
+     "Mediamente persistenti",
+     "Catenelle rallentate, per almeno 20/30 secondi"
+    ]
+   ],
+   "e": "I termini descrivono quattro voci diverse: numero delle catenelle, velocità di ascesa, grana e persistenza. La salita lenta è molto positiva se le bollicine sono fini, regolari e continue.",
+   "w": "7.2.3, Scarse; Lenta; Grossolane; Mediamente persistenti",
+   "u": [
+    "V2.7.2.3-006",
+    "V2.7.2.3-020",
+    "V2.7.2.3-021",
+    "V2.7.2.3-031",
+    "V2.7.2.3-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa succede alle bollicine quando la pressione atmosferica è minore?",
+   "o": [
+    "Restano più fini e meno percepibili al tatto",
+    "Diventano più grossolane, perché adsorbono più CO2",
+    "Smettono di formarsi, perché manca la nucleazione",
+    "Mantengono la stessa dimensione del livello del mare"
+   ],
+   "a": 1,
+   "e": "Con una pressione più bassa sulla superficie del vino, come in alta quota, le bollicine crescono di più e condizionano anche la percezione tattile. Con una pressione più elevata rimangono più fini.",
+   "w": "7.2.3, Altitudine: le bollicine",
+   "u": [
+    "V2.7.2.3-056",
+    "V2.7.2.3-057",
+    "V2.7.2.3-058"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La descrizione dell'effervescenza basta a definire il valore assoluto di uno spumante.",
+   "a": false,
+   "e": "Il suo sviluppo dipende anche da fattori estranei al vino, come temperatura, servizio, calice e pressione atmosferica. Può dare indicazioni su modalità produttiva e maturazione, e soprattutto mette in luce l'aspetto attrattivo.",
+   "w": "7.2.3, I limiti di questa analisi",
+   "u": [
+    "V2.7.2.3-050",
+    "V2.7.2.3-051",
+    "V2.7.2.3-052",
+    "V2.7.2.3-053"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine alla sua spiegazione.",
+   "p": [
+    [
+     "Lume",
+     "Particella cava dentro le fibre di cellulosa"
+    ],
+    [
+     "Centro di nucleazione",
+     "Punto di sviluppo delle bollicine"
+    ],
+    [
+     "Catenella",
+     "«Treno» di bollicine allineate verso l'alto"
+    ],
+    [
+     "Corona",
+     "Collare di spuma che aderisce ai bordi del calice"
+    ]
+   ],
+   "e": "Le bollicine partono dai centri di nucleazione e salgono in catenelle, ciascuna nella scia della precedente. In superficie quelle nuove spingono verso l'esterno quelle non esplose, e nasce la corona.",
+   "w": "7.1, I centri di nucleazione eterogenei; Il lume; La catenella - 7.2.2, Come si forma la corona",
+   "u": [
+    "V2.7.1-011",
+    "V2.7.1-019",
+    "V2.7.1-024",
+    "V2.7.1-025",
+    "V2.7.1-026",
+    "V2.7.2.2-005",
+    "V2.7.2.2-006",
+    "V2.7.2.2-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'esame di uno spumante comincia da bollicine e spuma?",
+   "o": [
+    "Perché da sole indicano il metodo di produzione",
+    "Perché il colore si definisce solo a vino sgasato",
+    "Perché sono le voci con più punti nella scheda",
+    "Perché sono fugaci e vanno colte subito"
+   ],
+   "a": 3,
+   "e": "Pulizia, luminosità e colore si valutano solo in un secondo momento. Anche per la spuma servono concentrazione e rapidità, perché si descrivono formazioni momentanee.",
+   "w": "Intro, L'ordine della degustazione - 7.2.1, Come si valuta",
+   "u": [
+    "V2.7.0-004",
+    "V2.7.0-005",
+    "V2.7.0-006",
+    "V2.7.2.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché una fibra rimasta nel calice genera bollicine una dopo l'altra?",
+   "o": [
+    "Perché dopo ogni distacco vi resta intrappolato un po' di gas",
+    "Perché si scioglie lentamente e libera anidride carbonica",
+    "Perché si bagna del tutto e richiama il gas in superficie",
+    "Perché si sposta nel liquido e urta le molecole del vino"
+   ],
+   "a": 0,
+   "e": "Le fibre cave, lasciate da panni o pulviscolo, non si bagnano completamente e trattengono aria. Il gas vi si trasferisce, la sacca cresce, la bollicina esce e una piccola parte di gas rimane.",
+   "w": "7.1, Il ruolo delle fibre; Il lume; Come nasce la bollicina",
+   "u": [
+    "V2.7.1-016",
+    "V2.7.1-017",
+    "V2.7.1-018",
+    "V2.7.1-020",
+    "V2.7.1-021",
+    "V2.7.1-022",
+    "V2.7.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché dopo la stappatura il gas comincia a liberarsi dal vino?",
+   "o": [
+    "Il vino si scalda e l'alcol spinge fuori il gas",
+    "L'ossigeno dell'aria prende il posto del gas",
+    "La pressione cambia e il vino diventa sovrasaturo",
+    "I lieviti rimasti riprendono a produrre gas"
+   ],
+   "a": 2,
+   "e": "Si perde l'equilibrio tra il gas disciolto e quello allo stato gassoso. Per ripristinarlo l'anidride carbonica esce come bollicine, oppure in modo non visibile dalla superficie.",
+   "w": "7.2, Secondo motivo",
+   "u": [
+    "V2.7.2-007",
+    "V2.7.2-008",
+    "V2.7.2-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'esame visivo l'anidride carbonica dà al vino particolare lucentezza e ne ravviva la cromaticità.",
+   "a": true,
+   "e": "Le bollicine, colpite dalla luce con la giusta inclinazione, la riflettono e aiutano a riconoscere l'eventuale brillantezza. Il gas influenza comunque tutte e tre le fasi della degustazione.",
+   "w": "7.2, Gli effetti dell'anidride carbonica",
+   "u": [
+    "V2.7.2-019",
+    "V2.7.2-020",
+    "V2.7.2-021",
+    "V2.7.2-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Bollicine e catenelle si descrivono anche nei vini da uve a bacca scura ricchi di materia pigmentante.",
+   "a": false,
+   "e": "In quei vini la descrizione si tralascia: serve una trasparenza sufficiente per individuarle. Si osservano le catenelle continue che nascono da un punto preciso, non le singole bollicine isolate.",
+   "w": "7.2.3, Il numero delle catenelle",
+   "u": [
+    "V2.7.2.3-003",
+    "V2.7.2.3-004",
+    "V2.7.2.3-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa aiuta le bollicine a restare fini durante la salita?",
+   "o": [
+    "Una quota elevata, con pressione più bassa",
+    "Una minore saturazione di gas nel vino",
+    "Una risalita più lenta verso la superficie",
+    "Un gran numero di punti di nucleazione"
+   ],
+   "a": 1,
+   "e": "Se il gas è meno, o se la salita è più veloce, la bollicina ne adsorbe una quantità ridotta e cresce poco. Ostacolano la crescita anche le sostanze tensioattive del vino.",
+   "w": "7.2.3, La grana: come cambia salendo; Che cosa le mantiene fini",
+   "u": [
+    "V2.7.2.3-024",
+    "V2.7.2.3-025",
+    "V2.7.2.3-026"
+   ]
+  }
+ ]
+}

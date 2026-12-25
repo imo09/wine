@@ -1,0 +1,937 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Il vino",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parti P1-P6 - Lezioni L03 Enologia 1 e L04 Enologia 2",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: breve storia del vino",
+   "pagine": "pp. 83-88",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "È verosimile che l'enologia, come la conosciamo oggi, sia nata circa 8000 anni fa tra Asia occidentale e Caucaso. La viticoltura fu introdotta in Italia nel VII secolo a.C., quando i Greci colonizzarono l'Italia meridionale e chiamarono Enotria le loro colonie. Nel Medioevo viticoltura ed enologia furono preservate dai monaci, Benedettini e Cistercensi. Tra la fine del Settecento e l'inizio dell'Ottocento nacque l'enologia moderna, grazie a scienziati come Lavoisier, Chaptal e Pasteur. Le denominazioni di origine italiane sono nate nel 1963. Secondo i dati OIV, nel 2022 la produzione mondiale è stata di circa 260 milioni di ettolitri; l'Italia è il primo produttore, con circa 50 milioni."
+  },
+  {
+   "ref": "4.1",
+   "titolo": "Dall'uva al mosto",
+   "pagine": "pp. 88-90",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "In linea generale, con la maturazione aumenta la concentrazione di zuccheri e composti polifenolici e diminuisce gradualmente la componente acida. La maturità è tecnologica (zuccheri, quadro acido, pH), fenolica (componente polifenolica) e aromatica. La pigiatura schiaccia l'uva, la diraspa-pigiatura, per uve di maggior pregio, allontana prima i raspi. Le sole pigiatrici sono sempre più abbandonate, salvo per l'uva vendemmiata meccanicamente, perché il raspo schiacciato rilascia sostanze poco desiderate. In bianco il mosto non resta a contatto con le bucce; in rosso la fermentazione a contatto con le parti solide si chiama macerazione. Per gli spumanti di solito si pressa l'uva intera."
+  },
+  {
+   "ref": "4.2",
+   "titolo": "Il mosto",
+   "pagine": "pp. 91-94",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il mosto è per il 70-80% acqua; la resa è tra il 55 e il 75% in peso rispetto all'uva raccolta, considerando il raspo. Glucosio e fruttosio sono gli zuccheri fermentescibili di interesse enologico; con uve da appassimento gli zuccheri possono raggiungere i 400 g/l. Il tartarico è l'acido preponderante, il malico il secondo per quantità e rilevanza. Acidità fissa e acidità volatile, quest'ultima assente nel mosto, formano l'acidità totale o titolabile del vino. I non-flavonoidi stanno soprattutto nella polpa; i flavonoidi caratterizzano di più i vini con macerazione delle bucce. Tirosinasi (dall'uva) e laccasi (dai funghi) portano all'imbrunimento di mosti e/o vini."
+  },
+  {
+   "ref": "4.3",
+   "titolo": "Trattamenti e correzioni del mosto",
+   "pagine": "pp. 95-98",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "I principali effetti dell'anidride solforosa sono antiossidante, antiossidasico, battericida e solubilizzante. Nei vini «senza solfiti aggiunti» non si può aggiungere al mosto e il limite deve essere inferiore a 10 mg/l come solforosa totale. La legge italiana vieta di aggiungere zucchero (saccarosio) al mosto, esclusi i vini liquorosi e speciali. Il Mosto Concentrato ha un grado zuccherino di circa 3 volte maggiore del normale; per i vini DOP o IGP si può utilizzare l'MCR, con solo glucosio e fruttosio. L'evaporazione a freddo sottovuoto opera intorno ai 25 °C, l'osmosi inversa con 40-60 atm sul mosto. Il grado zuccherino si riduce soltanto con tagli con mosti meno ricchi in zucchero."
+  },
+  {
+   "ref": "4.4",
+   "titolo": "I microrganismi del mosto",
+   "pagine": "pp. 98-99",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria i dati; da capire il resto.",
+   "ricordare": "Louis Pasteur introdusse l'ipotesi biologica della fermentazione nel 1866. I lieviti sono funghi unicellulari, con più di sessanta specie diverse, comunemente indicate come «apiculati». Il responsabile della fermentazione alcolica dei mosti è il Saccharomyces cerevisiae, che si riproduce per gemmazione. I S. cerevisiae più utilizzati prediligono per lo più 16-32 °C e pH tra 3,00 e 3,5; i S. bayanus esigono temperature e pH più bassi e per questo ben si prestano a spumanti e bianchi. Oggi nella maggior parte dei casi si usano lieviti selezionati, venduti come Lievito Secco Attivo (LSA)."
+  },
+  {
+   "ref": "4.5",
+   "titolo": "La fermentazione alcolica",
+   "pagine": "p. 100",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Con la fermentazione il lievito recupera l'energia necessaria al proprio funzionamento vitale. Lo zucchero (glucosio) dà alcol etilico, anidride carbonica ed energia. L'alcol svolto è quello ottenuto dalla fermentazione e riportato in etichetta; il potenziale è quello che darebbe la fermentazione totale di tutti gli zuccheri del mosto e si stima moltiplicando i grammi/litro di zuccheri per 0,6. Tra i prodotti secondari ci sono glicerolo, alcoli superiori, acetaldeide e composti aromatici. I batteri acetici, dei generi Gluconobacter e Acetobacter, producono acido acetico; i loro principali substrati di partenza sono zuccheri e alcol etilico e lo sviluppo dipende dalla presenza di ossigeno."
+  },
+  {
+   "ref": "4.6",
+   "titolo": "La fermentazione malolattica",
+   "pagine": "pp. 101-102",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nella fermentazione malolattica i batteri lattici trasformano l'acido malico in acido lattico e anidride carbonica, grazie all'enzima malolattico: da 1 g di malico si hanno 0,67 g di lattico e 0,33 g di anidride carbonica. La fonte più normale di energia per i batteri lattici sono gli zuccheri; se sono poco disponibili, o in caso di pH basso con inibizione del loro metabolismo, l'energia viene dalla degradazione dell'acido malico. L'acidità cala in modo significativo, in proporzione al malico iniziale, e il vino risulta più morbido e gradevole. Si ottiene anche una certa stabilità microbiologica. Se i batteri lattici attaccano glucosio e fruttosio possono formarsi mannitolo e acido acetico, che in quantità abbastanza elevata possono causare l'agrodolce."
+  },
+  {
+   "ref": "4.7",
+   "titolo": "La vinificazione in rosso",
+   "pagine": "pp. 102-108",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e le tecniche.",
+   "ricordare": "La vinificazione in rosso si distingue per la macerazione, cioè il contatto tra bucce e mosto durante la fermentazione alcolica, prolungabile anche oltre. La fermentazione dura alcune settimane, in genere a 22-30 °C; oltre i 30 °C si danneggiano le strutture cellulari del lievito e cresce molto il rischio di arresti. Il cappello di vinaccia va mantenuto sempre umido con rimontaggi (mosto pompato dal basso sul cappello) oppure follature (rottura del cappello, affondato nel mosto). Gli antociani si estraggono con maggior facilità nei primi giorni, mentre l'aumento del contenuto alcolico, e anche della temperatura, favorisce i tannini. La svinatura separa le parti solide dal vino; dalla pressatura si ottengono prima il «fiore», poi, a pressioni più elevate, il «torchiato», in genere tenuto da parte."
+  },
+  {
+   "ref": "4.8",
+   "titolo": "MPF: la macerazione prefermentativa a freddo",
+   "pagine": "p. 109",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Per le uve a bacca nera si può impiegare la MPF, con il fine di estrarre più antociani e di avere nel mosto una maggiore concentrazione di sostanze aromatiche. Di solito si raffredda rapidamente il pigiato con scambiatori termici o ghiaccio secco (CO2). Le temperature sono in genere tra 5 e 15 °C, i tempi da poche ore ad alcuni giorni. In bianco si chiama criomacerazione e di solito dura solo alcune ore."
+  },
+  {
+   "ref": "4.9",
+   "titolo": "La macerazione carbonica e il vino novello",
+   "pagine": "pp. 109-110",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vino novello non è il «vino nuovo»: è una tipologia ottenuta con la macerazione carbonica. I grappoli interi macerano in vasche sature di anidride carbonica per 5-10 giorni a circa 30 °C. Il colore passa dalla buccia alla polpa, buona parte dell'acido malico si degrada e si formano aromi fruttati piuttosto intensi. È un vino da bere giovane, in commercio a partire dal 6 novembre dello stesso anno in cui si vendemmia. L'esempio più famoso è il Beaujolais Nouveau, da uve gamay."
+  },
+  {
+   "ref": "4.10",
+   "titolo": "I vini rosati",
+   "pagine": "p. 111",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Per i rosati si cercano in genere colorazioni rosa piuttosto tenui e brillanti. A seconda della varietà si fanno macerazioni brevi, in genere di alcune ore, oppure una pressatura diretta. Si possono vinificare insieme uve bianche e nere, ma è più difficile perché maturano in epoche diverse. I cerasuoli fanno eccezione: più vicini ai rossi per colorazione e struttura, si ottengono di solito con macerazioni un poco più prolungate."
+  },
+  {
+   "ref": "4.11",
+   "titolo": "La vinificazione in bianco",
+   "pagine": "pp. 111-114",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La vinificazione in bianco avviene senza le parti solide, perciò può partire sia da uve bianche sia da uve nere. Mancando gli antociani, che sono antiossidanti, i mosti vanno protetti con gas inerti e/o additivi e biotecnologie. La sequenza del testo è: pressatura molto soffice, chiarifica statica a freddo o flottazione, travaso, fermentazione in genere tra 15 e 18 °C. La sosta sui lieviti, con periodiche agitazioni che li rimettono in sospensione, protegge dalle ossidazioni e, con l'autolisi, contribuisce alla pienezza gustativa; in barrique questa pratica si chiama bâtonnage. Salvo alcune eccezioni la malolattica si evita, tenendo il vino sotto i 10 °C dalla fine della fermentazione alcolica all'imbottigliamento. Negli orange wines le uve bianche si trattano come nella vinificazione in rosso, con macerazioni più o meno prolungate."
+  },
+  {
+   "ref": "4.12",
+   "titolo": "Maturazione del vino",
+   "pagine": "pp. 113-120",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria contenitori e formati; da capire i fenomeni; fuori programma ma utile foreste e lavorazioni.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.1",
+   "titolo": "Il legno",
+   "pagine": "pp. 115-117",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.2",
+   "titolo": "Le foreste",
+   "pagine": "pp. 117-118",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.12.3",
+   "titolo": "Lavorazioni del legno",
+   "pagine": "pp. 118-120",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Acciaio, vetroresina e vetro si scelgono di solito per vini da consumare giovani, freschi e fruttati, con soste al massimo di alcuni mesi; legni, anfore e vasche in cemento servono per maturazioni più lunghe. Capacità: barrique bordolese 225 l, barrique della Borgogna 228 l, tonneau circa 500 l, pipe del Porto circa 550 l, pipe del Madeira circa 650 l; i formati più grossi si chiamano in genere botti. Nei formati più piccoli tutti i fenomeni evolutivi sono più accentuati. La polimerizzazione crea legami stabili tra tannini e antociani e migliora l'equilibrio gustativo: tannini meno astringenti e meno amari, colore più stabile. I legni nuovi cedono più tannini e sostanze aromatiche; a ogni uso successivo i tannini estraibili diminuiscono e l'impatto olfattivo è più attenuato. La stagionatura dura almeno 24-36 mesi e la tostatura può essere leggera, media o forte."
+  },
+  {
+   "ref": "4.13",
+   "titolo": "Pratiche di cantina, trattamenti e correzioni del vino",
+   "pagine": "pp. 121-123",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Finita la fermentazione, svinatura per i rossi e travaso per i bianchi e rosati che non stanno a contatto con le bucce. In genere sotto 10 °C per bianchi e rosati, quando non si desidera lo sviluppo dei batteri lattici, anche se sempre più cantine stimolano la malolattica nei bianchi; tra i 18 e 22 °C per incentivarla nei rossi. La chiarifica rimuove particelle in sospensione e composti instabili con flocculanti organici, minerali o sintetici. I cristalli in bottiglia sono bitartrato di potassio: si prevengono con il freddo o con additivi come CMC, poliaspartato di potassio e mannoproteine. I filtri sono sgrossanti, brillantanti o sterilizzanti. L'anidride solforosa è antiossidante e antimicrobica, con limiti specifici definiti dalle normative comunitarie."
+  },
+  {
+   "ref": "4.14",
+   "titolo": "L'imbottigliamento e l'affinamento in bottiglia",
+   "pagine": "pp. 124-134",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.14.1",
+   "titolo": "La bottiglia",
+   "pagine": "pp. 125-129",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria formati e tipologie.",
+   "ricordare": ""
+  },
+  {
+   "ref": "4.14.2",
+   "titolo": "Il tappo",
+   "pagine": "pp. 131-134",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria; fuori programma ma utile la filiera del sughero.",
+   "ricordare": "Appena prima di riempire e tappare si insufflano gas inerti (azoto, argon, anidride carbonica) per evitare l'ossidazione. La capacità più consueta è 0,750 l; oltre si parla di grandi formati, dal magnum (1,5 l) al Melchisedek (30 l). La bordolese è la bottiglia più diffusa, con spalla pronunciata; borgognona e renana sono senza spalla. Il sughero è la corteccia del Quercus suber e si usa per i tappi dal terzo taglio, dal quarantatreesimo anno in poi. Le molecole responsabili dell'odore di tappo sono più di una, ma in genere si parla di TCA, la più impattante. Per bianchi e rosati, o per rossi da bere giovani, si prediligono tappi con scambio minimo, se non nullo, come quelli in silicone, a vite o a corona; per i vini di pregio e da evoluzione di solito si usa il sughero."
+  },
+  {
+   "ref": "4.15",
+   "titolo": "La composizione del vino e la degustazione",
+   "pagine": "pp. 134-138",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vino è una soluzione idroalcolica con più di 600 componenti disciolti; l'acqua è il 75-85%, l'alcol etilico il 4,5-20%. Gli aromi primari vengono direttamente dall'uva, i secondari dalle fasi di lavorazione, i terziari dal periodo di affinamento o anche da scelte enologiche. In un buon vino morbidezza e rotondità sono in equilibrio con durezza, freschezza e austerità, sempre in rapporto alla categoria di vino. L'acido tartarico è il primo per quantità, il malico il secondo; la malolattica è fondamentale per i rossi e quasi sempre evitata per bianchi e rosati. Acidità, espressa in acido tartarico: rossi 4-7 g/l, bianchi 5-7 g/l, basi spumanti 7-8 g/l; pH 3,1-3,4 nei vini giovani e 3,4-3,7 nei maturi. L'anidride carbonica, quando si libera, esalta le sostanze profumate, attenua morbidezza, dolcezza e pseudocalore, accentua acidità, tannicità e sapidità."
+  },
+  {
+   "ref": "4.16",
+   "titolo": "Alterazioni, difetti e malattie",
+   "pagine": "pp. 139-140",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria nomi, cause ed effetti delle tabelle; da capire la differenza tra alterazione, difetto e malattia.",
+   "ricordare": "Le alterazioni, o casse, cambiano colore e limpidezza e sono associate per lo più all'eccesso di qualche metallo; le malattie sono dovute a batteri acetici e lattici, oltre che a qualche lievito; altri difetti possono essere legati a fattori esterni al vino. Eccesso di ferro nella casse fosfatica e nella ferrica, eccesso di rame nella rameosa, ossigeno ed enzimi ossidativi nella ossidasica, composti tra proteine e tannini nella proteica. La fioretta è data da lieviti, spunto e acescenza da batteri acetici (aerobi); filante, spunto lattico, girato e amarore da batteri lattici (anaerobi). Le malattie si riscontrano più facilmente nei vini più leggeri e deboli, poveri di acidi e di alcol etilico. I Brettanomyces, tipici dei rossi maturati in legno, danno sentori di stalla, animale e sudore di cavallo."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Un'annata sfavorevole dà un mosto povero di zuccheri per un vino DOP italiano. Quale correzione è ammessa?",
+   "o": [
+    "Aggiunta di saccarosio",
+    "Mosto concentrato rettificato",
+    "Taglio con mosti meno zuccherini",
+    "Carbonato di calcio"
+   ],
+   "a": 1,
+   "e": "In Italia il saccarosio è vietato, esclusi vini liquorosi e speciali, ma per DOP e IGP si può usare l'MCR, con solo glucosio e fruttosio. È ammesso anche il taglio con mosti più zuccherini, rispettando le denominazioni di origine.",
+   "w": "4.3, MC e MCR; Il divieto di aggiungere zucchero; Il taglio; Correggere il grado zuccherino",
+   "u": [
+    "V1.4.3-039",
+    "V1.4.3-041",
+    "V1.4.3-044",
+    "V1.4.3-045",
+    "V1.4.3-047",
+    "V1.4.3-048"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un enologo vuole un bianco fresco e aromatico. Quale sequenza è coerente con il capitolo?",
+   "o": [
+    "Pressatura soffice, mosto limpido, fermentazione a 15-18 °C, niente malolattica",
+    "Pigiatura con i raspi, fermentazione a 28 °C, malolattica a 18-22 °C, legno nuovo",
+    "Macerazione carbonica di grappoli interi per 5-10 giorni a circa 30 °C",
+    "Macerazione prolungata sulle bucce, malolattica, fermentazione oltre i 30 °C"
+   ],
+   "a": 0,
+   "e": "La fermentazione fresca preserva gli aromi, e tenendo poi il vino sotto i 10 °C si evita la malolattica. Per vini freschi da bere giovani di solito si preferiscono acciaio, vetroresina e vetro.",
+   "w": "4.11, La pressatura; L'illimpidimento; La fermentazione alcolica; La malolattica si evita - 4.12, Acciaio, vetroresina e vetro",
+   "u": [
+    "V1.4.11-007",
+    "V1.4.11-011",
+    "V1.4.11-014",
+    "V1.4.11-015",
+    "V1.4.11-028",
+    "V1.4.11-029",
+    "V1.4.12-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Pressare l'uva con delicatezza riduce il rischio di imbrunimento del mosto bianco.",
+   "a": true,
+   "e": "La pressa pneumatica dà un mosto povero di impurità e dei composti la cui ossidazione lo farebbe imbrunire. È utile perché in bianco mancano gli antociani, che sono antiossidanti naturali.",
+   "w": "4.1, Come lavora la pressa pneumatica - 4.11, La protezione dei mosti",
+   "u": [
+    "V1.4.1-041",
+    "V1.4.1-042",
+    "V1.4.11-003",
+    "V1.4.11-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché di solito la malolattica si favorisce nei rossi e si evita nei bianchi?",
+   "o": [
+    "Nei bianchi aumenterebbe il contenuto di tannini",
+    "Nei rossi aumenta l'acidità e ravviva il colore",
+    "Ai rossi dà morbidezza, ai bianchi toglierebbe acidità",
+    "Nei bianchi non è possibile, perché manca l'acido malico"
+   ],
+   "a": 2,
+   "e": "Degradando il malico l'acidità cala e il vino diventa più morbido e più stabile dal punto di vista microbiologico. Per bianchi e rosati si evita quasi sempre, anche se sempre più cantine la stimolano nei bianchi.",
+   "w": "4.6, Gli effetti sul vino - 4.13, La malolattica nei bianchi - 4.15, L'acido malico",
+   "u": [
+    "V1.4.6-010",
+    "V1.4.6-012",
+    "V1.4.6-013",
+    "V1.4.13-012",
+    "V1.4.15-052"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la temperatura alla fase in cui si usa.",
+   "p": [
+    [
+     "5-15 °C",
+     "Macerazione prefermentativa a freddo"
+    ],
+    [
+     "15-18 °C",
+     "Fermentazione dei bianchi"
+    ],
+    [
+     "22-30 °C",
+     "Fermentazione dei rossi"
+    ],
+    [
+     "Sotto 0 °C",
+     "Sosta che previene i cristalli in bottiglia"
+    ]
+   ],
+   "e": "I bianchi fermentano più freschi per preservare gli aromi, i rossi non devono superare i 30 °C. Un vino rimasto poco sotto 0 °C può depositare bitartrato di potassio.",
+   "w": "4.8, Temperature e tempi - 4.11, La fermentazione alcolica - 4.7, Il controllo della temperatura - 4.13, I cristalli in bottiglia",
+   "u": [
+    "V1.4.7-027",
+    "V1.4.7-031",
+    "V1.4.8-009",
+    "V1.4.11-014",
+    "V1.4.11-015",
+    "V1.4.13-025",
+    "V1.4.13-026",
+    "V1.4.13-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso in fermentazione arriva a 33 °C. Che cosa si rischia?",
+   "o": [
+    "Che gli antociani non si estraggano più",
+    "Un arresto di fermentazione",
+    "L'avvio della macerazione carbonica",
+    "La precipitazione dei tartrati"
+   ],
+   "a": 1,
+   "e": "Oltre i 30 °C si danneggiano le strutture cellulari del lievito. Per questo si usano serbatoi termocondizionati.",
+   "w": "4.7, Il controllo della temperatura",
+   "u": [
+    "V1.4.7-027",
+    "V1.4.7-028",
+    "V1.4.7-029",
+    "V1.4.7-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un vino con residui zuccherini si sviluppano batteri lattici. Quale malattia può nascere?",
+   "o": [
+    "Fioretta",
+    "Agrodolce",
+    "Casse ferrica",
+    "Spunto acetico"
+   ],
+   "a": 1,
+   "e": "Si chiama anche spunto lattico: attaccando glucosio e fruttosio i batteri possono formare mannitolo e acido acetico. Il vino diventa torbido, con odore di frutta stramatura e sapore agrodolce.",
+   "w": "4.6, La malattia dell'agrodolce - 4.16, Le malattie una per una",
+   "u": [
+    "V1.4.6-015",
+    "V1.4.6-016",
+    "V1.4.6-017",
+    "V1.4.16-064",
+    "V1.4.16-065",
+    "V1.4.16-066"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Sia la malolattica sia le precipitazioni tartariche fanno diminuire gli acidi del vino.",
+   "a": true,
+   "e": "La prima degrada il malico, con una significativa riduzione dell'acidità. Le seconde tolgono tartarico, che con il freddo si lega a calcio e potassio e forma sali.",
+   "w": "4.6, Gli effetti sul vino - 4.2, L'acido tartarico - 4.15, L'acido tartarico",
+   "u": [
+    "V1.4.2-033",
+    "V1.4.6-010",
+    "V1.4.15-048"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un rosso di struttura matura in legno e non solo in acciaio?",
+   "o": [
+    "Perché l'acciaio cede aromi sgradevoli",
+    "Perché il legno impedisce la malolattica",
+    "Perché il legno esclude ogni contatto con l'ossigeno",
+    "Perché l'ossigeno dai pori lega tannini e antociani"
+   ],
+   "a": 3,
+   "e": "Con la polimerizzazione i tannini diventano meno astringenti e meno amari e il colore più stabile. L'acciaio mantiene invece i caratteri varietali e la freschezza.",
+   "w": "4.12.1, L'ossigeno e la polimerizzazione - 4.12, Acciaio, vetroresina e vetro; I fenomeni fisico-chimici",
+   "u": [
+    "V1.4.12-009",
+    "V1.4.12-020",
+    "V1.4.12.1-015",
+    "V1.4.12.1-016",
+    "V1.4.12.1-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il problema al rimedio indicato nel capitolo.",
+   "p": [
+    [
+     "Cristalli di bitartrato",
+     "Sosta al freddo, CMC o mannoproteine"
+    ],
+    [
+     "Livello del vino che cala",
+     "Rabbocchi e vasi colmatori"
+    ],
+    [
+     "Imbrunimento del mosto",
+     "Effetto antiossidasico della solforosa"
+    ],
+    [
+     "Alterazioni microbiologiche",
+     "Filtri ad azione sterilizzante"
+    ]
+   ],
+   "e": "Il volume può contrarsi per temperatura, evaporazione e assorbimento dei legni. Contro i microrganismi, con i filtri, conta il corretto utilizzo della solforosa, mentre la pastorizzazione è marginale.",
+   "w": "4.13, Come si stabilizzano i tartrati; Il livello nei contenitori; Rabbocchi e vasi colmatori; Le pratiche più comuni; Il ruolo delle mannoproteine - 4.3, Gli effetti della solforosa",
+   "u": [
+    "V1.4.3-012",
+    "V1.4.3-013",
+    "V1.4.13-028",
+    "V1.4.13-029",
+    "V1.4.13-036",
+    "V1.4.13-052",
+    "V1.4.13-055",
+    "V1.4.13-056",
+    "V1.4.13-057"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per un rosso giovane di pronta beva, quale macerazione è più coerente e perché?",
+   "o": [
+    "Breve: gli antociani escono meglio nei primi giorni",
+    "Lunga: il cappello sommerso limita i tannini aggressivi",
+    "Nessuna: basta la pressatura diretta delle uve",
+    "Breve: i tannini escono prima degli antociani"
+   ],
+   "a": 0,
+   "e": "Per i tannini l'estrazione è favorita dalla crescita dell'alcol e da un aumento di temperatura. Durata e temperatura si gestiscono secondo il vino desiderato e la varietà: si tende a macerare più a lungo per i vini strutturati da invecchiamento.",
+   "w": "4.7, Macerazione breve o lunga; I parametri della macerazione; Quando si estraggono antociani e tannini",
+   "u": [
+    "V1.4.7-054",
+    "V1.4.7-055",
+    "V1.4.7-057",
+    "V1.4.7-058",
+    "V1.4.7-059",
+    "V1.4.7-063",
+    "V1.4.7-064"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un novello è adatto all'invecchiamento quanto un rosso a cappello sommerso.",
+   "a": false,
+   "e": "Il novello sopporta male l'invecchiamento e va bevuto giovane. Il cappello sommerso si adotta talvolta proprio per vini da lungo invecchiamento, come quelli da nebbiolo.",
+   "w": "4.9, Consumo e commercio - 4.7, Il cappello sommerso",
+   "u": [
+    "V1.4.7-065",
+    "V1.4.9-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino sa di uova marce. Quali cause sono coerenti con il capitolo?",
+   "o": [
+    "Batteri acetici in presenza di ossigeno",
+    "Tostatura forte della barrique",
+    "Travasi fatti spesso e con eccessivo arieggiamento",
+    "Lieviti con poche vitamine o travasi non fatti"
+   ],
+   "a": 3,
+   "e": "I composti solforati aumentano se nel mosto mancano sali minerali e vitamine. Come difetto del vino dipendono da eccesso di solforosa, assenza di ossigeno o travasi non effettuati.",
+   "w": "4.2, I sali minerali e le vitamine - 4.16, I difetti uno per uno",
+   "u": [
+    "V1.4.2-063",
+    "V1.4.2-064",
+    "V1.4.2-065",
+    "V1.4.16-034",
+    "V1.4.16-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'odore di tappo può comparire anche in vini mai entrati in contatto con il sughero.",
+   "a": true,
+   "e": "I microrganismi responsabili possono proliferare anche nel legno in cui il vino è conservato. Tra i possibili responsabili ci sono funghi come Cladosporium e Armillaria mellea.",
+   "w": "4.14.2, Perché il difetto non scompare; L'odore di tappo",
+   "u": [
+    "V1.4.14.2-029",
+    "V1.4.14.2-038",
+    "V1.4.14.2-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il tappo a vite è adatto a un bianco da bere nei primi 2-3 anni?",
+   "o": [
+    "Lascia passare più ossigeno del sughero",
+    "Ha uno scambio minimo e preserva i profumi",
+    "Impedisce la formazione dei tartrati",
+    "È obbligatorio per i vini senza solfiti aggiunti"
+   ],
+   "a": 1,
+   "e": "In questi vini non ci si concentra sull'evoluzione. Il tappo a vite ha preso piede soprattutto nel Nuovo Mondo, mentre nel Vecchio Mondo si preferiscono il sughero e i suoi derivati.",
+   "w": "4.14.2, I tappi per i vini giovani; Nuovo e Vecchio Mondo",
+   "u": [
+    "V1.4.14.2-042",
+    "V1.4.14.2-043",
+    "V1.4.14.2-044",
+    "V1.4.14.2-045",
+    "V1.4.14.2-055",
+    "V1.4.14.2-057"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un mosto ha 200 g/l di zuccheri. Quale alcol potenziale si stima?",
+   "o": [
+    "Circa 6% vol",
+    "Circa 20% vol",
+    "Circa 12% vol",
+    "Circa 33% vol"
+   ],
+   "a": 2,
+   "e": "Si moltiplicano gli zuccheri per 0,6: 200 x 0,6 = 120, cioè circa 12% vol. È l'alcol che si avrebbe se tutti gli zuccheri fermentassero.",
+   "w": "4.5, L'alcol potenziale",
+   "u": [
+    "V1.4.5-006",
+    "V1.4.5-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In un vino dolce l'acidità serve a rendere gradevole il sorso.",
+   "a": true,
+   "e": "La sua funzione rinfrescante rende meno stucchevole la componente zuccherina. In questi vini prevalgono dolcezza e morbidezza, ma l'equilibrio va giudicato secondo la categoria di vino.",
+   "w": "4.15, L'esempio dei vini dolci; Il sapore",
+   "u": [
+    "V1.4.15-030",
+    "V1.4.15-031",
+    "V1.4.15-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale ipotesi introdotta da Pasteur nel 1866 sta alla base dell'uso dei lieviti?",
+   "o": [
+    "Lo zucchero si scinde in alcol e anidride carbonica",
+    "Lo zuccheraggio aumenta il grado alcolico",
+    "La fermentazione è un fenomeno biologico",
+    "Il vetro conserva il vino più a lungo del legno"
+   ],
+   "a": 2,
+   "e": "Dimostrò che i lieviti della fermentazione spontanea vengono dalla superficie dell'uva e che ne esistono diverse razze e specie. Lavoisier aveva scoperto i prodotti degli zuccheri, Chaptal introdotto lo zuccheraggio.",
+   "w": "4.4, La scoperta di Pasteur - Intro, L'enologia moderna",
+   "u": [
+    "V1.4.0-089",
+    "V1.4.0-091",
+    "V1.4.0-092",
+    "V1.4.4-001",
+    "V1.4.4-002",
+    "V1.4.4-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché è difficile fare un rosato vinificando insieme uve bianche e nere?",
+   "o": [
+    "Le uve bianche hanno pochi zuccheri",
+    "Le cultivar maturano in epoche diverse",
+    "Le uve nere non cedono colore in poche ore",
+    "La normativa europea lo vieta"
+   ],
+   "a": 1,
+   "e": "È una via possibile, ma più difficile delle macerazioni brevi e della pressatura diretta. I rosati sono intanto sempre più apprezzati nel mondo.",
+   "w": "4.10, Uve bianche e nere insieme; Le tecniche; Una tipologia in crescita",
+   "u": [
+    "V1.4.10-002",
+    "V1.4.10-004",
+    "V1.4.10-005",
+    "V1.4.10-007",
+    "V1.4.10-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il mosto concentrato e l'osmosi inversa servono a diminuire gli zuccheri del mosto.",
+   "a": false,
+   "e": "Li aumentano entrambi: il primo ha un grado zuccherino di circa 3 volte maggiore, la seconda sottrae acqua. Lo stesso fa l'evaporazione sottovuoto, che lavora intorno ai 25 °C.",
+   "w": "4.3, MC e MCR; L'osmosi inversa; L'evaporazione a freddo sottovuoto",
+   "u": [
+    "V1.4.3-046",
+    "V1.4.3-054",
+    "V1.4.3-059",
+    "V1.4.3-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per un vino di eleganza e freschezza, quale legno è più coerente?",
+   "o": [
+    "Barrique nuova a tostatura forte",
+    "Barrique di Quercus alba",
+    "Botte già usata per più passaggi",
+    "Tonneau di legno nuovo"
+   ],
+   "a": 2,
+   "e": "Nei formati grandi i fenomeni evolutivi sono meno accentuati e il legno usato cede meno tannini e aromi. Le barrique incidono di più su aromi ed estrazione.",
+   "w": "4.12.1, L'effetto della dimensione; Legni nuovi e legni usati",
+   "u": [
+    "V1.4.12.1-012",
+    "V1.4.12.1-013",
+    "V1.4.12.1-014",
+    "V1.4.12.1-022",
+    "V1.4.12.1-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale legno è ideale per lunghi affinamenti che conservino bene le note varietali?",
+   "o": [
+    "Quello della Quercus alba americana",
+    "Quello del Limousin",
+    "Quello dello Champagne",
+    "Quello dei Balcani"
+   ],
+   "a": 3,
+   "e": "È molto poroso, con cessioni prolungate nel tempo, e viene dalla seconda zona per importanza per le barrique. Il legno del Limousin rischia invece di sovrastare la personalità del vino.",
+   "w": "4.12.2, I Balcani; Limousin e Poitou",
+   "u": [
+    "V1.4.12.2-013",
+    "V1.4.12.2-014",
+    "V1.4.12.2-019",
+    "V1.4.12.2-021",
+    "V1.4.12.2-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i legni di piccola capacità il taglio a spacco è la scelta qualitativa migliore.",
+   "a": true,
+   "e": "Rispetta le venature naturali, mentre la segatura è per i legni di grande capacità. Entrambi servono a evitare la traspirazione del legno e a ottenere una corretta permeabilità all'ossigeno.",
+   "w": "4.12.3, Il taglio della doga; Perché il taglio è importante",
+   "u": [
+    "V1.4.12.3-013",
+    "V1.4.12.3-014",
+    "V1.4.12.3-015",
+    "V1.4.12.3-017",
+    "V1.4.12.3-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sostanza al suo destino nel vino.",
+   "p": [
+    [
+     "Pectine e gomme",
+     "Fecce tolte con la sfecciatura"
+    ],
+    [
+     "Acido malico",
+     "Acido lattico con la malolattica"
+    ],
+    [
+     "Acido tartarico",
+     "Sali che precipitano con il freddo"
+    ],
+    [
+     "Antociani",
+     "Uniti ai tannini in polimeri più morbidi"
+    ]
+   ],
+   "e": "La sfecciatura riguarda i mosti bianchi e rosati, prima della fermentazione. L'unione di tannini e antociani avviene con il tempo e in condizioni come quelle della maturazione in legno.",
+   "w": "4.2, Le sostanze pectiche e le fecce - 4.6, La reazione - 4.15, L'acido tartarico; I tannini nel tempo",
+   "u": [
+    "V1.4.2-061",
+    "V1.4.2-062",
+    "V1.4.6-002",
+    "V1.4.15-048",
+    "V1.4.15-060",
+    "V1.4.15-062"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando ha senso una bottiglia di vetro trasparente?",
+   "o": [
+    "Per rossi da lungo affinamento",
+    "Per i vini liquorosi come il Porto",
+    "Per vini da rapido consumo",
+    "Per spumanti sotto pressione"
+   ],
+   "a": 2,
+   "e": "Si può scegliere anche per esaltare il colore di bianchi e rosati. La luce catalizza le ossidazioni e per ovviare si produce vetro scuro. La bottiglia del Porto, invece, è spesso verde.",
+   "w": "4.14.1, Il vetro trasparente; Pregi e limiti del vetro; I colori del vetro; Porto (4)",
+   "u": [
+    "V1.4.14.1-060",
+    "V1.4.14.1-022",
+    "V1.4.14.1-024",
+    "V1.4.14.1-026",
+    "V1.4.14.1-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le casse del vino sono provocate da batteri e lieviti.",
+   "a": false,
+   "e": "Sono alterazioni di natura chimico-fisica o enzimatica, associate per lo più a un eccesso di qualche metallo, che cambiano colore e limpidezza. Batteri e qualche lievito provocano invece le malattie.",
+   "w": "4.16, Le alterazioni; Le malattie",
+   "u": [
+    "V1.4.16-003",
+    "V1.4.16-004",
+    "V1.4.16-005",
+    "V1.4.16-006",
+    "V1.4.16-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un rosso non filtrato c'è un deposito, ma il vino è limpido e senza bollicine. Come va giudicato?",
+   "o": [
+    "Non è alterato: la qualità non ne risente",
+    "È malato di girato, per opera di batteri lattici",
+    "È colpito dalla casse ferrica",
+    "È colpito dalla fioretta"
+   ],
+   "a": 0,
+   "e": "Torbidità, sedimenti e leggera bollicina indicherebbero fermentazioni di lieviti o batteri indesiderati. Colore spento, torbidità e leggera effervescenza sono anche i segni del girato.",
+   "w": "4.13, I vini non filtrati - 4.16, Le malattie una per una",
+   "u": [
+    "V1.4.13-045",
+    "V1.4.13-046",
+    "V1.4.13-047",
+    "V1.4.16-069"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale confezione è più coerente per un rosso di pregio da evoluzione?",
+   "o": [
+    "Lattina, perché elimina l'odore di tappo",
+    "Vetro trasparente, tappo a corona, capsula in plastica",
+    "Bag-in-box da 5 litri dentro una scatola di cartone",
+    "Vetro scuro, tappo di sughero, capsula di stagno"
+   ],
+   "a": 3,
+   "e": "Il vetro è inerte e il sughero favorisce un buon affinamento. La capsula ha funzione in gran parte estetica ma ripara anche il tappo: per i vini di pregio di solito si scelgono stagno e alluminio, visti il costo e la durata.",
+   "w": "4.14, La bottiglia di vetro; Il tappo e la capsula - 4.14.1, I colori del vetro - 4.14.2, I tappi per i vini da evoluzione",
+   "u": [
+    "V1.4.14-007",
+    "V1.4.14-008",
+    "V1.4.14-014",
+    "V1.4.14-015",
+    "V1.4.14-016",
+    "V1.4.14.1-024",
+    "V1.4.14.2-047",
+    "V1.4.14.2-048"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di vino alla lavorazione dell'uva.",
+   "p": [
+    [
+     "Bianco",
+     "Mosto senza contatto con le vinacce"
+    ],
+    [
+     "Spumante",
+     "Uva intera direttamente nelle presse"
+    ],
+    [
+     "Rosso",
+     "Fermentazione a contatto con le parti solide"
+    ],
+    [
+     "Novello",
+     "Grappoli interi in anidride carbonica"
+    ]
+   ],
+   "e": "Lavorando senza parti solide si può avere un bianco anche da uve nere. In rosso il contatto, cioè la macerazione, serve a estrarre tannini, colore e aromi.",
+   "w": "4.1, La vinificazione in bianco; I vini spumanti; La vinificazione in rosso - 4.9, Come si fa la macerazione carbonica - 4.11, La differenza dal rosso",
+   "u": [
+    "V1.4.1-035",
+    "V1.4.1-043",
+    "V1.4.1-045",
+    "V1.4.1-046",
+    "V1.4.1-047",
+    "V1.4.9-003",
+    "V1.4.11-002"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il microrganismo al suo ruolo.",
+   "p": [
+    [
+     "Saccharomyces cerevisiae",
+     "Trasforma i mosti in vino"
+    ],
+    [
+     "Apiculati",
+     "Lieviti indigeni della vinificazione spontanea"
+    ],
+    [
+     "Batteri lattici",
+     "Fermentazione malolattica"
+    ],
+    [
+     "Batteri acetici",
+     "Acido acetico in presenza di ossigeno"
+    ]
+   ],
+   "e": "Chi sceglie la vinificazione spontanea cerca una forte distinzione stilistica. Sull'origine dei Saccharomyces ci sono due ipotesi: le bucce delle uve o l'ambiente di cantina.",
+   "w": "4.4, Il Saccharomyces cerevisiae; La vinificazione spontanea; Da dove vengono i Saccharomyces - 4.5, I batteri; I batteri acetici - 4.6, I batteri lattici",
+   "u": [
+    "V1.4.4-006",
+    "V1.4.4-009",
+    "V1.4.4-010",
+    "V1.4.4-015",
+    "V1.4.4-016",
+    "V1.4.4-017",
+    "V1.4.5-018",
+    "V1.4.5-019",
+    "V1.4.5-021",
+    "V1.4.6-001"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una cantina riduce molto la solforosa su rossi poco acidi maturati in legno. Quale rischio cresce?",
+   "o": [
+    "La casse rameosa",
+    "Lo sviluppo di Brettanomyces",
+    "La formazione di cristalli di tartrato",
+    "Il gusto di luce"
+   ],
+   "a": 1,
+   "e": "La solforosa può inibire lieviti e batteri indesiderati come questi, che danno sentori di stalla, animale e sudore di cavallo. Per usarne meno si studiano lieviti non-Saccharomyces, tannini e prodotti vegetali.",
+   "w": "4.16, I Brettanomyces - 4.13, L'anidride solforosa - 4.3, Usare meno solforosa",
+   "u": [
+    "V1.4.3-021",
+    "V1.4.3-022",
+    "V1.4.13-070",
+    "V1.4.16-011",
+    "V1.4.16-012",
+    "V1.4.16-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale raccolta si effettua in un vigneto molto ripido e quale vantaggio dà?",
+   "o": [
+    "Manuale: permette una prima cernita in campo",
+    "Meccanica: lascia i raspi attaccati alla pianta",
+    "Meccanica: porta in cantina grappoli interi",
+    "Manuale: stacca gli acini senza romperli"
+   ],
+   "a": 0,
+   "e": "Si effettua proprio nelle zone scoscese e ripide, raccogliendo in ceste. La vendemmiatrice stacca gli acini, che arrivano in cantina senza raspo.",
+   "w": "4.1, La raccolta manuale; La vendemmia meccanica",
+   "u": [
+    "V1.4.1-014",
+    "V1.4.1-015",
+    "V1.4.1-016",
+    "V1.4.1-018",
+    "V1.4.1-019",
+    "V1.4.1-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oltre agli zuccheri, di che cosa ha bisogno il lievito per riattivarsi e moltiplicarsi?",
+   "o": [
+    "Di acido malico e calore",
+    "Di anidride carbonica e tannini",
+    "Di ossigeno e azoto",
+    "Di saccarosio e pectine"
+   ],
+   "a": 2,
+   "e": "L'azoto si dà sotto forma di sali, solfati o fosfati. Già nel mosto le sostanze azotate sono utili alla vitalità dei lieviti, e il loro metabolismo influenza aromi e gusto del vino finale.",
+   "w": "4.4, Di che cosa ha bisogno il lievito - 4.2, Le sostanze azotate",
+   "u": [
+    "V1.4.2-042",
+    "V1.4.2-043",
+    "V1.4.2-044",
+    "V1.4.4-018",
+    "V1.4.4-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli ambienti caldi e secchi aiutano il tappo di sughero a restare elastico.",
+   "a": false,
+   "e": "Lo seccano, facendogli perdere elasticità e tenuta, e il caldo facilita anche le ossidazioni. L'elasticità, dovuta alla suberina, si mantiene negli anni con la giusta umidità e temperatura.",
+   "w": "4.14.2, La tenuta nel tempo; Le qualità del sughero; I tappi per i vini da evoluzione",
+   "u": [
+    "V1.4.14.2-004",
+    "V1.4.14.2-005",
+    "V1.4.14.2-026",
+    "V1.4.14.2-027",
+    "V1.4.14.2-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel 2022 gli Stati Uniti hanno prodotto più vino di quanto ne abbiano consumato.",
+   "a": false,
+   "e": "Ne hanno prodotto 25 milioni di ettolitri e consumato 34. Dopo il 1963 le esportazioni sono cresciute molto soprattutto verso gli Stati Uniti, diventati il principale mercato di destinazione.",
+   "w": "Intro, Quanto vino si produce; Quanto vino si beve; La qualità cresce",
+   "u": [
+    "V1.4.0-107",
+    "V1.4.0-110",
+    "V1.4.0-111",
+    "V1.4.0-125",
+    "V1.4.0-130"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Porto, Sherry e vini aromatizzati",
+ "riga": "Il Sommelier, vol. 1 - Cap. 6 Passiti, fortificati e aromatizzati - Parte 3 di 3 - Lezione L09 Altri vini",
+ "argomenti": [
+  {
+   "ref": "6.6.3",
+   "titolo": "Il Porto",
+   "pagine": "pp. 192-195",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria zona, beneficio e tipologie.",
+   "ricordare": "Porto: valle del Douro, circa 250.000 ettari e tre sottoregioni (Baixo Corgo, Alto Corgo, Douro Superiore), viticoltura concentrata oggi nell'Alto Corgo. Benefício: si interrompe la fermentazione aggiungendo acquavite d'uva, per tradizione nel Ruby 1 parte di alcol ogni 4 di mosto a 6-7 gradi alcolici, per un vino finale tra 19 e 22% vol con zuccheri residui. LBV: Ruby di una singola annata di qualità superiore, 4-6 anni in legno; Vintage: singola annata, in bottiglia dopo due o tre anni; Colheita: singola vendemmia, almeno 7 anni in botte."
+  },
+  {
+   "ref": "6.6.4",
+   "titolo": "Lo Sherry",
+   "pagine": "pp. 196-199",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria solera, flor e tipologie.",
+   "ricordare": "Sherry: sistema piramidale di criaderas e solera, da un minimo di 2 anni a oltre 20 o 30. La flor, velo di lieviti indigeni, produce molecole di marcato impatto olfattivo e protegge dall'ossidazione; per i vini sotto velo (Fino, Manzanilla) si arriva al 15% di alcol, per gli Oloroso a 17 gradi, oltre i quali i lieviti non sopravvivono. Amontillado: prima sotto velo, poi ossidativo; Palo Cortado: profumi dell'Amontillado e struttura dell'Oloroso. Dolci naturali da pedro ximenez e moscatel, con soleo e fortificazione da 10 a 17% vol."
+  },
+  {
+   "ref": "6.7",
+   "titolo": "I vini aromatizzati",
+   "pagine": "pp. 201-202",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vermouth e Barolo chinato; fuori programma ma utile la storia.",
+   "ricordare": "Vini aromatizzati: nati per esigenze non solo edonistiche, ma anche e soprattutto terapeutiche, con erbe e spezie che potevano allungare la conservazione di vini poco stabili. Primo vermouth moderno: Antonio Benedetto Carpano, Torino, 1786, con erbe, spezie e vino moscato. Il nome viene dal tedesco Wermut, artemisia, uno degli ingredienti principali obbligatori. Vermouth dry: nato in Francia nel Diciannovesimo secolo, per opera di alcuni produttori come Joseph e Louis Noilly. Regole: non meno di 16 e non più di 22% vol, artemisia sempre, base di vino bianco dolcificato e aromatizzato per almeno il 75%. Barolo chinato: Piemonte, fine dell'Ottocento, Giuseppe Cappellano con Mario Zabaldano; vino da nebbiolo con zucchero, erbe officinali, frutti e spezie quali la corteccia di china; digestivo o aperitivo."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cos'è il benefício nella produzione del Porto?",
+   "o": [
+    "La fermentazione del mosto fermata con acquavite d'uva",
+    "La pigiatura delle uve con i piedi nelle vasche di pietra",
+    "Il riposo del vino a Vila Nova de Gaia",
+    "La raccolta anticipata delle uve bianche"
+   ],
+   "a": 0,
+   "e": "Per il Ruby la tradizione prevede di intervenire quando il mosto arriva a 6-7 gradi, con 1 parte di alcol ogni 4 di mosto. Così restano zuccheri residui e il vino finale sta tra 19 e 22% vol.",
+   "w": "6.6.3, Il processo in breve; Il Ruby nei lagares; L'aggiunta di acquavite",
+   "u": [
+    "V1.6.6.3-017",
+    "V1.6.6.3-031",
+    "V1.6.6.3-033",
+    "V1.6.6.3-034"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Vintage è l'unica categoria di Porto che invecchia in bottiglia.",
+   "a": true,
+   "e": "Viene da una singola annata e si imbottiglia dopo due o tre anni. Prima del consumo può maturare lentamente da 10 fino a 50 anni, cambiando profilo in ogni momento della vita.",
+   "w": "6.6.3, I Vintage",
+   "u": [
+    "V1.6.6.3-051",
+    "V1.6.6.3-052",
+    "V1.6.6.3-053",
+    "V1.6.6.3-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vantaggio dà la pigiatura con i piedi nei lagares del Porto Ruby?",
+   "o": [
+    "Ferma la fermentazione alcolica prima che finiscano gli zuccheri",
+    "Evita il contatto del mosto con le bucce",
+    "Non rompe i raspi, che cederebbero tannini astringenti",
+    "Abbassa la temperatura del mosto nelle ore più calde"
+   ],
+   "a": 2,
+   "e": "I lagares sono grandi vasche di pietra. La pressione dei piedi è soffice e lascia interi i raspi, mentre il mosto fermenta per qualche giorno proprio insieme alle bucce.",
+   "w": "6.6.3, Il Ruby nei lagares",
+   "u": [
+    "V1.6.6.3-029",
+    "V1.6.6.3-030",
+    "V1.6.6.3-031"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni Porto al suo invecchiamento.",
+   "p": [
+    [
+     "Ruby da più partite",
+     "periodi brevi in grandi botti"
+    ],
+    [
+     "Late Bottled Vintage",
+     "4-6 anni in legno, poi bottiglia"
+    ],
+    [
+     "Colheita",
+     "almeno 7 anni in botte"
+    ],
+    [
+     "Porto bianco",
+     "in genere due o tre anni in botte grande"
+    ]
+   ],
+   "e": "Il Colheita appartiene alla famiglia dei Tawny, che parte dai giovani Reserve e passa per invecchiamenti da 10 a 40 anni. LBV e Colheita vengono da una singola annata, il Ruby a invecchiamento breve da un blend.",
+   "w": "6.6.3, I Ruby; I Late Bottled Vintage; I Colheita; Il Porto bianco; I Tawny",
+   "u": [
+    "V1.6.6.3-046",
+    "V1.6.6.3-048",
+    "V1.6.6.3-057",
+    "V1.6.6.3-060",
+    "V1.6.6.3-062"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le uve per il Porto White si vendemmiano più tardi di quelle per il Ruby.",
+   "a": false,
+   "e": "È il contrario. Per il White si tende ad anticipare, per avere molte sostanze aromatiche e acidi organici. Per il Ruby la raccolta è tardiva: servono zucchero e sostanze fenoliche, che garantiscono il lungo invecchiamento in bottiglia.",
+   "w": "6.6.3, La vendemmia",
+   "u": [
+    "V1.6.6.3-026",
+    "V1.6.6.3-027",
+    "V1.6.6.3-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è l'albariza di Jerez?",
+   "o": [
+    "Un suolo argillo-sabbioso vicino alla costa",
+    "Un gesso calcareo affiorante, bianchissimo",
+    "Il velo di lieviti che copre il vino",
+    "La sosta in botte prima della solera"
+   ],
+   "a": 1,
+   "e": "Trattiene l'acqua nei mesi piovosi e la restituisce con gradualità in quelli caldi, così le radici restano efficienti anche oltre i 40 °C. I suoli argillo-sabbiosi della regione sono barros e arenas.",
+   "w": "6.6.4, L'albariza; Barros e arenas",
+   "u": [
+    "V1.6.6.4-007",
+    "V1.6.6.4-008",
+    "V1.6.6.4-009",
+    "V1.6.6.4-010",
+    "V1.6.6.4-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nel sistema piramidale dello Sherry, da dove si estrae il vino da imbottigliare?",
+   "o": [
+    "Dalla fila più alta, la sobretabla",
+    "Dalla seconda criadera",
+    "In parti uguali da tutte le file",
+    "Dalla fila più vicina al suolo, la solera"
+   ],
+   "a": 3,
+   "e": "È il metodo delle criaderas e della solera, e la solera contiene i vini più vecchi. Ciò che si preleva è sostituito con vino della fila superiore, la criadera, e il gesto si ripete di fila in fila: il vino scende dall'alto verso il basso.",
+   "w": "6.6.4, Il sistema solera; La piramide nella figura; La forma attuale",
+   "u": [
+    "V1.6.6.4-023",
+    "V1.6.6.4-024",
+    "V1.6.6.4-025",
+    "V1.6.6.4-026",
+    "V1.6.6.4-027",
+    "V1.6.6.4-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La flor protegge il vino dall'ossidazione.",
+   "a": true,
+   "e": "È un velo di lieviti fitto e spesso che copre tutta la superficie e mantiene inalterato il colore. Consuma alcol etilico come fonte nutritiva e produce molecole di forte impatto olfattivo.",
+   "w": "6.6.4, Nasce la flor; Che cosa fa la flor",
+   "u": [
+    "V1.6.6.4-039",
+    "V1.6.6.4-041",
+    "V1.6.6.4-042",
+    "V1.6.6.4-043"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni Sherry al suo percorso.",
+   "p": [
+    [
+     "Fino",
+     "matura sotto velo con il metodo solera"
+    ],
+    [
+     "Oloroso",
+     "maturazione ossidativa"
+    ],
+    [
+     "Amontillado",
+     "prima sotto velo, poi ossidativa"
+    ],
+    [
+     "Dolce naturale da pedro ximenez",
+     "uve al sole (soleo), fermentazione fermata con acquavite"
+    ]
+   ],
+   "e": "I vini sono indirizzati verso l'invecchiamento biologico o quello ossidativo con una classificazione fatta prima della fortificazione. Per i dolci naturali l'acquavite interviene a 10% vol e porta il vino a 17% vol.",
+   "w": "6.6.4, La classificazione iniziale; Il Fino; L'Oloroso; L'Amontillado; I vini dolci naturali; Fortificazione e invecchiamento; Le condizioni per la fioritura",
+   "u": [
+    "V1.6.6.4-047",
+    "V1.6.6.4-051",
+    "V1.6.6.4-057",
+    "V1.6.6.4-063",
+    "V1.6.6.4-067",
+    "V1.6.6.4-075",
+    "V1.6.6.4-077",
+    "V1.6.6.4-081"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dove la legge ammette la produzione della Manzanilla?",
+   "o": [
+    "A Sanlúcar de Barrameda",
+    "In tutta la regione di Jerez",
+    "A Vila Nova de Gaia",
+    "Nell'Alto Corgo"
+   ],
+   "a": 0,
+   "e": "La città è alla foce del Guadalquivir. Colore e tecnica avvicinano la Manzanilla al Fino, ma il territorio le dà una salinità unica e tenui profumi floreali che ricordano la camomilla.",
+   "w": "6.6.4, La Manzanilla",
+   "u": [
+    "V1.6.6.4-060",
+    "V1.6.6.4-061",
+    "V1.6.6.4-062"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi mise in commercio il primo vermouth moderno, a Torino nel 1786?",
+   "o": [
+    "Joseph Noilly",
+    "Silvio Turati",
+    "Antonio Benedetto Carpano",
+    "Giuseppe Cappellano"
+   ],
+   "a": 2,
+   "e": "Erborista e distillatore, unì erbe, spezie e vino moscato in un prodotto dolce e aromatico. La bottega davanti al Palazzo Reale spiega il nome Vermouth Torino.",
+   "w": "6.7, Carpano e il primo vermouth moderno",
+   "u": [
+    "V1.6.7-010",
+    "V1.6.7-011",
+    "V1.6.7-012",
+    "V1.6.7-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nell'infusione del vermouth l'artemisia deve essere sempre presente.",
+   "a": true,
+   "e": "Lo prevede la legge italiana. Il legame è già nel nome: vermouth viene dal tedesco Wermut, che vuol dire artemisia.",
+   "w": "6.7, Il vermouth oggi: stili e regole; Il nome e l'artemisia",
+   "u": [
+    "V1.6.7-014",
+    "V1.6.7-017",
+    "V1.6.7-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa porta il nebbiolo alla struttura del Barolo chinato?",
+   "o": [
+    "Il residuo zuccherino",
+    "La ricchezza di tannini",
+    "L'aroma di moscato",
+    "Il grado alcolico della mistella"
+   ],
+   "a": 1,
+   "e": "Il Barolo chinato è un vino da nebbiolo con zucchero, erbe officinali, frutti e spezie come corteccia di china, rabarbaro e genziana. Il tannino dell'uva concorre alla struttura finale.",
+   "w": "6.7, Che cosa contiene; L'intuizione",
+   "u": [
+    "V1.6.7-044",
+    "V1.6.7-046",
+    "V1.6.7-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale sottoregione del Douro si concentra oggi la viticoltura del Porto?",
+   "o": [
+    "Baixo Corgo",
+    "Douro Superiore",
+    "Vila Nova de Gaia",
+    "Alto Corgo"
+   ],
+   "a": 3,
+   "e": "Conta circa 26.000 ettari di vigneti terrazzati su terreni granitici, con inverni rigidi ed estati calde e secche. L'intera valle ne misura circa 250.000 e comprende anche Baixo Corgo e Douro Superiore. Vila Nova de Gaia è il luogo dell'invecchiamento.",
+   "w": "6.6.3, L'Alto Corgo; La valle del Douro; Due luoghi, due fasi",
+   "u": [
+    "V1.6.6.3-007",
+    "V1.6.6.3-008",
+    "V1.6.6.3-010",
+    "V1.6.6.3-011",
+    "V1.6.6.3-012",
+    "V1.6.6.3-013",
+    "V1.6.6.3-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine del Porto al suo significato.",
+   "p": [
+    [
+     "Quintas",
+     "luoghi del Douro in cui si vinificava"
+    ],
+    [
+     "Pipe",
+     "botti da 550-650 litri"
+    ],
+    [
+     "Bica aberta",
+     "vinificazione senza contatto tra parte solida e liquida"
+    ],
+    [
+     "Tawny",
+     "colore fulvo-aranciato dato dalla maturazione"
+    ]
+   ],
+   "e": "Le quintas indicano il primo dei due luoghi tradizionali, l'altro era Vila Nova de Gaia per l'invecchiamento. La bica aberta è una delle due vie per il White, accanto a un breve contatto con le bucce.",
+   "w": "6.6.3, Due luoghi, due fasi; Il processo in breve; Le due strade del White; Che cosa cambia con gli anni",
+   "u": [
+    "V1.6.6.3-019",
+    "V1.6.6.3-021",
+    "V1.6.6.3-022",
+    "V1.6.6.3-035",
+    "V1.6.6.3-036",
+    "V1.6.6.3-041"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i futuri olorosos la fortificazione si ferma al 15% di alcol, così la flor sopravvive.",
+   "a": false,
+   "e": "Il 15% riguarda i vini destinati al velo, futuri finos o manzanilla. Per gli olorosos si arriva a 17 gradi: oltre questa soglia i lieviti non sopravvivono e, senza velo, l'ossigeno scurisce il colore.",
+   "w": "6.6.4, Le condizioni per la fioritura; Quando il velo si perde",
+   "u": [
+    "V1.6.6.4-046",
+    "V1.6.6.4-047",
+    "V1.6.6.4-048",
+    "V1.6.6.4-049",
+    "V1.6.6.4-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La sobretablas è la fortificazione che precede l'ingresso nel sistema solera.",
+   "a": false,
+   "e": "È una sosta: i vini riposano fermi in botte da sei mesi a un anno. Solo dopo vengono fortificati e passano nel sistema solera, in botti di rovere americano da 600 litri.",
+   "w": "6.6.4, La sobretablas",
+   "u": [
+    "V1.6.6.4-052",
+    "V1.6.6.4-053",
+    "V1.6.6.4-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si ottengono i generosos de licor, per esempio Pale Cream, Medium e Cream?",
+   "o": [
+    "Lasciando i vini sotto velo per oltre 20 anni",
+    "Unendo a vini secchi mosto concentrato o un po' di Pedro Ximenez",
+    "Fermando con acquavite la fermentazione di uve palomino a 6-7 gradi",
+    "Appassendo le uve su graticci in locali ventilati"
+   ],
+   "a": 1,
+   "e": "In origine sono vini secchi. L'aggiunta li rende più graditi a chi preferisce un residuo zuccherino. Sono diversi dai vinos generosos, secchi e di sola uva palomino.",
+   "w": "6.6.4, I generosos de licor; I vinos generosos",
+   "u": [
+    "V1.6.6.4-086",
+    "V1.6.6.4-087",
+    "V1.6.6.4-088",
+    "V1.6.6.4-056"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La legge italiana fissa per il vermouth un titolo alcolometrico minimo del 12% vol.",
+   "a": false,
+   "e": "Il minimo è 16% vol e il massimo 22% vol. La legge regola anche la base, per almeno il 75% vino bianco dolcificato e aromatizzato, e la percentuale di zucchero, diversa secondo il tipo.",
+   "w": "6.7, Il vermouth oggi: stili e regole",
+   "u": [
+    "V1.6.7-034",
+    "V1.6.7-036",
+    "V1.6.7-037"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni personaggio al suo ruolo nella storia dei vini aromatizzati.",
+   "p": [
+    [
+     "Joseph e Louis Noilly",
+     "il vermouth dry"
+    ],
+    [
+     "Giuseppe Cappellano",
+     "il Barolo chinato"
+    ],
+    [
+     "Silvio Turati",
+     "campagne pubblicitarie d'avanguardia"
+    ],
+    [
+     "Vittorio Amedeo III",
+     "la prima accoglienza alla corte sabauda"
+    ]
+   ],
+   "e": "Dalla corte sabauda il vermouth passò in Francia, dove nacque la versione dry, base del cocktail Martini. Cappellano, farmacista a Serralunga d'Alba, lavorò con Mario Zabaldano. Turati aiutò la ripresa italiana dopo la guerra.",
+   "w": "6.7, Dalla corte sabauda alla Francia; Il Barolo chinato: chi lo creò; Il rilancio italiano",
+   "u": [
+    "V1.6.7-018",
+    "V1.6.7-019",
+    "V1.6.7-020",
+    "V1.6.7-021",
+    "V1.6.7-022",
+    "V1.6.7-028",
+    "V1.6.7-029",
+    "V1.6.7-041",
+    "V1.6.7-042"
+   ]
+  }
+ ]
+}

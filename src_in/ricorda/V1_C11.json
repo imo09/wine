@@ -1,0 +1,58 @@
+{
+ "v1-p11-1": [
+  {"k": "Origine", "da": 0, "a": 73, "etichetta": false},
+  {"k": "Prime estrazioni", "da": 74, "a": 124, "etichetta": true},
+  {"k": "Arnaldo da Villanova", "da": 125, "a": 226, "etichetta": false},
+  {"k": "Chartreuse Verte", "da": 227, "a": 363, "etichetta": false},
+  {"k": "Separazione", "da": 364, "a": 484, "etichetta": false}
+ ],
+ "v1-p11-2": [
+  {"k": "Norma di riferimento", "da": 0, "a": 65, "etichetta": true},
+  {"k": "Titolo alcolometrico minimo", "da": 66, "a": 103, "etichetta": true},
+  {"k": "Edulcoranti", "da": 104, "a": 226, "etichetta": false},
+  {"k": "Liquori e amari", "da": 227, "a": 290, "etichetta": false},
+  {"k": "Creme di liquori", "da": 291, "a": 338, "etichetta": true}
+ ],
+ "v1-p11-3": [
+  {"k": "Sei tecniche", "da": 0, "a": 124, "etichetta": false},
+  {"k": "Freddo e caldo", "da": 125, "a": 247, "etichetta": false},
+  {"k": "Decozione", "da": 248, "a": 308, "etichetta": false},
+  {"k": "Percolazione", "da": 309, "a": 371, "etichetta": false},
+  {"k": "Distillazione diretta", "da": 372, "a": 483, "etichetta": false}
+ ],
+ "v1-p11-4": [
+  {"k": "Numero di elementi", "da": 0, "a": 118, "etichetta": false},
+  {"k": "Gruppi ipotetici", "da": 119, "a": 207, "etichetta": true},
+  {"k": "Amari ed elisir", "da": 208, "a": 281, "etichetta": false},
+  {"k": "Bitter", "da": 282, "a": 353, "etichetta": true},
+  {"k": "Rosoli e ratafià", "da": 354, "a": 403, "etichetta": false}
+ ],
+ "v1-p11-5": [
+  {"k": "Digestivi e rimedi", "da": 0, "a": 98, "etichetta": false},
+  {"k": "Petrus", "da": 99, "a": 177, "etichetta": false},
+  {"k": "Unicum", "da": 178, "a": 250, "etichetta": false},
+  {"k": "Date uguali", "da": 251, "a": 336, "etichetta": true},
+  {"k": "Elementi chiave", "da": 337, "a": 464, "etichetta": true}
+ ],
+ "v1-p11-6": [
+  {"k": "Aperol", "da": 0, "a": 125, "etichetta": false},
+  {"k": "Campari", "da": 126, "a": 236, "etichetta": false},
+  {"k": "Campari Soda", "da": 237, "a": 319, "etichetta": false},
+  {"k": "Cocktail", "da": 320, "a": 412, "etichetta": false}
+ ],
+ "v1-p11-7": [
+  {"k": "Alchermes", "da": 0, "a": 155, "etichetta": true},
+  {"k": "Génépy", "da": 156, "a": 258, "etichetta": false},
+  {"k": "Maraschino", "da": 259, "a": 317, "etichetta": true},
+  {"k": "Nocino", "da": 318, "a": 418, "etichetta": true},
+  {"k": "Mistrà", "da": 419, "a": 462, "etichetta": true},
+  {"k": "All'arancia", "da": 463, "a": 542, "etichetta": true}
+ ],
+ "v1-p11-8": [
+  {"k": "Bénédictine DOM", "da": 0, "a": 62, "etichetta": true},
+  {"k": "Chartreuse", "da": 63, "a": 199, "etichetta": true},
+  {"k": "Crème de cassis", "da": 200, "a": 264, "etichetta": true},
+  {"k": "Irish Cream", "da": 265, "a": 352, "etichetta": true},
+  {"k": "Pastis", "da": 353, "a": 451, "etichetta": true}
+ ]
+}

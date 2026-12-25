@@ -1,0 +1,446 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Spumanti: storia, legge, vitigni e mercato",
+ "riga": "Il Sommelier, vol. 1 - Cap. 5 I vini spumanti - Parte 1 di 3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: storia e legislazione",
+   "pagine": "pp. 145-147",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le categorie di legge; fuori programma ma utile la storia.",
+   "ricordare": "Norma di riferimento: regolamento europeo 1308/2013 (s.m.i.). Le sovrappressioni si intendono a 20 °C in recipienti chiusi. Spumante: anidride carbonica esclusivamente da fermentazione, almeno 3 bar, partite con titolo totale di almeno 8,5% vol. Spumante di qualità: almeno 3,5 bar e 9% vol totale delle partite. Tipo aromatico: almeno 3 bar, 6% vol effettivo e 10% vol totale. Gassificato: almeno 3 bar, anidride carbonica aggiunta in tutto o in parte. Frizzante: da 1 a 2,5 bar, almeno 7% vol effettivo e 9% vol totale dei prodotti di partenza."
+  },
+  {
+   "ref": "5.1",
+   "titolo": "La piattaforma ampelografica",
+   "pagine": "pp. 147-149",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i vitigni per metodo; da capire perché.",
+   "ricordare": "Spumanti dolci: le più indicate sono le uve aromatiche, come moscato bianco di Canelli e brachetto. Autoclave (Charmat-Martinotti): particolarmente indicate le semiaromatiche, su tutte la glera. Metodo classico: chardonnay, pinot nero, pinot meunier. Chardonnay: ottima acidità, inalterata nel tempo, molto adatto ai lunghi affinamenti. Pinot nero: concorre ad aumentare struttura, complessità e longevità. Pinot meunier: rusticità, spiccata acidità, indicato per la pronta beva, ma non sono rari i vini in purezza di straordinaria longevità."
+  },
+  {
+   "ref": "5.2",
+   "titolo": "La storia del metodo classico italiano",
+   "pagine": "p. 151",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "1865: Carlo Gancia, prima bottiglia di «Moscato Champagne». Antonio Carpenè: studi sulla rifermentazione in bottiglia a Conegliano Veneto. 1902: Giulio Ferrari, prima bottiglia di metodo classico italiano. 1975: Istituto Italiano Metodo Champenoise. 1996: Istituto Talento Metodo Classico, e champenoise riservato per legge al territorio e alla produzione della Champagne. 2009: Istituto Italiano Talento."
+  },
+  {
+   "ref": "5.3",
+   "titolo": "Gli spumanti in Italia e nel mondo",
+   "pagine": "pp. 152-154",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "fuori programma ma utile i numeri; da sapere chi guida i due metodi.",
+   "ricordare": "L'Italia è il primo produttore mondiale, seguita da Francia, Germania e Spagna. Vitigni che trainano la rifermentazione in autoclave: glera e moscato; in bottiglia: chardonnay e pinot nero. Propulsori della rifermentazione in bottiglia: Franciacorta con Oltrepò Pavese, e Trentino, seguiti dall'Alta Langa. Champagne è leader dell'export nel metodo classico; le maison (sigla N.M.) raggiungono insieme quasi il 90% delle esportazioni totali."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Francesco Scacchi propose un'ipotesi di metodo ancora oggi considerata valida quasi cinquant'anni prima della comparsa di Dom Perignon.",
+   "a": true,
+   "e": "Medico della scuola marchigiana, la scrisse nel 1622 nel De salubri potu dissertatio. L'arrivo di Dom Perignon a Hautvillers è del 1670.",
+   "w": "Intro, Francesco Scacchi; Il lavoro di Dom Perignon",
+   "u": [
+    "V1.5.0-012",
+    "V1.5.0-013",
+    "V1.5.0-014",
+    "V1.5.0-015",
+    "V1.5.0-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il cambiamento del clima tra Cinquecento e Seicento favorì le bollicine in Champagne?",
+   "o": [
+    "Il freddo rendeva le uve più ricche di zuccheri e di aromi",
+    "Gli inverni rigidi bloccavano la fermentazione e gli zuccheri rimasti rifermentavano in primavera",
+    "Le cantine interrate facevano esplodere i recipienti più deboli e restavano solo quelli buoni",
+    "Il freddo permetteva di aggiungere anidride carbonica al vino già fermentato"
+   ],
+   "a": 1,
+   "e": "L'irrigidimento termico impediva al vino di completare la fermentazione alcolica. Con questo nuovo quadro dovettero misurarsi Dom Perignon e i contadini della regione.",
+   "w": "Intro, Il cambiamento climatico",
+   "u": [
+    "V1.5.0-018",
+    "V1.5.0-019",
+    "V1.5.0-020",
+    "V1.5.0-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Secondo il regolamento europeo 1308/2013, quale sovrappressione minima deve avere uno spumante a 20 °C, in recipienti chiusi?",
+   "o": [
+    "1 bar",
+    "2,5 bar",
+    "3,5 bar",
+    "3 bar"
+   ],
+   "a": 3,
+   "e": "È una delle condizioni della definizione generale. Le altre: origine dalla prima o dalla seconda fermentazione alcolica, anidride carbonica data esclusivamente dalla fermentazione, partite con titolo totale di almeno 8,5% vol.",
+   "w": "Intro, La legge di riferimento; Che cosa è uno spumante",
+   "u": [
+    "V1.5.0-030",
+    "V1.5.0-031",
+    "V1.5.0-032",
+    "V1.5.0-033",
+    "V1.5.0-034"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni categoria di legge al suo requisito distintivo.",
+   "p": [
+    [
+     "Vino spumante di qualità",
+     "almeno 3,5 bar e 9% vol totale delle partite"
+    ],
+    [
+     "Vino spumante di qualità del tipo aromatico",
+     "almeno 6% vol effettivo e 10% vol totale"
+    ],
+    [
+     "Vino spumante gassificato",
+     "anidride carbonica aggiunta, in tutto o in parte"
+    ],
+    [
+     "Vino frizzante",
+     "da 1 a 2,5 bar e almeno 7% vol effettivo"
+    ]
+   ],
+   "e": "Sono le quattro categorie che la classificazione affianca alla definizione generale. Il gassificato, inoltre, parte da un vino privo di denominazione di origine protetta o indicazione geografica protetta. Il frizzante può nascere da vino, da vino nuovo ancora in fermentazione o da mosto di uve, anche parzialmente fermentato.",
+   "w": "Intro, Le categorie; Vino spumante di qualità; Vino spumante di qualità del tipo aromatico; Vino spumante gassificato; Vino frizzante",
+   "u": [
+    "V1.5.0-035",
+    "V1.5.0-036",
+    "V1.5.0-037",
+    "V1.5.0-040",
+    "V1.5.0-041",
+    "V1.5.0-042",
+    "V1.5.0-043",
+    "V1.5.0-045",
+    "V1.5.0-047",
+    "V1.5.0-048"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Negli spumanti artificiali l'anidride carbonica si aggiunge al vino base a temperatura ambiente.",
+   "a": false,
+   "e": "Si aggiunge a bassa temperatura (0-5 °C) e ad alta pressione, perché così la completa solubilizzazione diventa possibile. Le bollicine restano di grana grossolana e poco persistenti.",
+   "w": "Intro, Gli spumanti artificiali",
+   "u": [
+    "V1.5.0-051",
+    "V1.5.0-052",
+    "V1.5.0-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per gli spumanti dolci la scelta più indicata sono le uve aromatiche?",
+   "o": [
+    "Perché hanno meno acidità delle altre uve e danno vini più morbidi",
+    "Perché sopportano meglio le soste più lunghe sulle fecce dei lieviti",
+    "Perché il metodo lascia pressoché inalterati i caratteri del vitigno",
+    "Perché sono i soli vitigni che si prestano alla spumantizzazione"
+   ],
+   "a": 2,
+   "e": "Le sfumature olfattive messe in risalto sono fresche, fruttate e floreali, come nel moscato bianco di Canelli e nel brachetto. In potenza tutti i vitigni si prestano alla spumantizzazione: conta la finalità produttiva.",
+   "w": "5.1, Il criterio di scelta; Spumanti dolci: uve aromatiche",
+   "u": [
+    "V1.5.1-001",
+    "V1.5.1-002",
+    "V1.5.1-003",
+    "V1.5.1-004",
+    "V1.5.1-005",
+    "V1.5.1-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni vitigno del metodo classico ai suoi tratti caratteristici.",
+   "p": [
+    [
+     "Chardonnay",
+     "profumi di ananas e agrumi, acidità che nel tempo resta inalterata"
+    ],
+    [
+     "Pinot nero",
+     "grappolo simile a una pigna, accresce struttura e complessità"
+    ],
+    [
+     "Pinot meunier",
+     "acini dall'aspetto farinoso, rusticità impareggiabile"
+    ]
+   ],
+   "e": "Per storia e tradizione queste tre uve sono all'origine degli spumanti più longevi e importanti del mondo. Meunier vuol dire «mugnaio», per la pruina abbondante che ricopre gli acini.",
+   "w": "5.1, Metodo classico: tre uve storiche; Chardonnay; Pinot nero: diffusione e ruolo; Pinot nero: grappolo e aromi; Pinot meunier: rusticità e nome",
+   "u": [
+    "V1.5.1-011",
+    "V1.5.1-014",
+    "V1.5.1-015",
+    "V1.5.1-020",
+    "V1.5.1-021",
+    "V1.5.1-026",
+    "V1.5.1-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pinot meunier è la varietà di riferimento in Trentino e in Franciacorta.",
+   "a": false,
+   "e": "In entrambe le zone la varietà di riferimento è lo chardonnay. Il pinot meunier è invece la base di buona parte dei metodo classico prodotti nella Champagne.",
+   "w": "5.1, Chardonnay; Pinot meunier: rusticità e nome",
+   "u": [
+    "V1.5.1-016",
+    "V1.5.1-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vitigno delle Marche dà spumanti metodo classico con effervescenza vibrante e straordinaria longevità?",
+   "o": [
+    "Verdicchio",
+    "Cortese",
+    "Erbaluce",
+    "Bombino bianco"
+   ],
+   "a": 0,
+   "e": "Il verdicchio è un'uva a bacca bianca nota per la sua acidità. Cortese ed erbaluce sono invece piemontesi, il bombino bianco è usato al Sud.",
+   "w": "5.1, Altre varietà",
+   "u": [
+    "V1.5.1-035",
+    "V1.5.1-036",
+    "V1.5.1-037",
+    "V1.5.1-038"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i vigneti da spumante sono essenziali le giuste escursioni termiche in prossimità della vendemmia.",
+   "a": true,
+   "e": "Insieme a terreni ben esposti alla luce, drenati e freschi, favoriscono la biosintesi delle sostanze aromatiche e quindi il loro deposito nei grappoli.",
+   "w": "5.1, Terreno e clima",
+   "u": [
+    "V1.5.1-039",
+    "V1.5.1-040",
+    "V1.5.1-041"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni protagonista al suo contributo allo spumante italiano.",
+   "p": [
+    [
+     "Carlo Gancia",
+     "prima bottiglia di «Moscato Champagne», nel 1865"
+    ],
+    [
+     "Antonio Carpenè",
+     "studi sulla rifermentazione in bottiglia a Conegliano Veneto"
+    ],
+    [
+     "Giulio Ferrari",
+     "prima bottiglia di metodo classico italiano, nel 1902"
+    ]
+   ],
+   "e": "Fino alla seconda metà dell'Ottocento la paternità francese del metodo aveva frenato gli altri paesi. Gancia traccia la strada alla futura denominazione Asti. Carpenè fa da apripista a Ferrari, che alla fine dell'Ottocento aveva compiuto numerosi viaggi studio in Francia.",
+   "w": "5.2, Una paternità discussa; Carlo Gancia; Antonio Carpenè; Giulio Ferrari",
+   "u": [
+    "V1.5.2-002",
+    "V1.5.2-003",
+    "V1.5.2-005",
+    "V1.5.2-006",
+    "V1.5.2-007",
+    "V1.5.2-008",
+    "V1.5.2-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Dal 1996 il termine «champenoise» è riservato per legge al territorio e alla produzione della Champagne.",
+   "a": true,
+   "e": "Nello stesso anno l'Istituto Italiano Metodo Champenoise, fondato nel 1975, diventa Istituto Talento Metodo Classico. Dal 2009 si chiama Istituto Italiano Talento.",
+   "w": "5.2, L'istituto e i suoi nomi",
+   "u": [
+    "V1.5.2-016",
+    "V1.5.2-017",
+    "V1.5.2-018",
+    "V1.5.2-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale ordine rispecchia i primi produttori mondiali di spumante nel 2020?",
+   "o": [
+    "Francia, Italia, Spagna, Germania",
+    "Italia, Francia, Germania, Spagna",
+    "Italia, Germania, Francia, Spagna",
+    "Francia, Germania, Italia, Spagna"
+   ],
+   "a": 1,
+   "e": "In milioni di bottiglie: Italia 660, Francia 550, Germania 350, Spagna 260. Seguono gli USA con 162.",
+   "w": "5.3, Il primato italiano; Produzione per paese; L'Europa",
+   "u": [
+    "V1.5.3-001",
+    "V1.5.3-031",
+    "V1.5.3-032",
+    "V1.5.3-033",
+    "V1.5.3-034",
+    "V1.5.3-035",
+    "V1.5.3-036",
+    "V1.5.3-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "A trainare la rifermentazione in bottiglia sono glera e moscato.",
+   "a": false,
+   "e": "Glera e moscato trainano la rifermentazione in autoclave. Quella in bottiglia è trainata da chardonnay e pinot nero.",
+   "w": "5.3, Chi guida i due metodi",
+   "u": [
+    "V1.5.3-003",
+    "V1.5.3-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi arriva, nel suo insieme, a quasi il 90% delle esportazioni totali di Champagne?",
+   "o": [
+    "Le circa 30.000 famiglie di viticoltori",
+    "Le cooperative di vignaioli",
+    "L'Istituto Italiano Talento",
+    "Le maison, dette anche Grandes Marques"
+   ],
+   "a": 3,
+   "e": "Si chiamano anche Négociants-Manipulants e in etichetta si riconoscono dalla sigla N.M. Il brand Champagne è leader per l'export nel metodo classico. Le famiglie di viticoltori sono circa 30.000, ma il mercato è in mano alle holding costituite intorno a 100 maison.",
+   "w": "5.3, Il modello Champagne; Chi controlla lo Champagne",
+   "u": [
+    "V1.5.3-048",
+    "V1.5.3-050",
+    "V1.5.3-051",
+    "V1.5.3-052",
+    "V1.5.3-053"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni nome al suo legame con le origini delle bollicine.",
+   "p": [
+    [
+     "Virgilio",
+     "tracce di vini effervescenti già nell'Eneide"
+    ],
+    [
+     "Andrea Bacci",
+     "nel 1596 si chiede quale sia l'origine delle bollicine nel vino"
+    ],
+    [
+     "Christopher Merret",
+     "effetti dell'aggiunta di zucchero e melassa al vino"
+    ],
+    [
+     "Dom Perignon",
+     "selezione delle uve e assemblaggio in cantina"
+    ]
+   ],
+   "e": "All'origine degli spumanti c'è una casualità antichissima: fare di Dom Perignon la figura chiave è una rilettura moderna del mito. Dalle analisi di Merret vengono le basi primordiali della liqueur de tirage.",
+   "w": "Intro, Una nascita casuale; Il mito di Dom Perignon; Andrea Bacci; Christopher Merret; Il lavoro di Dom Perignon",
+   "u": [
+    "V1.5.0-001",
+    "V1.5.0-006",
+    "V1.5.0-008",
+    "V1.5.0-009",
+    "V1.5.0-010",
+    "V1.5.0-011",
+    "V1.5.0-016",
+    "V1.5.0-017",
+    "V1.5.0-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per gli spumanti rifermentati in autoclave, con residuo zuccherino o secchi, sono particolarmente indicate le varietà semiaromatiche.",
+   "a": true,
+   "e": "Il metodo Charmat-Martinotti è capace di nobilitare le note primarie dell'uva. Su tutte primeggia la glera, che porta nel mondo il prestigio e la forza commerciale del Prosecco.",
+   "w": "5.1, Rifermentazione in autoclave: uve semiaromatiche",
+   "u": [
+    "V1.5.1-008",
+    "V1.5.1-009",
+    "V1.5.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali territori sono i due propulsori italiani della rifermentazione in bottiglia?",
+   "o": [
+    "Gli areali di Valdobbiadene e di Asolo, insieme alla DOC Prosecco",
+    "La Franciacorta insieme all'Oltrepò Pavese, e il Trentino",
+    "L'Alta Langa e la zona di Asti, in Piemonte",
+    "Le Marche e il Friuli Venezia Giulia"
+   ],
+   "a": 1,
+   "e": "Dopo di loro viene l'Alta Langa, in Piemonte. Valdobbiadene, Asolo e la DOC Prosecco sono invece in Veneto, mentre in Piemonte al primo posto c'è Asti.",
+   "w": "5.3, I territori della rifermentazione in bottiglia; Le regioni in crescita",
+   "u": [
+    "V1.5.3-006",
+    "V1.5.3-007",
+    "V1.5.3-008",
+    "V1.5.3-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra l'agosto 2021 e il luglio 2022, quale denominazione viene subito dopo Prosecco DOC e Conegliano Valdobbiadene DOCG per produzione?",
+   "o": [
+    "Asti DOCG",
+    "Franciacorta DOCG",
+    "Trento DOC",
+    "Asolo DOCG"
+   ],
+   "a": 0,
+   "e": "Asti DOCG arriva a 64.854.618, molto più di Asolo (23.982.453), Franciacorta (20.025.928) e Trento (15.171.198). In testa c'è Prosecco DOC con 522.785.395.",
+   "w": "5.3, Produzione per denominazione",
+   "u": [
+    "V1.5.3-022",
+    "V1.5.3-023",
+    "V1.5.3-024",
+    "V1.5.3-025",
+    "V1.5.3-026",
+    "V1.5.3-027",
+    "V1.5.3-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché negli anni il gruppo dei produttori associati al marchio Talento si è ridotto?",
+   "o": [
+    "Per una legge che ha riservato quel nome al territorio della Champagne",
+    "Per i due conflitti mondiali, che hanno frenato la produzione",
+    "Per scelte aziendali e per la forza di brand come Franciacorta e Trento DOC",
+    "Per il divieto di usare ancora il marchio nelle etichette dei vini"
+   ],
+   "a": 2,
+   "e": "L'intento iniziale era riunire sotto un unico nome le varie tipologie di metodo classico italiano, per dare un tratto distintivo alla produzione nazionale. Il marchio si trova tuttora in alcune etichette.",
+   "w": "5.2, Un nome comune; Il marchio Talento",
+   "u": [
+    "V1.5.2-014",
+    "V1.5.2-015",
+    "V1.5.2-020",
+    "V1.5.2-022"
+   ]
+  }
+ ]
+}

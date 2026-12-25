@@ -1,0 +1,405 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Come vediamo, l'esame visivo e la limpidezza",
+ "riga": "La Degustazione, vol. 2 - Cap. 2 La vista - Parte 1 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: come vediamo",
+   "pagine": "pp. 25-27",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": "Si stima che oltre l'85% delle informazioni dall'ambiente esterno giunga al cervello attraverso la vista. I coni, circa 6-7 milioni per occhio, stanno soprattutto al centro della retina e riconoscono i colori; i bastoncelli, 120 milioni, stanno in gran parte nella retina equatoriale e periferica, non sono recettivi ai colori e sono quattrocento volte più sensibili alla luce rispetto ai coni. I coni S, M e L hanno la massima sensibilità rispettivamente per blu violetto, verde e rosso. I colori visibili corrispondono alle radiazioni tra 380 e 700 nanometri circa. La percezione visiva è la sintesi complessa di stimoli periferici, di una forte componente cognitiva e dell'elaborato di esperienze vissute e ricordi: anche nella fase visiva la soggettività, intesa come esperienza e formazione del degustatore, è determinante."
+  },
+  {
+   "ref": "2.1",
+   "titolo": "L'esame visivo",
+   "pagine": "p. 29",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La fase visiva si riassume nell'aspetto del vino: è il racconto cromatico e fisico di ciò che si vede nel calice. L'ideale sarebbe la luce del giorno, pancromatica, con temperatura di colore a 6500 Kelvin e senza frequenze UV. Il raggio luminoso dovrebbe attraversare il campione in linea retta e giungere all'occhio senza alcuna angolazione, perché l'acutezza visiva per trasparenza o trasmissione è nettamente superiore a quella per riflessione. La visione ottimale si ottiene con l'enoscopio; in sua assenza è fondamentale un ambiente con caratteristiche luminose omogenee, pareti e piani di appoggio bianchi. Uno sfondo color panna riflette solo il 60% delle radiazioni luminose, uno bianco l'80%."
+  },
+  {
+   "ref": "2.2",
+   "titolo": "Limpidezza",
+   "pagine": "pp. 30-33",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Valutare la limpidezza è constatare la pulizia e la luminosità del vino, senza la pretesa di definire un eventuale valore. La scala comprende: velato, abbastanza limpido, limpido, cristallino, brillante. Per impurità si intendono solo le presenze originate nell'evoluzione del vino. La velatura, se è dovuta a fenomeni non desiderati, è un indice negativo, in tal caso confermato da riscontri anomali anche all'olfatto o al gusto. La luminosità è normalmente accentuata con un pH basso; la trasparenza è inversamente proporzionale alla saturazione delle sostanze pigmentanti. La brillantezza presuppone un'eccellente trasparenza e, contemporaneamente, un'adeguata quantità di materia colorante."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Si stima che attraverso la vista arrivi al cervello oltre l'85% delle informazioni dell'ambiente esterno.",
+   "a": true,
+   "e": "È il senso principale e più immediato. Si è sviluppato a scapito di altri, come l'olfatto, e ha un'area cerebrale più ampia di quelle degli altri sensi.",
+   "w": "Intro, Il senso principale",
+   "u": [
+    "V2.2.0-001",
+    "V2.2.0-002",
+    "V2.2.0-005",
+    "V2.2.0-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina le cellule della retina alle loro caratteristiche.",
+   "p": [
+    [
+     "Coni nel loro insieme",
+     "Riconoscere i colori e distinguere i dettagli più fini"
+    ],
+    [
+     "Bastoncelli",
+     "Reagire a basse luminanze e movimento, non ai colori"
+    ],
+    [
+     "Coni L",
+     "Massima sensibilità per il rosso, nella fovea"
+    ]
+   ],
+   "e": "Tonalità e sfumature del vino dipendono dai coni. I coni L nella fovea spiegano perché distinguiamo bene i rossi.",
+   "w": "Intro, Che cosa fanno i coni; I tre tipi di coni; Perché distinguiamo bene i rossi; Che cosa fanno i bastoncelli; Coni e bastoncelli nella degustazione",
+   "u": [
+    "V2.2.0-021",
+    "V2.2.0-022",
+    "V2.2.0-026",
+    "V2.2.0-027",
+    "V2.2.0-029",
+    "V2.2.0-031",
+    "V2.2.0-032",
+    "V2.2.0-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tra quali lunghezze d'onda stanno i colori visibili?",
+   "o": [
+    "Tra 100 e 380 nanometri circa",
+    "Tra 380 e 700 nanometri circa",
+    "Tra 700 e 1000 nanometri circa",
+    "Tra 6500 e 8000 nanometri circa"
+   ],
+   "a": 1,
+   "e": "Sono una minima quota delle onde elettromagnetiche esistenti in natura. Si misurano con tecniche come la colorimetria e la spettrofotometria.",
+   "w": "Intro, I colori visibili",
+   "u": [
+    "V2.2.0-039",
+    "V2.2.0-040",
+    "V2.2.0-041",
+    "V2.2.0-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il colore è una componente esclusiva dell'oggetto illuminato, indipendente da chi lo guarda.",
+   "a": false,
+   "e": "È una percezione sensoriale che appartiene all'uomo. Riconoscere un colore è un fenomeno molto complesso, diverso dal misurare una radiazione.",
+   "w": "Intro, I colori visibili",
+   "u": [
+    "V2.2.0-043",
+    "V2.2.0-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la luce ideale per l'esame visivo?",
+   "o": [
+    "Quella calda di una candela",
+    "Quella artificiale, gialla e diffusa in tutta la sala",
+    "Quella del giorno, a 6500 Kelvin e senza UV",
+    "Quella ultravioletta"
+   ],
+   "a": 2,
+   "e": "È una luce pancromatica, con tutte le radiazioni dello spettro visibile, difficile da riprodurre al chiuso. La luminosità dell'ambiente condiziona l'acutezza visiva e cromatica.",
+   "w": "2.1, La luce dell'ambiente; Il tipo di luce ideale",
+   "u": [
+    "V2.2.1-003",
+    "V2.2.1-006",
+    "V2.2.1-007",
+    "V2.2.1-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acutezza visiva è maggiore per riflessione che per trasparenza.",
+   "a": false,
+   "e": "È nettamente superiore per trasparenza o trasmissione. Il raggio dovrebbe attraversare il vino in linea retta, così colpisce il maggior numero di coni.",
+   "w": "2.1, La direzione della luce",
+   "u": [
+    "V2.2.1-009",
+    "V2.2.1-010",
+    "V2.2.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quante radiazioni luminose riflette uno sfondo bianco rispetto a uno color panna?",
+   "o": [
+    "80% contro 60%",
+    "60% contro 80%",
+    "50% contro 40%",
+    "100% contro 50%"
+   ],
+   "a": 0,
+   "e": "Se manca l'enoscopio è fondamentale che pareti e piani di appoggio siano bianchi e che la luce sia omogenea.",
+   "w": "2.1, L'enoscopio e l'ambiente; L'effetto dello sfondo",
+   "u": [
+    "V2.2.1-012",
+    "V2.2.1-013",
+    "V2.2.1-014",
+    "V2.2.1-015",
+    "V2.2.1-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Valutare la limpidezza significa constatare pulizia e luminosità, senza definire il valore del vino.",
+   "a": true,
+   "e": "È una constatazione. Qualche impurità può nascere da una scelta produttiva, come nei vini non filtrati, o dal percorso evolutivo in bottiglia.",
+   "w": "2.2, Che cosa si valuta; La pulizia",
+   "u": [
+    "V2.2.2-001",
+    "V2.2.2-002",
+    "V2.2.2-005",
+    "V2.2.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si intende per impurità nell'esame della limpidezza?",
+   "o": [
+    "Anche il pulviscolo e le fibre finiti nel calice",
+    "Solo i frammenti di sughero",
+    "Qualunque corpo presente nel calice",
+    "Solo ciò che nasce dall'evoluzione del vino"
+   ],
+   "a": 3,
+   "e": "Pulviscolo, fibre e frammenti di sughero dovuti alla stappatura sono estranei al vino. Non devono condizionare la descrizione.",
+   "w": "2.2, Che cosa non è un'impurità",
+   "u": [
+    "V2.2.2-015",
+    "V2.2.2-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali condizioni accentuano normalmente la luminosità di un vino?",
+   "o": [
+    "pH alto e molta materia colorante",
+    "pH basso e poca materia colorante",
+    "Molto zucchero e poca acidità",
+    "Molto alcol e molti polifenoli"
+   ],
+   "a": 1,
+   "e": "La luminosità si riscontra nei vini con vivace acidità. Più pigmenti significano invece meno riflessione e rifrazione.",
+   "w": "2.2, La luminosità",
+   "u": [
+    "V2.2.2-020",
+    "V2.2.2-021",
+    "V2.2.2-022",
+    "V2.2.2-023"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della limpidezza ai vini in cui si può trovare.",
+   "p": [
+    [
+     "Velato",
+     "Vini col fondo e Metodo Ancestrale"
+    ],
+    [
+     "Abbastanza limpido",
+     "Vini longevi con sedimenti o vini non filtrati"
+    ],
+    [
+     "Cristallino",
+     "Maggior parte dei bianchi e rosé fermi"
+    ],
+    [
+     "Brillante",
+     "Bianchi maturi, vendemmie tardive, vini da appassimento"
+    ]
+   ],
+   "e": "La scala comprende anche limpido. Il brillante presuppone eccellente trasparenza e un'adeguata materia colorante, necessaria al riverbero.",
+   "w": "2.2, La scala della limpidezza; Velato; Abbastanza limpido; Cristallino; Brillante",
+   "u": [
+    "V2.2.2-030",
+    "V2.2.2-033",
+    "V2.2.2-036",
+    "V2.2.2-037",
+    "V2.2.2-043",
+    "V2.2.2-046",
+    "V2.2.2-047",
+    "V2.2.2-049"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se il vino è ricco di materia colorante si inclina il calice in avanti di 45 gradi sopra un foglio bianco.",
+   "a": true,
+   "e": "Se sul foglio ci sono caratteri stampati, con una perfetta pulizia appaiono ben definiti.",
+   "w": "2.2, Come si osserva la limpidezza",
+   "u": [
+    "V2.2.2-028",
+    "V2.2.2-029"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la parte dell'occhio a ciò che fa o a come è fatta.",
+   "p": [
+    [
+     "Diaframma pupillare",
+     "Modula i raggi luminosi"
+    ],
+    [
+     "Diottro oculare",
+     "È formato da due lenti, cornea e cristallino"
+    ],
+    [
+     "Retina",
+     "Trasforma in stimoli nervosi i potenziali elettrici attivati dalla luce"
+    ]
+   ],
+   "e": "I raggi, attraversato il diottro, sono messi a fuoco sulla retina. Questa è una membrana neuro-sensibile sul fondo oculare.",
+   "w": "Intro, Il percorso della luce nell'occhio; La retina",
+   "u": [
+    "V2.2.0-010",
+    "V2.2.0-011",
+    "V2.2.0-012",
+    "V2.2.0-013",
+    "V2.2.0-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I bastoncelli stanno in gran parte al centro della retina.",
+   "a": false,
+   "e": "Stanno in gran parte nella retina equatoriale e periferica e sono 120 milioni. Al centro ci sono soprattutto i coni, circa 6-7 milioni per occhio.",
+   "w": "Intro, Quanti sono e dove si trovano",
+   "u": [
+    "V2.2.0-017",
+    "V2.2.0-018",
+    "V2.2.0-019",
+    "V2.2.0-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I coni M hanno la massima sensibilità per il verde.",
+   "a": true,
+   "e": "I tre tipi di coni differiscono per numero, sede e sensibilità cromatica. Per il blu violetto i più sensibili sono i coni S.",
+   "w": "Intro, I tre tipi di coni",
+   "u": [
+    "V2.2.0-023",
+    "V2.2.0-024",
+    "V2.2.0-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un calice di vino è illuminato con luce bianca pancromatica. Che cosa arriva alla retina?",
+   "o": [
+    "Tutte le frequenze emesse dalla sorgente luminosa",
+    "Le frequenze assorbite dal vino",
+    "Le frequenze che il vino non ha assorbito",
+    "Soltanto le frequenze riflesse dal vetro"
+   ],
+   "a": 2,
+   "e": "In base alla sua composizione il vino sceglie quali frequenze assorbire e quali riflettere o trasmettere. Contano vitigno, tipo di antociani, pH, maturazione e stadio evolutivo.",
+   "w": "Intro, Che cosa succede in un calice illuminato",
+   "u": [
+    "V2.2.0-045",
+    "V2.2.0-046",
+    "V2.2.0-047",
+    "V2.2.0-048"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la soggettività è determinante anche nella fase visiva?",
+   "o": [
+    "Il cervello partecipa a costruire l'immagine visiva",
+    "Ogni occhio registra frequenze d'onda diverse",
+    "La retina invia al cervello stimoli uguali per tutti",
+    "Il gusto personale prevale sugli stimoli"
+   ],
+   "a": 0,
+   "e": "Agli stimoli esterni si sommano una forte componente cognitiva e l'elaborato di esperienze e ricordi. Per soggettività si intendono esperienza e formazione del degustatore.",
+   "w": "Intro, La percezione visiva è una sintesi; Il peso dell'esperienza",
+   "u": [
+    "V2.2.0-049",
+    "V2.2.0-050",
+    "V2.2.0-051",
+    "V2.2.0-052",
+    "V2.2.0-053",
+    "V2.2.0-054",
+    "V2.2.0-055"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale condizione favorisce la formazione di sedimenti nel tempo?",
+   "o": [
+    "La stabilizzazione eseguita in cantina",
+    "Una filtrazione molto accurata prima dell'imbottigliamento",
+    "La scarsità di materia colorante",
+    "L'imbottigliamento con molte sostanze polifenoliche"
+   ],
+   "a": 3,
+   "e": "Nel tempo il vino può spogliarsi di alcune componenti, come sostanze coloranti o tartrati. Un attento servizio e la decantazione evitano che arrivino nel calice.",
+   "w": "2.2, Perché si formano i sedimenti; Le impurità nel calice; Come evitarle",
+   "u": [
+    "V2.2.2-007",
+    "V2.2.2-008",
+    "V2.2.2-009",
+    "V2.2.2-011",
+    "V2.2.2-012",
+    "V2.2.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Qualunque velatura del vino è un indice negativo.",
+   "a": false,
+   "e": "Alcune tipologie, come i vini a maturazione filmogena, possono avere lievissime velature. È negativa se dipende da alterazioni, ossidazione o agenti biologici indesiderati, con anomalie anche all'olfatto o al gusto.",
+   "w": "2.2, Le velature",
+   "u": [
+    "V2.2.2-017",
+    "V2.2.2-018",
+    "V2.2.2-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la maggior parte dei rossi si definisce limpida e non cristallina?",
+   "o": [
+    "Perché contiene quasi sempre lievi impurità in sospensione",
+    "Perché ha una luminosità smagliante",
+    "Perché la ricchezza cromatica riduce la trasparenza",
+    "Perché l'acidità è sempre molto viva"
+   ],
+   "a": 2,
+   "e": "Limpido indica un vino perfettamente pulito. Il cristallino è anche luminoso e ha ottima trasparenza, che diminuisce con la saturazione dei pigmenti.",
+   "w": "2.2, La trasparenza; Limpido; Cristallino",
+   "u": [
+    "V2.2.2-025",
+    "V2.2.2-038",
+    "V2.2.2-039",
+    "V2.2.2-040",
+    "V2.2.2-041",
+    "V2.2.2-042"
+   ]
+  }
+ ]
+}

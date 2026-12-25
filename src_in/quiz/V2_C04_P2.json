@@ -1,0 +1,416 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Rotondità, acidità e tannicità",
+ "riga": "La Degustazione, vol. 2 - Cap. 4 Il gusto - Parte 2 di 4 - Lezione L07 Gusto",
+ "argomenti": [
+  {
+   "ref": "4.4",
+   "titolo": "Rotondità",
+   "pagine": "pp. 108-110",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La rotondità è un effetto tattile più o meno avvolgente, talvolta viscoso, che nasce dalla combinazione di proprietà reologiche e di densità. Si può avvertire anche con acidità spiccata, anidride carbonica e/o astringenza, se il vino ha una ricca struttura e sostanze come alcoli (soprattutto glicerolo), colloidi, mannoproteine e peptidi, o se lo supportano eventuali zuccheri semplici e polisaccaridi. Per avere pienezza e avvolgenza è fondamentale che l'uva sia perfettamente matura. Scala: poco morbido, moderatamente morbido, morbido, vellutato, pastoso. Nel pastoso la netta rotondità è sostenuta anche dall'effetto della dolcezza, marcato e quasi impastante."
+  },
+  {
+   "ref": "4.5",
+   "titolo": "Acidità",
+   "pagine": "pp. 111-113",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento la tabella degli acidi.",
+   "ricordare": "L'acidità è data da tutti gli acidi del vino e si distingue in due fasi: il rapido impatto del gusto acido e la fluente salivazione, che inizia dopo qualche secondo e dà pseudofreschezza. Acidi dell'uva: tartarico, malico, citrico; acidi definiti di formazione: succinico, acetico, lattico. La temperatura non influisce sull'acidità, se non attraverso il rapporto complessivo tra morbidezze e durezze: abbassandola la percezione acida si rafforza. L'acidità è fondamentale per vivacità cromatica, conservazione e stabilità, ma soprattutto conferisce dinamicità gustativa. Scala: poco fresco, moderatamente fresco, fresco, vibrante, acidulo."
+  },
+  {
+   "ref": "4.6",
+   "titolo": "Tannicità",
+   "pagine": "pp. 115-117",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La tannicità è l'effetto astringente dei tannini, riconoscibile soprattutto nei vini rossi fermentati con macerazione delle bucce. Quantità: da 1,6 a 3,5 g/l in questi rossi, da 0,2 a 1 g/l nei rosé in funzione della tecnica di elaborazione, normalmente meno di 0,5 g/l in tutti gli altri vini. Tannini derivanti dall'uva o condensabili (definiti nobili) da una parte; idrolizzabili, o ceduti dal legno, o industriali dall'altra. L'astringenza è una sensazione tattile: secchezza, rugosità, durezza, corrugamento. Possono ridurla l'alcol, l'aumento della viscosità in presenza di zuccheri, polisaccaridi o mannoproteine e la micro-ossidazione; la rafforzano la bassa temperatura, gli acidi che favoriscono l'interazione e un maggior contenuto di proteine nella saliva. Tra un vino contenente tannino e l'altro si lascia passare almeno qualche minuto. Scala: poco tannico, moderatamente tannico, tannico, tenace, astringente."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Anche un vino con acidità spiccata, anidride carbonica o astringenza può far avvertire la rotondità.",
+   "a": true,
+   "e": "Succede se ha una ricca struttura e sostanze come alcoli (soprattutto glicerolo), colloidi, mannoproteine e peptidi. Possono supportarlo anche eventuali zuccheri semplici e polisaccaridi.",
+   "w": "4.4, La rotondità nei vini con durezze",
+   "u": [
+    "V2.4.4-003",
+    "V2.4.4-004",
+    "V2.4.4-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scala della rotondità alla percezione.",
+   "p": [
+    [
+     "Poco morbido",
+     "Solo una sfumatura, sottile e fugace"
+    ],
+    [
+     "Morbido",
+     "Rotondità netta, non coperta da altri effetti"
+    ],
+    [
+     "Vellutato",
+     "Rimarchevole, con scorrevolezza serica"
+    ],
+    [
+     "Pastoso",
+     "Rotondità sostenuta anche da dolcezza quasi impastante"
+    ]
+   ],
+   "e": "Il moderatamente morbido si riconosce chiaramente, ma non emerge nell'insieme. Il pastoso è normalmente delle versioni più concentrate di vini da muffa nobile e dei liquorosi da appassimento dell'uva al sole.",
+   "w": "4.4, La scala della rotondità",
+   "u": [
+    "V2.4.4-011",
+    "V2.4.4-012",
+    "V2.4.4-015",
+    "V2.4.4-017",
+    "V2.4.4-020",
+    "V2.4.4-024",
+    "V2.4.4-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale acido dell'uva è il più rappresentativo e dà una percezione lievemente salina?",
+   "o": [
+    "Malico",
+    "Citrico",
+    "Tartarico",
+    "Succinico"
+   ],
+   "a": 2,
+   "e": "È presente con 2-5 g/l. Tra gli acidi organici dell'uva ci sono anche il malico (0-5 g/l) e il citrico (0-0,5 g/l), mentre il succinico si forma durante la fermentazione alcolica.",
+   "w": "4.5, Gli acidi organici; Gli acidi dell'uva",
+   "u": [
+    "V2.4.5-005",
+    "V2.4.5-006",
+    "V2.4.5-014",
+    "V2.4.5-015",
+    "V2.4.5-016",
+    "V2.4.5-017",
+    "V2.4.5-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'acido alla sensazione che dà.",
+   "p": [
+    [
+     "Malico",
+     "Tendenzialmente aspra, di frutto acerbo"
+    ],
+    [
+     "Citrico",
+     "Gusto degli agrumi, come il lime"
+    ],
+    [
+     "Succinico",
+     "Leggermente sapida/amara"
+    ],
+    [
+     "Lattico",
+     "La meno aggressiva tra gli acidi di formazione"
+    ]
+   ],
+   "e": "Ogni acido ha una differente forza di penetrazione, cioè una diversa capacità di interagire con i recettori gustativi. La determina la capacità o meno di dissociare ioni idrogeno.",
+   "w": "4.5, La forza di penetrazione; Gli acidi dell'uva; Gli acidi di formazione",
+   "u": [
+    "V2.4.5-011",
+    "V2.4.5-012",
+    "V2.4.5-013",
+    "V2.4.5-019",
+    "V2.4.5-021",
+    "V2.4.5-027",
+    "V2.4.5-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acido acetico formato dai lieviti deve restare entro 0,5 g/l per non creare spunto o acescenza.",
+   "a": true,
+   "e": "Il suo contributo è decisamente avvertibile e penetrante. Per contenerlo contano la corretta gestione di uve sane e della fermentazione e l'uso di lieviti selezionati che ne producano in minima quantità.",
+   "w": "4.5, Gli acidi di formazione; Limitare l'acido acetico",
+   "u": [
+    "V2.4.5-028",
+    "V2.4.5-032",
+    "V2.4.5-033",
+    "V2.4.5-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da dove nasce la sensazione di freschezza data dall'acidità?",
+   "o": [
+    "Dalla fluente salivazione che segue l'impatto acido",
+    "Dall'effetto asciugante provocato dall'alcol",
+    "Dalla bassa temperatura a cui il vino viene servito",
+    "Dal pizzicore dovuto all'anidride carbonica"
+   ],
+   "a": 0,
+   "e": "La salivazione comincia dopo qualche secondo ed è copiosa. Dà pseudofreschezza, il contrario dell'effetto asciugante dell'alcol, e spiega l'aggettivo «fresco».",
+   "w": "4.5, Come si riconosce; Perché si dice fresco",
+   "u": [
+    "V2.4.5-040",
+    "V2.4.5-041",
+    "V2.4.5-042",
+    "V2.4.5-043"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oltre che per vivacità cromatica, conservazione e stabilità, che cosa dà soprattutto l'acidità al vino?",
+   "o": [
+    "Rotondità gustativa",
+    "Sensazione pseudocalorica",
+    "Astringenza al palato",
+    "Dinamicità gustativa"
+   ],
+   "a": 3,
+   "e": "Per il colore, la conservazione e la stabilità l'acidità è un elemento fondamentale. L'effetto principale resta però quello che si coglie in bocca, dove rende dinamico l'assaggio.",
+   "w": "4.5, Che cosa dà al vino",
+   "u": [
+    "V2.4.5-044",
+    "V2.4.5-045"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acidità «vibrante» è una caratteristica comune a molti vini.",
+   "a": false,
+   "e": "È una peculiarità non comune, che si riscontra in alcuni bianchi secchi, vendemmie tardive o spumanti di areali climaticamente freddi. La percezione è potente, incisiva e gradevole, con salivazione copiosa e prolungata.",
+   "w": "4.5, La scala dell'acidità",
+   "u": [
+    "V2.4.5-055",
+    "V2.4.5-057",
+    "V2.4.5-058",
+    "V2.4.5-059"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando un'acidità «acidula» può essere una caratteristica positiva?",
+   "o": [
+    "Sempre, nei vini bianchi in gioventù",
+    "In alcuni casi, se tipica di vitigno o territorio",
+    "Soltanto negli spumanti serviti molto freddi",
+    "Mai, perché è sempre segno di un'alterazione del vino"
+   ],
+   "a": 1,
+   "e": "Può essere tipica anche dell'annata. È una percezione dominante, quasi mordace e aspra, che non si incontra spesso e provoca una contrazione gengivale ben riconoscibile.",
+   "w": "4.5, La scala dell'acidità",
+   "u": [
+    "V2.4.5-060",
+    "V2.4.5-061",
+    "V2.4.5-062",
+    "V2.4.5-063"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'astringenza è una sensazione tattile, mediata dal nervo trigeminale.",
+   "a": true,
+   "e": "È integrata al gusto acido o amaro. Ne sono responsabili i composti fenolici, ma possono concorrere anche cationi metallici, agenti disidratanti come l'alcol etilico, acidi minerali e organici.",
+   "w": "4.6, L'astringenza",
+   "u": [
+    "V2.4.6-007",
+    "V2.4.6-008",
+    "V2.4.6-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I tannini idrolizzabili sono definiti tannini nobili.",
+   "a": false,
+   "e": "Nobili sono i tannini derivanti dall'uva, o condensabili, ad esempio catechine e sostanze antocianiche. Dall'altra parte stanno gli idrolizzabili (composti gallici), o quelli ceduti dal legno, o quelli industriali, che possono essere aggiunti.",
+   "w": "4.6, Come si suddividono",
+   "u": [
+    "V2.4.6-014",
+    "V2.4.6-015",
+    "V2.4.6-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale insieme di fattori può ridurre la percezione di astringenza?",
+   "o": [
+    "Bassa temperatura, acidi e saliva ricca di proteine",
+    "Anidride carbonica, acidi e bassa temperatura",
+    "Raspi, vinaccioli e bucce non mature",
+    "Alcol, zuccheri, mannoproteine e micro-ossidazione"
+   ],
+   "a": 3,
+   "e": "L'alcol e la maggiore viscosità possono diminuire i legami tra tannini e proteine salivari, la micro-ossidazione modifica la struttura dei tannini (polimerizzazione). Bassa temperatura, acidi che favoriscono l'interazione e più proteine nella saliva la aumentano.",
+   "w": "4.6, Che cosa la riduce; Che cosa la rafforza",
+   "u": [
+    "V2.4.6-031",
+    "V2.4.6-032",
+    "V2.4.6-033",
+    "V2.4.6-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa può far pensare un'astringenza verde e amara?",
+   "o": [
+    "A un vino giovane che migliorerà nel tempo",
+    "A un'estrazione da vinaccioli, raspi o bucce non mature",
+    "A un'evoluzione del vino già molto avanzata",
+    "A un prestigioso vitigno, come nebbiolo o sangiovese grosso"
+   ],
+   "a": 1,
+   "e": "Se è gradevolmente amara va messa in relazione con l'evoluzione, se è decisa e rugosa fa pensare a vini giovani. Definirne la qualità, oltre alla quantità, dà maggiori informazioni sull'origine del vino.",
+   "w": "4.6, La qualità dell'astringenza",
+   "u": [
+    "V2.4.6-036",
+    "V2.4.6-037",
+    "V2.4.6-038",
+    "V2.4.6-039",
+    "V2.4.6-040"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della scala della tannicità alla percezione.",
+   "p": [
+    [
+     "Poco tannico",
+     "Delicata, sottile, sfumata"
+    ],
+    [
+     "Tannico",
+     "Netta ma non dominante, sfuma con la deglutizione"
+    ],
+    [
+     "Tenace",
+     "Dominante, con un effetto piacevole che insiste a lungo"
+    ],
+    [
+     "Astringente",
+     "Sproporzionata, con fastidiosa contrazione delle gengive"
+    ]
+   ],
+   "e": "Il moderatamente tannico, mediamente riconoscibile, resta ben integrato con le altre componenti. Il livello astringente non è apprezzabile nei vini in commercio.",
+   "w": "4.6, La scala della tannicità",
+   "u": [
+    "V2.4.6-046",
+    "V2.4.6-047",
+    "V2.4.6-049",
+    "V2.4.6-051",
+    "V2.4.6-052",
+    "V2.4.6-054",
+    "V2.4.6-055",
+    "V2.4.6-057",
+    "V2.4.6-058",
+    "V2.4.6-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanti tannini possono contenere i rossi fermentati con macerazione delle bucce?",
+   "o": [
+    "Da 0,2 a 1 g/l",
+    "Meno di 0,5 g/l",
+    "Da 1,6 a 3,5 g/l",
+    "Da 5 a 8 g/l"
+   ],
+   "a": 2,
+   "e": "In questi vini la tannicità, cioè l'effetto astringente dei tannini, si riconosce di più. I rosé vanno da 0,2 a 1 g/l secondo la tecnica di elaborazione, tutti gli altri vini normalmente restano sotto 0,5 g/l.",
+   "w": "4.6, Che cos'è; Quanti tannini nel vino",
+   "u": [
+    "V2.4.6-001",
+    "V2.4.6-002",
+    "V2.4.6-003",
+    "V2.4.6-004",
+    "V2.4.6-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se si abbassa la temperatura del vino, la percezione acida si attenua.",
+   "a": false,
+   "e": "Si rafforza, perché le sensazioni dure aumentano e quelle morbide si smorzano. Sull'acidità la temperatura agisce solo così, attraverso il rapporto complessivo tra morbidezze e durezze.",
+   "w": "4.5, L'effetto della temperatura",
+   "u": [
+    "V2.4.5-035",
+    "V2.4.5-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accade se si utilizzano lieviti Lachancea thermotolerans?",
+   "o": [
+    "Trasformano zucchero in acido lattico: meno alcol, più acidi",
+    "Trasformano acido malico in alcol: più alcol, meno acidi",
+    "Trasformano alcol in acido acetico: meno alcol, più spunto",
+    "Trasformano acido citrico in zucchero: più dolcezza"
+   ],
+   "a": 0,
+   "e": "Normalmente il lattico nasce quando i batteri lattici trasformano l'acido malico, con 1-3 g/l nel vino. Se si inoculano questi lieviti le dosi sono molto più alte.",
+   "w": "4.5, L'acido lattico; Gli acidi di formazione",
+   "u": [
+    "V2.4.5-007",
+    "V2.4.5-009",
+    "V2.4.5-010",
+    "V2.4.5-029",
+    "V2.4.5-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I tannini di raspi e vinaccioli si distinguono per una finezza maggiore di quelli della buccia.",
+   "a": false,
+   "e": "La maggior finezza è dei tannini della buccia. Quelli di raspi o vinaccioli possono dare percezioni più secche e aggressive, verdi o amare: l'effetto sensoriale cambia con l'origine.",
+   "w": "4.6, L'origine cambia l'effetto",
+   "u": [
+    "V2.4.6-017",
+    "V2.4.6-018",
+    "V2.4.6-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si potrebbe spiegare la secchezza che i tannini danno in bocca?",
+   "o": [
+    "Aumentano la salivazione e la rendono più fluida",
+    "Coagulano le proteine salivari e riducono la lubrificazione",
+    "Bloccano i recettori gustativi e ne riducono la sensibilità",
+    "Dilatano i vasi sanguigni e scaldano le mucose"
+   ],
+   "a": 1,
+   "e": "I tannini si combinano in primo luogo con le proteine ricche di prolina. In bocca l'attrito aumenta e lingua, palato e gengive danno una percezione di secchezza, rugosità, durezza e corrugamento.",
+   "w": "4.6, Che cosa si avverte in bocca; Una possibile spiegazione",
+   "u": [
+    "V2.4.6-026",
+    "V2.4.6-027",
+    "V2.4.6-028",
+    "V2.4.6-029",
+    "V2.4.6-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per avere vini pieni e avvolgenti è fondamentale un'uva perfettamente matura, qualunque sia la categoria produttiva.",
+   "a": true,
+   "e": "Pienezza e avvolgenza possono contribuire in modo rilevante alla piacevolezza del sorso. Il degustatore ne coglie il tratto carezzevole e vellutato, quasi una sorta di oleosità.",
+   "w": "4.4, La maturità dell'uva; Come si valuta",
+   "u": [
+    "V2.4.4-007",
+    "V2.4.4-008",
+    "V2.4.4-009",
+    "V2.4.4-010"
+   ]
+  }
+ ]
+}

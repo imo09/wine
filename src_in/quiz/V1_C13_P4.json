@@ -1,0 +1,408 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Temperature di servizio e precedenze",
+ "riga": "Il Sommelier - Cap. 13 Il servizio - Parte 4 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "13.8",
+   "titolo": "Temperature di servizio",
+   "pagine": "pp. 497-501",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Una temperatura elevata fa apprezzare di più, o percepire in maniera sproporzionata, morbidezze, dolcezza, effetto pseudo-calorico e rotondità; se si abbassa, rende più nervose ed efficaci certe caratteristiche, come acidità, astringenza, pizzicore, salato e amaro. I due numeri della tabella si possono leggere come temperatura di stoccaggio e temperatura effettiva nel calice, oppure con buon senso, secondo le variabili della tipologia. Si va dai 4-6 °C degli spumanti Charmat o Martinotti secchi o semisecchi ai 16-18 °C dei grandi rossi tannici, strutturati e complessi e dei grandi rossi liquorosi giovani. Nella stagione calda è opportuno abbassare di un paio di gradi frigoriferi o armadi climatizzati, e d'estate i rossi vanno nelle glacette o addirittura nei secchielli con qualche cubetto di ghiaccio. Che uno sbalzo termico danneggi il vino è un falso mito: se lo si beve dopo l'abbattimento non accade nulla, a meno che la bottiglia non sia dimenticata troppo a lungo. Pericolosi sono più sbalzi di temperatura."
+  },
+  {
+   "ref": "13.9",
+   "titolo": "Precedenze del servizio",
+   "pagine": "pp. 501-502",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da sapere a memoria l'ordine semplice.",
+   "ricordare": "Al ristorante come a casa hanno la precedenza, a seconda dei casi: persone festeggiate, ospiti (sempre prima di familiari o amici più intimi), membri del clero (in funzione del rango o degli incarichi ricoperti), donne, persone autorevoli o con ruoli importanti in una comunità, persone anziane. Il galateo parte sempre dalla donna più matura, passa alle altre invitate e conclude con gli uomini, rispettandone sempre l'età. L'alternativa più facile: dalle signore, se possibile dalla più anziana, poi in senso orario, un giro per le donne e uno per gli uomini. Le precedenze tra cariche pubbliche seguono il d.p.C.M. 14 aprile 2006 e il suo aggiornamento, il d.p.C.M. 16 aprile 2008: 121 voci dopo il Capo dello Stato per gli eventi nazionali, 75 per quelli territoriali, più le cariche ecclesiastiche, collocate di volta in volta in rapporto al rango."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Il freddo rende più nervose certe caratteristiche del vino, come acidità e astringenza.",
+   "a": true,
+   "e": "Lo stesso vale per pizzicore, salato e amaro. Una temperatura elevata fa invece apprezzare di più, anche in modo sproporzionato, dolcezza, effetto pseudo-calorico e rotondità.",
+   "w": "13.8, Caldo e freddo al palato",
+   "u": [
+    "V1.13.8-005",
+    "V1.13.8-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che temperatura arriva in tavola il calice d'estate, verosimilmente?",
+   "o": [
+    "15-17 °C",
+    "26-28 °C",
+    "21-23 °C",
+    "30-32 °C"
+   ],
+   "a": 1,
+   "e": "D'inverno arriva a circa 21-23 °C. Per compensare, nella stagione calda è opportuno abbassare di un paio di gradi frigoriferi o armadi climatizzati.",
+   "w": "13.8, La temperatura del calice",
+   "u": [
+    "V1.13.8-010",
+    "V1.13.8-011",
+    "V1.13.8-012",
+    "V1.13.8-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il vino alla temperatura di servizio.",
+   "p": [
+    [
+     "Spumanti Charmat secchi o semisecchi",
+     "4-6 °C"
+    ],
+    [
+     "Bianchi secchi giovani",
+     "8-10 °C"
+    ],
+    [
+     "Grandi botritizzati",
+     "12-14 °C"
+    ],
+    [
+     "Grandi rossi tannici, strutturati e complessi",
+     "16-18 °C"
+    ]
+   ],
+   "e": "La tabella parte dai 4-6 °C e arriva ai 16-18 °C, fascia in cui stanno anche i grandi rossi liquorosi giovani.",
+   "w": "13.8, Le principali temperature di servizio",
+   "u": [
+    "V1.13.8-026",
+    "V1.13.8-031",
+    "V1.13.8-042",
+    "V1.13.8-050",
+    "V1.13.8-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che temperatura si servono i rossi novelli?",
+   "o": [
+    "8-10 °C",
+    "16-18 °C",
+    "5-7 °C",
+    "13-15 °C"
+   ],
+   "a": 3,
+   "e": "Sono nella stessa fascia dei rossi passiti, dei liquorosi rossi con lunga maturazione in legno e dei grandi liquorosi bianchi con carattere ossidativo.",
+   "w": "13.8, Le principali temperature di servizio",
+   "u": [
+    "V1.13.8-043",
+    "V1.13.8-044",
+    "V1.13.8-045",
+    "V1.13.8-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché nel secchiello si può aggiungere una manciatina di sale grosso?",
+   "o": [
+    "Abbassa il punto di crioscopia e migliora il raffreddamento",
+    "Evita che sul vetro si formi la condensa",
+    "Impedisce al ghiaccio di sciogliersi prima della fine del pasto",
+    "Mantiene pulita l'acqua durante tutto il pasto"
+   ],
+   "a": 0,
+   "e": "Con il sale acqua e ghiaccio fanno una soluzione migliore, e di conseguenza migliora anche il raffreddamento della bottiglia.",
+   "w": "13.8, Il sale grosso",
+   "u": [
+    "V1.13.8-055",
+    "V1.13.8-056"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un singolo sbalzo termico danneggia il vino.",
+   "a": false,
+   "e": "È un falso mito: dopo un raffreddamento rapido il vino si può bere e non accade nulla, a meno che la bottiglia non resti dimenticata, geli e scoppi. A essere pericolosi sono più sbalzi di temperatura.",
+   "w": "13.8, Lo sbalzo termico, un falso mito",
+   "u": [
+    "V1.13.8-064",
+    "V1.13.8-065",
+    "V1.13.8-066",
+    "V1.13.8-067"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per un rosso importante nato da appassimento, quale temperatura potrebbe rendere la beva più snella?",
+   "o": [
+    "Un paio di gradi sopra i canonici 17-18 °C",
+    "Quella dei bianchi secchi giovani, 8-10 °C",
+    "Un paio di gradi sotto i canonici 17-18 °C",
+    "La temperatura dell'ambiente di degustazione"
+   ],
+   "a": 2,
+   "e": "I 17-18 °C sono il riferimento dei grandi rossi. Quando alle spalle c'è un appassimento o una maturazione tardiva, un servizio un po' più fresco può rendere il vino più piacevole.",
+   "w": "13.8, Il peso delle componenti",
+   "u": [
+    "V1.13.8-024",
+    "V1.13.8-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Chi, tra questi, ha la precedenza secondo le regole semplici del servizio?",
+   "o": [
+    "I familiari più stretti",
+    "Le persone festeggiate",
+    "Il padrone di casa",
+    "Gli ospiti più giovani"
+   ],
+   "a": 1,
+   "e": "Vale per compleanni, anniversari, titoli di studio, nuovi impieghi o promozioni. A seconda dei casi la precedenza va anche a ospiti, membri del clero, donne, persone autorevoli e persone anziane.",
+   "w": "13.9, Le regole semplici",
+   "u": [
+    "V1.13.9-004",
+    "V1.13.9-005",
+    "V1.13.9-007",
+    "V1.13.9-008",
+    "V1.13.9-009",
+    "V1.13.9-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli ospiti vanno serviti dopo i familiari e gli amici più intimi.",
+   "a": false,
+   "e": "È il contrario: gli ospiti passano sempre prima dei familiari o del gruppo di amicizie più intime.",
+   "w": "13.9, Le regole semplici",
+   "u": [
+    "V1.13.9-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale alternativa alla regola del galateo è più facile da rispettare?",
+   "o": [
+    "Prima gli uomini dal più anziano, poi le donne",
+    "Tutti di seguito in senso orario, dal padrone di casa",
+    "Prima i più giovani, poi gli altri in senso antiorario",
+    "In senso orario, un giro per le donne e uno per gli uomini"
+   ],
+   "a": 3,
+   "e": "Si comincia dalle signore, se possibile dalla più anziana, e si prosegue lungo il tavolo. Devia in parte dal galateo, ma evita di dover stabilire l'età di tutti.",
+   "w": "13.9, L'alternativa più facile",
+   "u": [
+    "V1.13.9-015",
+    "V1.13.9-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei pranzi ufficiali il vino non si fa assaggiare agli ospiti per averne il parere.",
+   "a": true,
+   "e": "In queste occasioni si dà per scontato che il vino sia adeguato al pasto.",
+   "w": "13.9, I pranzi ufficiali",
+   "u": [
+    "V1.13.9-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni voce del protocollo al suo contenuto.",
+   "p": [
+    [
+     "d.p.C.M. 14 aprile 2006",
+     "Regola l'ordine delle precedenze attuale"
+    ],
+    [
+     "d.p.C.M. 16 aprile 2008",
+     "Aggiorna il decreto precedente"
+    ],
+    [
+     "Eventi a carattere nazionale",
+     "121 voci dopo il Capo dello Stato"
+    ],
+    [
+     "Eventi di carattere territoriale",
+     "75 voci"
+    ]
+   ],
+   "e": "Il decreto fissa le prescrizioni protocollari per le cerimonie di Stato, Regioni, enti locali e altre autorità pubbliche. Per gli eventi nazionali ci sono anche articoli sulle precedenze tra cariche similari.",
+   "w": "13.9, La norma; Le voci del protocollo",
+   "u": [
+    "V1.13.9-020",
+    "V1.13.9-021",
+    "V1.13.9-022",
+    "V1.13.9-023",
+    "V1.13.9-024",
+    "V1.13.9-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il mezzo di raffreddamento al tempo indicato.",
+   "p": [
+    [
+     "Abbattitore di temperatura",
+     "3-4 minuti"
+    ],
+    [
+     "Secchiello con acqua e ghiaccio",
+     "Circa 8-10 minuti"
+    ],
+    [
+     "Congelatore o surgelatore di casa",
+     "Circa mezz'ora"
+    ]
+   ],
+   "e": "Il secchiello porta un bianco giovane da 13-14 a 7-8 °C. Congelatore e surgelatore fanno scendere la bottiglia da 18 a 8-9 °C: serve più tempo perché il vetro non è un buon conduttore.",
+   "w": "13.8, I tempi del secchiello; Gli abbattitori di temperatura; Congelatori e surgelatori di casa",
+   "u": [
+    "V1.13.8-057",
+    "V1.13.8-058",
+    "V1.13.8-059",
+    "V1.13.8-060",
+    "V1.13.8-062"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale inconveniente può avere il ghiaccio tritato nel secchiello?",
+   "o": [
+    "Si scioglie prima che la bottiglia sia fredda al punto giusto",
+    "Raffredda troppo in fretta e può far cedere il vetro",
+    "Si compatta in un blocco e raffredda in modo disomogeneo",
+    "Lascia aloni di minerali sull'etichetta"
+   ],
+   "a": 2,
+   "e": "L'efficacia del secchiello, tra i più importanti alleati del sommelier, dipende anche dal ghiaccio scelto. Il ghiaccio può essere a cubetti o tritato, e a compattarsi è soprattutto il tritato.",
+   "w": "13.8, Quale ghiaccio usare; Gestire la temperatura di servizio",
+   "u": [
+    "V1.13.8-052",
+    "V1.13.8-053",
+    "V1.13.8-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Il vino arriva troppo freddo dalla cantina: quale rimedio è indicato?",
+   "o": [
+    "Avvolgere la bottiglia in un panno imbevuto di acqua calda",
+    "Lasciare la bottiglia aperta sul tavolo per mezz'ora",
+    "Aggiungere sale grosso all'acqua del secchiello",
+    "Appoggiare la bottiglia vicino alla fiamma della candela"
+   ],
+   "a": 0,
+   "e": "In alternativa si travasa in una caraffa bagnata all'esterno con acqua calda o si immerge in acqua tiepida. Bastano pochissimi istanti, e può essere sufficiente far roteare il vino nel calice.",
+   "w": "13.8, Quando il vino va scaldato; Quanto tempo serve",
+   "u": [
+    "V1.13.8-068",
+    "V1.13.8-069",
+    "V1.13.8-070",
+    "V1.13.8-071",
+    "V1.13.8-072",
+    "V1.13.8-073",
+    "V1.13.8-074",
+    "V1.13.8-075"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "D'estate anche i vini rossi vanno messi nelle glacette o nei secchielli con qualche cubetto di ghiaccio.",
+   "a": true,
+   "e": "Lo scopo è evitare che il vino arrivi alla temperatura degli ambienti, che potrebbe toccare i 30 °C. Di tanto in tanto si aggiunge qualche cubetto per tenere fresca l'acqua.",
+   "w": "13.8, I rossi d'estate",
+   "u": [
+    "V1.13.8-076",
+    "V1.13.8-077",
+    "V1.13.8-078"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella tabella delle temperature, che cosa può indicare il secondo numero, quello di destra?",
+   "o": [
+    "La temperatura del frigorifero o del locale di stoccaggio",
+    "La temperatura del calice vuoto, in inverno e in estate",
+    "La temperatura massima dell'ambiente",
+    "La temperatura effettiva nel calice, a servizio svolto"
+   ],
+   "a": 3,
+   "e": "Il numero di sinistra è la temperatura di stoccaggio: durante stappatura e mescita, che durano qualche minuto, il vino sale di qualche grado. I due numeri si possono anche leggere con buon senso, secondo le variabili della tipologia.",
+   "w": "13.8, Come leggere la tabella; Il vino si scalda durante il servizio",
+   "u": [
+    "V1.13.8-014",
+    "V1.13.8-015",
+    "V1.13.8-016",
+    "V1.13.8-017",
+    "V1.13.8-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vino alla sua fascia di temperatura.",
+   "p": [
+    [
+     "Bianchi frizzanti secchi",
+     "6-8 °C"
+    ],
+    [
+     "Grandi metodo classico lungamente evoluti o rosé",
+     "8-10 °C"
+    ],
+    [
+     "Bianchi maturi e avvolgenti",
+     "10-12 °C"
+    ],
+    [
+     "Passiti bianchi",
+     "11-13 °C"
+    ]
+   ],
+   "e": "A 8-10 °C vanno anche i bianchi dolci da vendemmia tardiva e i rosé freschi e delicati; a 10-12 °C i frizzanti o spumanti rossi; a 11-13 °C i bianchi molto evoluti.",
+   "w": "13.8, Le principali temperature di servizio",
+   "u": [
+    "V1.13.8-030",
+    "V1.13.8-032",
+    "V1.13.8-033",
+    "V1.13.8-034",
+    "V1.13.8-036",
+    "V1.13.8-038",
+    "V1.13.8-039",
+    "V1.13.8-040"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se la sensazione pseudo-calorica di un vino è molto evidente, potrebbe essere utile scaldarlo un po'.",
+   "a": false,
+   "e": "Potrebbe essere utile rinfrescarlo un po', e anche con zuccheri elevati bisogna non scaldare troppo. Dentro una tipologia i vini cambiano: un rosé in acciaio con poco pinot nero non è uguale a uno in legno di solo pinot nero.",
+   "w": "13.8, Il peso delle componenti; L'esempio degli spumanti rosé",
+   "u": [
+    "V1.13.8-019",
+    "V1.13.8-020",
+    "V1.13.8-021",
+    "V1.13.8-022",
+    "V1.13.8-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Secondo il galateo si serve prima la donna più matura, poi gli uomini e infine le altre invitate.",
+   "a": false,
+   "e": "Dopo la donna più matura vengono le altre invitate, e gli uomini sono serviti per ultimi, rispettandone l'età. Il punto debole è che l'età delle ospiti è difficile da stabilire e un errore può indispettire.",
+   "w": "13.9, La regola del galateo; Il punto debole",
+   "u": [
+    "V1.13.9-011",
+    "V1.13.9-012",
+    "V1.13.9-013",
+    "V1.13.9-014"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,375 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La carta dei vini",
+ "riga": "Il Sommelier - Cap. 12 Il sommelier - Parte 4 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "12.10",
+   "titolo": "La carta dei vini",
+   "pagine": "pp. 455-461",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "12. Il sommelier",
+   "link": "",
+   "priorita": "da sapere a memoria le informazioni essenziali; da capire gli ordinamenti.",
+   "ricordare": "La carta dei vini è l'immagine riflessa della cantina: di facile lettura e consultazione, aggiornata in modo costante e tempestivo, senza un numero troppo elevato di vini per pagina. Otto possibili criteri di suddivisione: colore, tipologia, fascia di prezzo, denominazione di origine, vitigni, geografica (quella che si trova più spesso), produttori, capacità nominale del contenitore; tutti possono trovare un punto d'incontro. Informazioni essenziali: breve introduzione (opportuna se i vini sono numerosi), sommario (opportuno per alcune carte), nome del vino come in etichetta, annata di produzione (sempre, se l'etichetta la cita), nome completo del produttore o dell'azienda agricola, prezzo della bottiglia e, alla mescita, del singolo calice. Vini che non riportano l'annata (è il caso, su tutti, degli spumanti, soprattutto dei metodo classico da assemblaggio verticale): si tende a riportare un acronimo come NV (Non-Vintage), SA (Sans-Année o Senza Annata), MV (Multi-Vintage), MM (Multi-Millésimes). Informazioni facoltative, in funzione della disponibilità di personale: vitigni e percentuali, certe pratiche produttive, sosta sui lieviti per gli spumanti, brevi nozioni sull'azienda e sulla filosofia produttiva, caratteristiche organolettiche principali, abbinamenti suggeriti. La carta digitale si consulta su tablet, piattaforma informatizzata o smartphone con QR Code, e non mette in discussione le capacità del sommelier."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Dopo l'accoglienza del personale, è la carta dei vini il biglietto da visita del locale.",
+   "a": true,
+   "e": "Per questo deve essere facile da consultare, aggiornata, pulita ed elegante.",
+   "w": "12.10, Le considerazioni valide per tutte",
+   "u": [
+    "V1.12.10-015",
+    "V1.12.10-016",
+    "V1.12.10-017",
+    "V1.12.10-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per impressionare il cliente è bene riempire ogni pagina della carta con molti vini.",
+   "a": false,
+   "e": "La carta non deve impressionare, né con i volumi né con la confusione creata da troppi vini per pagina.",
+   "w": "12.10, Le considerazioni valide per tutte",
+   "u": [
+    "V1.12.10-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale suddivisione della carta si incontra più spesso?",
+   "o": [
+    "Per fascia di prezzo",
+    "Geografica",
+    "Per vitigni",
+    "Per produttori"
+   ],
+   "a": 1,
+   "e": "Elenca le regioni d'Italia e poi l'estero, con un particolare risalto a ciò che si produce nel luogo del locale.",
+   "w": "12.10, I criteri di suddivisione",
+   "u": [
+    "V1.12.10-036",
+    "V1.12.10-037",
+    "V1.12.10-038"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando funziona la suddivisione per fascia di prezzo?",
+   "o": [
+    "Quando i vini sono quasi tutti esteri",
+    "Quando la carta occupa più volumi",
+    "Quando il cliente conosce bene l'enografia",
+    "Quando le etichette non sono molto numerose"
+   ],
+   "a": 3,
+   "e": "Con troppe etichette la concentrazione del cliente cala alla svelta. Il rischio è una scelta dettata più dalla fretta.",
+   "w": "12.10, I criteri di suddivisione",
+   "u": [
+    "V1.12.10-029",
+    "V1.12.10-030",
+    "V1.12.10-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale suddivisione presuppone nel cliente una cultura piuttosto approfondita di enografia?",
+   "o": [
+    "Per denominazione di origine",
+    "Per colore",
+    "Per tipologia",
+    "Per capacità nominale del contenitore"
+   ],
+   "a": 0,
+   "e": "È una carta molto articolata, in cui i vini sono ripartiti secondo la denominazione di ciascuno.",
+   "w": "12.10, I criteri di suddivisione",
+   "u": [
+    "V1.12.10-032",
+    "V1.12.10-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Poche etichette conosciute molto bene potrebbero valere più di centinaia di vini di cui si sa poco.",
+   "a": true,
+   "e": "Il consiglio presuppone una conoscenza a fondo dei vini.",
+   "w": "12.10, Conoscere per consigliare",
+   "u": [
+    "V1.12.10-024",
+    "V1.12.10-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'acronimo dei vini senza annata al suo significato.",
+   "p": [
+    [
+     "NV",
+     "Non-Vintage"
+    ],
+    [
+     "SA",
+     "Sans-Année o Senza Annata"
+    ],
+    [
+     "MV",
+     "Multi-Vintage"
+    ],
+    [
+     "MM",
+     "Multi-Millésimes"
+    ]
+   ],
+   "e": "Riguardano su tutti gli spumanti, soprattutto i metodo classico da assemblaggio verticale, che unisce diverse annate.",
+   "w": "12.10.1, Vini senza annata",
+   "u": [
+    "V1.12.10.1-019",
+    "V1.12.10.1-020",
+    "V1.12.10.1-021",
+    "V1.12.10.1-022",
+    "V1.12.10.1-023",
+    "V1.12.10.1-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si scrive in carta il nome di un vino?",
+   "o": [
+    "In forma abbreviata, con la sola denominazione",
+    "Con il vitigno principale e la regione",
+    "Come in etichetta, con tutti i termini in caratteri più grandi",
+    "Con il solo nome di fantasia, se c'è"
+   ],
+   "a": 2,
+   "e": "Un Chianti Classico Gran Selezione, per esempio, va indicato per intero. Si aggiunge anche l'eventuale nome del vigneto o di fantasia.",
+   "w": "12.10.1, Nome del vino",
+   "u": [
+    "V1.12.10.1-013",
+    "V1.12.10.1-014",
+    "V1.12.10.1-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Vitigni, caratteristiche organolettiche e abbinamenti sono informazioni essenziali di ogni carta.",
+   "a": false,
+   "e": "Sono facoltative e dipendono dalla disponibilità di personale. Le essenziali sono introduzione, sommario, nome del vino, annata, produttore e prezzo.",
+   "w": "12.10.1, Le informazioni essenziali; Le informazioni facoltative",
+   "u": [
+    "V1.12.10.1-005",
+    "V1.12.10.1-028",
+    "V1.12.10.1-029",
+    "V1.12.10.1-033",
+    "V1.12.10.1-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può fare una carta digitale collegata allo strumento di gestione?",
+   "o": [
+    "Ordinare da sola al fornitore le bottiglie che stanno per finire",
+    "Togliere dalla consultazione un vino che sta per finire",
+    "Abbassare il prezzo dei vini poco richiesti",
+    "Scegliere il vino al posto del cliente"
+   ],
+   "a": 1,
+   "e": "Basta impostare delle regole: quando qualcuno ordina una bottiglia in quantitativo limitato, il cliente successivo non la trova più.",
+   "w": "12.10.2, Le bottiglie che stanno per finire",
+   "u": [
+    "V1.12.10.2-010",
+    "V1.12.10.2-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il criterio di suddivisione al modo in cui si presentano i vini.",
+   "p": [
+    [
+     "Per colore",
+     "Bianchi, rosé e rossi"
+    ],
+    [
+     "Per vitigni",
+     "Raggruppati sotto ogni uva"
+    ],
+    [
+     "Per produttori",
+     "Tendenzialmente in ordine alfabetico, area per area"
+    ],
+    [
+     "Per capacità del contenitore",
+     "Bottiglie standard separate da mezze e magnum"
+    ]
+   ],
+   "e": "Le suddivisioni indicate sono otto, con quelle per tipologia, per prezzo, per denominazione e geografica. Tra i criteri si può trovare un punto d'incontro.",
+   "w": "12.10, I criteri di suddivisione; Combinare i criteri",
+   "u": [
+    "V1.12.10-026",
+    "V1.12.10-027",
+    "V1.12.10-034",
+    "V1.12.10-039",
+    "V1.12.10-040",
+    "V1.12.10-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'estetica della carta dei vini deve seguire regole precise.",
+   "a": false,
+   "e": "Regole sull'aspetto non ce ne sono. Spesso consulenti d'immagine ed esperti di grafica la rendono accattivante e coerente con il locale.",
+   "w": "12.10, L'estetica",
+   "u": [
+    "V1.12.10-008",
+    "V1.12.10-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una carta ben impostata, insieme alle capacità comunicative del sommelier, può contribuire in modo significativo agli incassi.",
+   "a": true,
+   "e": "In più è un piacere per gli ospiti, che ne godono le informazioni.",
+   "w": "12.10, Che cosa si ottiene con una carta ben impostata",
+   "u": [
+    "V1.12.10-004",
+    "V1.12.10-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In carta l'annata si indica soltanto per i vini famosi per la loro longevità.",
+   "a": false,
+   "e": "Si indica sempre, se l'etichetta la cita. Per i vini longevi, o con un valore che varia con il millesimo, è ancora più importante.",
+   "w": "12.10.1, Annata di produzione",
+   "u": [
+    "V1.12.10.1-016",
+    "V1.12.10.1-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In una carta digitale il cliente può decidere con quale criterio cercare il vino.",
+   "a": true,
+   "e": "Il sommelier può prevedere ricerche per geografia, ordine alfabetico, prezzo, vitigno, denominazione o annata. La carta diventa così molto trasversale.",
+   "w": "12.10.2, Che cosa resta al sommelier; Una carta trasversale",
+   "u": [
+    "V1.12.10.2-007",
+    "V1.12.10.2-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa serve l'introduzione di una carta con molti vini?",
+   "o": [
+    "A spiegare il criterio con cui i vini sono elencati",
+    "A elencare i vini che in quel momento non sono disponibili",
+    "A riportare i prezzi dei vini alla mescita",
+    "A presentare il menu delle pietanze"
+   ],
+   "a": 0,
+   "e": "Dà una chiave di lettura, così il cliente capisce dove cercare senza leggere tutta la carta. È anche l'occasione per raccontare la filosofia delle scelte.",
+   "w": "12.10.1, Introduzione",
+   "u": [
+    "V1.12.10.1-006",
+    "V1.12.10.1-007",
+    "V1.12.10.1-008",
+    "V1.12.10.1-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale prezzo si indica per un vino proposto anche alla mescita?",
+   "o": [
+    "Solo quello del singolo calice",
+    "Solo quello della bottiglia",
+    "Quello pagato al produttore e quello di vendita",
+    "Quello della bottiglia e quello del calice"
+   ],
+   "a": 3,
+   "e": "Il prezzo di vendita della bottiglia va sempre indicato. Per i vini alla mescita si aggiunge quello del singolo calice.",
+   "w": "12.10.1, Produttore e prezzo",
+   "u": [
+    "V1.12.10.1-026",
+    "V1.12.10.1-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'esempio del locale in provincia di Bolzano, con che cosa potrebbe aprirsi la carta?",
+   "o": [
+    "Con i vini esteri, in ordine di prezzo crescente",
+    "Con gli spumanti, divisi per metodo di produzione",
+    "Con i vini del territorio, per ordine alfabetico dei vitigni",
+    "Con i produttori più noti di tutte le regioni d'Italia"
+   ],
+   "a": 2,
+   "e": "Poi si allineano i vini di una sottozona o denominazione, come la Valle Isarco. Infine si elencano i produttori, in ordine alfabetico o a prezzo crescente.",
+   "w": "12.10, Combinare i criteri",
+   "u": [
+    "V1.12.10-043",
+    "V1.12.10-044",
+    "V1.12.10-045"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'informazione facoltativa al suo dettaglio.",
+   "p": [
+    [
+     "Vitigni",
+     "Le rispettive percentuali"
+    ],
+    [
+     "Pratiche produttive",
+     "Vendemmia tardiva o contenitore usato"
+    ],
+    [
+     "Vini spumanti",
+     "Tempo di sosta sui lieviti"
+    ],
+    [
+     "Azienda",
+     "Brevi nozioni, per esempio sul biologico"
+    ]
+   ],
+   "e": "Si inseriscono oppure no in funzione della disponibilità di personale.",
+   "w": "12.10.1, Le informazioni facoltative",
+   "u": [
+    "V1.12.10.1-028",
+    "V1.12.10.1-029",
+    "V1.12.10.1-030",
+    "V1.12.10.1-031",
+    "V1.12.10.1-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la scelta di impostazione al suo esempio.",
+   "p": [
+    [
+     "Carattere dei territori",
+     "Vini di montagna, di mare o di aree vulcaniche"
+    ],
+    [
+     "Pratiche enologiche",
+     "Prima i bianchi classici, poi quelli macerati sulle bucce"
+    ],
+    [
+     "Pagina gradevole e funzionale",
+     "Una colonna per la zona geografica"
+    ]
+   ],
+   "e": "La colonna si colloca dopo vino e produttore e prima di annata e prezzo. Le combinazioni possibili sono pressoché infinite.",
+   "w": "12.10, Seguire il carattere di vitigni e territori; Seguire le pratiche enologiche; L'aspetto della pagina; Combinazioni pressoché infinite",
+   "u": [
+    "V1.12.10-047",
+    "V1.12.10-048",
+    "V1.12.10-052",
+    "V1.12.10-053"
+   ]
+  }
+ ]
+}

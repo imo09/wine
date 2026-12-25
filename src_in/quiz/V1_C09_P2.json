@@ -1,0 +1,441 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Produzione, legge e stili della birra",
+ "riga": "Il Sommelier - Cap. 9 La birra - Parte 2 di 3 - Lezione L11 Birra",
+ "argomenti": [
+  {
+   "ref": "9.2",
+   "titolo": "La produzione",
+   "pagine": "pp. 288-289",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La produzione della birra comincia dalla stesura della ricetta. Il mastro birraio può seguire uno stile riconosciuto a livello internazionale, «miscelare» caratteristiche di stili diversi creando ibridi, oppure inventare del tutto una birra partendo da zero (in AIS «birre arlecchino»). Il BJCP, ente statunitense, si propone di raccogliere e catalogare tutti i principali stili di birra prodotti nel mondo. In malteria: selezione, pulitura e calibratura dei cereali, acqua, macerazione, germinazione, essiccamento e/o torrefazione; tutto il resto avviene in birrificio. In birrificio sono eventuali la seconda fermentazione, la filtrazione che la segue e la pastorizzazione."
+  },
+  {
+   "ref": "9.3",
+   "titolo": "La creazione del mosto in sala cotta",
+   "pagine": "pp. 291-292",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria le temperature, da capire il meccanismo.",
+   "ricordare": "Il grist (malto e altri cereali), macinato e impastato con acqua, resta 1-2 ore a temperature comprese tra 35-78 °C, diverse secondo la materia prima e il tipo di birra. In ammostamento gli enzimi resi disponibili dalla maltazione riducono gli zuccheri complessi (amidi) in molecole di dimensioni inferiori. Zuccheri più semplici, per lo più tutti fermentescibili, danno birre dal gusto più secco; le destrine, se il lievito non le utilizza, gusti più dolci e avvolgenti. La temperatura finale della miscela, da mantenere in filtrazione, è compresa tra 76-78 °C: inattivazione pressoché completa degli enzimi, non degradazione. In bollitura si arriva a 100 °C, per almeno un'ora: si solubilizzano i principi amaricanti e aromatizzanti del luppolo, coagulano alcune proteine e si degradano del tutto gli enzimi ancora presenti."
+  },
+  {
+   "ref": "9.4",
+   "titolo": "La fermentazione",
+   "pagine": "p. 292",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La fermentazione primaria o tumultuosa può durare da una a tre settimane secondo il tipo di birra, con l'eccezione delle fermentazioni spontanee. Si svolge intorno a 10 °C per la bassa fermentazione e intorno a 20 °C per l'alta. La maturazione o stagionatura a freddo scende via via fino a circa 0 °C e dura 1-6 settimane secondo lo stile. La birra mantenuta in condizioni isobariche è pronta per la vendita; altrimenti prosegue con la rifermentazione in bottiglia, che ha lo scopo principale di renderla frizzante, e in questo caso piccoli sedimenti di lievito sono normali."
+  },
+  {
+   "ref": "9.5",
+   "titolo": "Il confezionamento",
+   "pagine": "p. 295",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire; da sapere i numeri della pastorizzazione.",
+   "ricordare": "Fasi più importanti: lavaggio dei recipienti, riempimento evitando perdite di gas (se in isobarico) e ogni possibile contatto con l'aria, tappatura, eventuale pastorizzazione, etichettatura. La birra artigianale non può essere né filtrata né pastorizzata; quella industriale in genere è filtrata e spesso pastorizzata. Pastorizzazione: 60 °C per 15 minuti in bottiglia o in lattina, 70 °C per pochi secondi sul prodotto sfuso destinato all'infustamento; il gusto finale ne risulta condizionato. Le lattine proteggono dalla luce, al contrario delle bottiglie di vetro, soprattutto se incolori o verdi. La maggior parte delle birre è fatta per il consumo in tempi brevi; una piccola nicchia può evolvere e migliorare anche per diversi decenni."
+  },
+  {
+   "ref": "9.6",
+   "titolo": "La birra e la legge",
+   "pagine": "pp. 296-297",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La legge n. 1354 del 16/08/1962, con le sue modifiche, riserva il nome birra al prodotto della fermentazione alcolica, con ceppi di Saccharomyces carlsbergensis (meglio pastorianus) o di Saccharomyces cerevisiae, di un mosto di malto (di orzo o di frumento almeno al 60% o di loro miscele) e acqua, amaricato con luppolo, suoi derivati o entrambi. Il malto si può sostituire con altri cereali e materie prime amidacee e zuccherine fino a un massimo del 40%, calcolato sull'estratto secco del mosto. La classificazione si basa essenzialmente su titolo alcolometrico volumico e grado saccarometrico (% peso o gradi Plato). Il grado Plato determina solo la quantità di zuccheri: doppio malto vuol dire soltanto più zuccheri in fase di produzione del mosto, non «più alcol». Dati obbligatori in etichetta: titolo alcolometrico, azienda produttrice, sede dello stabilimento, numero di lotto, materie prime con gli eventuali allergeni in evidenza, contenuto in centilitri, TMC. Le tipologie «analcolica» e «leggera» vanno identificate in maniera esplicita; per tutte le altre è sufficiente «birra»."
+  },
+  {
+   "ref": "9.7",
+   "titolo": "Gli stili della birra",
+   "pagine": "pp. 298-299",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "9. La birra",
+   "link": "",
+   "priorita": "da capire la divisione per fermentazione; le tabelle si consultano.",
+   "ricordare": "Tre gruppi secondo la fermentazione: bassa (genericamente Lager), alta (genericamente Ale), spontanea. Le Lager sono le più diffuse nel mercato mondiale ma con meno tipologie; le Ale sono meno del 10% della produzione mondiale, ma oltre il 50% dei consumi in Belgio e in Gran Bretagna. Maturazione, in genere: almeno 5-6 settimane per la bassa fermentazione, circa 15 giorni per l'alta, ma è una generalizzazione. Le birre a fermentazione spontanea sono per tradizione del Belgio: mosto esposto all'aria per una notte, inoculo naturale di diversi lieviti e batteri, fermentazione in piccole o grandi botti che può durare fino a 2 anni. Lambic e Gueuze sono solo l'1% del mercato; la Lambic è usata anche come base per miscele di gusto meno aspro."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Come si chiamano in AIS le birre inventate da zero dal mastro birraio, senza seguire linee guida?",
+   "o": [
+    "Birre ibride",
+    "Birre arlecchino",
+    "Birre speciali",
+    "Birre cask conditioned"
+   ],
+   "a": 1,
+   "e": "È la via della totale invenzione, che chiede uno sforzo un poco maggiore. Gli ibridi mescolano invece caratteristiche di stili esistenti.",
+   "w": "9.2, Terzo modo: la totale invenzione; Secondo modo: gli ibridi",
+   "u": [
+    "V1.9.2-014",
+    "V1.9.2-015",
+    "V1.9.2-016",
+    "V1.9.2-010"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La germinazione e l'essiccamento dei cereali avvengono in birrificio.",
+   "a": false,
+   "e": "Sono fasi della malteria, insieme a selezione e macerazione. Il birrificio comincia con la pulitura e la macinazione del malto.",
+   "w": "9.2, Le fasi, dalla malteria al birrificio",
+   "u": [
+    "V1.9.2-017",
+    "V1.9.2-018",
+    "V1.9.2-020",
+    "V1.9.2-021",
+    "V1.9.2-022",
+    "V1.9.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Se dopo l'ammostamento restano nel mosto molte destrine non utilizzate dal lievito, come sarà la birra?",
+   "o": [
+    "Più secca",
+    "Più alcolica",
+    "Più acida",
+    "Più dolce e avvolgente"
+   ],
+   "a": 3,
+   "e": "Le destrine sono zuccheri un poco più complessi: ciò che il lievito non utilizza resta nella birra finita. Zuccheri più semplici danno invece un gusto più secco.",
+   "w": "9.3, Tempo e temperatura decidono il gusto",
+   "u": [
+    "V1.9.3-014",
+    "V1.9.3-015",
+    "V1.9.3-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la fase in sala cotta a temperatura e durata.",
+   "p": [
+    [
+     "Ammostamento",
+     "35-78 °C, per 1-2 ore"
+    ],
+    [
+     "Filtrazione",
+     "76-78 °C"
+    ],
+    [
+     "Bollitura",
+     "100 °C, per almeno un'ora"
+    ]
+   ],
+   "e": "In ammostamento la temperatura cambia secondo la materia prima e la birra voluta. A 76-78 °C gli enzimi si inattivano quasi del tutto, a 100 °C si degradano.",
+   "w": "9.3, La miscela con l'acqua; La temperatura di fine ammostamento; La bollitura",
+   "u": [
+    "V1.9.3-005",
+    "V1.9.3-006",
+    "V1.9.3-007",
+    "V1.9.3-017",
+    "V1.9.3-018",
+    "V1.9.3-027",
+    "V1.9.3-029",
+    "V1.9.3-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto può durare la fermentazione primaria, detta tumultuosa, escluse le fermentazioni spontanee?",
+   "o": [
+    "Da una a tre settimane",
+    "Da due a tre giorni",
+    "Almeno 5-6 settimane",
+    "Fino a 2 anni"
+   ],
+   "a": 0,
+   "e": "La durata cambia secondo il tipo di birra. Si lavora intorno a 10 °C per la bassa fermentazione e intorno a 20 °C per l'alta.",
+   "w": "9.4, L'aggiunta del lievito; Durata e temperature della fermentazione primaria",
+   "u": [
+    "V1.9.4-002",
+    "V1.9.4-003",
+    "V1.9.4-004",
+    "V1.9.4-005",
+    "V1.9.4-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella maturazione la temperatura viene abbassata via via fino a circa 0 °C.",
+   "a": true,
+   "e": "Il freddo rende più delicato il gusto e fa sedimentare meglio i lieviti. La maturazione, o stagionatura a freddo, dura 1-6 settimane secondo lo stile.",
+   "w": "9.4, La maturazione",
+   "u": [
+    "V1.9.4-014",
+    "V1.9.4-016",
+    "V1.9.4-017",
+    "V1.9.4-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Piccoli sedimenti di lievito sul fondo di una birra rifermentata in bottiglia sono un difetto.",
+   "a": false,
+   "e": "Sono normali, come nelle classiche birre del Belgio: in bottiglia avviene una seconda fermentazione, che serve soprattutto a rendere frizzante la birra.",
+   "w": "9.4, Dopo la maturazione: due possibilità",
+   "u": [
+    "V1.9.4-020",
+    "V1.9.4-021",
+    "V1.9.4-022",
+    "V1.9.4-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si pastorizza la birra già in bottiglia o in lattina?",
+   "o": [
+    "Per pochi secondi a 70 °C",
+    "A 100 °C per un'ora",
+    "Con una pioggia d'acqua a 60 °C per 15 minuti",
+    "A 76-78 °C per 2 ore"
+   ],
+   "a": 2,
+   "e": "Il trattamento a pioggia riguarda il prodotto già confezionato. I pochi secondi a 70 °C valgono per la birra sfusa destinata ai fusti.",
+   "w": "9.5, La pastorizzazione",
+   "u": [
+    "V1.9.5-017",
+    "V1.9.5-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Al contrario delle bottiglie di vetro, le lattine proteggono la birra dalla luce.",
+   "a": true,
+   "e": "Il vetro è meno adatto soprattutto se incolore o verde. La protezione delle lattine è utile soprattutto per le tipologie più delicate.",
+   "w": "9.5, Lattine e bottiglie",
+   "u": [
+    "V1.9.5-013",
+    "V1.9.5-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per la legge n. 1354 del 1962 il mosto di birra è preparato con acqua e malto di orzo o di frumento almeno al:",
+   "o": [
+    "40%",
+    "60%",
+    "50%",
+    "100%"
+   ],
+   "a": 1,
+   "e": "Il minimo del 60% vale per il malto di orzo o di frumento o per loro miscele. Il 40% è la quota massima sostituibile con altri cereali o materie amidacee e zuccherine.",
+   "w": "9.6, La norma di riferimento; Che cosa si può chiamare birra; La sostituzione del malto",
+   "u": [
+    "V1.9.6-001",
+    "V1.9.6-003",
+    "V1.9.6-006",
+    "V1.9.6-010",
+    "V1.9.6-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una birra doppio malto è per definizione più alcolica delle altre.",
+   "a": false,
+   "e": "Ha soltanto più zuccheri in fase di produzione del mosto. Un grado Plato più alto può portare più alcol, ma non è automatico: non si sa se gli zuccheri siano semplici o complessi.",
+   "w": "9.6, Il caso della doppio malto; Grado Plato e alcol",
+   "u": [
+    "V1.9.6-016",
+    "V1.9.6-021",
+    "V1.9.6-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la famiglia di birre al dato che la descrive.",
+   "p": [
+    [
+     "Bassa fermentazione (Lager)",
+     "Le più diffuse, in genere maturano almeno 5-6 settimane"
+    ],
+    [
+     "Alta fermentazione (Ale)",
+     "Meno del 10% nel mondo, oltre il 50% dei consumi in Belgio e Gran Bretagna"
+    ],
+    [
+     "Fermentazione spontanea",
+     "Lambic e Gueuze, solo l'1% del mercato"
+    ]
+   ],
+   "e": "Le Ale maturano in genere circa 15 giorni. Le birre spontanee si producono per tradizione in Belgio.",
+   "w": "9.7, La divisione per fermentazione; Bassa fermentazione: le Lager; Alta fermentazione: le Ale; Tempi di maturazione a confronto; Fermentazione spontanea: dove e quali",
+   "u": [
+    "V1.9.7-003",
+    "V1.9.7-004",
+    "V1.9.7-005",
+    "V1.9.7-006",
+    "V1.9.7-007",
+    "V1.9.7-008",
+    "V1.9.7-009",
+    "V1.9.7-010",
+    "V1.9.7-011",
+    "V1.9.7-012",
+    "V1.9.7-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale birra a fermentazione spontanea è una miscela di Lambic più giovane e più vecchia?",
+   "o": [
+    "Faro",
+    "Krick",
+    "Frambozen",
+    "Gueuze"
+   ],
+   "a": 3,
+   "e": "La Gueuze unisce Lambic di età diversa. Il Faro ha zucchero aggiunto per ridurre l'acidità, Krick e Frambozen hanno sciroppo di ciliegia e di lampone.",
+   "w": "9.7, I principali tipi a fermentazione spontanea",
+   "u": [
+    "V1.9.7-058",
+    "V1.9.7-052",
+    "V1.9.7-055",
+    "V1.9.7-061"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della sala cottura al suo significato.",
+   "p": [
+    [
+     "Grist",
+     "Insieme del malto e degli altri cereali"
+    ],
+    [
+     "Trebbie",
+     "Scorze dei cereali separate dal mosto"
+    ],
+    [
+     "Glumelle",
+     "Bucce esterne dell'orzo, che lasciano passare il liquido"
+    ]
+   ],
+   "e": "Il grist entra in sala cottura. Dopo l'ammostamento il tino a doppio fondo separa le trebbie dal mosto, e le glumelle lasciano al liquido un certo grado di permeabilità.",
+   "w": "9.3, Il grist e la sala cottura; La filtrazione",
+   "u": [
+    "V1.9.3-001",
+    "V1.9.3-002",
+    "V1.9.3-020",
+    "V1.9.3-021",
+    "V1.9.3-022",
+    "V1.9.3-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa indica il grado saccarometrico, espresso in percentuale in peso o in gradi Plato?",
+   "o": [
+    "Quanto alcol etilico contiene la birra finita",
+    "Quanto è amara la birra per effetto del luppolo",
+    "Quanto estratto è contenuto nel mosto",
+    "Quanto zucchero si può aggiungere al mosto"
+   ],
+   "a": 2,
+   "e": "È uno dei due fattori della classificazione, con il titolo alcolometrico volumico. L'estratto del mosto è in gran parte fermentescibile.",
+   "w": "9.6, Il grado saccarometrico; I due fattori della classificazione",
+   "u": [
+    "V1.9.6-012",
+    "V1.9.6-013",
+    "V1.9.6-014",
+    "V1.9.6-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una birra artigianale può essere filtrata, ma non pastorizzata.",
+   "a": false,
+   "e": "Nelle produzioni artigianali non è possibile fare né l'una né l'altra cosa. Nelle industriali, invece, in genere si filtra e spesso si pastorizza.",
+   "w": "9.5, Birra artigianale e birra industriale; La pastorizzazione",
+   "u": [
+    "V1.9.5-007",
+    "V1.9.5-008",
+    "V1.9.5-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il nome del produttore e la categoria della birra devono essere leggibili anche sui fusti.",
+   "a": true,
+   "e": "Gli stessi due dati vanno riportati in modo visibile anche sull'impianto di spillatura.",
+   "w": "9.6, Fusti e impianto di spillatura",
+   "u": [
+    "V1.9.6-025",
+    "V1.9.6-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di questi è uno scopo della bollitura del mosto?",
+   "o": [
+    "Far coagulare alcune proteine e illimpidire il mosto",
+    "Separare in modo grossolano le scorze dal liquido",
+    "Degradare gli amidi in zuccheri fermentescibili",
+    "Far sedimentare i lieviti sul fondo"
+   ],
+   "a": 0,
+   "e": "La bollitura serve anche a solubilizzare i principi amaricanti e aromatizzanti del luppolo e a degradare gli enzimi rimasti. Le altre operazioni appartengono a fasi diverse.",
+   "w": "9.3, La bollitura",
+   "u": [
+    "V1.9.3-030",
+    "V1.9.3-031",
+    "V1.9.3-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la birra al carattere che la distingue.",
+   "p": [
+    [
+     "Rauch",
+     "Gusto e aroma affumicati"
+    ],
+    [
+     "Barley Wine",
+     "Carattere vinoso, ricca di corpo"
+    ],
+    [
+     "Blanche",
+     "Profumo di agrumi, speziata e dissetante"
+    ],
+    [
+     "Vienna",
+     "Gusto morbido con note di caramello"
+    ]
+   ],
+   "e": "Sono caratteri della tabella dei principali tipi. Per origine, la Rauch viene da Bamberg, la Barley Wine dalla Gran Bretagna, la Blanche dal Belgio.",
+   "w": "9.7, I principali tipi di birra",
+   "u": [
+    "V1.9.7-026",
+    "V1.9.7-028",
+    "V1.9.7-031",
+    "V1.9.7-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il BJCP, che cataloga i principali stili di birra del mondo, è un ente statunitense.",
+   "a": true,
+   "e": "Il Beer Judge Certification Program dà linee guida per gli stili riconosciuti e ne inserisce di nuovi man mano che la sperimentazione va avanti.",
+   "w": "9.2, Primo modo: uno stile riconosciuto",
+   "u": [
+    "V1.9.2-005",
+    "V1.9.2-006",
+    "V1.9.2-007",
+    "V1.9.2-009"
+   ]
+  }
+ ]
+}

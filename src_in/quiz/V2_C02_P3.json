@@ -1,0 +1,383 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Consistenza ed effervescenza",
+ "riga": "La Degustazione, vol. 2 - Cap. 2 La vista - Parte 3 di 3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "2.4",
+   "titolo": "Consistenza",
+   "pagine": "pp. 44-46",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento l'effetto Marangoni.",
+   "ricordare": "La consistenza definisce la fluidità/viscosità del vino e si coglie con una delicata roteazione del calice, fermando poi il movimento. I termini sono scorrevole (vini di delicata struttura), consistente (maggiore ricchezza di struttura, oppure chiara presenza zuccherina), viscoso (solamente vini particolarmente ricchi di zucchero). Più un liquido è viscoso, più è frenato nel roteare e rapido ad arrestarsi. È soprattutto l'eventuale presenza degli zuccheri a caratterizzare una particolare consistenza. L'effetto Marangoni, dovuto alla diversa tensione superficiale di acqua e alcol, porta ad archetti e lacrime: è ininfluente per la qualità del vino, non è obbligatorio farne riferimento ed è inaffidabile se il bicchiere non è impeccabile per forma e pulizia."
+  },
+  {
+   "ref": "2.5",
+   "titolo": "Effervescenza",
+   "pagine": "pp. 48-53",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nei vini frizzanti e spumanti non si valuta la consistenza: roteare il calice accentuerebbe la dispersione di anidride carbonica e comprometterebbe la corretta percezione organolettica. Vanno descritte invece bollicine e catenelle, solo quando nel vino c'è una trasparenza sufficiente per vederle, e la degustazione dovrà iniziare dall'analisi delle bollicine, prima di limpidezza e colore. Numero delle catenelle: scarse, mediamente numerose, numerose. Velocità di ascesa: rapida, media, lenta. Grana: grossolane, mediamente fini, fini. Persistenza: evanescenti, mediamente persistenti (almeno 20-30 secondi), persistenti. La descrizione dell'effervescenza non può definire il valore assoluto di un vino spumante o frizzante."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "La consistenza definisce la fluidità/viscosità del vino.",
+   "a": true,
+   "e": "Si coglie con una delicata roteazione del calice, fermando poi il movimento. Si osservano facilità di movimento, tensione superficiale e rapidità di arresto.",
+   "w": "2.4, Che cos'è; Come si sceglie il termine",
+   "u": [
+    "V2.2.4-001",
+    "V2.2.4-003",
+    "V2.2.4-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa caratterizza soprattutto una particolare consistenza?",
+   "o": [
+    "L'acido tartarico",
+    "L'anidride carbonica",
+    "L'acqua",
+    "Gli zuccheri"
+   ],
+   "a": 3,
+   "e": "Contano anche la maturità fisiologica dell'uva, i polifenoli, i polialcoli come il glicerolo e le sostanze colloidali.",
+   "w": "2.4, Da che cosa dipende; Il peso degli zuccheri",
+   "u": [
+    "V2.2.4-005",
+    "V2.2.4-006",
+    "V2.2.4-007",
+    "V2.2.4-008",
+    "V2.2.4-009"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine della consistenza ai vini che descrive.",
+   "p": [
+    [
+     "Scorrevole",
+     "Vini di delicata struttura"
+    ],
+    [
+     "Consistente",
+     "Vini più ricchi di struttura o con chiara presenza zuccherina"
+    ],
+    [
+     "Viscoso",
+     "Solamente vini particolarmente ricchi di zucchero"
+    ]
+   ],
+   "e": "Lo scorrevole ha media tensione superficiale, il consistente un movimento più lento. Il viscoso stenta a muoversi ed è paragonabile a uno sciroppo.",
+   "w": "2.4, Come si sceglie il termine",
+   "u": [
+    "V2.2.4-012",
+    "V2.2.4-013",
+    "V2.2.4-014",
+    "V2.2.4-015",
+    "V2.2.4-016",
+    "V2.2.4-017",
+    "V2.2.4-018",
+    "V2.2.4-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Più il vino è ricco di alcol, più gli archetti sono stretti e numerosi.",
+   "a": true,
+   "e": "Anche le lacrime scendono lente. Con un basso contenuto alcolico gli archetti sono invece più ampi e radi.",
+   "w": "2.4, L'effetto Marangoni; L'effetto dell'alcol",
+   "u": [
+    "V2.2.4-022",
+    "V2.2.4-038",
+    "V2.2.4-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Archetti e lacrime indicano la qualità del vino.",
+   "a": false,
+   "e": "L'effetto è ininfluente per la qualità e inaffidabile se il calice non è impeccabile. Tutt'al più è la premessa di una presenza alcolica da riscontrare all'assaggio.",
+   "w": "2.4, Quanto vale nella degustazione; Una valutazione secondaria",
+   "u": [
+    "V2.2.4-023",
+    "V2.2.4-024",
+    "V2.2.4-025",
+    "V2.2.4-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché negli spumanti non si rotea il calice per valutare la consistenza?",
+   "o": [
+    "Accentuerebbe la dispersione di anidride carbonica",
+    "Renderebbe il vino troppo viscoso",
+    "Ridurrebbe la trasparenza del vino",
+    "Formerebbe troppi archetti sulla parete"
+   ],
+   "a": 0,
+   "e": "Sarebbe compromessa la corretta percezione organolettica. Al posto della consistenza si descrivono bollicine e catenelle.",
+   "w": "2.5, Il motivo ancora più importante; Che cosa si descrive",
+   "u": [
+    "V2.2.5-005",
+    "V2.2.5-006",
+    "V2.2.5-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In uno spumante, da che cosa inizia la degustazione?",
+   "o": [
+    "Dal colore",
+    "Dalle bollicine",
+    "Dalla consistenza",
+    "Dalla limpidezza"
+   ],
+   "a": 1,
+   "e": "I fenomeni dell'effervescenza sono delicati e fugaci. Limpidezza e colore si descrivono dopo.",
+   "w": "2.5, La sequenza",
+   "u": [
+    "V2.2.5-018",
+    "V2.2.5-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'aspetto dell'effervescenza alla sua scala.",
+   "p": [
+    [
+     "Numero delle catenelle",
+     "Scarse, mediamente numerose, numerose"
+    ],
+    [
+     "Velocità di ascesa",
+     "Rapida, media, lenta"
+    ],
+    [
+     "Grana delle bollicine",
+     "Grossolane, mediamente fini, fini"
+    ],
+    [
+     "Persistenza delle bollicine",
+     "Evanescenti, mediamente persistenti, persistenti"
+    ]
+   ],
+   "e": "Per velocità e persistenza il termine intermedio indica la situazione più frequente. Per la grana indica ciò che è nella norma.",
+   "w": "2.5, Numero delle catenelle; Velocità di ascesa: come si descrive; Grana delle bollicine: come si descrive; Persistenza delle bollicine: come si descrive",
+   "u": [
+    "V2.2.5-023",
+    "V2.2.5-032",
+    "V2.2.5-038",
+    "V2.2.5-051",
+    "V2.2.5-055",
+    "V2.2.5-066",
+    "V2.2.5-068"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In uno spumante le bollicine grossolane sono un carattere positivo.",
+   "a": false,
+   "e": "Sono tipiche delle bevande addizionate di gas. Potrebbero derivare anche da troppa nucleazione, temperatura errata o calice non adatto, mentre le fini sono più facili dopo lunghe maturazioni.",
+   "w": "2.5, Dove la finezza è più facile da trovare; Grana delle bollicine: come si descrive",
+   "u": [
+    "V2.2.5-048",
+    "V2.2.5-052",
+    "V2.2.5-053",
+    "V2.2.5-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto durano le catenelle di bollicine mediamente persistenti?",
+   "o": [
+    "Pochi secondi",
+    "Almeno 10 minuti",
+    "Almeno 20-30 secondi",
+    "Circa un'ora"
+   ],
+   "a": 2,
+   "e": "Una discreta parte delle catenelle resta, anche se più lenta e meno regolare. Nelle evanescenti l'effervescenza cambia dopo pochi secondi.",
+   "w": "2.5, Persistenza delle bollicine: come si descrive",
+   "u": [
+    "V2.2.5-067",
+    "V2.2.5-069",
+    "V2.2.5-070"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Mentre salgono, le bollicine tendono a ingrandirsi.",
+   "a": true,
+   "e": "Vi entrano altre molecole di diossido di carbonio. Restano più fini se la risalita è veloce, se il gas è meno saturo o se ci sono sostanze tensioattive.",
+   "w": "2.5, Grana delle bollicine: come cambia nell'ascesa; Perché alcune restano fini",
+   "u": [
+    "V2.2.5-044",
+    "V2.2.5-045",
+    "V2.2.5-046",
+    "V2.2.5-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando si tralascia la descrizione dell'effervescenza?",
+   "o": [
+    "Negli spumanti con lunghe maturazioni",
+    "Nei frizzanti da uve bianche",
+    "Negli spumanti con bollicine fini",
+    "Negli spumanti e frizzanti scuri, ricchi di pigmenti"
+   ],
+   "a": 3,
+   "e": "Bollicine e catenelle si descrivono solo se la trasparenza del vino è sufficiente per vederle.",
+   "w": "2.5, Quando si descrive",
+   "u": [
+    "V2.2.5-014",
+    "V2.2.5-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'elemento dell'effetto Marangoni alla sua descrizione.",
+   "p": [
+    [
+     "Pellicola",
+     "Velo di vino sulla parete, alimentato per capillarità"
+    ],
+    [
+     "Fascia liquida",
+     "Parte alta del velo, che si compatta verso l'alto"
+    ],
+    [
+     "Lacrime",
+     "Goccioline che scendono per la forza di gravità"
+    ],
+    [
+     "Archetti",
+     "Colature semicircolari incolori sul vetro"
+    ]
+   ],
+   "e": "Tutto comincia con la roteazione, che bagna la parete interna del bevante. Gli archetti sono il disegno lasciato dalle lacrime.",
+   "w": "2.4, Come si formano lacrime e archetti",
+   "u": [
+    "V2.2.4-031",
+    "V2.2.4-032",
+    "V2.2.4-034",
+    "V2.2.4-035",
+    "V2.2.4-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "All'aumentare della viscosità il vino impiega più tempo a fermarsi dopo la roteazione.",
+   "a": false,
+   "e": "È più frenato nel roteare, appare più pesante e si arresta più rapidamente. L'attrito tra le molecole ne limita la mobilità.",
+   "w": "2.4, Che cos'è; Come si comporta un liquido viscoso",
+   "u": [
+    "V2.2.4-002",
+    "V2.2.4-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, quando l'alcol evapora, la tensione superficiale del velo sulla parete aumenta?",
+   "o": [
+    "Perché il velo si scalda",
+    "Perché il velo diventa più acquoso",
+    "Perché il velo perde acqua",
+    "Perché il velo si arricchisce di zuccheri"
+   ],
+   "a": 1,
+   "e": "La tensione superficiale dell'alcol è minore di quella dell'acqua. La differenza tra i due liquidi è all'origine del fenomeno.",
+   "w": "2.4, La causa; Come si formano lacrime e archetti",
+   "u": [
+    "V2.2.4-029",
+    "V2.2.4-030",
+    "V2.2.4-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un'ascesa lenta, con bollicine fini, regolari e continue, di che cosa potrebbe essere indice?",
+   "o": [
+    "Di gas disciolto ancora elevato",
+    "Di impurità sulla parete del bevante",
+    "Di lunga sosta sui lieviti",
+    "Di numerosi punti di nucleazione"
+   ],
+   "a": 2,
+   "e": "È un rilievo molto positivo. Potrebbe indicare anche ricchezza strutturale o lungo affinamento in bottiglia. Le altre situazioni accompagnano l'ascesa rapida.",
+   "w": "2.5, Velocità di ascesa: come si descrive",
+   "u": [
+    "V2.2.5-034",
+    "V2.2.5-035",
+    "V2.2.5-039",
+    "V2.2.5-041",
+    "V2.2.5-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'effervescenza va valutata nell'esuberanza iniziale, appena servito il vino.",
+   "a": false,
+   "e": "Si aspetta che il vino si stabilizzi nel calice, senza attendere troppo a lungo.",
+   "w": "2.5, Il momento giusto",
+   "u": [
+    "V2.2.5-016",
+    "V2.2.5-017"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali catenelle si considerano per valutarne il numero?",
+   "o": [
+    "Quelle continue, che nascono da un punto preciso",
+    "Quelle che toccano la superficie per prime",
+    "Quelle formate da bollicine isolate",
+    "Quelle visibili soltanto subito dopo il servizio"
+   ],
+   "a": 0,
+   "e": "Le singole bollicine che si liberano in modo autonomo non contano. Con due o tre punti di nucleazione al massimo le catenelle si dicono scarse.",
+   "w": "2.5, Numero delle catenelle",
+   "u": [
+    "V2.2.5-022",
+    "V2.2.5-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Poco dopo il servizio le bollicine di una catenella si distanziano tra loro. Come si interpreta?",
+   "o": [
+    "Come effetto di un calice non pulito",
+    "Come segno di un'errata temperatura",
+    "Come prova di bollicine evanescenti",
+    "Come un andamento normale"
+   ],
+   "a": 3,
+   "e": "Con la perdita di gas la spinta iniziale rallenta. Una certa perdita di regolarità si rileva nella maggior parte delle degustazioni.",
+   "w": "2.5, Che cosa è normale",
+   "u": [
+    "V2.2.5-060",
+    "V2.2.5-062",
+    "V2.2.5-063"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In alcuni spumanti le bollicine si sviluppano con regolarità anche dopo una decina di minuti dalla mescita.",
+   "a": true,
+   "e": "Dipende da un insieme di fattori. L'esperienza permette di distinguere questa particolare continuità dalle situazioni solite.",
+   "w": "2.5, Il ruolo dell'esperienza",
+   "u": [
+    "V2.2.5-064",
+    "V2.2.5-065"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,446 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Composizione del vino, alterazioni e difetti",
+ "riga": "Il Sommelier, vol. 1 - Cap. 4 Il vino - Parte 6 di 6 - Lezione L04 Enologia 2",
+ "argomenti": [
+  {
+   "ref": "4.15",
+   "titolo": "La composizione del vino e la degustazione",
+   "pagine": "pp. 134-138",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vino è una soluzione idroalcolica con più di 600 componenti disciolti; l'acqua è il 75-85%, l'alcol etilico il 4,5-20%. Gli aromi primari vengono direttamente dall'uva, i secondari dalle fasi di lavorazione, i terziari dal periodo di affinamento o anche da scelte enologiche. In un buon vino morbidezza e rotondità sono in equilibrio con durezza, freschezza e austerità, sempre in rapporto alla categoria di vino. L'acido tartarico è il primo per quantità, il malico il secondo; la malolattica è fondamentale per i rossi e quasi sempre evitata per bianchi e rosati. Acidità, espressa in acido tartarico: rossi 4-7 g/l, bianchi 5-7 g/l, basi spumanti 7-8 g/l; pH 3,1-3,4 nei vini giovani e 3,4-3,7 nei maturi. L'anidride carbonica, quando si libera, esalta le sostanze profumate, attenua morbidezza, dolcezza e pseudocalore, accentua acidità, tannicità e sapidità."
+  },
+  {
+   "ref": "4.16",
+   "titolo": "Alterazioni, difetti e malattie",
+   "pagine": "pp. 139-140",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "4. Il vino",
+   "link": "",
+   "priorita": "da sapere a memoria nomi, cause ed effetti delle tabelle; da capire la differenza tra alterazione, difetto e malattia.",
+   "ricordare": "Le alterazioni, o casse, cambiano colore e limpidezza e sono associate per lo più all'eccesso di qualche metallo; le malattie sono dovute a batteri acetici e lattici, oltre che a qualche lievito; altri difetti possono essere legati a fattori esterni al vino. Eccesso di ferro nella casse fosfatica e nella ferrica, eccesso di rame nella rameosa, ossigeno ed enzimi ossidativi nella ossidasica, composti tra proteine e tannini nella proteica. La fioretta è data da lieviti, spunto e acescenza da batteri acetici (aerobi); filante, spunto lattico, girato e amarore da batteri lattici (anaerobi). Le malattie si riscontrano più facilmente nei vini più leggeri e deboli, poveri di acidi e di alcol etilico. I Brettanomyces, tipici dei rossi maturati in legno, danno sentori di stalla, animale e sudore di cavallo."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Il vino è una soluzione idroalcolica con più di 600 componenti disciolti.",
+   "a": true,
+   "e": "I componenti arrivano dalle uve, nascono dai processi fermentativi oppure si formano nella maturazione e nell'affinamento in bottiglia.",
+   "w": "4.15, Che cos'è il vino; Da dove vengono i componenti",
+   "u": [
+    "V1.4.15-001",
+    "V1.4.15-002",
+    "V1.4.15-004",
+    "V1.4.15-005",
+    "V1.4.15-006",
+    "V1.4.15-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come influisce il pH sul colore di un vino rosso?",
+   "o": [
+    "Più il pH è alto, più il rosso è acceso",
+    "Più il vino è acido, più il rosso è acceso",
+    "Il pH cambia solo il colore dei vini bianchi",
+    "Un pH basso porta subito al granato"
+   ],
+   "a": 1,
+   "e": "Il pH stabilisce in che modo i pigmenti estratti coloreranno il vino. Con l'invecchiamento il colore tende invece a diminuire e ad andare verso granato e aranciato.",
+   "w": "4.15, Il ruolo del pH; Il colore che invecchia",
+   "u": [
+    "V1.4.15-010",
+    "V1.4.15-011",
+    "V1.4.15-012"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la famiglia di aromi alla sua origine.",
+   "p": [
+    [
+     "Primari",
+     "Dall'uva, come i terpeni di moscati e malvasie"
+    ],
+    [
+     "Secondari",
+     "Dalle fasi di lavorazione, come nei rossi giovani"
+    ],
+    [
+     "Terziari",
+     "Dal periodo di affinamento o da maturazioni ossidative"
+    ]
+   ],
+   "e": "Nei secondari rientrano anche le note balsamiche, speziate ed empireumatiche della maturazione in legno. I terziari sono legati soprattutto a una lunga permanenza in ambiente ossido-riduttivo.",
+   "w": "4.15, Il profumo",
+   "u": [
+    "V1.4.15-018",
+    "V1.4.15-019",
+    "V1.4.15-020",
+    "V1.4.15-022",
+    "V1.4.15-023",
+    "V1.4.15-024",
+    "V1.4.15-025",
+    "V1.4.15-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini da uve botritizzate la glicerina può essere più abbondante.",
+   "a": true,
+   "e": "Si forma durante la fermentazione e dà morbidezza. Nei vini muffati è 15-18 g/l, negli altri bianchi e rossi 5-12 g/l.",
+   "w": "4.15, La glicerina; La composizione in tabella",
+   "u": [
+    "V1.4.15-036",
+    "V1.4.15-037",
+    "V1.4.15-038",
+    "V1.4.15-098",
+    "V1.4.15-099",
+    "V1.4.15-100"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la sapidità è importante soprattutto nei vini bianchi?",
+   "o": [
+    "Perché i bianchi hanno più alcol",
+    "Perché nei bianchi manca del tutto l'acido tartarico",
+    "Perché nei bianchi la componente tannica è trascurabile",
+    "Perché i bianchi svolgono quasi sempre la malolattica"
+   ],
+   "a": 2,
+   "e": "La sapidità, dovuta soprattutto agli anioni degli acidi, conta per l'equilibrio del vino. Come l'acidità stimola la salivazione, e insieme allungano il sorso.",
+   "w": "4.15, La sapidità; Sapidità e acidità insieme",
+   "u": [
+    "V1.4.15-063",
+    "V1.4.15-064",
+    "V1.4.15-065",
+    "V1.4.15-066",
+    "V1.4.15-067",
+    "V1.4.15-068"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'anidride carbonica che si libera dal vino ne attenua l'acidità.",
+   "a": false,
+   "e": "La accentua, insieme a tannicità e sapidità. Attenua invece morbidezza, dolcezza e pseudocalore, ed esalta le sostanze profumate.",
+   "w": "4.15, Gli effetti dell'anidride carbonica",
+   "u": [
+    "V1.4.15-074",
+    "V1.4.15-075",
+    "V1.4.15-076"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Oltre quale quantità di acido acetico il vino è aspro e sgradevole?",
+   "o": [
+    "0,1 g/l",
+    "0,5 g/l",
+    "1 g/l",
+    "2,5 g/l"
+   ],
+   "a": 1,
+   "e": "In genere ce ne sono 0,1-0,4 g/l. Quantità alte rendono il vino brusco in bocca e pungente al naso.",
+   "w": "4.15, La composizione in tabella; L'acido citrico e l'acido acetico",
+   "u": [
+    "V1.4.15-055",
+    "V1.4.15-119",
+    "V1.4.15-120",
+    "V1.4.15-121"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vini bianchi hanno un estratto secco che può arrivare a valori più alti dei rossi.",
+   "a": false,
+   "e": "Nei bianchi è 12-18 g/l, nei rossi 14-28 g/l. L'estratto secco comprende le sostanze non volatili, dedotti gli zuccheri.",
+   "w": "4.15, La composizione in tabella",
+   "u": [
+    "V1.4.15-130",
+    "V1.4.15-131",
+    "V1.4.15-132"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il componente al suo effetto nel vino.",
+   "p": [
+    [
+     "Alcol etilico",
+     "Pseudocalore e morbidezza"
+    ],
+    [
+     "Tannini",
+     "Astringenza e, in alcuni casi, amaro"
+    ],
+    [
+     "Molto acido acetico",
+     "Vino brusco in bocca e pungente al naso"
+    ],
+    [
+     "Ceneri",
+     "Consistenza, sapidità e struttura"
+    ]
+   ],
+   "e": "In un buon vino c'è equilibrio tra sensazioni di morbidezza e di durezza. Va giudicato sempre in rapporto alla categoria di vino.",
+   "w": "4.15, L'alcol etilico; I tannini; L'acido citrico e l'acido acetico; La composizione in tabella; Il sapore",
+   "u": [
+    "V1.4.15-029",
+    "V1.4.15-030",
+    "V1.4.15-033",
+    "V1.4.15-035",
+    "V1.4.15-055",
+    "V1.4.15-058",
+    "V1.4.15-094",
+    "V1.4.15-127"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa sono provocate le malattie del vino?",
+   "o": [
+    "Da batteri acetici e lattici e da qualche lievito",
+    "Da un eccesso di metalli come il ferro, lo zinco e il rame",
+    "Da errori nella scelta del tappo e delle botti",
+    "Da composti tra proteine e tannini"
+   ],
+   "a": 0,
+   "e": "Colpiscono più facilmente i vini leggeri e deboli, con pochi acidi e poco alcol, più indifesi contro lo sviluppo microbico. Possono cambiare soprattutto il gusto, ma anche profumi, limpidezza e colore.",
+   "w": "4.16, Le malattie",
+   "u": [
+    "V1.4.16-007",
+    "V1.4.16-008",
+    "V1.4.16-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I Brettanomyces danno sentori di stalla e sudore di cavallo.",
+   "a": true,
+   "e": "Le alterazioni che provocano sono tipiche dei rossi maturati in legno. Sono tornati a farsi sentire per i dosaggi ridotti di solforosa e le acidità sempre più basse.",
+   "w": "4.16, I Brettanomyces",
+   "u": [
+    "V1.4.16-010",
+    "V1.4.16-011",
+    "V1.4.16-012",
+    "V1.4.16-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la malattia del vino al suo segno caratteristico.",
+   "p": [
+    [
+     "Fioretta",
+     "Velo biancastro superficiale"
+    ],
+    [
+     "Spunto e acescenza",
+     "Odore pungente di aceto"
+    ],
+    [
+     "Filante",
+     "Aspetto simile all'olio"
+    ],
+    [
+     "Amarore",
+     "Sapore amaro nei rossi vecchi"
+    ]
+   ],
+   "e": "La fioretta è causata da lieviti, lo spunto da batteri acetici, filante e amarore da batteri lattici.",
+   "w": "4.16, Le malattie una per una",
+   "u": [
+    "V1.4.16-055",
+    "V1.4.16-057",
+    "V1.4.16-058",
+    "V1.4.16-060",
+    "V1.4.16-061",
+    "V1.4.16-063",
+    "V1.4.16-070",
+    "V1.4.16-071",
+    "V1.4.16-072"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I batteri che causano lo spunto e l'acescenza sono anaerobi.",
+   "a": false,
+   "e": "Sono batteri acetici, aerobi. Anaerobi sono i batteri lattici, responsabili di filante, spunto lattico, girato e amarore.",
+   "w": "4.16, Le malattie una per una",
+   "u": [
+    "V1.4.16-058",
+    "V1.4.16-061",
+    "V1.4.16-064",
+    "V1.4.16-067",
+    "V1.4.16-070"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa provoca l'odore e sapore di svanito, o mal della bottiglia?",
+   "o": [
+    "Un eccesso di anidride solforosa",
+    "Botti vecchie con sviluppo di muffe",
+    "Travasi con eccessivo arieggiamento",
+    "Un eccesso di ferro, zinco e rame"
+   ],
+   "a": 2,
+   "e": "Colpisce bianchi e rossi deboli: gli odori sono sgradevoli e il sapore amarognolo, piatto e molle.",
+   "w": "4.16, I difetti uno per uno",
+   "u": [
+    "V1.4.16-049",
+    "V1.4.16-050",
+    "V1.4.16-051"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale alterazione nasce da un eccesso di rame?",
+   "o": [
+    "Casse ossidasica",
+    "Casse proteica",
+    "Casse ferrica",
+    "Casse rameosa"
+   ],
+   "a": 3,
+   "e": "Colpisce i bianchi con torbidità e precipitato. Le casse sono associate per lo più all'eccesso di un metallo: il ferro causa la ferrica e la fosfatica, mentre la ossidasica viene da ossigeno ed enzimi ossidativi.",
+   "w": "4.16, Le alterazioni una per una; Le alterazioni",
+   "u": [
+    "V1.4.16-006",
+    "V1.4.16-016",
+    "V1.4.16-019",
+    "V1.4.16-022",
+    "V1.4.16-028",
+    "V1.4.16-029",
+    "V1.4.16-030"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il componente del vino alla sua quantità.",
+   "p": [
+    [
+     "Acqua",
+     "75-85%"
+    ],
+    [
+     "Alcol etilico",
+     "4,5-20%"
+    ],
+    [
+     "Zuccheri",
+     "0-180 g/l"
+    ],
+    [
+     "Polifenoli",
+     "0,4-4 g/l"
+    ]
+   ],
+   "e": "L'acqua fa da solvente. Gli zuccheri danno dolcezza e morbidezza, i polifenoli struttura, astringenza e colore.",
+   "w": "4.15, La composizione in tabella",
+   "u": [
+    "V1.4.15-077",
+    "V1.4.15-078",
+    "V1.4.15-079",
+    "V1.4.15-082",
+    "V1.4.15-088",
+    "V1.4.15-092",
+    "V1.4.15-093"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pH dei vini maturi è più alto di quello dei vini giovani.",
+   "a": true,
+   "e": "Va da 3,4 a 3,7, contro 3,1-3,4 nei giovani. L'acidità, espressa in acido tartarico, è 7-8 g/l nelle basi spumanti, raccolte per prime, 5-7 g/l nei bianchi e 4-7 g/l nei rossi.",
+   "w": "4.15, La composizione in tabella; L'acidità secondo il tipo di vino",
+   "u": [
+    "V1.4.15-044",
+    "V1.4.15-107",
+    "V1.4.15-108",
+    "V1.4.15-109",
+    "V1.4.15-110",
+    "V1.4.15-111"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché in inverno l'acido tartarico del vino diminuisce?",
+   "o": [
+    "I batteri lattici lo trasformano in acido lattico",
+    "Si lega a calcio e potassio e precipita",
+    "Evapora attraverso i pori del legno",
+    "Si ossida e diventa acido acetico"
+   ],
+   "a": 1,
+   "e": "A formare i sali sono le basse temperature. Il tartarico è l'acido predominante per quantità e si trova già nell'uva, come malico e citrico.",
+   "w": "4.15, L'acido tartarico",
+   "u": [
+    "V1.4.15-046",
+    "V1.4.15-047",
+    "V1.4.15-048"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il difetto alla sua causa.",
+   "p": [
+    [
+     "Composti solforati",
+     "Eccesso di anidride solforosa, travasi non effettuati"
+    ],
+    [
+     "Odore di metallo",
+     "Uso di attrezzature vecchie"
+    ],
+    [
+     "Odore di feccia",
+     "Lungo contatto con le fecce nelle botti"
+    ],
+    [
+     "Odore di maderizzato",
+     "Ossidazioni in vini deboli, soprattutto bianchi"
+    ]
+   ],
+   "e": "I composti solforati ricordano aglio e uova marce, le attrezzature vecchie lasciano troppo ferro, zinco e rame. Altri difetti, come il sentore di tappo, possono dipendere da errori o inconvenienti nelle fasi produttive.",
+   "w": "4.16, I difetti uno per uno; Gli altri difetti",
+   "u": [
+    "V1.4.16-014",
+    "V1.4.16-015",
+    "V1.4.16-034",
+    "V1.4.16-036",
+    "V1.4.16-037",
+    "V1.4.16-046",
+    "V1.4.16-052",
+    "V1.4.16-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanta anidride carbonica contengono i vini frizzanti?",
+   "o": [
+    "2,5-3 g/kg",
+    "0,1-0,5 g/kg",
+    "8-12 g/kg",
+    "15-18 g/kg"
+   ],
+   "a": 0,
+   "e": "Corrispondono a 1-2,5 atm: nei vini fermi è 0,1-0,5 g/kg, negli spumanti 8-12 g/kg, oltre 3 atm. Si avverte come un leggero pizzicore, più o meno intenso secondo la quantità.",
+   "w": "4.15, La composizione in tabella; La frizzantezza",
+   "u": [
+    "V1.4.15-070",
+    "V1.4.15-071",
+    "V1.4.15-134",
+    "V1.4.15-135",
+    "V1.4.15-136"
+   ]
+  }
+ ]
+}

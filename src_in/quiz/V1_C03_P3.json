@@ -1,0 +1,405 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "La polpa e le varietà tolleranti",
+ "riga": "Il Sommelier, vol. 1 - Cap. 3 L'uva - Parte 3 di 3 - Lezione L03 Enologia 1",
+ "argomenti": [
+  {
+   "ref": "3.2.3",
+   "titolo": "La polpa",
+   "pagine": "pp. 72-76",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da sapere a memoria zuccheri, formula dell'alcol, tre acidi e tre zone della polpa.",
+   "ricordare": "La polpa è la parte più abbondante dell'acino, fino al 75-85% del peso. Gli zuccheri, soprattutto glucosio e fruttosio, sono in genere tra il 15 e il 30%: nelle uve poco mature prevale il glucosio, in quelle mature le percentuali si equivalgono, in sovramaturazione il fruttosio tende a prevalere di poco. Formula dell'alcol: % in peso degli zuccheri nel mosto x 0,6 = % in volume di alcol etilico nel vino, sempre che lo zucchero sia trasformato in maniera completa (22,5 x 0,6 = 13,5). Acidi: il tartarico è il più abbondante; il malico è in genere in quantità minore e viene consumato in fretta sopra i 30 °C; il citrico è presente in piccola quantità, ma è più stabile. Zone della polpa: a contatto con la buccia in genere più tannini e un po' meno zuccheri e acidi; nella parte intermedia molti zuccheri e pochi tannini; all'interno più acidi e meno zuccheri, con i tannini che tornano a crescere nella zona a contatto con i semi."
+  },
+  {
+   "ref": "3.3",
+   "titolo": "Le varietà tolleranti verso le malattie",
+   "pagine": "pp. 77-79",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "3. L'uva",
+   "link": "",
+   "priorita": "da capire; da sapere a memoria PIWI e il regolamento che le apre alle DOP.",
+   "ricordare": "La Vitis vinifera resiste ai patogeni presenti in Europa e in Medio Oriente, ma non a quelli di altri continenti, come gli agenti di peronospora e oidio, arrivati dal Nord America nella seconda metà dell'Ottocento. Gli incroci di questi decenni hanno dato varietà resistenti con più del 90% di patrimonio genetico della vite europea. La loro non è una totale immunità, ma una tolleranza: superano gli attacchi dei patogeni senza compromettere la propria vitalità, e così si riduce in modo significativo l'apporto di antiparassitari. PIWI sta per Pilzwiderstandsfähige Rebsorten, RESDUR per Résistances Durables. La modifica del reg. UE n. 2117 del 2021, pubblicata il 6 dicembre 2021, ne ha autorizzato l'uso nei vini a DOP, dopo l'ammissione in coltivazione nelle varie regioni italiane e l'inserimento nei disciplinari di produzione."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Nella polpa dell'uva glucosio e fruttosio sono uniti a formare il saccarosio.",
+   "a": false,
+   "e": "Sono sempre due zuccheri separati. Sono gli zuccheri più abbondanti della polpa e la loro percentuale è in genere compresa tra il 15 e il 30%.",
+   "w": "3.2.3.1, Il rapporto tra i due zuccheri; Glucosio e fruttosio",
+   "u": [
+    "V1.3.2.3.1-002",
+    "V1.3.2.3.1-003",
+    "V1.3.2.3.1-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il valore in alcol riportato in etichetta è l'alcol svolto, o effettivo.",
+   "a": true,
+   "e": "È l'alcol etilico che si è formato mentre i lieviti compivano la fermentazione degli zuccheri. Il titolo potenziale è invece una stima ricavata dagli zuccheri del mosto.",
+   "w": "3.2.3.1, L'alcol in etichetta; Dallo zucchero all'alcol",
+   "u": [
+    "V1.3.2.3.1-017",
+    "V1.3.2.3.1-022",
+    "V1.3.2.3.1-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un mosto fiore delicato e dolce si ottiene solo se la pigiatura è soffice.",
+   "a": true,
+   "e": "Con una pigiatura più spinta il mosto diventa meno dolce, più acido e tannico. Dipende da come zuccheri, acidi e tannini si distribuiscono nella polpa.",
+   "w": "3.2.3.2, Che cosa cambia con la pigiatura",
+   "u": [
+    "V1.3.2.3.2-026",
+    "V1.3.2.3.2-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando il calcio è abbondante sotto forma di carbonato, il terreno ha in genere un pH basso.",
+   "a": false,
+   "e": "Il pH è in genere elevato (7-8), e questo inibisce mobilità e assorbimento di molti ioni metallici. Gli stessi ioni si muovono più liberamente nei terreni acidi o sub-acidi, come quelli derivati da porfidi e graniti.",
+   "w": "3.2.3.3, Il pH del terreno",
+   "u": [
+    "V1.3.2.3.3-016",
+    "V1.3.2.3.3-017",
+    "V1.3.2.3.3-018",
+    "V1.3.2.3.3-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli agenti di peronospora e oidio arrivarono dal Nord America nella seconda metà dell'Ottocento.",
+   "a": true,
+   "e": "La Vitis vinifera non aveva resistenza contro di loro, e ai viticoltori non restò che cercare mezzi di lotta naturali o di sintesi chimica. Ancora oggi sono le malattie della vite più importanti.",
+   "w": "3.3, Peronospora e oidio",
+   "u": [
+    "V1.3.3-006",
+    "V1.3.3-007",
+    "V1.3.3-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le varietà resistenti sono del tutto immuni dalle malattie.",
+   "a": false,
+   "e": "Si parla di tolleranza: la pianta supera gli attacchi dei patogeni senza compromettere la propria vitalità. Nel vigneto si può così ridurre in modo significativo l'apporto di antiparassitari.",
+   "w": "3.3, Resistenza non vuol dire immunità",
+   "u": [
+    "V1.3.3-022",
+    "V1.3.3-023",
+    "V1.3.3-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanta parte del peso dell'acino può rappresentare la polpa?",
+   "o": [
+    "Circa il 5%",
+    "Fino al 75-85%",
+    "Il 10-15%",
+    "Oltre il 95%"
+   ],
+   "a": 1,
+   "e": "La polpa è la parte più abbondante dell'acino. Può essere molle o carnosa, succosa o croccante.",
+   "w": "3.2.3, Quanto pesa e com'è",
+   "u": [
+    "V1.3.2.3-001",
+    "V1.3.2.3-002",
+    "V1.3.2.3-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono gli zuccheri infermentescibili della polpa citati dal libro?",
+   "o": [
+    "Glucosio e fruttosio",
+    "Saccarosio e glucosio",
+    "Fruttosio e xilosio",
+    "Xilosio e arabinosio"
+   ],
+   "a": 3,
+   "e": "Sono presenti in quantità piuttosto basse, a differenza di glucosio e fruttosio, gli zuccheri più abbondanti.",
+   "w": "3.2.3.1, Gli zuccheri infermentescibili; Glucosio e fruttosio",
+   "u": [
+    "V1.3.2.3.1-002",
+    "V1.3.2.3.1-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto alcol etilico si ricava, circa, da 1 g di zucchero trasformato in maniera completa?",
+   "o": [
+    "0,6 ml",
+    "0,3 ml",
+    "1 ml",
+    "1,6 ml"
+   ],
+   "a": 0,
+   "e": "Per questo la formula classica moltiplica per 0,6 la percentuale in peso degli zuccheri del mosto: 22,5 x 0,6 = 13,5, cioè la percentuale in volume di alcol etilico nel vino.",
+   "w": "3.2.3.1, Dallo zucchero all'alcol; La formula",
+   "u": [
+    "V1.3.2.3.1-018",
+    "V1.3.2.3.1-019",
+    "V1.3.2.3.1-020",
+    "V1.3.2.3.1-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa può succedere se nel mosto c'è carenza di sostanze azotate?",
+   "o": [
+    "Il vino diventa più sapido",
+    "Si formano più tannini",
+    "La fermentazione rallenta o si blocca",
+    "L'acido malico si consuma più in fretta"
+   ],
+   "a": 2,
+   "e": "Le sostanze azotate, cioè amminoacidi e proteine, sono per i lieviti una fonte importante di azoto.",
+   "w": "3.2.3.3, Le sostanze azotate; Gli altri elementi",
+   "u": [
+    "V1.3.2.3.3-002",
+    "V1.3.2.3.3-003",
+    "V1.3.2.3.3-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale caratteristica del vino determinano i minerali, formando sali con gli acidi organici?",
+   "o": [
+    "La dolcezza",
+    "L'astringenza",
+    "Il profumo",
+    "La sapidità"
+   ],
+   "a": 3,
+   "e": "I minerali costituiscono le ceneri del mosto ed entrano poi nell'estratto secco, importante per la struttura del vino. In situazioni negative, come un eccesso di rame, possono influenzarne la limpidezza.",
+   "w": "3.2.3.3, Che cosa danno al vino; I minerali e le ceneri",
+   "u": [
+    "V1.3.2.3.3-005",
+    "V1.3.2.3.3-006",
+    "V1.3.2.3.3-007",
+    "V1.3.2.3.3-020",
+    "V1.3.2.3.3-021"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "La modifica di quale regolamento ha autorizzato l'uso delle varietà resistenti nei vini a DOP?",
+   "o": [
+    "Reg. UE n. 1308 del 2013",
+    "Reg. CE n. 479 del 2008",
+    "Reg. UE n. 2117 del 2021",
+    "Reg. UE n. 33 del 2019"
+   ],
+   "a": 2,
+   "e": "È stata pubblicata il 6 dicembre 2021. Prima erano ammesse solo per vini da tavola e IGP. Per le DOP servono l'ammissione in coltivazione nelle regioni e l'inserimento nei disciplinari.",
+   "w": "3.3, Dai vini da tavola alle DOP",
+   "u": [
+    "V1.3.3-028",
+    "V1.3.3-029",
+    "V1.3.3-030",
+    "V1.3.3-033"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni acido alla sua caratteristica.",
+   "p": [
+    [
+     "Tartarico",
+     "Il più abbondante, si degrada con maggior lentezza"
+    ],
+    [
+     "Malico",
+     "Consumato in fretta sopra i 30 °C"
+    ],
+    [
+     "Citrico",
+     "Poco abbondante, ma più stabile"
+    ],
+    [
+     "Lattico",
+     "Nasce dal malico con la malolattica"
+    ]
+   ],
+   "e": "Tartarico e malico sono i più importanti, il citrico si aggiunge in piccola quantità ed è meno sensibile alle variazioni di temperatura. Il lattico è più morbido e meno aggressivo del malico.",
+   "w": "3.2.3.2, Quali sono; L'acido tartarico; L'acido malico; La fermentazione malolattica; L'acido citrico",
+   "u": [
+    "V1.3.2.3.2-003",
+    "V1.3.2.3.2-004",
+    "V1.3.2.3.2-005",
+    "V1.3.2.3.2-009",
+    "V1.3.2.3.2-011",
+    "V1.3.2.3.2-012",
+    "V1.3.2.3.2-014",
+    "V1.3.2.3.2-015"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni zona della polpa alla sua composizione.",
+   "p": [
+    [
+     "A contatto con la buccia",
+     "In genere più tannini, un po' meno zuccheri e acidi"
+    ],
+    [
+     "Intermedia",
+     "Ricca di zuccheri, povera di tannini"
+    ],
+    [
+     "Interna",
+     "Più acidi e meno zuccheri"
+    ]
+   ],
+   "e": "La distribuzione non è omogenea e cambia molto anche secondo la varietà. Nella zona a contatto con i semi i tannini tornano a crescere.",
+   "w": "3.2.3.2, Le zone della polpa",
+   "u": [
+    "V1.3.2.3.2-020",
+    "V1.3.2.3.2-021",
+    "V1.3.2.3.2-022",
+    "V1.3.2.3.2-023",
+    "V1.3.2.3.2-024",
+    "V1.3.2.3.2-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni termine al suo significato.",
+   "p": [
+    [
+     "PIWI",
+     "Pilzwiderstandsfähige Rebsorten"
+    ],
+    [
+     "RESDUR",
+     "Résistances Durables"
+    ],
+    [
+     "Furaneolo",
+     "Sostanza responsabile dell'aroma di fragola"
+    ],
+    [
+     "Registro Nazionale delle Varietà",
+     "Vi è iscritta una quarantina di varietà resistenti"
+    ]
+   ],
+   "e": "PIWI e RESDUR indicano le varietà resistenti. Al furaneolo si lega l'aroma foxy dei vecchi ibridi, che derivava dalla Vitis labrusca.",
+   "w": "3.3, PIWI e RESDUR; Dove la scelta è più ampia; Il furaneolo; Approfondimento: l'aroma di fragola dei PIWI",
+   "u": [
+    "V1.3.3-027",
+    "V1.3.3-031",
+    "V1.3.3-032",
+    "V1.3.3-034",
+    "V1.3.3-036",
+    "V1.3.3-038"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo stato dell'uva al rapporto tra i suoi zuccheri.",
+   "p": [
+    [
+     "Poco matura",
+     "Prevale il glucosio"
+    ],
+    [
+     "Matura",
+     "Le due percentuali si equivalgono"
+    ],
+    [
+     "In sovramaturazione",
+     "Tende a prevalere, di poco, il fruttosio"
+    ]
+   ],
+   "e": "In sovramaturazione le trasformazioni dentro l'acino avvengono soprattutto a carico del glucosio, e per questo il fruttosio tende a trovarsi in percentuale maggiore.",
+   "w": "3.2.3.1, Il rapporto tra i due zuccheri",
+   "u": [
+    "V1.3.2.3.1-005",
+    "V1.3.2.3.1-006",
+    "V1.3.2.3.1-008",
+    "V1.3.2.3.1-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché anche un'estate troppo calda è dannosa per la quantità di zucchero dell'uva?",
+   "o": [
+    "Sopra i 35 °C la vite riduce molto la propria attività fisiologica",
+    "Sopra i 30 °C la vite trasforma il glucosio in acido malico",
+    "Il cielo coperto riduce la luce disponibile per le foglie",
+    "Il caldo unisce glucosio e fruttosio in saccarosio"
+   ],
+   "a": 0,
+   "e": "La quantità di zucchero, a cui è legata la dolcezza dell'uva, dipende dall'andamento stagionale: il bel tempo favorisce la fotosintesi, processo base per produrre il glucosio, le piogge la riducono e gli eccessi termici sono altrettanto dannosi.",
+   "w": "3.2.3.1, Come influisce la stagione; La dolcezza dell'uva",
+   "u": [
+    "V1.3.2.3.1-011",
+    "V1.3.2.3.1-012",
+    "V1.3.2.3.1-013",
+    "V1.3.2.3.1-014",
+    "V1.3.2.3.1-015",
+    "V1.3.2.3.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i genotipi resistenti si reincrociano con varietà di vite europea?",
+   "o": [
+    "Per aumentare la quantità di furaneolo nell'uva",
+    "Per ridurre il genoma delle specie americane e i difetti organolettici dei vini",
+    "Per rendere le piante immuni da ogni malattia",
+    "Per eliminare del tutto il patrimonio genetico della Vitis vinifera"
+   ],
+   "a": 1,
+   "e": "Si sono così ottenuti genotipi con più del 90% di patrimonio genetico della vite europea. Le nuove varietà sono state ammesse alla coltivazione e iscritte nei cataloghi nazionali.",
+   "w": "3.3, I reincroci; Il risultato",
+   "u": [
+    "V1.3.3-016",
+    "V1.3.3-017",
+    "V1.3.3-019",
+    "V1.3.3-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I programmi d'ibridazione continuarono in Germania, soprattutto a Friburgo, e nell'Europa dell'Est, mentre in Italia si fermarono.",
+   "a": true,
+   "e": "Oggi Germania, Ungheria e Austria hanno in Europa il più vasto assortimento di varietà resistenti. Anche in Italia i programmi di miglioramento genetico sono stati ripresi.",
+   "w": "3.3, Chi si fermò e chi continuò; Dove la scelta è più ampia",
+   "u": [
+    "V1.3.3-014",
+    "V1.3.3-015",
+    "V1.3.3-025",
+    "V1.3.3-026"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Gli elementi minerali arrivano dal terreno. Quali possono derivare anche dai trattamenti antiparassitari?",
+   "o": [
+    "Il potassio e, in parte, il calcio",
+    "Il ferro e, in parte, il magnesio",
+    "Il rame e, in parte, lo zinco",
+    "I fosfati e, in parte, i cloruri"
+   ],
+   "a": 2,
+   "e": "La presenza degli altri minerali nella pianta dipende da composizione chimica e pH del suolo, argilla e sostanza organica, oltre che dalle interazioni tra le diverse componenti.",
+   "w": "3.2.3.3, Da dove vengono i minerali; Da che cosa dipende la loro presenza nella pianta",
+   "u": [
+    "V1.3.2.3.3-008",
+    "V1.3.2.3.3-009",
+    "V1.3.2.3.3-010",
+    "V1.3.2.3.3-012"
+   ]
+  }
+ ]
+}

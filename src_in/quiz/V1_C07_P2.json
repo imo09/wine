@@ -1,0 +1,469 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Enografia regionale - il Nord",
+ "riga": "Il Sommelier, vol. 1 - Cap. 7 Il vino italiano - Parte 2 di 4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "7.3",
+   "titolo": "Enografia regionale italiana",
+   "pagine": "pp. 219-237",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni principali e DOCG di ogni regione; da capire il legame tra ambiente e vitigni; fuori programma ma utile produzioni ed elenco delle DOC.",
+   "ricordare": ""
+  },
+  {
+   "ref": "7.3.1",
+   "titolo": "Valle d'Aosta",
+   "pagine": "p. 219",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La Valle d'Aosta ha un'unica DOC e i vitigni a bacca nera occupano circa il 75% dell'area vitata; il prié blanc cresce in alcuni dei vigneti italiani più alti (fino a 1200 m) e dà il Blanc de Morgex et de La Salle."
+  },
+  {
+   "ref": "7.3.2",
+   "titolo": "Piemonte",
+   "pagine": "pp. 219-221",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Piemonte la barbera copre un terzo della superficie regionale coltivata a vite; il nebbiolo, il vitigno più noto, è la base delle DOCG Barolo, Barbaresco, Roero, Terre Alfieri, Gattinara e Ghemme; dal moscato bianco vengono Asti e Canelli."
+  },
+  {
+   "ref": "7.3.3",
+   "titolo": "Lombardia",
+   "pagine": "p. 221",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Lombardia contano gli spumanti DOCG Franciacorta e Oltrepò Pavese Metodo Classico e, in Valtellina, il nebbiolo detto chiavennasca, soprattutto con le DOCG Valtellina Superiore e Sforzato di Valtellina."
+  },
+  {
+   "ref": "7.3.4",
+   "titolo": "Trentino-Alto Adige",
+   "pagine": "pp. 221-223",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Trentino-Alto Adige ha 9 DOC: una, Alto Adige, in provincia di Bolzano e 8 in provincia di Trento; la DOC Trento è dedicata agli spumanti metodo classico, soprattutto da chardonnay, pinot nero e pinot meunier."
+  },
+  {
+   "ref": "7.3.5",
+   "titolo": "Veneto",
+   "pagine": "pp. 223-224",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Veneto ha 14 DOCG e 29 DOC: il glera è la base del Prosecco; corvina, rondinella e altre uve locali in parte appassite danno Amarone e Recioto della Valpolicella."
+  },
+  {
+   "ref": "7.3.6",
+   "titolo": "Friuli-Venezia Giulia",
+   "pagine": "p. 224",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il Friuli-Venezia Giulia si distingue per l'assoluto valore qualitativo, che riguarda soprattutto i bianchi; le sue DOCG sono Ramandolo, Colli Orientali del Friuli Picolit, Lison (in parte anche in Veneto) e Rosazzo."
+  },
+  {
+   "ref": "7.3.7",
+   "titolo": "Liguria",
+   "pagine": "pp. 224-225",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "7. Il vino italiano",
+   "link": "",
+   "priorita": "",
+   "ricordare": "In Liguria il bianco più coltivato è il vermentino, di cui il pigato è la popolazione locale più importante e diffusa; il raro Cinque Terre Sciacchetrà viene da vermentino, albarola e bosco fatti appassire."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "La Valle d'Aosta ha un'unica DOC.",
+   "a": true,
+   "e": "Si chiama Valle d'Aosta o Vallée d'Aoste: la regione è bilingue e le etichette si possono scrivere anche in francese. I suoi vigneti seguono il corso della Dora Baltea.",
+   "w": "7.3.1, Una DOC sola, in due lingue; Tre zone lungo la Dora Baltea",
+   "u": [
+    "V1.7.3.1-002",
+    "V1.7.3.1-003",
+    "V1.7.3.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quale vitigno si fa il Blanc de Morgex et de La Salle?",
+   "o": [
+    "Petite arvine",
+    "Prié blanc",
+    "Fumin",
+    "Moscato bianco"
+   ],
+   "a": 1,
+   "e": "Ha un ciclo molto breve e cresce in alcuni dei vigneti italiani più alti, che arrivano a 1200 m. Il vino è paglierino molto tenue, con acidità accentuata e alcolicità piuttosto bassa.",
+   "w": "7.3.1, I vigneti più alti",
+   "u": [
+    "V1.7.3.1-008",
+    "V1.7.3.1-009",
+    "V1.7.3.1-010",
+    "V1.7.3.1-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il vitigno più diffuso in Piemonte?",
+   "o": [
+    "Nebbiolo",
+    "Moscato bianco",
+    "Dolcetto",
+    "Barbera"
+   ],
+   "a": 3,
+   "e": "Occupa un terzo della superficie a vite e si adatta bene anche alle annate calde e asciutte, perché conserva sempre un'ottima acidità. Le sue DOCG sono Barbera d'Asti, Nizza e Barbera del Monferrato Superiore.",
+   "w": "7.3.2, La barbera",
+   "u": [
+    "V1.7.3.2-005",
+    "V1.7.3.2-006",
+    "V1.7.3.2-008",
+    "V1.7.3.2-011"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la DOCG piemontese al vitigno.",
+   "p": [
+    [
+     "Gattinara",
+     "Nebbiolo"
+    ],
+    [
+     "Dogliani",
+     "Dolcetto"
+    ],
+    [
+     "Gavi",
+     "Cortese"
+    ],
+    [
+     "Canelli",
+     "Moscato bianco"
+    ]
+   ],
+   "e": "Il nebbiolo dà nel Nord anche Ghemme e nell'Albese Barolo, Barbaresco, Roero e Terre Alfieri. Il moscato bianco dà anche l'Asti.",
+   "w": "7.3.2, Le DOCG da nebbiolo; Gli altri vitigni a bacca nera; Cortese ed erbaluce; Il moscato bianco",
+   "u": [
+    "V1.7.3.2-012",
+    "V1.7.3.2-021",
+    "V1.7.3.2-022",
+    "V1.7.3.2-028",
+    "V1.7.3.2-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Piemonte l'arneis è tornato su vasta scala solo negli anni Novanta.",
+   "a": false,
+   "e": "È successo negli anni Ottanta, e oggi l'arneis è la quota più importante di Roero e Terre Alfieri. Negli anni Novanta è toccato al timorasso, nei Colli Tortonesi, e più di recente alla nascetta, sulle colline del Barolo.",
+   "w": "7.3.2, I bianchi ritrovati",
+   "u": [
+    "V1.7.3.2-032",
+    "V1.7.3.2-033",
+    "V1.7.3.2-034",
+    "V1.7.3.2-035",
+    "V1.7.3.2-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si chiama il nebbiolo in Valtellina?",
+   "o": [
+    "Chiavennasca",
+    "Schiava",
+    "Groppello",
+    "Croatina"
+   ],
+   "a": 0,
+   "e": "L'ambiente è molto diverso da quelli piemontesi ma adatto: i vini hanno ottima struttura e buona longevità, soprattutto nella DOCG Valtellina Superiore e nello Sforzato.",
+   "w": "7.3.3, La Valtellina",
+   "u": [
+    "V1.7.3.3-015",
+    "V1.7.3.3-016",
+    "V1.7.3.3-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Lo Sforzato di Valtellina si ottiene da uve parzialmente appassite.",
+   "a": true,
+   "e": "L'appassimento parziale riguarda le uve di nebbiolo, qui chiamato chiavennasca. Lo Sforzato è una DOCG, come il Valtellina Superiore e, dal 2009, il moscato di Scanzo.",
+   "w": "7.3.3, La Valtellina; Il moscato di Scanzo",
+   "u": [
+    "V1.7.3.3-019",
+    "V1.7.3.3-015",
+    "V1.7.3.3-017",
+    "V1.7.3.3-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quali uve si fanno soprattutto gli spumanti della DOC Trento?",
+   "o": [
+    "Glera, boschera e verdiso",
+    "Pinot bianco, sauvignon e gewürztraminer",
+    "Chardonnay, pinot nero e pinot meunier",
+    "Moscato giallo, nosiola e sauvignon"
+   ],
+   "a": 2,
+   "e": "Sono spumanti metodo classico, tra le produzioni più importanti della regione. Il nosiola serve invece per tradizione al vino santo.",
+   "w": "7.3.4, Gli spumanti metodo classico; Gli aromatici e il nosiola",
+   "u": [
+    "V1.7.3.4-013",
+    "V1.7.3.4-014",
+    "V1.7.3.4-015",
+    "V1.7.3.4-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si distribuiscono le 9 DOC del Trentino-Alto Adige?",
+   "o": [
+    "5 in provincia di Bolzano e 4 in quella di Trento",
+    "8 in provincia di Bolzano e 1 in quella di Trento",
+    "Tutte e 9 a cavallo delle due province",
+    "1 in provincia di Bolzano e 8 in quella di Trento"
+   ],
+   "a": 3,
+   "e": "L'unica DOC bolzanina è Alto Adige, che ha 6 sottozone. Tra i vitigni a bacca nera tradizionali della regione ci sono teroldego, lagrein, schiava e marzemino.",
+   "w": "7.3.4, Le DOC e la produzione; I vitigni a bacca nera",
+   "u": [
+    "V1.7.3.4-006",
+    "V1.7.3.4-001",
+    "V1.7.3.4-002",
+    "V1.7.3.4-003"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la DOCG veneta alle uve di base.",
+   "p": [
+    [
+     "Conegliano Valdobbiadene Prosecco",
+     "Glera"
+    ],
+    [
+     "Amarone della Valpolicella",
+     "Corvina, rondinella e altre uve locali in parte appassite"
+    ],
+    [
+     "Recioto di Gambellara",
+     "Garganega"
+    ],
+    [
+     "Piave Malanotte",
+     "Raboso del Piave"
+    ]
+   ],
+   "e": "Il glera dà anche la DOCG Colli Asolani Prosecco, il raboso del Piave anche il Bagnoli Friularo. In tutto il Veneto conta 14 DOCG e 29 DOC.",
+   "w": "7.3.5, Il Prosecco; La Valpolicella; I vini da dessert; Le altre DOCG; I numeri",
+   "u": [
+    "V1.7.3.5-004",
+    "V1.7.3.5-014",
+    "V1.7.3.5-016",
+    "V1.7.3.5-021",
+    "V1.7.3.5-024",
+    "V1.7.3.5-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è stata la prima DOCG del Friuli-Venezia Giulia?",
+   "o": [
+    "Rosazzo",
+    "Ramandolo",
+    "Colli Orientali del Friuli Picolit",
+    "Lison"
+   ],
+   "a": 1,
+   "e": "Si fa con il verduzzo friulano. Dopo è arrivato un altro vino da dessert, il Colli Orientali del Friuli Picolit.",
+   "w": "7.3.6, Le DOCG",
+   "u": [
+    "V1.7.3.6-015",
+    "V1.7.3.6-016",
+    "V1.7.3.6-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Friuli-Venezia Giulia è ai vertici mondiali per la produzione di barbatelle.",
+   "a": true,
+   "e": "Lo deve a una lunga selezione varietale, che ha dato larga diffusione ai vitigni di qualità. Vitigni, terreni e clima piuttosto fresco e piovoso rendono la regione molto vocata.",
+   "w": "7.3.6, Perché queste zone sono vocate",
+   "u": [
+    "V1.7.3.6-004",
+    "V1.7.3.6-005",
+    "V1.7.3.6-006",
+    "V1.7.3.6-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è il Cinque Terre Sciacchetrà?",
+   "o": [
+    "Un vino da dessert da uve appassite, maturato in piccoli legni",
+    "Un vino rosso dell'entroterra di Ponente, ottenuto dal rossese",
+    "Uno spumante da vermentino, con rifermentazione in bottiglia",
+    "Un bianco secco da pigato, tipico della zona di Albenga, a Ponente"
+   ],
+   "a": 0,
+   "e": "È un vino raro della Riviera di Levante. Le uve sono vermentino, albarola e bosco, le stesse dei bianchi delle Cinque Terre.",
+   "w": "7.3.7, La Riviera di Levante",
+   "u": [
+    "V1.7.3.7-013",
+    "V1.7.3.7-014",
+    "V1.7.3.7-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Le combinazioni di clima e suolo hanno guidato la selezione naturale delle varietà. Quando soprattutto?",
+   "o": [
+    "Dopo l'arrivo dei portainnesti americani",
+    "Negli ultimi decenni, con la riscoperta dei vitigni minori",
+    "Prima della rivoluzione causata dalla fillossera",
+    "Dopo l'introduzione dei vitigni internazionali"
+   ],
+   "a": 2,
+   "e": "La fillossera ha poi imposto, nella maggior parte delle aree viticole, i portainnesti di origine nordamericana. Le combinazioni di clima e suolo danno comunque a ogni zona i suoi caratteri.",
+   "w": "7.3, Clima, suolo e varietà",
+   "u": [
+    "V1.7.3-001",
+    "V1.7.3-002",
+    "V1.7.3-003",
+    "V1.7.3-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il nebbiolo è poco adatto alla coltivazione fuori dal Piemonte?",
+   "o": [
+    "Perché ha acini piccoli e poveri di polifenoli",
+    "Perché è molto sensibile ai cambiamenti di terreno e clima",
+    "Perché perde acidità nelle annate calde e asciutte",
+    "Perché ha un ciclo troppo breve per i climi miti delle altre regioni"
+   ],
+   "a": 1,
+   "e": "È comunque il vitigno piemontese più noto e dà alcuni dei più importanti rossi d'Italia. Gli acini sono piccoli, ma ricchi di sostanze polifenoliche.",
+   "w": "7.3.2, Il nebbiolo",
+   "u": [
+    "V1.7.3.2-017",
+    "V1.7.3.2-018",
+    "V1.7.3.2-019",
+    "V1.7.3.2-020"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni vino veneto alla sua base.",
+   "p": [
+    [
+     "Refrontolo",
+     "Marzemino"
+    ],
+    [
+     "Torchiato di Fregona",
+     "Glera, boschera e verdiso"
+    ],
+    [
+     "Colli Euganei Fior d'Arancio",
+     "Moscato giallo"
+    ],
+    [
+     "Montello Rosso",
+     "Merlot, cabernet sauvignon, cabernet franc e carménère"
+    ]
+   ],
+   "e": "Refrontolo e Torchiato di Fregona, anche passiti, rientrano tutti e due nella DOCG Colli di Conegliano. Il Fior d'Arancio è un vino da dessert della provincia di Padova.",
+   "w": "7.3.5, I Colli di Conegliano; I vini da dessert; Le altre DOCG",
+   "u": [
+    "V1.7.3.5-017",
+    "V1.7.3.5-018",
+    "V1.7.3.5-019",
+    "V1.7.3.5-026",
+    "V1.7.3.5-028"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In Friuli-Venezia Giulia solo le zone collinari danno produzioni di qualità.",
+   "a": false,
+   "e": "Collio e Colli Orientali sono le zone più conosciute, ma grazie all'elevata piovosità danno qualità anche le grave, aree centrali pianeggianti con terreni alluvionali, ghiaiosi e ricchi di scheletro. Nel Carso, su rocce calcaree, si distinguono vitovska, malvasia istriana e terrano.",
+   "w": "7.3.6, Le zone; Il Carso",
+   "u": [
+    "V1.7.3.6-019",
+    "V1.7.3.6-020",
+    "V1.7.3.6-012",
+    "V1.7.3.6-013",
+    "V1.7.3.6-014"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue la base degli spumanti dell'Oltrepò Pavese da quella dei Franciacorta?",
+   "o": [
+    "È soprattutto pinot bianco, senza uve a bacca nera",
+    "È soprattutto riesling italico, unito a moscato bianco",
+    "È soprattutto croatina, in versione frizzante",
+    "È soprattutto pinot nero, vitigno storico della zona"
+   ],
+   "a": 3,
+   "e": "Nei Franciacorta, elaborati con la rifermentazione in bottiglia, i vini base vengono invece soprattutto da pinot nero, chardonnay e pinot bianco. Tutti e due gli spumanti sono DOCG.",
+   "w": "7.3.3, Gli spumanti DOCG",
+   "u": [
+    "V1.7.3.3-006",
+    "V1.7.3.3-007",
+    "V1.7.3.3-008",
+    "V1.7.3.3-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pigato è una popolazione locale di vermentino diffusa soprattutto nelle Cinque Terre.",
+   "a": false,
+   "e": "Il pigato è nella zona di Albenga, ed è la più importante e diffusa tra le popolazioni locali di vermentino. Nella zona orientale contano soprattutto albarola e bosco.",
+   "w": "7.3.7, Il vermentino e gli altri bianchi",
+   "u": [
+    "V1.7.3.7-004",
+    "V1.7.3.7-005",
+    "V1.7.3.7-006",
+    "V1.7.3.7-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale DOCG da friulano si trova in parte in Friuli-Venezia Giulia e in parte in Veneto?",
+   "o": [
+    "Rosazzo",
+    "Ramandolo",
+    "Lison",
+    "Colli Asolani Prosecco"
+   ],
+   "a": 2,
+   "e": "In Veneto il friulano è detto anche tai e caratterizza le zone orientali. Il friulano è il vitigno principale anche del Rosazzo.",
+   "w": "7.3.6, Le DOCG - 7.3.5, Le altre DOCG; I vitigni",
+   "u": [
+    "V1.7.3.6-017",
+    "V1.7.3.6-018",
+    "V1.7.3.5-007",
+    "V1.7.3.5-029"
+   ]
+  }
+ ]
+}

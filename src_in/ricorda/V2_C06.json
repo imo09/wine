@@ -1,0 +1,37 @@
+{
+ "v2-c06-s4": [
+  {"k": "Due schede", "da": 0, "a": 140, "etichetta": false},
+  {"k": "Dieci valutazioni", "da": 141, "a": 233, "etichetta": false},
+  {"k": "Pesi", "da": 234, "a": 330, "etichetta": true},
+  {"k": "Categoria", "da": 331, "a": 421, "etichetta": false}
+ ],
+ "v2-p6-1": [
+  {"k": "Aspetto", "da": 0, "a": 67, "etichetta": false},
+  {"k": "Fermo e spumante", "da": 68, "a": 295, "etichetta": false},
+  {"k": "Insieme", "da": 296, "a": 420, "etichetta": false}
+ ],
+ "v2-p6-2": [
+  {"k": "Tre voci", "da": 0, "a": 196, "etichetta": false},
+  {"k": "Punteggio massimo", "da": 197, "a": 265, "etichetta": false}
+ ],
+ "v2-p6-3": [
+  {"k": "Quattro voci", "da": 0, "a": 438, "etichetta": false},
+  {"k": "Peso", "da": 439, "a": 502, "etichetta": false}
+ ],
+ "v2-p6-4": [
+  {"k": "Due voci", "da": 0, "a": 280, "etichetta": false},
+  {"k": "Compilazione", "da": 281, "a": 418, "etichetta": false},
+  {"k": "Numeri delle caselle", "da": 419, "a": 535, "etichetta": false},
+  {"k": "Colonna piena", "da": 536, "a": 604, "etichetta": false}
+ ],
+ "v2-p6-5": [
+  {"k": "Calcolo", "da": 0, "a": 159, "etichetta": false},
+  {"k": "Scostamento 0,5", "da": 160, "a": 264, "etichetta": false},
+  {"k": "Scostamento 1", "da": 265, "a": 350, "etichetta": false},
+  {"k": "Scostamento 1,5", "da": 351, "a": 455, "etichetta": false}
+ ],
+ "v2-p6-6": [
+  {"k": "Corrispondenza", "da": 0, "a": 130, "etichetta": false},
+  {"k": "Scala", "da": 131, "a": 266, "etichetta": false}
+ ]
+}

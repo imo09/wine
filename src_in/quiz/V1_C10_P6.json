@@ -1,0 +1,400 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Calvados, rum, tequila e mezcal",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 6 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "10.11",
+   "titolo": "Distillati di altre materie prime",
+   "pagine": "pp. 387-401",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria le categorie; la storia è fuori programma ma utile.",
+   "ricordare": "Il Calvados è un'acquavite di mele e in parte anche di pere, della Normandia, con tre classificazioni AOC: Pays d'Auge, con doppia distillazione obbligatoria in alambicco discontinuo e almeno 2 anni in botti di rovere; Calvados, con il 100% di mele e almeno 2 anni; Domfrontais, con almeno il 30% di pere da sidro nel prodotto base, secondo la tradizione della zona, e almeno 3 anni in botti di rovere. Secondo la regolamentazione europea la prima distinzione tra i rum è tra agricolo, fatto proprio con la pianta della canna da zucchero, e industriale, fatto con la melassa. L'invecchiamento del rum è normato soltanto nelle produzioni di estrazione francese: in Martinica e in Guadalupe serve almeno 1 anno per dirsi invecchiato e almeno 3 anni in botti per la definizione Vieux. Il tequila si produce soltanto nella regione messicana di Jalisco, con almeno il 51% di Agave azul tequilera Weber e nessun'altra varietà di agave; se l'agave blu è usata in modo esclusivo si scrive tequila 100% de Agave o Puro Agave. Il mezcal si produce in più stati del Messico da una o più delle oltre 250 specie di agave presenti nell'area, e il disciplinare lo divide in Mezcal, Mezcal Artesanal e Mezcal Ancestral, con restrizioni progressive. Tutti i tequila potrebbero essere mezcal, ma non il contrario."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cos'è il Calvados?",
+   "o": [
+    "Il distillato di vino della Guascogna",
+    "Il distillato del sidro della Normandia",
+    "Un liquore di mele e zucchero",
+    "Il distillato di sole pere della Charente"
+   ],
+   "a": 1,
+   "e": "Il sidro è il fermentato di mele e, in parte, anche di pere. Può dare un distillato qualunque elemento con zuccheri semplici che si possa far fermentare.",
+   "w": "10.11, Da che cosa si può distillare - 10.11.1, Che cos'è",
+   "u": [
+    "V1.10.11-001",
+    "V1.10.11.1-001",
+    "V1.10.11.1-002",
+    "V1.10.11.1-003"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la classificazione AOC del Calvados alla sua regola.",
+   "p": [
+    [
+     "Pays d'Auge",
+     "Doppia distillazione discontinua obbligatoria"
+    ],
+    [
+     "Calvados",
+     "100% mele, nessun metodo di distillazione obbligatorio"
+    ],
+    [
+     "Domfrontais",
+     "Per tradizione almeno il 30% di pere, 3 anni in rovere"
+    ]
+   ],
+   "e": "La dizione generica Calvados copre oltre il 70% della produzione, il Pays d'Auge circa il 25%. In entrambi l'invecchiamento minimo è di 2 anni.",
+   "w": "10.11.1, La AOC",
+   "u": [
+    "V1.10.11.1-012",
+    "V1.10.11.1-014",
+    "V1.10.11.1-015",
+    "V1.10.11.1-016",
+    "V1.10.11.1-017",
+    "V1.10.11.1-019",
+    "V1.10.11.1-020",
+    "V1.10.11.1-022",
+    "V1.10.11.1-025",
+    "V1.10.11.1-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un Calvados VSOP ha almeno 4 anni di botte.",
+   "a": true,
+   "e": "Il VS ne ha almeno 2, il Vieux o Réserve almeno 3. L'XO supera i 6.",
+   "w": "10.11.1, Le sigle dell'invecchiamento",
+   "u": [
+    "V1.10.11.1-041",
+    "V1.10.11.1-042",
+    "V1.10.11.1-043",
+    "V1.10.11.1-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La canna da zucchero è originaria delle Americhe.",
+   "a": false,
+   "e": "Viene dall'Indonesia. A Colombo si attribuisce l'intuizione che si sarebbe ambientata nel Nuovo Mondo: con il suo secondo viaggio cominciarono le piantagioni a Santo Domingo.",
+   "w": "10.11.2, La storia dello zucchero; La canna nel Nuovo Mondo",
+   "u": [
+    "V1.10.11.2-016",
+    "V1.10.11.2-022",
+    "V1.10.11.2-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale nome del distillato di canna appartiene alla scuola francese?",
+   "o": [
+    "Rum",
+    "Ron",
+    "Aguardiente",
+    "Rhum"
+   ],
+   "a": 3,
+   "e": "Rum è il nome dato dai britannici, ron dagli spagnoli. I tre nomi rivelano scuole coloniali diverse per la stessa acquavite.",
+   "w": "10.11.2, Tre nomi, un'acquavite",
+   "u": [
+    "V1.10.11.2-001",
+    "V1.10.11.2-003",
+    "V1.10.11.2-004"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Da che cosa nasce il rum agricolo?",
+   "o": [
+    "Dal vesou, il succo della canna",
+    "Dalla melassa residua",
+    "Dalla bagassa, la canna ridotta in fibra",
+    "Dallo zucchero raffinato"
+   ],
+   "a": 0,
+   "e": "Il vesou si ottiene frantumando e ammostando la canna, e può degradarsi in fretta: va subito fermentato. Di solito si distilla con metodo discontinuo.",
+   "w": "10.11.2, Rum agricolo e rum industriale; La lavorazione del rum agricolo",
+   "u": [
+    "V1.10.11.2-054",
+    "V1.10.11.2-056",
+    "V1.10.11.2-057",
+    "V1.10.11.2-058"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il rum industriale nasce dalla bagassa.",
+   "a": false,
+   "e": "Nasce dalla melassa, il sottoprodotto che resta dopo la lavorazione della canna. La bagassa è la parte solida che avanza dalla pressatura e di solito serve da combustibile.",
+   "w": "10.11.2, Rum agricolo e rum industriale; La pressatura e la bagassa",
+   "u": [
+    "V1.10.11.2-055",
+    "V1.10.11.2-062",
+    "V1.10.11.2-063"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto può evaporare ogni anno, in alcuni casi, il rum che invecchia in ambienti estremi?",
+   "o": [
+    "Il 2-3%",
+    "Il 15%",
+    "Il 6-8%",
+    "L'1%"
+   ],
+   "a": 2,
+   "e": "Succede sulle coste caraibiche, assolate e caldissime, o fino a 2300 m in Guatemala. Contano anche il tipo di botti e, a volte, il loro stato d'uso.",
+   "w": "10.11.2, Gli ambienti estremi",
+   "u": [
+    "V1.10.11.2-080",
+    "V1.10.11.2-081",
+    "V1.10.11.2-082",
+    "V1.10.11.2-083"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La base del tequila deve contenere almeno il 51% di Agave azul tequilera Weber.",
+   "a": true,
+   "e": "Il resto è soprattutto canna da zucchero, mai un'altra agave. Se l'agave blu è esclusiva si scrive 100% de Agave o Puro Agave; il tequila si fa solo a Jalisco.",
+   "w": "10.11.3, La base del tequila; Il tequila",
+   "u": [
+    "V1.10.11.3-004",
+    "V1.10.11.3-009",
+    "V1.10.11.3-010",
+    "V1.10.11.3-011",
+    "V1.10.11.3-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quanto tempo matura l'agave?",
+   "o": [
+    "1-2 anni",
+    "5-8 anni",
+    "3-4 anni",
+    "10-12 anni"
+   ],
+   "a": 1,
+   "e": "La maturità si riconosce dall'infiorescenza, che va recisa. Dopo 6-8 mesi si raccoglie e i jimadores tolgono le foglie, lasciando una grossa pigna.",
+   "w": "10.11.3, La maturazione dell'agave; Il taglio del fiore",
+   "u": [
+    "V1.10.11.3-017",
+    "V1.10.11.3-018",
+    "V1.10.11.3-021",
+    "V1.10.11.3-022",
+    "V1.10.11.3-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale tequila prende il colore dal caramello?",
+   "o": [
+    "Blanco o Plata",
+    "Reposado",
+    "Extra Añejo",
+    "Joven o Oro"
+   ],
+   "a": 3,
+   "e": "Non ha i caratteri dati da legno e tostature. La morbidezza viene da sciroppi di zucchero e glicerina, con aromi industriali, che non devono superare l'1%.",
+   "w": "10.11.3, Le categorie del tequila",
+   "u": [
+    "V1.10.11.3-041",
+    "V1.10.11.3-042",
+    "V1.10.11.3-043",
+    "V1.10.11.3-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Mezcal Artesanal può essere distillato in colonna.",
+   "a": false,
+   "e": "Per l'Artesanal la colonna è vietata, come l'autoclave per la cottura. Il Mezcal generico le ammette entrambe, l'Ancestral impone il discontinuo.",
+   "w": "10.11.3, La distillazione nelle tre categorie; La cottura nelle tre categorie",
+   "u": [
+    "V1.10.11.3-058",
+    "V1.10.11.3-059",
+    "V1.10.11.3-063",
+    "V1.10.11.3-064",
+    "V1.10.11.3-065"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la categoria alla sua regola di invecchiamento.",
+   "p": [
+    [
+     "Tequila Blanco o Plata",
+     "Senza invecchiamento"
+    ],
+    [
+     "Tequila Reposado",
+     "Contenitore di capacità non stabilita"
+    ],
+    [
+     "Tequila Añejo",
+     "Botti non oltre i 600 litri"
+    ],
+    [
+     "Mezcal Madurado en Vidrio",
+     "Almeno 12 mesi in vetro"
+    ]
+   ],
+   "e": "Il mezcal Reposado sta in legno da 2 a 11 mesi. Il mezcal Añejo almeno 12 mesi, in botti di 200 litri al massimo.",
+   "w": "10.11.3, Le categorie del tequila; L'invecchiamento del mezcal",
+   "u": [
+    "V1.10.11.3-038",
+    "V1.10.11.3-039",
+    "V1.10.11.3-040",
+    "V1.10.11.3-074",
+    "V1.10.11.3-076",
+    "V1.10.11.3-077",
+    "V1.10.11.3-078"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine dei ron di Madeira agli anni di invecchiamento.",
+   "p": [
+    [
+     "Velho",
+     "Almeno 3 anni"
+    ],
+    [
+     "Reserva",
+     "6 anni"
+    ],
+    [
+     "Reserva Velha",
+     "12 anni"
+    ],
+    [
+     "Gran Reserva",
+     "21 anni"
+    ]
+   ],
+   "e": "La scala prosegue anche con Reserva Especial, 15 anni, Reserva Superior, 18, e Gran Reserva Superior, 25.",
+   "w": "10.11.2, I ron di Madeira",
+   "u": [
+    "V1.10.11.2-100",
+    "V1.10.11.2-101",
+    "V1.10.11.2-102",
+    "V1.10.11.2-103",
+    "V1.10.11.2-104",
+    "V1.10.11.2-105",
+    "V1.10.11.2-106"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il tipo di mele o pere da sidro a ciò che apporta.",
+   "p": [
+    [
+     "Acidule",
+     "Freschezza e invecchiamenti anche lunghi"
+    ],
+    [
+     "Dolci-acidule",
+     "Zuccheri, quindi un'alta percentuale di alcol"
+    ],
+    [
+     "Amare",
+     "Aromi legati ai tannini delle bucce"
+    ]
+   ],
+   "e": "C'è anche la categoria delle dolci-amare, che possono dare un grande apporto aromatico. La Normandia coltiva circa 240 tipologie di mele da sidro e 140 di pere.",
+   "w": "10.11.1, Mele e pere da sidro",
+   "u": [
+    "V1.10.11.1-032",
+    "V1.10.11.1-033",
+    "V1.10.11.1-034",
+    "V1.10.11.1-035",
+    "V1.10.11.1-036",
+    "V1.10.11.1-037",
+    "V1.10.11.1-038",
+    "V1.10.11.1-039"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto deve restare in botte un rum di Martinica o Guadalupe per dirsi Vieux?",
+   "o": [
+    "Almeno 6 mesi",
+    "Almeno 1 anno",
+    "Almeno 3 anni",
+    "Almeno 6 anni"
+   ],
+   "a": 2,
+   "e": "Per definirsi soltanto invecchiato basta 1 anno. Nella scuola francese il VSOP sale a 4 anni e l'XO a 6, sempre per la botte più giovane.",
+   "w": "10.11.2, Le norme sull'invecchiamento; I rhum di scuola francese",
+   "u": [
+    "V1.10.11.2-089",
+    "V1.10.11.2-090",
+    "V1.10.11.2-093",
+    "V1.10.11.2-094"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la quota minima di aguamiel in un mezcal Misto?",
+   "o": [
+    "80%",
+    "51%",
+    "30%",
+    "15%"
+   ],
+   "a": 0,
+   "e": "Il restante 20% è di altri succhi, spesso di canna da zucchero. Il 100% Agave viene da una sola varietà di agave o da più varietà insieme.",
+   "w": "10.11.3, 100% Agave e Misti",
+   "u": [
+    "V1.10.11.3-069",
+    "V1.10.11.3-070",
+    "V1.10.11.3-071"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La fillossera, che distrusse gran parte del vigneto europeo, fu una grande opportunità per Calvados e rum.",
+   "a": true,
+   "e": "Mancava il prodotto di base da distillare. Il Calvados poté prendere il posto del Cognac e farsi conoscere nel mondo, il rum conquistare il mercato del vecchio continente.",
+   "w": "10.11.1, La fillossera - 10.11.2, La fillossera e il Proibizionismo",
+   "u": [
+    "V1.10.11.1-008",
+    "V1.10.11.2-032",
+    "V1.10.11.2-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La leggera nota affumicata dei migliori mezcal si ritrova anche in quelli giovani, non invecchiati.",
+   "a": true,
+   "e": "Non viene quindi solo dalla tostatura dei legni. È il segno di un'espressione territoriale e delle metodologie di produzione.",
+   "w": "10.11.3, La nota affumicata",
+   "u": [
+    "V1.10.11.3-079",
+    "V1.10.11.3-080",
+    "V1.10.11.3-081"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'aguamiel si ottiene facendo fermentare il pulque.",
+   "a": false,
+   "e": "È il contrario: l'aguamiel è il liquido dolce spremuto dalle agavi cotte. Fermentando diventa pulque, che poi si distilla.",
+   "w": "10.11.3, La frantumazione e l'aguamiel; Il pulque e la distillazione",
+   "u": [
+    "V1.10.11.3-027",
+    "V1.10.11.3-029",
+    "V1.10.11.3-032"
+   ]
+  }
+ ]
+}

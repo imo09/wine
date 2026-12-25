@@ -1,0 +1,859 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Il vino e le sue leggi",
+ "riga": "Il Sommelier, vol. 1 - Cap. 8 Il vino e le sue leggi - Parti P1-P4 - Lezione L10 Legge",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: perché servono leggi",
+   "pagine": "p. 241",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "I più antichi reperti conosciuti sulla vite e sul vino risalgono a oltre 10.000 anni fa. Nel 92 d.C. l'editto di Domiziano bloccò i nuovi impianti in Italia e impose (probabilmente) il dimezzamento dei vigneti negli altri territori dell'impero. La prima legge italiana sulle DO è la 930/1963, costruita sul modello delle AOC francesi. Nei decenni successivi la normativa da nazionale è diventata comunitaria."
+  },
+  {
+   "ref": "8.1",
+   "titolo": "La normativa comunitaria",
+   "pagine": "pp. 242-244",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da capire; fuori programma ma utile i numeri dei regolamenti.",
+   "ricordare": "Le fonti comunitarie sono tre: regolamenti, direttive e decisioni. Il regolamento prevale in ogni caso sulla legge ordinaria. La direttiva obbliga gli stati membri a un risultato e lascia al legislatore nazionale la scelta dei mezzi. La decisione vincola soltanto i soggetti destinatari. La riforma dell'OCM Vino è del 2008: con i reg. CE 479/2008 e 441/09 si parla di DOP e IGP anche per il vino. Il piano triennale di espianto dei vigneti non più remunerativi ha portato all'estirpo di circa 175.000 ettari nell'Unione Europea."
+  },
+  {
+   "ref": "8.2",
+   "titolo": "La classificazione dei vini",
+   "pagine": "pp. 245-247",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Dalla campagna 2009-2010 i vini comunitari si dividono in vini a Denominazione di Origine (DOP e IGP), con specifici disciplinari, e vini senza Denominazione di Origine, corrispondenti ai Vini da Tavola di prima della riforma. Il vino si ottiene esclusivamente dalla fermentazione alcolica totale o parziale di uve fresche, pigiate o no, o di mosti di uve. Il titolo effettivo minimo è 8,5% in volume se le uve vengono esclusivamente dalle zone A e B, 9% nelle altre zone, 4,5% vol in deroga per DOP e IGP. Il titolo totale massimo è 15% vol; in deroga, e solo senza alcun arricchimento, può raggiungere 20% vol per i vini di alcune superfici viticole della Comunità e può superare 15% vol per le DOP. L'acidità totale minima è 3,5 g/l in acido tartarico, salve eventuali deroghe. L'Italia ricade nelle zone C I b, C II e C III."
+  },
+  {
+   "ref": "8.3",
+   "titolo": "La normativa italiana",
+   "pagine": "pp. 246-249",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria la piramide; fuori programma ma utile l'elenco delle leggi.",
+   "ricordare": "La legge 930 del 1963 introdusse la zona di produzione delimitata e intangibile per ogni DOC e il disciplinare di produzione. La l. 164/92 creò una sorta di «piramide della qualità»: Vini da Tavola, IGT, DOC, DOCG, menzioni aggiuntive e, all'apice, la vigna. Il d. lgs. 61/2010 ha riformato la 164/92 con soli perfezionamenti e ha chiamato MGA le microzone. DOC e DOCG sono diventate DOP, le IGT sono diventate IGP. Il d. lgs. 61/2010 è confluito nel Testo Unico della Vite e del Vino, l. 238/2016. Alla base della piramide i vini generici o varietali non sono disciplinati; salendo, la DOCG ha disciplinari più rigorosi e la sottozona regole più rigorose e restrittive."
+  },
+  {
+   "ref": "8.4",
+   "titolo": "I disciplinari di produzione",
+   "pagine": "p. 250",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria gli elementi obbligatori.",
+   "ricordare": "Il disciplinare è l'insieme di norme che caratterizzano DOP e IGP e descrivono il vino, dal territorio di produzione alle caratteristiche che deve avere all'immissione sul mercato. Si propone insieme alla domanda di protezione, inoltrata in genere da un Consorzio di Tutela. Tra le altre cose deve stabilire: denominazione o indicazione geografica, zona, caratteristiche del vino con i titoli alcolometrici minimi, resa massima a ettaro, varietà di uve, forme di allevamento, potatura e pratiche colturali ammesse, condizioni di produzione, legame con il territorio, ente di certificazione. Può inoltre prevedere elementi secondari, seppure importanti: irrigazione di soccorso, deroghe per vinificare ed elaborare nelle immediate vicinanze della zona delimitata, periodo minimo d'invecchiamento e di affinamento, imbottigliamento in zona delimitata, capacità e chiusure dei recipienti."
+  },
+  {
+   "ref": "8.5",
+   "titolo": "DOP e IGP",
+   "pagine": "pp. 251-257",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.5.1",
+   "titolo": "Definizioni",
+   "pagine": "pp. 251-252",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "DOP: qualità dovuta esclusivamente all'ambiente geografico e ai suoi fattori naturali e umani, uve esclusivamente della zona, produzione, trasformazione ed elaborazione nell'area; IGP: uve della zona per almeno l'85%, produzione e/o trasformazione e/o elaborazione nell'area. Le DOP si dividono in DOCG e DOC, le IGP in Italia si chiamano IGT; soltanto le Denominazioni di Origine possono avere Sottozone."
+  },
+  {
+   "ref": "8.5.2",
+   "titolo": "La delimitazione delle zone di origine",
+   "pagine": "p. 252",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.5.3",
+   "titolo": "Il riconoscimento delle DOP e delle IGP",
+   "pagine": "pp. 253-254",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Riconoscimento: per la DOCG vini di particolare pregio, almeno 7 anni di DOC e rivendicazione nell'ultimo biennio da almeno il 51% dei soggetti, con almeno il 51% della superficie idonea; per la DOC zone già riconosciute, anche con denominazione diversa, o zona a IGT da almeno 5 anni e rivendicazione nell'ultimo biennio da almeno il 35% dei viticoltori, con almeno il 35% della produzione, mentre le nuove denominazioni sono ammesse soltanto con parere favorevole del Comitato Nazionale; per la IGT almeno il 20% dei viticoltori e il 20% della superficie con dichiarazione produttiva nell'ultimo biennio."
+  },
+  {
+   "ref": "8.5.4",
+   "titolo": "Analisi e certificazione",
+   "pagine": "pp. 254-255",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "La certificazione positiva, condizione per usare DOCG e DOC, vale 180 giorni per le DOCG, 2 anni per le DOC, 3 anni per le DOC Liquorosi."
+  },
+  {
+   "ref": "8.5.5",
+   "titolo": "Classico, Riserva, Superiore, Gran Selezione, Novello e Passito (l. 238/2016)",
+   "pagine": "pp. 256-257",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Riserva, compreso l'eventuale affinamento: almeno 2 anni i rossi, 1 anno i bianchi, 1 anno gli spumanti in autoclave, 3 anni gli spumanti rifermentati in bottiglia; Superiore: resa inferiore di almeno il 10% e almeno 0,5% in volume di alcol in più, nelle uve e nel vino al consumo. Novello: in vendita al consumatore non prima delle ore 0,01 del 30 ottobre, con almeno il 30% di vino da macerazione carbonica di uva intera."
+  },
+  {
+   "ref": "8.6",
+   "titolo": "L'etichettatura e il confezionamento",
+   "pagine": "pp. 258-273",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "da sapere a memoria le indicazioni obbligatorie e facoltative, il contrassegno e le capacità; fuori programma ma utile la storia dell'etichetta.",
+   "ricordare": ""
+  },
+  {
+   "ref": "8.6.1",
+   "titolo": "L'etichetta",
+   "pagine": "pp. 258-260",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "L'etichetta deve dare le informazioni fondamentali in un «campo visivo unico», senza girare il recipiente; può stare ovunque tranne che sulla base."
+  },
+  {
+   "ref": "8.6.2",
+   "titolo": "L'etichetta e la legge",
+   "pagine": "p. 260",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Titolo alcolometrico volumico effettivo, origine, capacità e, solo per gli spumanti, tenore zuccherino vanno nello stesso campo visivo, in caratteri indelebili e distinguibili con chiarezza."
+  },
+  {
+   "ref": "8.6.3",
+   "titolo": "Indicazioni obbligatorie e facoltative",
+   "pagine": "pp. 261-266",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Obbligatorie: categoria del prodotto (vini senza indicazione di origine), nome della DOP o IGP, titolo alcolometrico complessivo (vini senza indicazione di origine) o effettivo (vini con indicazione di origine), origine e provenienza, annata (solo DOC e DOCG, esclusi spumanti non millesimati, frizzanti e liquorosi), imbottigliatore, eventuale importatore, tenore zuccherino (solo spumanti), allergeni, lotto, volume. Tolleranza sul titolo effettivo: ± 0,5% in volume, ± 0,8% per i vini invecchiati più di 3 anni e per spumanti, frizzanti e liquorosi. Zucchero nei vini non spumanti: secco da 0 a 4 g/l, abboccato da 4 a 12 g/l, amabile oltre il limite massimo dell'abboccato e non più di 45 g/l, dolce almeno 45 g/l; secco e abboccato possono arrivare a 9 e 18 g/l se l'acidità totale, in g/l di acido tartarico, non è inferiore allo zucchero di oltre 2 e 10 g/l. Tra le facoltative valgono soglie di almeno l'85% delle uve per l'annata dei vini a Indicazione Geografica, per le unità geografiche più piccole della DOP e per la varietà nei vini privi di indicazione di origine."
+  },
+  {
+   "ref": "8.6.4",
+   "titolo": "Elenco ingredienti",
+   "pagine": "pp. 266-267",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Dal dicembre 2023 l'etichetta dei vini deve indicare elenco degli ingredienti e dichiarazione nutrizionale, che solo a determinate condizioni possono stare in un'e-label; sull'etichetta fisica resta comunque obbligatorio indicare la presenza di sostanze allergeniche e il valore energetico di 100 ml di vino o di vino aromatizzato. Tra additivi e coadiuvanti tecnologici, solo gli additivi sono soggetti a etichettatura."
+  },
+  {
+   "ref": "8.6.5",
+   "titolo": "Indicazioni per lo smaltimento dell'imballaggio",
+   "pagine": "p. 268",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Dal 1° gennaio 2022 ogni componente dell'imballaggio, primario o secondario, deve riportare almeno la codifica UNI del materiale e le indicazioni di raccolta."
+  },
+  {
+   "ref": "8.6.6",
+   "titolo": "Recipienti e contrassegno",
+   "pagine": "pp. 269-271",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": "Il contrassegno è una fascetta di carta dell'Istituto Poligrafico e Zecca dello Stato, con serie e numero, applicata sulla chiusura: obbligatoria per i vini DOCG confezionati e destinati all'immissione al consumo, per i DOC qualora prevista dal piano dei controlli. Il tappo a fungo è riservato agli spumanti, salvo deroghe giustificate dalla tradizione per i frizzanti, che comportino comunque un confezionamento diverso da quello degli spumanti della stessa origine. Capacità: fino a 1500 ml soltanto i valori previsti dalle norme vigenti; DOCG non oltre 6 litri, salvo le eccezioni dei disciplinari; DOC non oltre 60 litri."
+  },
+  {
+   "ref": "8.6.7",
+   "titolo": "Le etichette di esempio",
+   "pagine": "pp. 272-273",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "8. Il vino e le sue leggi",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Abbina il livello della piramide a ciò che lo distingue.",
+   "p": [
+    [
+     "DOCG",
+     "Analisi rinnovata all'imbottigliamento"
+    ],
+    [
+     "DOC",
+     "Dopo almeno 7 anni può diventare DOCG"
+    ],
+    [
+     "IGT",
+     "Fascia IGP, con territorio ampio"
+    ],
+    [
+     "Vini generici o varietali",
+     "Non disciplinati"
+    ]
+   ],
+   "e": "DOCG e DOC sono le due classi di DOP, la IGT è il nome italiano della IGP. I vini generici o varietali stanno alla base, senza denominazione di origine.",
+   "w": "8.3, La piramide della classificazione - 8.5.1, Le due classi di DOP; L'Indicazione Geografica Tipica - 8.5.3, Come si diventa DOCG",
+   "u": [
+    "V1.8.3-025",
+    "V1.8.3-026",
+    "V1.8.3-028",
+    "V1.8.3-034",
+    "V1.8.5.1-017",
+    "V1.8.5.1-021",
+    "V1.8.5.3-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "I vini di una zona IGT vogliono diventare DOC. Che cosa serve?",
+   "o": [
+    "Almeno 7 anni di IGT e il 51% di viticoltori e superficie",
+    "Almeno 5 anni di IGT e il 35% di viticoltori e produzione",
+    "Almeno 3 anni di IGT e il 20% di viticoltori e superficie",
+    "Almeno 10 anni di IGT, senza soglie di rivendicazione"
+   ],
+   "a": 1,
+   "e": "La rivendicazione del 35% riguarda l'ultimo biennio. La disciplina viticola ed enologica della DOC deve inoltre essere più restrittiva di quella della IGT di partenza.",
+   "w": "8.5.3, Come si diventa DOC; Regole più severe a ogni passaggio",
+   "u": [
+    "V1.8.5.3-010",
+    "V1.8.5.3-011",
+    "V1.8.5.3-012",
+    "V1.8.5.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un produttore vuole scrivere in etichetta il nome di una località più piccola della sua DOC. A quale condizione può farlo?",
+   "o": [
+    "Che il vino diventi IGT",
+    "Che il vino sia spumante",
+    "Che almeno l'85% delle uve venga da lì",
+    "Che la località sia un capoluogo"
+   ],
+   "a": 2,
+   "e": "L'indicazione è ammessa solo per i vini a Denominazione di Origine. Può essere una località, un Comune o una frazione, una sottoregione vitivinicola o una zona amministrativa.",
+   "w": "8.6.3, Facoltative su origine e zona geografica",
+   "u": [
+    "V1.8.6.3-043",
+    "V1.8.6.3-044"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Salendo nella piramide della qualità, dalla IGT alla Sottozona, le regole diventano più rigide.",
+   "a": true,
+   "e": "A ogni passaggio, da IGT a DOC e da DOC a DOCG, la disciplina deve essere più restrittiva di quella di partenza. La Sottozona ha regole ancora più rigorose.",
+   "w": "8.3, La piramide della classificazione - 8.5.3, Regole più severe a ogni passaggio",
+   "u": [
+    "V1.8.3-033",
+    "V1.8.3-036",
+    "V1.8.5.3-015",
+    "V1.8.5.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino senza indicazione di origine vuole riportare il nome Merlot. A quale condizione può farlo?",
+   "o": [
+    "Almeno l'85% di quella varietà",
+    "Il 100% di quella varietà",
+    "Almeno il 51% di quella varietà",
+    "Una certificazione biologica"
+   ],
+   "a": 0,
+   "e": "Il merlot è tra i sei vitigni ammessi in questi vini. Il 100% serve quando se ne nominano due o più: insieme devono coprire tutte le varietà usate.",
+   "w": "8.6.3, Le varietà nei vini senza indicazione di origine",
+   "u": [
+    "V1.8.6.3-045",
+    "V1.8.6.3-046",
+    "V1.8.6.3-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa accomuna DOCG, Gran Selezione e Vigna nella logica della legge?",
+   "o": [
+    "Il prezzo minimo fissato",
+    "L'obbligo di invecchiamento in legno",
+    "L'uso di uve di più regioni",
+    "Requisiti più severi"
+   ],
+   "a": 3,
+   "e": "La DOCG ha disciplinari più rigorosi. La Gran Selezione vuole solo uve di vigneti dell'azienda, la Vigna resa ridotta, più alcol e vinificazione separata.",
+   "w": "8.3, La piramide della classificazione - 8.5.5, Gran Selezione; Vigna",
+   "u": [
+    "V1.8.3-033",
+    "V1.8.5.5-019",
+    "V1.8.5.5-044",
+    "V1.8.5.5-045",
+    "V1.8.5.5-047"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'indicazione obbligatoria ai vini a cui si applica.",
+   "p": [
+    [
+     "Annata delle uve",
+     "DOC e DOCG, con alcune eccezioni"
+    ],
+    [
+     "Classificazione per tenore zuccherino",
+     "Spumanti"
+    ],
+    [
+     "Titolo alcolometrico complessivo",
+     "Vini senza indicazione di origine"
+    ],
+    [
+     "Titolo alcolometrico effettivo",
+     "Vini con indicazione di origine"
+    ]
+   ],
+   "e": "Più sale il livello di qualità, più le notizie in etichetta sono puntuali e numerose. Per l'annata fanno eccezione spumanti non millesimati, frizzanti e liquorosi.",
+   "w": "8.6.3, Le indicazioni obbligatorie; Le fonti e l'ambito - 8.5.5, Che cosa si può e si deve scrivere in etichetta",
+   "u": [
+    "V1.8.5.5-051",
+    "V1.8.6.3-003",
+    "V1.8.6.3-012",
+    "V1.8.6.3-013",
+    "V1.8.6.3-018",
+    "V1.8.6.3-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Riserva e Superiore si possono abbinare liberamente sullo stesso vino.",
+   "a": false,
+   "e": "Superiore non può stare accanto né a Riserva né a Novello. Anche Gran Selezione non si abbina a Superiore e Riserva, salvo le DOCG che hanno queste menzioni nel nome.",
+   "w": "8.5.5, Con che cosa non si abbina; I limiti d'uso della Gran Selezione",
+   "u": [
+    "V1.8.5.5-018",
+    "V1.8.5.5-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vincolo vale nella zona storica del Chianti Classico?",
+   "o": [
+    "Il vino deve invecchiare 3 anni, affinamento in bottiglia compreso",
+    "Non vi si possono impiantare vigneti per il Chianti DOCG",
+    "Le uve devono essere tutte dell'azienda imbottigliatrice",
+    "L'annata resta facoltativa"
+   ],
+   "a": 1,
+   "e": "È vietato anche dichiararli allo schedario viticolo. Ai vini Classico, che nascono nella zona di origine più antica, si può dare una regolamentazione autonoma nella stessa denominazione.",
+   "w": "8.5.5, Il caso del Chianti Classico; Classico e Storico",
+   "u": [
+    "V1.8.5.5-004",
+    "V1.8.5.5-005",
+    "V1.8.5.5-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i Consorzi di Tutela non svolgono più i controlli ufficiali su DOP e IGP?",
+   "o": [
+    "Perché sono stati aboliti",
+    "Perché li fa la Commissione Europea",
+    "Perché devono farli organismi terzi, esterni alla filiera",
+    "Perché per legge si occupano soltanto dei vini IGT"
+   ],
+   "a": 2,
+   "e": "I Consorzi sono interni alla filiera. Conservano compiti consultivi e collaborativi, di tutela e di promozione del prodotto.",
+   "w": "8.2, Chi svolge procedure e controlli - 8.5.4, Le altre disposizioni",
+   "u": [
+    "V1.8.2-011",
+    "V1.8.2-013",
+    "V1.8.5.4-016",
+    "V1.8.5.4-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se un regolamento europeo e una legge ordinaria italiana sono in contrasto, prevale il regolamento.",
+   "a": true,
+   "e": "Per il diritto dell'Unione il regolamento è una fonte primaria dentro gli ordinamenti nazionali e prevale in ogni caso.",
+   "w": "8.1, Le tre fonti comunitarie",
+   "u": [
+    "V1.8.1-007",
+    "V1.8.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una DOCG non viene rivendicata per tre anni consecutivi. Che cosa succede?",
+   "o": [
+    "Diventa IGT",
+    "Riceve una multa",
+    "Passa alla gestione della regione",
+    "Perde la protezione comunitaria"
+   ],
+   "a": 3,
+   "e": "La stessa regola vale per tutti i vini DOP e IGP. In più il ministero chiede la cancellazione di una DOCG quando la parte rivendicata è meno del 35% della superficie dichiarata.",
+   "w": "8.5.3, La cancellazione della protezione",
+   "u": [
+    "V1.8.5.3-022",
+    "V1.8.5.3-023",
+    "V1.8.5.3-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il requisito al valore nella definizione legale di vino.",
+   "p": [
+    [
+     "Alcol effettivo, zone A e B",
+     "Almeno 8,5% in volume"
+    ],
+    [
+     "Alcol effettivo, altre zone",
+     "Almeno 9%"
+    ],
+    [
+     "Alcol totale",
+     "Non oltre 15% vol, salvo deroghe"
+    ],
+    [
+     "Acidità totale",
+     "Almeno 3,5 g/l"
+    ]
+   ],
+   "e": "Il vino nasce esclusivamente dalla fermentazione alcolica, totale o parziale, di uve fresche o di mosti di uve. L'acidità si esprime in acido tartarico.",
+   "w": "8.2, La definizione di vino",
+   "u": [
+    "V1.8.2-018",
+    "V1.8.2-019",
+    "V1.8.2-020",
+    "V1.8.2-022",
+    "V1.8.2-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una cantina biologica vuole usare il sorbato di potassio come conservante. Può farlo?",
+   "o": [
+    "Sì, è tra i conservanti ammessi per tutti i vini",
+    "No, non è autorizzato nella produzione biologica",
+    "Sì, ma solo nei vini rossi",
+    "Sì, se lo indica come coadiuvante"
+   ],
+   "a": 1,
+   "e": "Il sorbato è un additivo ammesso in generale, ma escluso dal biologico, come lisozima e dimetil dicarbonato.",
+   "w": "8.6.4, I divieti nella produzione biologica; Gli additivi ammessi",
+   "u": [
+    "V1.8.6.4-014",
+    "V1.8.6.4-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La fascetta rafforza una tracciabilità che il lotto d'imbottigliamento già garantisce.",
+   "a": true,
+   "e": "Nei registri dematerializzati l'imbottigliatore riporta serie e numeri delle fascette, oppure il lotto o un sistema alternativo. Così ogni partita di DOCG e DOC resta rintracciabile.",
+   "w": "8.6.6, Il contrassegno; I registri dematerializzati",
+   "u": [
+    "V1.8.6.6-008",
+    "V1.8.6.6-021",
+    "V1.8.6.6-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco fermo ha 8 g/l di zucchero e acidità totale di 7 g/l in acido tartarico. Quale indicazione può usare?",
+   "o": [
+    "Anche «secco»",
+    "Soltanto «abboccato»",
+    "Soltanto «amabile»",
+    "Nessuna"
+   ],
+   "a": 0,
+   "e": "Il secco arriva di norma a 4 g/l, ma può salire a 9 g/l se l'acidità non è più bassa dello zucchero di oltre 2 g/l. Qui la differenza è solo 1 g/l.",
+   "w": "8.6.3, Il tenore zuccherino dei vini non spumanti",
+   "u": [
+    "V1.8.6.3-032",
+    "V1.8.6.3-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue un vino DOP da un IGP per uve e lavorazione?",
+   "o": [
+    "Nulla, cambia solo il nome",
+    "Il DOP può usare uve di altre regioni, se dichiarate",
+    "Nel DOP uve e lavorazione stanno tutte nella zona",
+    "L'IGP richiede un invecchiamento più lungo"
+   ],
+   "a": 2,
+   "e": "Per il DOP produzione, trasformazione ed elaborazione avvengono nell'area delimitata. Per l'IGP basta almeno l'85% delle uve, con produzione e/o trasformazione e/o elaborazione nell'area.",
+   "w": "8.5.1, La Denominazione di Origine Protetta; L'Indicazione Geografica Protetta",
+   "u": [
+    "V1.8.5.1-003",
+    "V1.8.5.1-004",
+    "V1.8.5.1-012",
+    "V1.8.5.1-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I mosti per una Gran Selezione si possono arricchire con mosto concentrato acquistato da fuori.",
+   "a": false,
+   "e": "Sono esclusi i prodotti di arricchimento esogeni: si ricorre alla concentrazione parziale, anche con l'osmosi inversa. Il titolo naturale non può aumentare di oltre l'1% in volume.",
+   "w": "8.5.5, Come si può arricchire la Gran Selezione; Gran Selezione",
+   "u": [
+    "V1.8.5.5-024",
+    "V1.8.5.5-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia di dati deve sempre stabilire un disciplinare?",
+   "o": [
+    "Prezzo di vendita consigliato e canali di distribuzione",
+    "Irrigazione di soccorso e sistemi di chiusura",
+    "Affinamento in bottiglia e imbottigliamento in zona",
+    "Resa massima a ettaro e titolo alcolometrico minimo"
+   ],
+   "a": 3,
+   "e": "Il titolo si fissa sia per il vino al consumo sia per le uve alla vendemmia. Irrigazione, chiusure, affinamento e imbottigliamento in zona sono invece elementi secondari possibili.",
+   "w": "8.4, Gli elementi da stabilire; Gli elementi secondari",
+   "u": [
+    "V1.8.4-007",
+    "V1.8.4-008",
+    "V1.8.4-014",
+    "V1.8.4-015",
+    "V1.8.4-016",
+    "V1.8.4-017",
+    "V1.8.4-018",
+    "V1.8.4-019"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il requisito alla menzione che lo prevede.",
+   "p": [
+    [
+     "Resa più bassa di almeno il 10%",
+     "Superiore"
+    ],
+    [
+     "Almeno 2 anni di invecchiamento per i rossi",
+     "Riserva"
+    ],
+    [
+     "Solo uve di vigneti dell'azienda imbottigliatrice",
+     "Gran Selezione"
+    ],
+    [
+     "Uve della superficie legata al toponimo",
+     "Vigna"
+    ]
+   ],
+   "e": "La Gran Selezione deve anche avere caratteristiche almeno pari a Superiore e invecchiamento almeno pari a Riserva, se il disciplinare le prevede. Per la Vigna il vigneto ha almeno 7 anni o produce meno.",
+   "w": "8.5.5, Superiore; Riserva; Gran Selezione; Vigna",
+   "u": [
+    "V1.8.5.5-009",
+    "V1.8.5.5-015",
+    "V1.8.5.5-019",
+    "V1.8.5.5-021",
+    "V1.8.5.5-022",
+    "V1.8.5.5-023",
+    "V1.8.5.5-042",
+    "V1.8.5.5-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un'azienda vuole confezionare un vino DOP in vetro di un colore insolito. Che cosa deve controllare?",
+   "o": [
+    "Che il colore sia ammesso dalle norme UE sul vetro",
+    "Il suo disciplinare, che può essere più restrittivo",
+    "Che la bottiglia superi 1500 ml",
+    "Nulla, il disciplinare non riguarda i recipienti"
+   ],
+   "a": 1,
+   "e": "Il Testo Unico non pone vincoli di colore, ma restano valide le regole più restrittive dei singoli disciplinari. Forma e tipo di bottiglia fanno inoltre parte della presentazione del vino.",
+   "w": "8.6.6, I materiali per i vini DOP - 8.6.2, Etichettatura e presentazione",
+   "u": [
+    "V1.8.6.2-007",
+    "V1.8.6.6-028",
+    "V1.8.6.6-029",
+    "V1.8.6.6-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le sigle DOCG, DOC e IGT possono comparire in etichetta da sole o insieme a DOP e IGP.",
+   "a": true,
+   "e": "Sono le menzioni specifiche tradizionali italiane, che il d. lgs. 61/2010 e la l. 238/2016 mantengono in uso.",
+   "w": "8.5.1, Le menzioni tradizionali italiane - 8.6.3, Le indicazioni obbligatorie",
+   "u": [
+    "V1.8.5.1-015",
+    "V1.8.5.1-016",
+    "V1.8.6.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa riunisce il Testo Unico della Vite e del Vino del 2016?",
+   "o": [
+    "Il d. lgs. 61/2010 e norme su sanzioni, OCM ed etichettatura",
+    "Solo le regole sui vini biologici",
+    "I regolamenti europei su pratiche enologiche e vini aromatizzati",
+    "I disciplinari di tutte le DOP e IGP"
+   ],
+   "a": 0,
+   "e": "È la l. 238/2016. Numerose leggi e decreti sono invece rimasti invariati, come quello del 2011 sull'approvazione dei disciplinari già consolidati. Anche le norme sull'etichettatura rimandano al Testo Unico.",
+   "w": "8.3, Il Testo Unico della Vite e del Vino; Le norme rimaste invariate - 8.6, Le norme di riferimento",
+   "u": [
+    "V1.8.3-015",
+    "V1.8.3-016",
+    "V1.8.3-017",
+    "V1.8.3-018",
+    "V1.8.3-019",
+    "V1.8.6-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con quale sviluppo la normativa sul vino, da nazionale, è diventata comunitaria?",
+   "o": [
+    "Con l'aumento dei Consorzi di Tutela",
+    "Con la fine delle denominazioni italiane",
+    "Con l'abolizione della Politica Agricola Comune e il ritorno ai singoli stati",
+    "Con la crescita della Comunità e un'organizzazione comune del mercato"
+   ],
+   "a": 3,
+   "e": "Come ogni settore economicamente importante, il vino aveva bisogno di regole. Oggi gli indirizzi per il mercato comune vengono dal Parlamento europeo, e nei settori agricoli le norme europee hanno via via sostituito quelle nazionali.",
+   "w": "Intro, Dalla normativa nazionale a quella comunitaria; La necessità di regole - 8.1, Che cosa permettono le OCM",
+   "u": [
+    "V1.8.0-007",
+    "V1.8.0-017",
+    "V1.8.0-018",
+    "V1.8.1-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale percorso segue di norma la domanda di protezione di una DOP?",
+   "o": [
+    "Regione, Consorzio di Tutela, Istituto Poligrafico e Zecca dello Stato",
+    "Associazione di produttori, Stato membro, Commissione Europea",
+    "Commissione Europea, singolo produttore, ministero",
+    "Parlamento europeo, regione, Stato membro"
+   ],
+   "a": 1,
+   "e": "La presentano i produttori associati, in genere in un consorzio, insieme al disciplinare. Lo Stato dà il parere di conformità e la Commissione Europea accoglie la domanda.",
+   "w": "8.5.3, La domanda di protezione - 8.4, Chi lo propone",
+   "u": [
+    "V1.8.4-003",
+    "V1.8.5.3-001",
+    "V1.8.5.3-002",
+    "V1.8.5.3-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In una zona viticola la richiesta arriva dal 25% dei viticoltori, con il 25% della superficie dichiarata. Quale riconoscimento è alla sua portata?",
+   "o": [
+    "La DOCG",
+    "La DOC",
+    "La IGT",
+    "Nessuno"
+   ],
+   "a": 2,
+   "e": "Per la IGT servono almeno il 20% dei viticoltori e il 20% della superficie. La DOC chiede almeno il 35% di viticoltori e produzione, la DOCG almeno il 51% di conduttori e superficie.",
+   "w": "8.5.3, Come si diventa IGT; Come si diventa DOC; Come si diventa DOCG",
+   "u": [
+    "V1.8.5.3-007",
+    "V1.8.5.3-008",
+    "V1.8.5.3-011",
+    "V1.8.5.3-012",
+    "V1.8.5.3-018",
+    "V1.8.5.3-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando tutta una DOC diventa DOCG, le sue tipologie riconosciute da meno di 7 anni restano DOC.",
+   "a": false,
+   "e": "Il riconoscimento si estende a zone caratteristiche e tipologie, indipendentemente dalla data in cui erano state riconosciute. I 7 anni valgono per chi chiede il passaggio a DOCG.",
+   "w": "8.5.3, Il passaggio di un'intera denominazione; Come si diventa DOCG",
+   "u": [
+    "V1.8.5.3-005",
+    "V1.8.5.3-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "DOCG e DOC possono coesistere nell'area di una DOC con lo stesso nome geografico?",
+   "o": [
+    "Sì, se la DOCG ha regole più restrittive ed è una tipologia particolare",
+    "No, la DOCG sostituisce sempre la DOC, che viene cancellata dallo schedario",
+    "Sì, ma solo se la DOC diventa IGT",
+    "No, ogni area ammette una sola denominazione"
+   ],
+   "a": 0,
+   "e": "La tipologia particolare nasce da una distinta caratterizzazione ampelografica o da una specifica elaborazione. In uno stesso territorio possono coesistere anche diverse DOC e IGT.",
+   "w": "8.5.2, La coesistenza di più denominazioni",
+   "u": [
+    "V1.8.5.2-008",
+    "V1.8.5.2-009",
+    "V1.8.5.2-010",
+    "V1.8.5.2-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'etichetta di esempio del Bianco Rubicone IGP, quale voce è facoltativa?",
+   "o": [
+    "Il numero di lotto",
+    "I dati dell'imbottigliatore",
+    "Il volume nominale",
+    "Il nome commerciale"
+   ],
+   "a": 3,
+   "e": "«Il Fienile» è in rosso, il colore delle voci facoltative, come il marchio. Lotto, imbottigliatore e volume sono in nero perché obbligatori in etichetta.",
+   "w": "8.6.7, L'etichetta dei vini a Indicazione Geografica Protetta (IGP); Come leggere i due esempi - 8.6.3, Le indicazioni obbligatorie",
+   "u": [
+    "V1.8.6.3-019",
+    "V1.8.6.3-024",
+    "V1.8.6.3-025",
+    "V1.8.6.7-001",
+    "V1.8.6.7-003",
+    "V1.8.6.7-004",
+    "V1.8.6.7-005",
+    "V1.8.6.7-006",
+    "V1.8.6.7-007",
+    "V1.8.6.7-009"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le informazioni volontarie possono occupare lo spazio di quelle obbligatorie, se sono utili al consumatore.",
+   "a": false,
+   "e": "Non possono mai togliere spazio alle obbligatorie. Devono inoltre essere chiare, non indurre in errore e citare solo dati scientifici pertinenti. I consigli di servizio ne sono un esempio.",
+   "w": "8.6.3, I requisiti delle informazioni volontarie; Due gruppi di indicazioni facoltative",
+   "u": [
+    "V1.8.6.3-006",
+    "V1.8.6.3-007",
+    "V1.8.6.3-075",
+    "V1.8.6.3-076",
+    "V1.8.6.3-077",
+    "V1.8.6.3-078"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale logo segnala la produzione integrata certificata?",
+   "o": [
+    "VIVA",
+    "SQNPI",
+    "Demeter",
+    "EQUALITAS"
+   ],
+   "a": 1,
+   "e": "Mostra un'ape. VIVA è il marchio di sostenibilità del ministero dell'Ambiente, EQUALITAS un altro marchio di sostenibilità, Demeter il logo della produzione biodinamica. Sono tutte indicazioni facoltative.",
+   "w": "8.6.3, Le certificazioni di sostenibilità; La certificazione biodinamica",
+   "u": [
+    "V1.8.6.3-065",
+    "V1.8.6.3-068",
+    "V1.8.6.3-069",
+    "V1.8.6.3-070",
+    "V1.8.6.3-071",
+    "V1.8.6.3-072"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Una cantina vende bottiglie in scatole di cartone. Dove deve mettere codifica del materiale e indicazioni di raccolta?",
+   "o": [
+    "Solo sulla scatola, che contiene tutto",
+    "Solo sulla bottiglia, che è l'imballaggio primario",
+    "Su ogni componente, sia della bottiglia sia della scatola",
+    "Solo nella documentazione di trasporto"
+   ],
+   "a": 2,
+   "e": "L'obbligo riguarda ciascun componente dell'imballaggio primario e di quello secondario. La bottiglia è il primario, la scatola che la contiene il secondario.",
+   "w": "8.6.5, Che cosa va indicato; Imballaggio primario e secondario",
+   "u": [
+    "V1.8.6.5-005",
+    "V1.8.6.5-006",
+    "V1.8.6.5-007",
+    "V1.8.6.5-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino DOP può nascere da una varietà ottenuta incrociando Vitis vinifera con un'altra specie di Vitis.",
+   "a": true,
+   "e": "La regola vale anche per gli IGP. I vitigni devono comunque essere classificati come idonei alla coltivazione in quell'area.",
+   "w": "8.5.3, I vitigni ammessi - 8.5.1, La Denominazione di Origine Protetta; L'Indicazione Geografica Protetta",
+   "u": [
+    "V1.8.5.1-005",
+    "V1.8.5.1-014",
+    "V1.8.5.3-020",
+    "V1.8.5.3-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le produzioni DOP e IGT si rivendicano una volta sola, al momento del riconoscimento.",
+   "a": false,
+   "e": "La rivendicazione è annuale: si fa dopo la vendemmia, insieme alla dichiarazione di vendemmia e/o di produzione, sui dati dello schedario viticolo.",
+   "w": "8.5.3, La rivendicazione annuale",
+   "u": [
+    "V1.8.5.3-028",
+    "V1.8.5.3-029",
+    "V1.8.5.3-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'etichetta è utile sia al consumatore sia al produttore?",
+   "o": [
+    "Tutela le scelte del primo e fa conoscere il vino del secondo",
+    "Fissa il prezzo per entrambi",
+    "Sostituisce la certificazione del vino e i controlli prima della vendita",
+    "Permette al primo di restituire la bottiglia al secondo"
+   ],
+   "a": 0,
+   "e": "Al consumatore dà informazioni essenziali che non lo inducono in errore. Al produttore permette di comunicare i dati del vino e di attrarre il cliente, oltre a certificare i requisiti legali per la vendita.",
+   "w": "8.6.2, A chi serve l'etichetta - 8.6.1, Le due funzioni dell'etichetta",
+   "u": [
+    "V1.8.6.1-003",
+    "V1.8.6.1-004",
+    "V1.8.6.2-001",
+    "V1.8.6.2-002",
+    "V1.8.6.2-004"
+   ]
+  }
+ ]
+}

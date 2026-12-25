@@ -1,0 +1,50 @@
+{
+ "v2-c01-s4": [
+  {"k": "Confronto", "da": 0, "a": 242, "etichetta": false},
+  {"k": "Analisi organolettica", "da": 243, "a": 410, "etichetta": false},
+  {"k": "Soggettività positiva", "da": 411, "a": 610, "etichetta": false}
+ ],
+ "v2-p1-1": [
+  {"k": "Percorso dello stimolo", "da": 0, "a": 301, "etichetta": false},
+  {"k": "Valore di soglia", "da": 302, "a": 523, "etichetta": false},
+  {"k": "Allenamento", "da": 524, "a": 694, "etichetta": false}
+ ],
+ "v2-p1-2": [
+  {"k": "Ambiente", "da": 0, "a": 140, "etichetta": true},
+  {"k": "Degustatore", "da": 141, "a": 379, "etichetta": true},
+  {"k": "Temperatura", "da": 380, "a": 479, "etichetta": true},
+  {"k": "Ordine", "da": 480, "a": 526, "etichetta": true},
+  {"k": "Numerosi campioni", "da": 527, "a": 624, "etichetta": false},
+  {"k": "Alla cieca", "da": 625, "a": 726, "etichetta": false}
+ ],
+ "v2-p1-3": [
+  {"k": "Quattro parti", "da": 0, "a": 163, "etichetta": false},
+  {"k": "Scale di valutazione", "da": 164, "a": 318, "etichetta": false},
+  {"k": "Esperienza del degustatore", "da": 319, "a": 541, "etichetta": false},
+  {"k": "Consistenza ed effervescenza", "da": 542, "a": 631, "etichetta": false},
+  {"k": "Tre qualità", "da": 632, "a": 713, "etichetta": false}
+ ],
+ "v2-p1-4": [
+  {"k": "Valore", "da": 0, "a": 96, "etichetta": false},
+  {"k": "Tipologia", "da": 97, "a": 272, "etichetta": false},
+  {"k": "Modello", "da": 273, "a": 378, "etichetta": false},
+  {"k": "Categoria", "da": 379, "a": 467, "etichetta": false},
+  {"k": "Punti di riferimento", "da": 468, "a": 640, "etichetta": false},
+  {"k": "Esempio", "da": 641, "a": 802, "etichetta": true}
+ ],
+ "v2-p1-5": [
+  {"k": "Scelta del termine", "da": 0, "a": 173, "etichetta": false},
+  {"k": "Terminologia", "da": 174, "a": 302, "etichetta": false},
+  {"k": "Approccio metodico", "da": 303, "a": 506, "etichetta": false},
+  {"k": "Esempi indicativi", "da": 507, "a": 663, "etichetta": false}
+ ],
+ "v2-p1-6": [
+  {"k": "Calice ISO", "da": 0, "a": 176, "etichetta": false},
+  {"k": "Calice AIS", "da": 177, "a": 350, "etichetta": false},
+  {"k": "Parti", "da": 351, "a": 403, "etichetta": false},
+  {"k": "Bevante", "da": 404, "a": 551, "etichetta": false},
+  {"k": "Vetro", "da": 552, "a": 659, "etichetta": false},
+  {"k": "Stelo", "da": 660, "a": 764, "etichetta": false},
+  {"k": "Fondo a \"V\"", "da": 765, "a": 853, "etichetta": false}
+ ]
+}

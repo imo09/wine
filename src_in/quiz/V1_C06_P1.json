@@ -1,0 +1,464 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Passiti, vendemmia tardiva, ice wine e muffati",
+ "riga": "Il Sommelier, vol. 1 - Cap. 6 Passiti, fortificati e aromatizzati - Parte 1 di 3 - Lezione L09 Altri vini",
+ "argomenti": [
+  {
+   "ref": "6.1",
+   "titolo": "I vini passiti",
+   "pagine": "pp. 175-176",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da capire la logica dell'appassimento; da sapere a memoria le coppie vino-vitigno; fuori programma ma utile la storia.",
+   "ricordare": "La disidratazione inibisce alcuni processi di deterioramento dei tessuti e concentra tutte le sostanze dell'acino. L'appassimento è naturale, su pianta e al sole, dove il clima lo consente, oppure forzato in fruttaio. Naturale: Passito di Pantelleria e Moscato di Saracena. Forzato: Caluso Passito (erbaluce), Torcolato di Breganze (vespaiola), Recioto di Soave (garganega), Recioto della Valpolicella (corvina), Albana di Romagna (uve omonime), Sagrantino di Montefalco nella storica versione passita. In genere si preferiscono uve aromatiche ricche di terpeni, moscato e malvasia su tutte. La dolcezza va adeguatamente bilanciata con acidità e sapidità."
+  },
+  {
+   "ref": "6.2",
+   "titolo": "Vendemmia tardiva",
+   "pagine": "p. 177",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Vendemmia tardiva, vendange tardive, late harvest: uve raccolte molto più tardi dell'epoca di maturazione standard, per produrre vini dolci. Condizioni meteorologiche e stato fitosanitario devono essere ottimali, perché i grappoli restano in pianta per settimane o mesi. L'appassimento parziale è spesso usato per Amarone della Valpolicella, Sforzato di Valtellina e altri vini secchi. Tra le zone più vocate c'è l'Alto Adige, con uve come gewürztraminer e moscato giallo. Il picolit, coltivato soprattutto nei Colli Orientali, è affetto da acinellatura: tra 4 e 10 acini per grappolo."
+  },
+  {
+   "ref": "6.3",
+   "titolo": "Ice wine, Eiswein, vini di ghiaccio",
+   "pagine": "pp. 177-179",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'acqua degli acini viene congelata e segue una pigiatura repentina. Il congelamento è naturale in pianta, nelle zone fredde, oppure artificiale con la crioestrazione, proibita dai disciplinari. Nomi: ice wine (regioni anglofone come il Canada), Eiswein (regioni tedesche o austriache), vin de glace (Francia e zone francofone), vini di ghiaccio (Italia). Il primo Eiswein è di Würzburg, 1794. Vendemmia a mano, di norma tra -7 e -14 °C. Per 37,5 cl servono circa 3,5 kg di mosto, con oltre 320 g/l di zuccheri."
+  },
+  {
+   "ref": "6.4",
+   "titolo": "I vini muffati",
+   "pagine": "pp. 180-183",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria; fuori programma ma utile la storia del Tokaj.",
+   "ricordare": "I muffati nascono da uve attaccate dalla Botrytis cinerea, che negli autunni più caldi disidrata le bacche e concentra zuccheri e acidi; produce acido gluconico, glicerina e safranale (aroma che rimanda allo zafferano). Si sviluppa con rapidità dove a nebbie fitte nel primo mattino seguono ore ventilate e assolate; se ottobre è molto piovoso si parla di marciume grigio. Zone: Tokaj-Hegyalia, Graves con Sauternes, Mosella, Orvietano."
+  },
+  {
+   "ref": "6.4.1",
+   "titolo": "Tokaj",
+   "pagine": "pp. 180-183",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni, puttonyos e regole; fuori programma ma utile la storia.",
+   "ricordare": "Tokaj: furmint e hárslevelű, insieme circa il 90% del vigneto. Puttonyos: ceste da 25 litri, da 3 (60-90 g/l) a 6 (150-180 g/l). Dal 2013 Tokaj Aszú solo se millesimato, con 5 o 6 puttonyos e almeno 120 g/l di residuo zuccherino. Invecchiamento in botte di almeno 18 mesi, commercializzazione non prima di 2 anni dalla vendemmia."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Che cosa fa la disidratazione dell'acino durante l'appassimento, sul piano biochimico?",
+   "o": [
+    "Trasforma gli acidi in zuccheri e addolcisce il mosto",
+    "Concentra tutte le sostanze e frena alcuni processi di deterioramento",
+    "Aumenta l'acqua negli acini e diluisce gli zuccheri",
+    "Avvia la fermentazione alcolica già dentro l'acino"
+   ],
+   "a": 1,
+   "e": "Perdendo acqua l'acino conserva le proprie sostanze in forma più concentrata, zucchero compreso, e i suoi tessuti si deteriorano meno. La dolcezza che ne deriva va poi bilanciata con acidità e sapidità, perché il vino non risulti stucchevole.",
+   "w": "6.1, Che cosa fa la disidratazione; Il fascino e l'equilibrio dei vini dolci",
+   "u": [
+    "V1.6.1-011",
+    "V1.6.1-012",
+    "V1.6.1-013",
+    "V1.6.1-014",
+    "V1.6.1-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni passito al suo vitigno.",
+   "p": [
+    [
+     "Caluso Passito",
+     "erbaluce"
+    ],
+    [
+     "Torcolato di Breganze",
+     "vespaiola"
+    ],
+    [
+     "Recioto di Soave",
+     "garganega"
+    ],
+    [
+     "Recioto della Valpolicella",
+     "corvina"
+    ]
+   ],
+   "e": "Sono tutti passiti da appassimento forzato: il primo viene dal Torinese, il secondo dal Vicentino, i due Recioto dal Veronese. Dello stesso gruppo fanno parte l'Albana di Romagna, da uve omonime, e il Sagrantino di Montefalco nella storica versione passita.",
+   "w": "6.1, I passiti da appassimento forzato",
+   "u": [
+    "V1.6.1-035",
+    "V1.6.1-036",
+    "V1.6.1-037",
+    "V1.6.1-038",
+    "V1.6.1-039",
+    "V1.6.1-040"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il Passito di Pantelleria nasce da appassimento forzato in fruttaio.",
+   "a": false,
+   "e": "È un esempio di appassimento naturale, come il Moscato di Saracena in Calabria. Il metodo naturale richiede un clima che permetta di lasciare i grappoli in vigna o di stenderli al sole, senza rischio di temporali o grandinate.",
+   "w": "6.1, Due modi di appassire; L'appassimento naturale",
+   "u": [
+    "V1.6.1-026",
+    "V1.6.1-027",
+    "V1.6.1-028",
+    "V1.6.1-029",
+    "V1.6.1-030"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i passiti si preferiscono in genere uve aromatiche ricche di terpeni, come moscato e malvasia.",
+   "a": true,
+   "e": "Non è però una regola assoluta: anche varietà meno aromatiche di zone a clima temperato-freddo, come chardonnay, riesling, cabernet franc e pinot nero, possono dare passiti complessi e longevi, se le condizioni sono giuste.",
+   "w": "6.1, La scelta dei vitigni",
+   "u": [
+    "V1.6.1-042",
+    "V1.6.1-043",
+    "V1.6.1-044",
+    "V1.6.1-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vitigno friulano, colpito da acinellatura, dà un vino da meditazione con uve surmature in pianta?",
+   "o": [
+    "Gewürztraminer",
+    "Moscato giallo",
+    "Picolit",
+    "Vespaiola"
+   ],
+   "a": 2,
+   "e": "L'acinellatura è un difetto genetico in allegagione che fa abortire i fiori: restano tra 4 e 10 acini per grappolo, che surmaturano sulla pianta. Gewürztraminer e moscato giallo sono invece uve da vendemmia tardiva dell'Alto Adige.",
+   "w": "6.2, Il picolit e l'acinellatura; L'Alto Adige",
+   "u": [
+    "V1.6.2-018",
+    "V1.6.2-019",
+    "V1.6.2-020",
+    "V1.6.2-021",
+    "V1.6.2-022",
+    "V1.6.2-023",
+    "V1.6.2-014",
+    "V1.6.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella vendemmia tardiva i grappoli restano in pianta per settimane o mesi oltre la maturazione standard.",
+   "a": true,
+   "e": "Per questo devono essere ottimali sia le condizioni meteorologiche sia lo stato fitosanitario delle piante. Lo scopo è ottenere vini dolci da uve con molti zuccheri naturali, specie fruttosio, e molti aromi, con l'acidità a dare equilibrio.",
+   "w": "6.2, Che cos'è; A che cosa serve; Le condizioni necessarie",
+   "u": [
+    "V1.6.2-001",
+    "V1.6.2-003",
+    "V1.6.2-004",
+    "V1.6.2-005",
+    "V1.6.2-006",
+    "V1.6.2-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Su quale principio si basa la produzione dell'ice wine?",
+   "o": [
+    "Si congela l'acqua negli acini e li si pigia subito dopo",
+    "Si raffredda il vino a fine fermentazione per fermare i lieviti",
+    "Si fa fermentare il mosto a temperature sotto lo zero",
+    "Si aggiunge ghiaccio al mosto prima della pressatura"
+   ],
+   "a": 0,
+   "e": "L'acqua, ridotta in cristalli di ghiaccio, si separa facilmente dal succo liquido durante la pressatura: per questo il mosto è così ricco di zuccheri e acidi.",
+   "w": "6.3, Il principio; Dalla vendemmia al mosto",
+   "u": [
+    "V1.6.3-001",
+    "V1.6.3-025",
+    "V1.6.3-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per i vini di ghiaccio i disciplinari di produzione ammettono la crioestrazione.",
+   "a": false,
+   "e": "La crioestrazione, cioè il congelamento artificiale, è proibita dai disciplinari. Resta la via naturale: grappoli e acini che gelano in pianta, nelle zone fredde.",
+   "w": "6.3, Congelamento naturale o artificiale",
+   "u": [
+    "V1.6.3-003",
+    "V1.6.3-004",
+    "V1.6.3-005"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni nome del vino di ghiaccio alla zona in cui si usa.",
+   "p": [
+    [
+     "Ice wine",
+     "regioni anglofone, come il Canada"
+    ],
+    [
+     "Eiswein",
+     "regioni tedesche o austriache"
+    ],
+    [
+     "Vin de glace",
+     "Francia e zone francofone"
+    ],
+    [
+     "Vini di ghiaccio",
+     "Italia"
+    ]
+   ],
+   "e": "Il metodo è lo stesso, cambia la lingua del luogo di produzione. Nell'ultimo decennio questi vini si sono molto diffusi anche nella provincia cinese di Jilin, con il vitigno amur, della specie Vitis amurensis.",
+   "w": "6.3, Un nome per ogni paese; La Cina",
+   "u": [
+    "V1.6.3-006",
+    "V1.6.3-007",
+    "V1.6.3-008",
+    "V1.6.3-009",
+    "V1.6.3-010",
+    "V1.6.3-011"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A quali temperature si raccoglie di norma l'uva per l'ice wine?",
+   "o": [
+    "Tra 0 e -3 °C",
+    "Tra -20 e -30 °C",
+    "Tra 1 e 5 °C",
+    "Tra -7 e -14 °C"
+   ],
+   "a": 3,
+   "e": "Si vendemmia a mano, con l'acqua degli acini in forma di ghiaccio. Il mosto supera i 320 g/l di zuccheri e fermenta molto lentamente a bassa temperatura, grazie a specifici lieviti osmofili.",
+   "w": "6.3, Dalla vendemmia al mosto; La fermentazione",
+   "u": [
+    "V1.6.3-026",
+    "V1.6.3-027",
+    "V1.6.3-029",
+    "V1.6.3-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale andamento della giornata fa sviluppare con rapidità la muffa nobile?",
+   "o": [
+    "Pioggia continua dal mattino alla sera, con aria ferma e fresca",
+    "Nebbie fitte nel primo mattino, poi ore ventilate e assolate",
+    "Gelate notturne seguite da cielo coperto e aria umida",
+    "Sole pieno dall'alba, con aria molto secca"
+   ],
+   "a": 1,
+   "e": "Il fungo ha bisogno di umidità al mattino e di vento e sole nel resto della giornata. Se invece ottobre è molto piovoso, la muffa nobile lascia il posto al marciume grigio, che può rendere inutilizzabile tutto il raccolto.",
+   "w": "6.4, Quando e dove compare il fungo; Il rischio del marciume grigio",
+   "u": [
+    "V1.6.4-004",
+    "V1.6.4-017",
+    "V1.6.4-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La Botrytis cinerea produce safranale, una molecola dall'aroma che ricorda lo zafferano.",
+   "a": true,
+   "e": "Il fungo lascia anche altri segni: ossidando il glucosio forma acido gluconico e glicerina e, negli autunni più caldi, disidrata gli acini concentrando zuccheri e acidi.",
+   "w": "6.4, Che cosa succede nell'acino",
+   "u": [
+    "V1.6.4-006",
+    "V1.6.4-007",
+    "V1.6.4-008",
+    "V1.6.4-009",
+    "V1.6.4-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali vitigni coprono insieme circa il 90% del vigneto di Tokaj?",
+   "o": [
+    "Riesling e grüner veltliner",
+    "Malvasia e moscato",
+    "Furmint e hárslevelű",
+    "Garganega ed erbaluce"
+   ],
+   "a": 2,
+   "e": "Sono due bianche tradizionali ungheresi che maturano insieme e sono sensibili alla botrite. Si completano: il furmint dà un'acidità altissima, l'hárslevelű un'aromaticità grande e persistente.",
+   "w": "6.4.1, I vitigni",
+   "u": [
+    "V1.6.4.1-017",
+    "V1.6.4.1-018",
+    "V1.6.4.1-019",
+    "V1.6.4.1-020",
+    "V1.6.4.1-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con le regole introdotte dal 2013, il nome Tokaj Aszú spetta solo a vini millesimati con 5 o 6 puttonyos.",
+   "a": true,
+   "e": "Le nuove norme servono a non confondere i consumatori. Chiedono anche un residuo zuccherino minimo di 120 g/l, almeno 18 mesi in botte e la vendita non prima di 2 anni dalla vendemmia.",
+   "w": "6.4.1, Le regole dal 2013",
+   "u": [
+    "V1.6.4.1-043",
+    "V1.6.4.1-044",
+    "V1.6.4.1-045",
+    "V1.6.4.1-046",
+    "V1.6.4.1-047"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue l'Eszencia dal Tokaj Aszú?",
+   "o": [
+    "Ha nel mosto meno zuccheri di un Aszú da 3 puttonyos",
+    "Nasce da uve sane, senza muffa nobile",
+    "Riceve alcol durante la fermentazione",
+    "È fatta soltanto con uve botritizzate"
+   ],
+   "a": 3,
+   "e": "Nell'Aszú gli acini botritizzati macerano in un vino base o in un mosto. Il mosto dell'Eszencia invece ha la consistenza di uno sciroppo e 500-700 g/l di zuccheri: fermenta a lungo e lentamente e resta sotto i 5 gradi alcolici.",
+   "w": "6.4.1, L'Eszencia; La macerazione e le fasi successive",
+   "u": [
+    "V1.6.4.1-049",
+    "V1.6.4.1-050",
+    "V1.6.4.1-051",
+    "V1.6.4.1-052",
+    "V1.6.4.1-053",
+    "V1.6.4.1-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei locali per l'appassimento forzato si evita il ricircolo dell'aria, che favorirebbe i marciumi.",
+   "a": false,
+   "e": "È il contrario: la ventilazione artificiale fa circolare l'aria, elimina il ristagno di umidità e riduce al minimo i rischi di marciumi. Si ricorre a questi locali riscaldati quando il clima dopo la vendemmia non permette l'appassimento naturale.",
+   "w": "6.1, L'appassimento forzato",
+   "u": [
+    "V1.6.1-031",
+    "V1.6.1-032",
+    "V1.6.1-033",
+    "V1.6.1-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché per i vini di ghiaccio è bene che le gelate siano piuttosto precoci?",
+   "o": [
+    "Perché il gelo tardivo abbassa gli zuccheri dell'uva",
+    "Perché i lieviti osmofili sopravvivono solo in autunno",
+    "Per evitare che insetti e uccelli rovinino i grappoli",
+    "Per vendemmiare prima che arrivi la muffa nobile"
+   ],
+   "a": 2,
+   "e": "I danni di questi animali ai grappoli in maturazione aprono la strada a muffe e parassiti e compromettono la vinificazione. Per lo stesso motivo i viticoltori stendono reti a protezione dei vigneti.",
+   "w": "6.3, Il clima che serve",
+   "u": [
+    "V1.6.3-020",
+    "V1.6.3-021",
+    "V1.6.3-022",
+    "V1.6.3-023",
+    "V1.6.3-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni zona di vini muffati a ciò che la identifica.",
+   "p": [
+    [
+     "Tokaj-Hegyalia",
+     "il celeberrimo vino dei re"
+    ],
+    [
+     "Graves",
+     "Château d'Yquem, a Sauternes"
+    ],
+    [
+     "Mosella",
+     "Trockenbeerenauslese"
+    ],
+    [
+     "Orvietano",
+     "zona dell'Umbria"
+    ]
+   ],
+   "e": "Non è un caso che le regioni dei più famosi vini botritizzati stiano vicino a fiumi, grandi laghi o coste: ai muffati eccellenti servono aria più umida della media e un autunno caldo, con pochi e brevi acquazzoni.",
+   "w": "6.4, Le zone da ricordare; Le condizioni per l'eccellenza; La vicinanza dell'acqua",
+   "u": [
+    "V1.6.4-011",
+    "V1.6.4-012",
+    "V1.6.4-013",
+    "V1.6.4-014",
+    "V1.6.4-015",
+    "V1.6.4-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dopo la vendemmia, che cosa si fa con le uve aszú?",
+   "o": [
+    "Si mettono a macerare in un vino base o in un mosto in fermentazione",
+    "Si stendono al sole su stuoie, poi si pigiano con i raspi interi",
+    "Si congelano e si pressano a grappolo intero",
+    "Si lasciano appassire in un fruttaio ventilato"
+   ],
+   "a": 0,
+   "e": "La macerazione dura 12-60 ore, in vino base o mosto della stessa annata. Seguono pigiatura, fermentazione alcolica e invecchiamento. Le uve arrivano da una raccolta manuale e scalare, acino per acino.",
+   "w": "6.4.1, La macerazione e le fasi successive; La raccolta",
+   "u": [
+    "V1.6.4.1-023",
+    "V1.6.4.1-025",
+    "V1.6.4.1-026"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni termine del Tokaj al suo significato.",
+   "p": [
+    [
+     "Aszú",
+     "acini colpiti dalla muffa nobile"
+    ],
+    [
+     "Puttonyos",
+     "ceste coniche da 25 litri per l'uva"
+    ],
+    [
+     "Tufa",
+     "cantine sotterranee di pietra"
+    ],
+    [
+     "Cladosporium",
+     "fungo che riveste le pareti delle cantine"
+    ]
+   ],
+   "e": "I puttonyos misurano da sempre la dolcezza dell'Aszú. Le cantine sono profonde, umide e a circa 10 °C: il fungo che vi cresce consuma alcol e regola l'umidità, assorbendola in inverno e cedendola in estate.",
+   "w": "6.4.1, Suolo e clima; I puttonyos; Botti e cantine; Il fungo delle cantine",
+   "u": [
+    "V1.6.4.1-015",
+    "V1.6.4.1-016",
+    "V1.6.4.1-037",
+    "V1.6.4.1-038",
+    "V1.6.4.1-028",
+    "V1.6.4.1-029",
+    "V1.6.4.1-030",
+    "V1.6.4.1-031",
+    "V1.6.4.1-033",
+    "V1.6.4.1-034"
+   ]
+  }
+ ]
+}

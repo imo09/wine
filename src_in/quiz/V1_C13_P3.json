@@ -1,0 +1,406 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Vino al calice, bottiglie particolari e bottiglie aperte",
+ "riga": "Il Sommelier - Cap. 13 Il servizio - Parte 3 di 4 - Lezione L13 Mansioni",
+ "argomenti": [
+  {
+   "ref": "13.5",
+   "titolo": "Il servizio del vino al calice",
+   "pagine": "pp. 489-491",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Il consumo di vino è sceso dagli oltre 100 litri pro capite degli anni Settanta ai circa 35 attuali. I primi locali a fare la mescita come la si intende oggi furono i wine bar, dall'inizio degli anni Novanta, sul modello francese del «bar à vin». La gestione economica del calice deve considerare tutti i costi e il rischio di non servire tutti i calici di una bottiglia. Il servizio obbliga a tornare più volte al tavolo: questo incide sul prezzo del singolo calice, che deve permettere margini maggiori rispetto alla bottiglia intera. Per calcolare il prezzo si può dividere il prezzo della bottiglia per 5, oppure dividerne il valore per il numero di calici e aggiungere una percentuale, in media dal 10 al 20%."
+  },
+  {
+   "ref": "13.6",
+   "titolo": "Apertura di particolari bottiglie",
+   "pagine": "pp. 492-494",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "fuori programma ma utile.",
+   "ricordare": "Le vecchie bottiglie con il tappo indebolito si possono aprire con la pinza rovente («Port tongs»): un minuto circa sul collo, poi acqua ghiacciata. Se la procedura va a buon fine il vetro si rompe per shock termico; il vino va poi decantato e filtrato con cura. La sciabolatura fa saltare tappo e baga degli spumanti e vuole vino e collo molto freddi e un movimento fluido ma deciso. Il Nabuchodonosor contiene 15 litri, circa 150 calici, e potrebbe pesare quasi 30 kg. Per la mescita dei grandi formati esistono sostegni appositi, i «roulette verseur»."
+  },
+  {
+   "ref": "13.7",
+   "titolo": "Conservazione delle bottiglie aperte e nuovi sistemi di mescita",
+   "pagine": "pp. 494-495",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "13. Il servizio",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La durata di una bottiglia aperta dipende molto da tipologia, struttura, alcol e alcune metodologie produttive. Un Tawny con 20 o 30 anni di legno può essere performante anche a svariate settimane dalla stappatura, se conservato in un ambiente ideale. Un bianco delicato, vinificato in acciaio e di struttura moderata, già il giorno dopo potrebbe aver perso irrimediabilmente molto del suo carattere. Il cucchiaino nel collo dello spumante non ne mantiene l'effervescenza: è una leggenda del tutto inattendibile. La pompa salva vino aspira l'aria e crea l'effetto sottovuoto, ma è bene finire il vino in pochi giorni; i dispenser compensano il vino estratto con gas inerti, in genere azoto. Lo strumento a siringa permette la mescita senza stappare. In mancanza di sistemi a gas inerti, la bottiglia non finita va tenuta in un luogo fresco o freddo; a casa converrebbe il frigorifero, per ogni colore e tipologia."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Come è cambiato il consumo di vino pro capite dagli anni Settanta a oggi?",
+   "o": [
+    "Da circa 60 a circa 40 litri",
+    "Da oltre 100 a circa 35 litri",
+    "Da circa 200 a circa 100 litri",
+    "Da circa 50 a circa 10 litri"
+   ],
+   "a": 1,
+   "e": "Un tempo il vino integrava le energie spese in lavori molto pesanti. Oggi meno clienti ordinano una o più bottiglie, e per questo hanno successo i locali con i vini al calice.",
+   "w": "13.5, Come è cambiato il consumo; Perché cresce il vino al calice",
+   "u": [
+    "V1.13.5-001",
+    "V1.13.5-003",
+    "V1.13.5-004",
+    "V1.13.5-005",
+    "V1.13.5-006"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La mescita come la si intende oggi comincia con i wine bar, dall'inizio degli anni Novanta.",
+   "a": true,
+   "e": "L'idea riprende il «bar à vin» francese. Fiaschetterie e bottiglierie italiane sono più antiche, alcune nate all'inizio del Diciannovesimo secolo.",
+   "w": "13.5, Dalle fiaschetterie ai wine bar; Che cos'è un wine bar",
+   "u": [
+    "V1.13.5-007",
+    "V1.13.5-008",
+    "V1.13.5-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Con la formula della divisione fissa, come si calcola il prezzo del calice?",
+   "o": [
+    "Prezzo della bottiglia diviso 7",
+    "Prezzo della bottiglia diviso 10",
+    "Prezzo della bottiglia diviso 5, più il 50%",
+    "Prezzo della bottiglia diviso 5"
+   ],
+   "a": 3,
+   "e": "Si immagina che 5 siano i calici realmente servibili, e il sesto o il settimo diventano margine ulteriore. L'altra formula divide il valore per il numero di calici e aggiunge una quota, in media dal 10 al 20%.",
+   "w": "13.5, Come si calcola il prezzo",
+   "u": [
+    "V1.13.5-034",
+    "V1.13.5-035",
+    "V1.13.5-036"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le «Port tongs» sono pinze che si arroventano su una fiamma per rompere con lo shock termico il collo di vecchie bottiglie.",
+   "a": true,
+   "e": "Si serrano al collo per un minuto circa, poi si passa una piuma o un panno bagnato di acqua ghiacciata. Se tutto va bene un rumore secco segnala che il vetro si è rotto e si può asportare il collo.",
+   "w": "13.6, La pinza rovente",
+   "u": [
+    "V1.13.6-004",
+    "V1.13.6-006",
+    "V1.13.6-007",
+    "V1.13.6-008",
+    "V1.13.6-009"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa fa saltare la sciabolatura?",
+   "o": [
+    "Il tappo e la baga",
+    "Il tappo e la capsula",
+    "La sola gabbietta",
+    "La spalla della bottiglia"
+   ],
+   "a": 0,
+   "e": "La baga è il particolare finale del collo nelle bottiglie champagnotte. Vino e collo devono essere molto freddi e il movimento fluido ma deciso.",
+   "w": "13.6, La sciabolatura; Le condizioni per riuscire",
+   "u": [
+    "V1.13.6-012",
+    "V1.13.6-013",
+    "V1.13.6-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni dato del Nabuchodonosor al suo valore.",
+   "p": [
+    [
+     "Capacità",
+     "15 litri"
+    ],
+    [
+     "Calici che riempirebbe",
+     "Circa 150"
+    ],
+    [
+     "Peso della bottiglia piena",
+     "Quasi 30 kg"
+    ],
+    [
+     "Peso del solo vetro",
+     "Circa 12 kg"
+    ]
+   ],
+   "e": "È una bottiglia di forma champagnotta. Nei grandi formati al peso del liquido si aggiunge quello del vetro, più robusto: già sollevarla richiede un grande sforzo.",
+   "w": "13.6, L'esempio del Nabuchodonosor; Il peso dei grandi formati",
+   "u": [
+    "V1.13.6-018",
+    "V1.13.6-019",
+    "V1.13.6-020",
+    "V1.13.6-021",
+    "V1.13.6-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un Porto Tawny con 20 o 30 anni in legno, in un ambiente ideale, può essere performante anche svariate settimane dopo la stappatura.",
+   "a": true,
+   "e": "Nel legno la maggior parte dei componenti ha già subìto trasformazioni e ossidazioni, quindi è molto stabile. Un bianco delicato vinificato in acciaio può invece perdere molto già il giorno dopo.",
+   "w": "13.7, Quanto dura una bottiglia aperta; Due casi opposti",
+   "u": [
+    "V1.13.7-001",
+    "V1.13.7-002",
+    "V1.13.7-003",
+    "V1.13.7-004"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un cucchiaino nel collo mantiene l'effervescenza dello spumante aperto.",
+   "a": false,
+   "e": "È una leggenda metropolitana, bocciata da dimostrazioni scientifiche. Per gli spumanti esistono i tappi stopper, che trattengono abbastanza la pressione interna.",
+   "w": "13.7, Il mito del cucchiaino; I tappi stopper",
+   "u": [
+    "V1.13.7-006",
+    "V1.13.7-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come funziona lo strumento a siringa?",
+   "o": [
+    "Aspira l'aria dal collo e crea l'effetto sottovuoto",
+    "Sostituisce il tappo con un dosatore saturo di azoto",
+    "Fora capsula e tappo e fa uscire il vino con un gas inerte",
+    "Filtra il vino e lo raffredda mentre scende nel calice"
+   ],
+   "a": 2,
+   "e": "Il gas compensa il volume estratto e, tolta la siringa, il sughero si ricompatta in qualche istante. La bottiglia, mai stappata, può tornare ad affinare in cantina.",
+   "w": "13.7, Lo strumento a siringa",
+   "u": [
+    "V1.13.7-016",
+    "V1.13.7-017",
+    "V1.13.7-018",
+    "V1.13.7-019",
+    "V1.13.7-020"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Senza sistemi a gas inerti, dove conviene tenere a casa una bottiglia non finita?",
+   "o": [
+    "In cantina se rossa, in frigorifero se bianca",
+    "In frigorifero, qualunque sia il colore",
+    "In un armadio, a temperatura ambiente",
+    "In cantina, coricata, qualunque sia il colore"
+   ],
+   "a": 1,
+   "e": "Un luogo fresco o freddo limita il deterioramento nei giorni dopo la stappatura, e questo vale per ogni tipologia.",
+   "w": "13.7, Senza strumenti, il fresco",
+   "u": [
+    "V1.13.7-023",
+    "V1.13.7-024"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo strumento al modo in cui agisce.",
+   "p": [
+    [
+     "Tappo stopper",
+     "Trattiene abbastanza la pressione dello spumante"
+    ],
+    [
+     "Pompa salva vino",
+     "Aspira l'aria e crea l'effetto sottovuoto"
+    ],
+    [
+     "Dispenser professionale",
+     "Compensa il vino estratto con gas inerti, in genere azoto"
+    ]
+   ],
+   "e": "Pompa e tappi non garantiscono tempi molto lunghi: è bene finire il vino in pochi giorni. Alcuni dispenser hanno una postazione fissa, altri usano un tappo dosatore saturato di gas inerte.",
+   "w": "13.7, La pompa salva vino; I dispenser; I tappi stopper",
+   "u": [
+    "V1.13.7-006",
+    "V1.13.7-009",
+    "V1.13.7-010",
+    "V1.13.7-012",
+    "V1.13.7-013",
+    "V1.13.7-014",
+    "V1.13.7-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale descrizione corrisponde a un wine bar?",
+   "o": [
+    "Un bar tradizionale che vende vino solo in bottiglia",
+    "Un ristorante che abbina un vino a ogni portata",
+    "Un negozio che conserva grandi formati per collezionisti",
+    "Un locale dove si degustano vini, talvolta con assaggi semplici"
+   ],
+   "a": 3,
+   "e": "Risponde a esigenze diverse dal bar tradizionale: propone un calice e un cibo che ne sia degno compagno. Il valore aggiunto è un sommelier o un oste capace di raccontare il vino con passione.",
+   "w": "13.5, Che cos'è un wine bar; Che cosa vi si trova",
+   "u": [
+    "V1.13.5-009",
+    "V1.13.5-011",
+    "V1.13.5-012",
+    "V1.13.5-013"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina ogni figura al suo rapporto con il vino al calice.",
+   "p": [
+    [
+     "Il ristoratore, all'inizio",
+     "Temeva di aprire bottiglie non finite"
+    ],
+    [
+     "Il consumatore, all'inizio",
+     "Sospettava fondi di magazzino o miscele di avanzi"
+    ],
+    [
+     "L'appassionato",
+     "Si diverte a curiosare nella produzione vinicola"
+    ],
+    [
+     "Il sommelier al ristorante",
+     "Determina gli abbinamenti del percorso di degustazione"
+    ]
+   ],
+   "e": "La pratica era guardata con diffidenza, poi strumenti adatti hanno fatto crescere la fiducia. Oggi il calice è un fenomeno di costume.",
+   "w": "13.5, La diffidenza iniziale; Un fenomeno di costume; L'appassionato; Il calice al ristorante",
+   "u": [
+    "V1.13.5-016",
+    "V1.13.5-017",
+    "V1.13.5-019",
+    "V1.13.5-020",
+    "V1.13.5-021",
+    "V1.13.5-022",
+    "V1.13.5-023",
+    "V1.13.5-026"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il singolo calice deve permettere margini maggiori di quelli della bottiglia intera.",
+   "a": true,
+   "e": "Con i calici il personale torna più volte al tavolo, porta bicchieri puliti e racconta ogni vino. In più c'è il rischio di non riuscire a servire tutti i calici di una bottiglia.",
+   "w": "13.5, Il tempo del servizio; I costi e il rischio",
+   "u": [
+    "V1.13.5-030",
+    "V1.13.5-031",
+    "V1.13.5-032",
+    "V1.13.5-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il vino al calice è diffuso solo nei locali più pretenziosi.",
+   "a": false,
+   "e": "È sempre più diffuso sia nei locali più economici sia in quelli più pretenziosi: non c'è una tipologia specifica che lo pratichi. Anche la scelta è sempre più ampia, dai grandi classici alle nuove interpretazioni.",
+   "w": "13.5, Il calice al ristorante; Un fenomeno di costume",
+   "u": [
+    "V1.13.5-015",
+    "V1.13.5-024"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei locali con dispenser a card precaricata è il sommelier a stabilire la dose di vino.",
+   "a": false,
+   "e": "La dose la decide il cliente, dal piccolo assaggio al calice più generoso. Può scegliere da solo oppure farsi guidare da un esperto sommelier.",
+   "w": "13.5, I dispenser con la card",
+   "u": [
+    "V1.13.5-028",
+    "V1.13.5-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché una bottiglia evoluta per decenni può richiedere la pinza rovente?",
+   "o": [
+    "Il vino ha prodotto troppa pressione interna",
+    "La capsula si è saldata al vetro del collo",
+    "Il tappo è indebolito e ha perso elasticità",
+    "Il collo è troppo stretto per il verme"
+   ],
+   "a": 2,
+   "e": "Quasi di sicuro qualsiasi cavatappi fallirebbe. La tecnica nasce per i vecchi Porto Vintage, di norma imbottigliati senza filtrazione dopo due anni in legno: per questo il vino va poi decantato e filtrato.",
+   "w": "13.6, Il problema del tappo vecchio; La pinza rovente",
+   "u": [
+    "V1.13.6-001",
+    "V1.13.6-002",
+    "V1.13.6-003",
+    "V1.13.6-004",
+    "V1.13.6-005",
+    "V1.13.6-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali sono i due motivi per affrontare con serietà la sciabolatura?",
+   "o": [
+    "Il gesto è pericoloso e può disperdere troppa effervescenza",
+    "Il vetro può sporcare il vino e la sciabola si rovina",
+    "Il tappo può restare nel collo e il vino può scaldarsi",
+    "Il vino va filtrato e la bottiglia non si può più servire"
+   ],
+   "a": 0,
+   "e": "Un colpo compiuto male può rompere la bottiglia o farla cadere. E anche quando il tappo parte, un'esecuzione maldestra può vanificare il lavoro del produttore.",
+   "w": "13.6, Perché non va presa alla leggera",
+   "u": [
+    "V1.13.6-014",
+    "V1.13.6-015",
+    "V1.13.6-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale problema dei grandi formati risolve la piastra eutettica nel «roulette verseur»?",
+   "o": [
+    "Il peso eccessivo della bottiglia durante la mescita",
+    "Il vino che si scalda prima dell'ultimo calice",
+    "La difficoltà di centrare la bocca del calice",
+    "Il deposito che si solleva inclinando la bottiglia"
+   ],
+   "a": 1,
+   "e": "Il servizio lungo e il continuo sciabordio potrebbero dare un ultimo calice caldo e senza effervescenza. Del peso si occupa invece il sostegno, una struttura orientabile con snodi e cinghie.",
+   "w": "13.6, Il roulette verseur; Il fattore tempo",
+   "u": [
+    "V1.13.6-023",
+    "V1.13.6-024",
+    "V1.13.6-026",
+    "V1.13.6-028",
+    "V1.13.6-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché con il tappo stopper lo spumante aperto continua a ossidarsi?",
+   "o": [
+    "Il tappo lascia uscire quasi tutta la pressione",
+    "Il metallo del tappo reagisce con il vino",
+    "L'azoto immesso si consuma in poche ore",
+    "Lo spazio lasciato dal vino uscito si riempie di aria"
+   ],
+   "a": 3,
+   "e": "L'aria che entra è solo in parte satura di CO2. Lo stopper quindi trattiene la pressione, ma non ferma i processi ossidativi.",
+   "w": "13.7, I tappi stopper",
+   "u": [
+    "V1.13.7-007"
+   ]
+  }
+ ]
+}

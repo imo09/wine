@@ -1,0 +1,797 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Il gusto",
+ "riga": "La Degustazione, vol. 2 - Cap. 4 Il gusto - Parti P1-P4 - Lezione L07 Gusto",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: l'apparato gustativo",
+   "pagine": "pp. 99-100",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "approfondimento; da capire i tempi di latenza.",
+   "ricordare": "Fungiformi, foliate e circumvallate (o caliciformi) sono responsabili delle percezioni saporifere; le filiformi, le più diffuse, sono prive di recettori gustativi e amplificano gli stimoli tattili. I gusti si percepiscono sull'intera lingua, con zone di diversa sensibilità. Tempi di latenza: dolce 1 secondo circa, acido e sapido 2, amaro 3. Percorso dello stimolo: molecola saporifera, microvilli, stimolo biochimico, segnale elettrico, corteccia cerebrale."
+  },
+  {
+   "ref": "4.1",
+   "titolo": "L'esame gusto-olfattivo",
+   "pagine": "pp. 101-103",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Percezioni gustative citate per il vino dal punto di vista didattico: dolce, acido, salato, amaro; a queste si aggiungono quelle aromatiche (via retronasale) e tattili, e l'insieme è il sapore o flavour. Morbidezze: eventuale dolcezza, percezione pseudocalorica, avvolgenza o rotondità; durezze: acidità, astringenza, salato, pizzicore, amaro. Le componenti dello stesso gruppo si rafforzano, quelle di gruppi opposti si mascherano. Temperature di servizio piuttosto basse rafforzano le componenti «aggressive», temperature più elevate mettono in evidenza le morbidezze; solo l'acidità non cambia, ma le eventuali parti morbide possono mascherarla. Tra gli assaggi di vini dotati di astringenza servono pause di qualche minuto. Quantità ottimale: 10-12 ml, circa un cucchiaio da tavola."
+  },
+  {
+   "ref": "4.2",
+   "titolo": "Dolcezza",
+   "pagine": "p. 104",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Gli zuccheri eventualmente presenti nel vino, soprattutto glucosio e fruttosio, sono quelli che i lieviti non hanno trasformato, normalmente per precise scelte produttive. Qualche grammo contribuisce solo alla rotondità e per la maggior parte dei degustatori resta sotto la soglia di identificazione. Scala: secco (nessuna dolcezza percepita), poco dolce (lieve, delicata, sfumata), moderatamente dolce (chiara e riconoscibile, di livello medio), dolce (netta, piena, decisa), molto dolce (particolarmente marcata e potente, paragonabile al miele). Stucchevole è la dolcezza univoca e dominante, negativa e rarissima."
+  },
+  {
+   "ref": "4.3",
+   "titolo": "Alcolicità",
+   "pagine": "p. 107",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'alcolicità si valuta con lo pseudocalore, sensazione tattile di calore crescente, correlata solo in parte al titolo alcolometrico. Alcune componenti, come gli acidi, possono influenzarlo: provocano una salivazione rinfrescante e riducono l'effetto asciugante. Si attende qualche secondo dopo la deglutizione e si cerca il calore soprattutto in fondo al cavo orale. Scala: poco caldo, moderatamente caldo, caldo, molto caldo, alcolico. Alcolico, con un gradevole inizio di pseudobruciore, è una situazione normale, anche se non scontata, ad esempio nei vini fortificati."
+  },
+  {
+   "ref": "4.4",
+   "titolo": "Rotondità",
+   "pagine": "pp. 108-110",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La rotondità è un effetto tattile più o meno avvolgente, talvolta viscoso, che nasce dalla combinazione di proprietà reologiche e di densità. Si può avvertire anche con acidità spiccata, anidride carbonica e/o astringenza, se il vino ha una ricca struttura e sostanze come alcoli (soprattutto glicerolo), colloidi, mannoproteine e peptidi, o se lo supportano eventuali zuccheri semplici e polisaccaridi. Per avere pienezza e avvolgenza è fondamentale che l'uva sia perfettamente matura. Scala: poco morbido, moderatamente morbido, morbido, vellutato, pastoso. Nel pastoso la netta rotondità è sostenuta anche dall'effetto della dolcezza, marcato e quasi impastante."
+  },
+  {
+   "ref": "4.5",
+   "titolo": "Acidità",
+   "pagine": "pp. 111-113",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento la tabella degli acidi.",
+   "ricordare": "L'acidità è data da tutti gli acidi del vino e si distingue in due fasi: il rapido impatto del gusto acido e la fluente salivazione, che inizia dopo qualche secondo e dà pseudofreschezza. Acidi dell'uva: tartarico, malico, citrico; acidi definiti di formazione: succinico, acetico, lattico. La temperatura non influisce sull'acidità, se non attraverso il rapporto complessivo tra morbidezze e durezze: abbassandola la percezione acida si rafforza. L'acidità è fondamentale per vivacità cromatica, conservazione e stabilità, ma soprattutto conferisce dinamicità gustativa. Scala: poco fresco, moderatamente fresco, fresco, vibrante, acidulo."
+  },
+  {
+   "ref": "4.6",
+   "titolo": "Tannicità",
+   "pagine": "pp. 115-117",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La tannicità è l'effetto astringente dei tannini, riconoscibile soprattutto nei vini rossi fermentati con macerazione delle bucce. Quantità: da 1,6 a 3,5 g/l in questi rossi, da 0,2 a 1 g/l nei rosé in funzione della tecnica di elaborazione, normalmente meno di 0,5 g/l in tutti gli altri vini. Tannini derivanti dall'uva o condensabili (definiti nobili) da una parte; idrolizzabili, o ceduti dal legno, o industriali dall'altra. L'astringenza è una sensazione tattile: secchezza, rugosità, durezza, corrugamento. Possono ridurla l'alcol, l'aumento della viscosità in presenza di zuccheri, polisaccaridi o mannoproteine e la micro-ossidazione; la rafforzano la bassa temperatura, gli acidi che favoriscono l'interazione e un maggior contenuto di proteine nella saliva. Tra un vino contenente tannino e l'altro si lascia passare almeno qualche minuto. Scala: poco tannico, moderatamente tannico, tannico, tenace, astringente."
+  },
+  {
+   "ref": "4.7",
+   "titolo": "Sapidità",
+   "pagine": "pp. 118-119",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento micro e macrosensazioni e l'amaro.",
+   "ricordare": "La sapidità è soprattutto un risultato d'insieme, che dipende innanzitutto da vitigno, ambiente geopedoclimatico e maturità dell'uva, ma anche dalle fasi di lavorazione/elaborazione. È una microsensazione, più sensibile all'influenza delle altre percezioni: per questo ci si riferisce alla saporosità/gustosità complessiva. Scala: poco sapido, moderatamente sapido, sapido, saporito, salato (livello raro). Macrosensazioni: dolcezza, acidità, astringenza, pizzicore; microsensazioni: rotondità, sfumature amarognole, salinità. L'amaro non è nella scheda perché nel vino non è una sensazione costante; è legato soprattutto alle componenti fenoliche. La percezione salina è negativa se supera la gradevolezza, diventa eccessiva e sfuma nell'amaro."
+  },
+  {
+   "ref": "4.8",
+   "titolo": "Effervescenza",
+   "pagine": "pp. 120-121",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nei vini spumanti e frizzanti l'anidride carbonica si riconosce con una percezione tattile, che dipende dalla quantità presente e dalla combinazione con tutti gli altri elementi. È un elemento delle durezze: agisce in sinergia con acidità, sostanze sapide, eventuali tannini e amaricante e li rafforza, smorza la percezione delle componenti morbide e crea lo stesso effetto di una bassa temperatura di servizio. Scala: delicata, moderata, vivace, esuberante, incisiva. L'incisiva domina su tutte le altre componenti e raramente corrisponde a una buona piacevolezza d'insieme; può trattarsi di vini spumanti molto vicini alla data di sboccatura e in alcune situazioni, se necessario, si può ricorrere alla caraffa."
+  },
+  {
+   "ref": "4.9",
+   "titolo": "Intensità gusto-olfattiva",
+   "pagine": "p. 122",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'intensità gusto-olfattiva è il vigore e la stratificazione sensoriale del vino al momento dell'assaggio, cioè la potenza e l'energia che si colgono. Si valuta facendo scorrere il vino nel cavo orale e poi premendolo con la lingua: si colgono così tutta l'energia e l'incisività delle sensazioni tattili e gustative e degli aromi percepiti per via retronasale. Scala, con gli stessi termini dell'esame olfattivo: moderatamente intenso, intenso, molto intenso (impressione rara)."
+  },
+  {
+   "ref": "4.10",
+   "titolo": "Struttura",
+   "pagine": "p. 123",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La struttura è la «solidità» o consistenza tattile del vino e cresce con la quantità di acidi fissi, zuccheri, polifenoli, sali minerali, glicerina, glucidi e sostanze pectiche, insieme all'alcol. Le sostanze non volatili disciolte concorrono a formare l'estratto secco: tra i 16-22 g/l nei vini bianchi e nei rosé, tra i 20-30 g/l nei vini rossi. L'estratto secco si misura facendo evaporare tutte le componenti volatili e pesando ciò che rimane. La struttura si valuta spingendo il vino con la lingua e premendolo contro la volta del palato. Scala: di medio corpo, di corpo pieno, robusto."
+  },
+  {
+   "ref": "4.11",
+   "titolo": "Equilibrio",
+   "pagine": "pp. 124-125",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'equilibrio risulta dal rapporto tra le varie componenti che concorrono a definire la gradevolezza dell'assaggio. Ogni tipologia ha una propria piacevolezza: i parametri di riferimento sono tutti i vini della stessa categoria che il degustatore ha assaggiato. Nel definire la qualità gusto-olfattiva è una delle voci che più contribuisce. Può cambiare con l'evoluzione: migliora se il vino deve ancora maturare, diminuisce nel decadimento organolettico. Scala: poco equilibrato, mediamente equilibrato, equilibrato."
+  },
+  {
+   "ref": "4.12",
+   "titolo": "Persistenza gusto-olfattiva",
+   "pagine": "pp. 127-128",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La persistenza è il tempo che va dalla deglutizione o espulsione del vino alla fine della percezione: contano i riconoscimenti tattili, quelli saporiferi e, soprattutto, gli aromi retronasali. Si espira a bocca chiusa e si contano i secondi. La durata si lega sempre all'insieme dei riconoscimenti, mai alla singola presenza. Il «ritorno aromatico» non si conta. Scala: moderatamente persistente (inferiore ai 9 secondi), persistente (da 10 a 14 secondi), molto persistente (oltre 14 secondi)."
+  },
+  {
+   "ref": "4.13",
+   "titolo": "Qualità gusto-olfattiva",
+   "pagine": "pp. 128-129",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "4. Il gusto",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "La qualità gusto-olfattiva è il giudizio di sintesi e di valore dell'esame gusto-olfattivo. Parametri oggettivi: intensità, struttura, equilibrio, persistenza. Parametri soggettivi: non personali, ma frutto dell'esperienza del degustatore; riferendosi sempre a un modello, cioè alla categoria produttiva, si definiscono eleganza, carattere, espressività, attrattiva e tipicità. Il valore si giudica sempre dentro la categoria: moderatamente persistente vale ottimo per un rosé vinificato in acciaio, ma nella migliore delle ipotesi buono per un bianco aromatico o per un rosso strutturato e maturato in legno. Scala: accettabile, buono, distinto, ottimo, eccellente."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Su che cosa si fonda la sequenza descrittiva della degustazione?",
+   "o": [
+    "Sulla divisione dei sapori in zone distinte della lingua",
+    "Su sensibilità delle zone e tempi di latenza",
+    "Sull'intensità decrescente degli aromi retronasali",
+    "Sulla temperatura a cui si serve il vino"
+   ],
+   "a": 1,
+   "e": "Il dolce ha una latenza di 1 secondo circa, acido e sapido di 2 secondi, l'amaro di 3 secondi. L'amaro però non compare nella scheda, perché nel vino non è una sensazione costante.",
+   "w": "Intro, I tempi di latenza - 4.7, Per approfondire: l'amaro nel vino",
+   "u": [
+    "V2.4.0-019",
+    "V2.4.0-020",
+    "V2.4.0-021",
+    "V2.4.0-022",
+    "V2.4.7-023"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso giovane e tannico viene servito a temperatura troppo bassa. Che cosa succede in bocca?",
+   "o": [
+    "Emergono le morbidezze e i tannini si addolciscono",
+    "L'acidità non si avverte più",
+    "L'effetto dei tannini si attenua",
+    "Le durezze si rafforzano e l'astringenza cresce"
+   ],
+   "a": 3,
+   "e": "Temperature piuttosto basse rafforzano le componenti «aggressive». Il testo cita la bassa temperatura anche tra i fattori che aumentano l'astringenza, con gli acidi che favoriscono l'interazione e le proteine della saliva.",
+   "w": "4.1, L'effetto della temperatura - 4.6, Che cosa la rafforza",
+   "u": [
+    "V2.4.1-027",
+    "V2.4.6-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino con un discreto titolo alcolometrico risulta solo moderatamente caldo. Qual è la spiegazione più coerente?",
+   "o": [
+    "Le durezze affievoliscono la percezione",
+    "L'alcol non dà sensazioni tattili",
+    "Gli zuccheri rafforzano le durezze",
+    "L'acidità aumenta l'effetto asciugante"
+   ],
+   "a": 0,
+   "e": "La correlazione tra pseudocalore e titolo alcolometrico è solo parziale. Durezze e morbidezze si mascherano a vicenda, e gli acidi provocano una salivazione rinfrescante.",
+   "w": "4.1, Come agiscono tra loro - 4.3, Lo pseudocalore; La scala dell'alcolicità",
+   "u": [
+    "V2.4.1-024",
+    "V2.4.3-007",
+    "V2.4.3-008",
+    "V2.4.3-018"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'anidride carbonica crea lo stesso effetto di una bassa temperatura di servizio.",
+   "a": true,
+   "e": "È una durezza: rafforza acidità, sostanze sapide, eventuali tannini e amaricante e smorza le componenti morbide. Anche con temperature piuttosto basse si rafforzano le componenti «aggressive».",
+   "w": "4.1, L'effetto della temperatura - 4.8, Un elemento delle durezze",
+   "u": [
+    "V2.4.1-027",
+    "V2.4.8-007",
+    "V2.4.8-008",
+    "V2.4.8-009",
+    "V2.4.8-010"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "I batteri lattici trasformano l'acido malico. Quale acido nasce e come si avverte?",
+   "o": [
+    "Acetico, decisamente penetrante",
+    "Citrico, che richiama gli agrumi",
+    "Lattico, il meno aggressivo",
+    "Succinico, leggermente sapido/amaro"
+   ],
+   "a": 2,
+   "e": "Il lattico è il meno aggressivo tra gli acidi di formazione e può essere presente in quantità molto variabili. Il malico dà invece una sensazione tendenzialmente aspra, di frutto acerbo.",
+   "w": "4.5, L'acido lattico; Gli acidi dell'uva; Gli acidi di formazione",
+   "u": [
+    "V2.4.5-007",
+    "V2.4.5-008",
+    "V2.4.5-019",
+    "V2.4.5-031"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'acido malico contraddistingue le uve più mature.",
+   "a": false,
+   "e": "Contraddistingue quelle meno mature e può arrivare a 5 g/l. Porta una sensazione tendenzialmente aspra, di frutto acerbo.",
+   "w": "4.5, Gli acidi dell'uva",
+   "u": [
+    "V2.4.5-017",
+    "V2.4.5-018",
+    "V2.4.5-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale momento un grande rosso da vitigni ricchi di tannini potrebbe risultare «astringente»?",
+   "o": [
+    "Nella piena maturità organolettica",
+    "Durante la fase di lavorazione",
+    "Dopo una lunga evoluzione in bottiglia",
+    "In qualunque momento, come pregio"
+   ],
+   "a": 1,
+   "e": "L'effetto è sproporzionato, con una fastidiosa contrazione delle gengive, e nei vini in commercio non è apprezzabile. In un rosso strutturato l'effetto astringente si riduce con il tempo e il vino diventa più gradevole.",
+   "w": "4.6, La scala della tannicità - 4.11, Come cambia nel tempo",
+   "u": [
+    "V2.4.6-057",
+    "V2.4.6-058",
+    "V2.4.6-059",
+    "V2.4.6-060",
+    "V2.4.11-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un rosso l'astringenza è decisa e rugosa, senza note verdi. A che cosa fa pensare?",
+   "o": [
+    "A uve raccolte non mature",
+    "A un'estrazione da vinaccioli e raspi",
+    "A un vino in decadimento organolettico",
+    "A un vino giovane che migliorerà"
+   ],
+   "a": 3,
+   "e": "Quando non la accompagnano note amare o verdi, un'astringenza anche esuberante crea eleganza. È il caso dei vini di prestigiosi vitigni come nebbiolo, aglianico o sangiovese grosso.",
+   "w": "4.6, La qualità dell'astringenza; Astringenza ed eleganza",
+   "u": [
+    "V2.4.6-040",
+    "V2.4.6-041",
+    "V2.4.6-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel vino i polifenoli condizionano anche struttura, retrogusto, cromaticità e percezione olfattiva, non solo l'astringenza.",
+   "a": true,
+   "e": "Possono dare anche una sfumatura amarognola. Composti fenolici si trovano pure in altri vegetali, per esempio carciofi, cachi, cacao, caffè, tè e legno di quercia.",
+   "w": "4.6, Dove si trovano i composti fenolici; I polifenoli",
+   "u": [
+    "V2.4.6-010",
+    "V2.4.6-011",
+    "V2.4.6-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un vino molto dolce la sapidità si riconosce a fatica. Perché?",
+   "o": [
+    "Perché lo zucchero elimina i sali minerali",
+    "Perché una macrosensazione elevata maschera le altre",
+    "Perché la sapidità è una macrosensazione",
+    "Perché i sali si avvertono solo a temperature elevate"
+   ],
+   "a": 1,
+   "e": "La dolcezza è una macrosensazione, la salinità una microsensazione. Per questo la sapidità è più sensibile all'influenza delle altre percezioni, come le morbidezze o l'acidità.",
+   "w": "4.7, Una percezione che si lascia influenzare; Per approfondire: microsensazioni e macrosensazioni",
+   "u": [
+    "V2.4.7-014",
+    "V2.4.7-015",
+    "V2.4.7-020",
+    "V2.4.7-021",
+    "V2.4.7-022"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dopo la deglutizione resta solo una nota amaricante, mentre frutta e fiori sono scomparsi. Fino a quando si conta la persistenza?",
+   "o": [
+    "Fino alla scomparsa della nota amaricante",
+    "Fino a quando si riconosce l'insieme",
+    "Fino alla comparsa di nuovi sentori",
+    "Fino all'assaggio del vino successivo"
+   ],
+   "a": 1,
+   "e": "La sfumatura amaricante stimola i recettori più a lungo, ma la durata non dipende mai da una singola presenza. Eventuali sentori nuovi sono un «ritorno aromatico» e non si contano.",
+   "w": "4.12, Si misura l'insieme, non il singolo stimolo; Un esempio; Il ritorno aromatico",
+   "u": [
+    "V2.4.12-011",
+    "V2.4.12-012",
+    "V2.4.12-015",
+    "V2.4.12-017",
+    "V2.4.12-018"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la sensazione alla sua origine.",
+   "p": [
+    [
+     "Pseudocalore",
+     "Effetto vasodilatatore e caustico dell'alcol"
+    ],
+    [
+     "Astringenza",
+     "Tannini"
+    ],
+    [
+     "Pizzicore",
+     "Anidride carbonica"
+    ],
+    [
+     "Pseudofreschezza",
+     "Salivazione provocata dall'acidità"
+    ]
+   ],
+   "e": "Pseudofreschezza ed effetto asciugante dell'alcol sono l'uno il contrario dell'altro. L'astringenza e il pizzicore sono durezze, la percezione pseudocalorica è una morbidezza.",
+   "w": "4.1, Le sensazioni tattili del vino; Morbidezze e durezze - 4.3, Lo pseudocalore - 4.5, Perché si dice fresco",
+   "u": [
+    "V2.4.1-011",
+    "V2.4.1-012",
+    "V2.4.1-018",
+    "V2.4.1-020",
+    "V2.4.3-005",
+    "V2.4.5-042"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il gesto alla voce che serve a valutare.",
+   "p": [
+    [
+     "Premere il vino con la lingua per coglierne l'energia",
+     "Intensità"
+    ],
+    [
+     "«Masticarlo» contro il palato per sentirne lo spessore",
+     "Struttura"
+    ],
+    [
+     "Espirare a bocca chiusa contando i secondi",
+     "Persistenza"
+    ],
+    [
+     "Deglutire e attendere il calore in fondo al cavo orale",
+     "Alcolicità"
+    ]
+   ],
+   "e": "Gesti simili hanno scopi diversi. L'intensità riguarda l'impatto delle sensazioni, la struttura la resistenza meccanico-liquida, la persistenza la durata dell'insieme.",
+   "w": "4.3, Come si valuta - 4.9, Come si valuta - 4.10, Come si valuta - 4.12, Come si misura",
+   "u": [
+    "V2.4.3-010",
+    "V2.4.3-011",
+    "V2.4.9-003",
+    "V2.4.9-004",
+    "V2.4.10-010",
+    "V2.4.10-011",
+    "V2.4.10-012",
+    "V2.4.12-005",
+    "V2.4.12-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco ha 18 g/l di estratto secco, un rosso 28 g/l. Che cosa si può dire?",
+   "o": [
+    "Il bianco è sotto i valori indicati",
+    "Il rosso è sopra i valori indicati",
+    "Entrambi rientrano nei valori indicati",
+    "Il rosso ha i valori di un rosé"
+   ],
+   "a": 2,
+   "e": "I valori vanno tra i 16-22 g/l nei bianchi e nei rosé, tra i 20-30 g/l nei rossi. All'estratto secco concorre l'insieme delle sostanze non volatili disciolte nel vino.",
+   "w": "4.10, L'estratto secco",
+   "u": [
+    "V2.4.10-006",
+    "V2.4.10-007",
+    "V2.4.10-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso frizzante e un liquoroso dolce sono giudicati entrambi «equilibrato». È coerente?",
+   "o": [
+    "No, perché il liquoroso ha più zucchero",
+    "No, perché l'equilibrio richiede tannini",
+    "Sì, ma solo se hanno lo stesso titolo alcolometrico",
+    "Sì, perché ognuno si riferisce alla sua tipologia"
+   ],
+   "a": 3,
+   "e": "Ogni tipologia possiede una propria piacevolezza. Il termine equilibrato indica che è ottima, o addirittura eccellente, sempre in riferimento alla tipologia di appartenenza.",
+   "w": "4.11, A ogni tipologia la sua piacevolezza; La scala dell'equilibrio",
+   "u": [
+    "V2.4.11-007",
+    "V2.4.11-008",
+    "V2.4.11-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco aromatico risulta moderatamente persistente. Quale valore può avere, nella migliore delle ipotesi?",
+   "o": [
+    "Eccellente",
+    "Ottimo",
+    "Buono",
+    "Distinto"
+   ],
+   "a": 2,
+   "e": "Questi vini hanno normalmente una persistenza più lunga. La stessa descrizione vale invece ottimo per un rosé vinificato in acciaio: cambia il valore rispetto alla categoria di appartenenza.",
+   "w": "4.13, Un esempio: stessa descrizione, valore diverso",
+   "u": [
+    "V2.4.13-013",
+    "V2.4.13-015",
+    "V2.4.13-016",
+    "V2.4.13-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una particolare ricchezza zuccherina, presa singolarmente, può determinare il valore del gusto.",
+   "a": false,
+   "e": "Il valore è determinato da ciò che le varie presenze portano nell'insieme. Per questo i parametri oggettivi sono voci d'insieme: intensità, struttura, equilibrio e persistenza.",
+   "w": "4.13, I parametri oggettivi",
+   "u": [
+    "V2.4.13-003",
+    "V2.4.13-004",
+    "V2.4.13-005",
+    "V2.4.13-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale di queste voci si definisce con i parametri soggettivi, cioè con l'esperienza del degustatore?",
+   "o": [
+    "Intensità",
+    "Struttura",
+    "Persistenza",
+    "Tipicità"
+   ],
+   "a": 3,
+   "e": "È la rispondenza alla tipologia. Con l'esperienza si definiscono anche eleganza, carattere, espressività e attrattiva, mentre le altre tre voci sono parametri oggettivi, come l'equilibrio.",
+   "w": "4.13, I parametri oggettivi; I parametri soggettivi",
+   "u": [
+    "V2.4.13-004",
+    "V2.4.13-018",
+    "V2.4.13-019",
+    "V2.4.13-020",
+    "V2.4.13-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Con l'età il ricambio cellulare delle papille rallenta e cala la sensibilità verso i sapori.",
+   "a": true,
+   "e": "Le cellule di sostegno rinnovano periodicamente le papille, come accade per l'olfatto. In questo modo la capacità sensoriale resta sempre efficiente, finché il ricambio non rallenta.",
+   "w": "Intro, Il ricambio e l'età",
+   "u": [
+    "V2.4.0-027",
+    "V2.4.0-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino contiene qualche grammo di zucchero, sotto la soglia di identificazione. Che cosa se ne percepisce?",
+   "o": [
+    "Un contributo alla rotondità",
+    "Una dolcezza stucchevole",
+    "Un rafforzamento dell'acidità",
+    "Un leggero pseudobruciore"
+   ],
+   "a": 0,
+   "e": "La maggior parte dei degustatori non lo avverte come dolcezza. Gli eventuali zuccheri semplici sono anche tra le componenti che possono supportare la rotondità.",
+   "w": "4.2, La soglia di percezione - 4.4, La rotondità nei vini con durezze",
+   "u": [
+    "V2.4.2-012",
+    "V2.4.2-013",
+    "V2.4.2-014",
+    "V2.4.4-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale vino il livello «poco caldo» è una caratteristica positiva?",
+   "o": [
+    "Un vino fortificato",
+    "Un Moscato d'Asti",
+    "Un grande rosso longevo",
+    "Un passito da uve surmature"
+   ],
+   "a": 1,
+   "e": "Lo è in poche tipologie, come altri vini frizzanti. Il falso calore è vago, quasi inesistente, e si ritrova così anche in alcuni Eiswein/Icewine o vendemmie tardive con spiccata acidità.",
+   "w": "4.3, La scala dell'alcolicità",
+   "u": [
+    "V2.4.3-013",
+    "V2.4.3-015",
+    "V2.4.3-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini fortificati un gradevole inizio di pseudobruciore è una situazione anomala.",
+   "a": false,
+   "e": "È normale, anche se non scontata, e corrisponde al termine alcolico. Lo pseudobruciore è un effetto caustico dovuto all'alcol.",
+   "w": "4.3, La scala dell'alcolicità",
+   "u": [
+    "V2.4.3-023",
+    "V2.4.3-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso al culmine dell'evoluzione ha un impatto acido limitato, quasi mascherato. Quale termine si usa?",
+   "o": [
+    "Poco fresco",
+    "Fresco",
+    "Vibrante",
+    "Acidulo"
+   ],
+   "a": 0,
+   "e": "Anche la salivazione che ne consegue è delicata. Con fresco impatto acido e reazione salivare si riconoscono invece immediatamente, come in molti bianchi in gioventù e nella maggior parte di frizzanti e spumanti.",
+   "w": "4.5, La scala dell'acidità",
+   "u": [
+    "V2.4.5-047",
+    "V2.4.5-048",
+    "V2.4.5-052",
+    "V2.4.5-054"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la voce al livello più alto della sua scala.",
+   "p": [
+    [
+     "Dolcezza",
+     "Molto dolce"
+    ],
+    [
+     "Rotondità",
+     "Pastoso"
+    ],
+    [
+     "Acidità",
+     "Acidulo"
+    ],
+    [
+     "Tannicità",
+     "Astringente"
+    ]
+   ],
+   "e": "Anche alcolicità, sapidità ed effervescenza hanno cinque termini. I loro livelli più alti sono alcolico, salato e incisiva.",
+   "w": "4.2, La scala della dolcezza - 4.3, La scala dell'alcolicità - 4.4, La scala della rotondità - 4.5, La scala dell'acidità - 4.6, La scala della tannicità - 4.7, La scala della sapidità - 4.8, La scala dell'effervescenza",
+   "u": [
+    "V2.4.2-018",
+    "V2.4.3-012",
+    "V2.4.4-011",
+    "V2.4.5-046",
+    "V2.4.6-046",
+    "V2.4.7-017",
+    "V2.4.8-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'intensità gusto-olfattiva riguarda soltanto gli aromi retronasali.",
+   "a": false,
+   "e": "Definisce le percezioni gusto-olfattive nel loro insieme e nel loro impatto al palato. Comprende quindi anche le sensazioni tattili e gustative.",
+   "w": "4.9, Che cosa indica; Come si valuta",
+   "u": [
+    "V2.4.9-002",
+    "V2.4.9-004"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'acido alla sua origine.",
+   "p": [
+    [
+     "Tartarico",
+     "Uva"
+    ],
+    [
+     "Acetico",
+     "Fermentazione alcolica"
+    ],
+    [
+     "Lattico",
+     "Trasformazione dell'acido malico"
+    ],
+    [
+     "Gluconico",
+     "Mosti di uve botritizzate"
+    ]
+   ],
+   "e": "Anche malico e citrico vengono dall'uva, mentre il succinico si forma in fermentazione. Il gluconico, delicato e lievemente rinfrescante, ha un apporto gustativo inferiore di circa un terzo rispetto al citrico.",
+   "w": "4.5, Gli acidi organici; L'acido lattico; L'acido gluconico",
+   "u": [
+    "V2.4.5-005",
+    "V2.4.5-006",
+    "V2.4.5-007",
+    "V2.4.5-022",
+    "V2.4.5-024",
+    "V2.4.5-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si spiega il gradimento per il dolce, fin dal latte materno?",
+   "o": [
+    "Segnala cibi ricchi di elementi minerali",
+    "È tipico di alimenti molto proteici",
+    "È tipico di alimenti calorici",
+    "Avverte della presenza di alcaloidi"
+   ],
+   "a": 2,
+   "e": "L'uomo si è servito fin dalla preistoria di gusto e olfatto per sopravvivere e procurarsi il cibo. Il salato richiama i cibi ricchi di elementi minerali, l'umami gli alimenti molto proteici.",
+   "w": "4.1, Origini ataviche",
+   "u": [
+    "V2.4.1-037",
+    "V2.4.1-038",
+    "V2.4.1-039",
+    "V2.4.1-040",
+    "V2.4.1-041"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali termini sono più coerenti con un grande rosso strutturato all'inizio del percorso evolutivo?",
+   "o": [
+    "Vellutato e poco tannico",
+    "Moderatamente morbido e tenace",
+    "Pastoso e moderatamente tannico",
+    "Vellutato e moderatamente tannico"
+   ],
+   "a": 1,
+   "e": "In questa fase la morbidezza non emerge nell'insieme e l'astringenza è decisa e dominante. Vellutato e moderatamente tannico si addicono invece ai vini strutturati nella loro maturità.",
+   "w": "4.4, La scala della rotondità - 4.6, La scala della tannicità",
+   "u": [
+    "V2.4.4-015",
+    "V2.4.4-016",
+    "V2.4.4-022",
+    "V2.4.6-050",
+    "V2.4.6-054",
+    "V2.4.6-056"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino nasce da uve non mature. Quale profilo è più probabile?",
+   "o": [
+    "Rotondità piena, tannini fini e poca acidità",
+    "Dolcezza marcata, astringenza vellutata, molto alcol",
+    "Alcolicità elevata e sapidità dominante",
+    "Acidità aspra, astringenza verde e nota amara"
+   ],
+   "a": 3,
+   "e": "Il malico contraddistingue le uve meno mature e l'astringenza verde può far pensare a bucce non mature. Anche un amaro negativo può venire dalla mancanza di maturità, mentre per pienezza e avvolgenza serve uva perfettamente matura.",
+   "w": "4.4, La maturità dell'uva - 4.5, Gli acidi dell'uva - 4.6, La qualità dell'astringenza - 4.7, L'amaro come sintomo negativo",
+   "u": [
+    "V2.4.4-008",
+    "V2.4.5-018",
+    "V2.4.5-019",
+    "V2.4.6-038",
+    "V2.4.7-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa influenza quantità e qualità dei tannini della buccia, prima della cantina?",
+   "o": [
+    "Genetica varietale, ambiente e andamento stagionale",
+    "Solo la presenza di raspi e vinaccioli",
+    "Uso del legno ed eventuali chiarificazioni organiche",
+    "Concentrazione di proteine nella saliva"
+   ],
+   "a": 0,
+   "e": "Un'annata calda o fresca, siccitosa o piovosa, può condizionare la maturazione del frutto. In cantina contano poi macerazione, temperatura di fermentazione, uso del legno ed eventuali chiarificazioni organiche.",
+   "w": "4.6, Che cosa influenza i tannini della buccia; Il lavoro in cantina",
+   "u": [
+    "V2.4.6-021",
+    "V2.4.6-022",
+    "V2.4.6-023",
+    "V2.4.6-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vini hanno gli stessi zuccheri, ma uno sembra meno dolce. Qual è la spiegazione più coerente?",
+   "o": [
+    "I suoi zuccheri sono tutti monosaccaridi",
+    "È stato assaggiato in quantità ottimale",
+    "Ha durezze più marcate",
+    "Ha un falso calore più evidente"
+   ],
+   "a": 2,
+   "e": "La dolcezza percepita non dipende soltanto dagli zuccheri realmente presenti, ma anche dal rapporto tra morbidezze e durezze. Chi valuta deve inoltre evitare che il gusto personale influenzi la quantificazione.",
+   "w": "4.1, Come agiscono tra loro - 4.2, Come si valuta",
+   "u": [
+    "V2.4.1-024",
+    "V2.4.2-016",
+    "V2.4.2-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le valutazioni d'insieme, come equilibrio e persistenza, arrivano dopo aver differenziato i singoli stimoli.",
+   "a": true,
+   "e": "Il degustatore riceve una stimolazione plurisensoriale simultanea, estesa a tutto il cavo orale. La sua abilità sta nel distinguere gli stimoli e nel dare voce a ciascuno.",
+   "w": "4.1, L'abilità del degustatore",
+   "u": [
+    "V2.4.1-049",
+    "V2.4.1-050",
+    "V2.4.1-051"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Quando si degusta un vino, l'umami è spesso ininfluente.",
+   "a": true,
+   "e": "Può rafforzare molte altre percezioni e concorrere alla saporosità, ma si distingue piuttosto di rado. Capita in rossi particolarmente evoluti o in alcuni vini da muffa nobile.",
+   "w": "4.1, Le percezioni gustative - 4.7, Umami, magnesio e potassio",
+   "u": [
+    "V2.4.1-002",
+    "V2.4.7-010",
+    "V2.4.7-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Sulla mucosa orale l'alcol ha un evidente effetto rinfrescante.",
+   "a": false,
+   "e": "L'effetto è asciugante e si estende a tutto il cavo orale, con una leggera azione anestetica. La sensazione rinfrescante viene invece dalla salivazione provocata dall'acidità.",
+   "w": "4.3, Che cosa provoca in bocca - 4.5, Perché si dice fresco",
+   "u": [
+    "V2.4.3-003",
+    "V2.4.3-004",
+    "V2.4.5-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Di fronte all'aggressione acida la saliva agisce da tampone.",
+   "a": true,
+   "e": "È ricca di bicarbonati: diluisce la concentrazione acida e riequilibra il pH. La reazione del cervello è immediata, perché un'aggressione acida è un pericolo da affrontare subito.",
+   "w": "4.1, Le sentinelle del gusto - 4.5, La risposta della saliva",
+   "u": [
+    "V2.4.1-046",
+    "V2.4.5-037",
+    "V2.4.5-038",
+    "V2.4.5-039"
+   ]
+  }
+ ]
+}

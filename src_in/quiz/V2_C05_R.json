@@ -1,0 +1,606 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Considerazioni finali",
+ "riga": "La Degustazione - Cap. 5 Considerazioni finali - Parti P1-P2 - Lezione L16 Degustazione",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione",
+   "pagine": "p. 133",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "5.1",
+   "titolo": "Stato evolutivo",
+   "pagine": "pp. 133-137",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria i due termini in scheda; da capire gli indizi e la parabola; fuori scheda ma utile acerbo, vecchio e la conservazione; approfondimento il riquadro sulla maturità.",
+   "ricordare": "I due termini tra cui scegliere sono pronto e maturo: pronto è già apprezzabile ma con margini di miglioramento, maturo è l'apice, indipendentemente dall'età. Il colore, con le sue sfumature, è un primo indizio e richiede successive conferme. Nei rossi l'evoluzione riduce le sostanze antocianiche totali, con la scomparsa degli antociani in forma libera. Con l'evoluzione si formano sostanze che danno morbidezza e mascherano l'acidità, mentre il tannino perde la possibilità di interagire con le proteine salivari e diventa meno astringente. Più lenta è l'ascesa verso la maturità, più a lungo il vino potrebbe mantenerla e più lento potrebbe essere il declino. Acerbo è il vino ancora poco espressivo all'olfatto e/o spigoloso all'assaggio, vecchio quello oltre il culmine, in fase ormai negativa."
+  },
+  {
+   "ref": "5.2",
+   "titolo": "Armonia",
+   "pagine": "p. 139",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria la scala; da capire il riferimento alla categoria.",
+   "ricordare": "L'armonia è una proporzionata concordanza, espressione di tutte le fasi della degustazione, senza dissonanze. Va rapportata alla categoria di appartenenza del vino e richiede un'adeguata esperienza. La scala ha tre termini: poco armonico, mediamente armonico, armonico. Nel vino da maturazione filmogena le ricche tonalità giallo oro o ambra chiaro non sono seguite da presenza zuccherina al gusto: rapportate alla tipologia, queste discordanze sono una peculiarità fondamentale. In alcuni vini a maturazione ossidativa, come un Marsala Vergine, colori e sfumature olfattive fanno aspettare una dolcezza che poi non si rileva. Senza un significativo equilibrio in riferimento alla categoria, un vino difficilmente potrà essere definito armonico."
+  },
+  {
+   "ref": "5.3",
+   "titolo": "Qualità complessiva",
+   "pagine": "pp. 140-141",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "5. Considerazioni finali",
+   "link": "",
+   "priorita": "da sapere a memoria la scala; da capire la logica della media tra le fasi.",
+   "ricordare": "La qualità complessiva è il valore complessivo del vino: si valuta sull'insieme delle fasi visiva, olfattiva e gusto-olfattiva. Si stabilisce riferendosi alla tipologia, al modello e alla categoria di appartenenza. La scala ha cinque termini: accettabile, buono, distinto, ottimo, eccellente. Per arrivare all'eccellenza è necessario che le fasi precedenti siano espresse ai massimi livelli. Per definire la pregevolezza finale del vino una valutazione estremamente positiva, da sola, non basta: serve un uguale valore negli altri passaggi. Ogni categoria ha un suo massimo livello, che può non allinearsi a quello di una categoria differente."
+  }
+ ],
+ "domande": [
+  {
+   "t": "vf",
+   "q": "Un rosso amaranto può indicare sia un novello sia un grande rosso all'inizio della parabola evolutiva.",
+   "a": true,
+   "e": "Il novello sarebbe già in fase di maturità, il grande rosso strutturato solo all'inizio. Il colore è un primo indizio e servono conferme dalle fasi successive.",
+   "w": "5.1, Il rosso amaranto: due letture; Un primo indizio",
+   "u": [
+    "V2.5.1-013",
+    "V2.5.1-014",
+    "V2.5.1-015",
+    "V2.5.1-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un leggero aumento di consistenza può dipendere dall'evoluzione del vino, che forma sostanze come la glicerina.",
+   "a": true,
+   "e": "La consistenza è però legata anche ad altre variabili, come la presenza zuccherina in certi vini. Per questo valutarla richiede particolare esperienza.",
+   "w": "5.1, La consistenza",
+   "u": [
+    "V2.5.1-020",
+    "V2.5.1-021",
+    "V2.5.1-022",
+    "V2.5.1-023"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini evoluti gran parte degli acidi diventa sali e l'acidità cala in modo netto.",
+   "a": false,
+   "e": "Solo una piccola parte degli acidi diventa sali, e al gusto non si rileva. A mascherare l'acidità sono le sostanze che danno morbidezza.",
+   "w": "5.1, L'acidità",
+   "u": [
+    "V2.5.1-031",
+    "V2.5.1-032",
+    "V2.5.1-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino con un gusto poco piacevole può dare comunque una piena piacevolezza d'insieme.",
+   "a": false,
+   "e": "Se manca la piacevolezza olfattiva o gusto-olfattiva, quella dell'insieme non può essere piena.",
+   "w": "5.2, Il peso della piacevolezza",
+   "u": [
+    "V2.5.2-014"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella maggior parte dei casi uno spumante rifermentato in bottiglia è già al massimo della piacevolezza quando arriva in commercio.",
+   "a": true,
+   "e": "È la maturità produttiva, che segue la maturazione sui lieviti. Questa può arrivare a una decina d'anni o più, a seconda della ricchezza del vino base.",
+   "w": "5.1, Riquadro - Gli spumanti rifermentati in bottiglia",
+   "u": [
+    "V2.5.1-075",
+    "V2.5.1-076",
+    "V2.5.1-077",
+    "V2.5.1-078"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se un vino è ottimo all'olfatto e buono al gusto, la qualità complessiva le considera entrambe.",
+   "a": true,
+   "e": "Le due fasi possono rivelare qualità differenti. Il pregio complessivo nasce mediando tutti i passaggi, vista compresa.",
+   "w": "5.3, Quando le due qualità non coincidono; Una valutazione d'insieme",
+   "u": [
+    "V2.5.3-004",
+    "V2.5.3-005",
+    "V2.5.3-006",
+    "V2.5.3-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In cantina si assaggia un vino base destinato alla rifermentazione. Quale termine descrive il suo momento evolutivo?",
+   "o": [
+    "Pronto",
+    "Acerbo",
+    "Maturo",
+    "Vecchio"
+   ],
+   "a": 1,
+   "e": "Come i vini in lavorazione, è ancora poco espressivo all'olfatto e/o spigoloso all'assaggio. È lontano dalla sua potenziale piacevolezza.",
+   "w": "5.1, Il vino acerbo",
+   "u": [
+    "V2.5.1-063",
+    "V2.5.1-064",
+    "V2.5.1-067"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino ha colore spento, sentori piatti e grevi, sapore fiacco con note amare sgradevoli. Come si definisce?",
+   "o": [
+    "Acerbo",
+    "Pronto",
+    "Maturo",
+    "Vecchio"
+   ],
+   "a": 3,
+   "e": "È stato conservato oltre il suo culmine espressivo e ha perso via via piacevolezza. La fase è ormai negativa.",
+   "w": "5.1, Oltre il culmine: vecchio",
+   "u": [
+    "V2.5.1-057",
+    "V2.5.1-058",
+    "V2.5.1-059",
+    "V2.5.1-060",
+    "V2.5.1-061",
+    "V2.5.1-062"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso ha un fruttato ancora fresco, è già espressivo e piacevole, ma può migliorare. Quale termine si sceglie?",
+   "o": [
+    "Pronto",
+    "Maturo",
+    "Vecchio",
+    "Acerbo"
+   ],
+   "a": 0,
+   "e": "Il fruttato ancora fresco non fa pensare alla maturità. Buona espressività e margini di miglioramento sono i caratteri del vino pronto.",
+   "w": "5.1, Perché due termini; I profumi",
+   "u": [
+    "V2.5.1-025",
+    "V2.5.1-043",
+    "V2.5.1-044"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino raggiunge la maturità in pochi mesi, un altro dopo decenni. Che cosa ci si può attendere dal secondo?",
+   "o": [
+    "Una maturità che sarà di certo più breve",
+    "Un declino più rapido verso la fase negativa",
+    "Una maturità che potrebbe durare più a lungo",
+    "Un passaggio diretto alla fase di vecchio"
+   ],
+   "a": 2,
+   "e": "Più lenta è l'ascesa della parabola, più a lungo il vino potrebbe mantenere la maturità. Anche il declino potrebbe essere altrettanto lento.",
+   "w": "5.1, La parabola; Quanto tempo serve",
+   "u": [
+    "V2.5.1-053",
+    "V2.5.1-054",
+    "V2.5.1-055",
+    "V2.5.1-056"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quando possono arrivare alla «seconda maturità» i vini da vendemmia tardiva o da muffa nobile?",
+   "o": [
+    "Dopo circa 5 anni",
+    "Anche dopo 40-50 anni",
+    "Dopo 10-15 anni",
+    "Già alla messa in commercio"
+   ],
+   "a": 1,
+   "e": "A 10-15 anni dalla vendemmia, in alcuni grandi territori e particolari millesimi, iniziano solo a definire il profilo. Poi lo modificano molto lentamente e lo incrementano.",
+   "w": "5.1, Riquadro - Vendemmia tardiva e muffa nobile",
+   "u": [
+    "V2.5.1-083",
+    "V2.5.1-084",
+    "V2.5.1-085"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In un Marsala Vergine la dolcezza che colore e profumi fanno attendere non c'è. Come si valuta la sua armonia?",
+   "o": [
+    "Lo si definisce poco armonico, perché manca la coerenza",
+    "Lo si definisce acerbo, perché non è ancora espresso",
+    "Si considera solo il gusto e si trascura la vista",
+    "Si rapporta la discordanza alla tipologia del vino"
+   ],
+   "a": 3,
+   "e": "L'armonia si giudica in riferimento alla categoria di appartenenza. L'esperienza su queste tipologie particolari evita errori di valutazione.",
+   "w": "5.2, L'esempio della maturazione ossidativa; Come si valuta; Il ruolo dell'esperienza",
+   "u": [
+    "V2.5.2-003",
+    "V2.5.2-012",
+    "V2.5.2-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino è tecnicamente corretto, ma senza personalità ed espressività distinguibili. Qual è la sua qualità complessiva?",
+   "o": [
+    "Accettabile",
+    "Buono",
+    "Distinto",
+    "Ottimo"
+   ],
+   "a": 0,
+   "e": "È il primo termine della scala: il vino risulta banale. Per essere buono dovrebbe rappresentare pienamente la tipologia.",
+   "w": "5.3, La scala",
+   "u": [
+    "V2.5.3-016",
+    "V2.5.3-017",
+    "V2.5.3-018",
+    "V2.5.3-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino molto persistente ha un olfatto solo discreto. Può essere eccellente?",
+   "o": [
+    "Sì, perché la persistenza è il pregio che conta di più",
+    "Sì, purché abbia raggiunto la maturità",
+    "No, perché tutte le fasi devono essere ai massimi livelli",
+    "No, perché un vino molto persistente non è equilibrato"
+   ],
+   "a": 2,
+   "e": "Una valutazione estremamente positiva non basta da sola, senza uguale valore negli altri passaggi. È come per lo studente che punta alla media del 10.",
+   "w": "5.3, Un solo pregio non basta; L'esempio dello studente",
+   "u": [
+    "V2.5.3-010",
+    "V2.5.3-011",
+    "V2.5.3-012",
+    "V2.5.3-013"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché chi è esperto di una denominazione può giudicare anche in riferimento al millesimo?",
+   "o": [
+    "Perché usa una scala con un numero maggiore di termini",
+    "Perché ne conosce annate, vigneti e sfaccettature",
+    "Perché non considera la categoria del vino",
+    "Perché assaggia solo vini già maturi"
+   ],
+   "a": 1,
+   "e": "Può definire il valore in un ambito più ristretto e dettagliato. È ciò che avviene nei panel di degustazione per le guide.",
+   "w": "5.3, Il degustatore particolarmente esperto",
+   "u": [
+    "V2.5.3-030",
+    "V2.5.3-031",
+    "V2.5.3-032",
+    "V2.5.3-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa considera l'armonia che l'equilibrio da solo non considera?",
+   "o": [
+    "La decisa piacevolezza gustativa, riferita alla categoria",
+    "La capacità del vino di durare a lungo nel tempo",
+    "Il prestigio storico della denominazione di origine",
+    "La concordanza di tutte le fasi, visiva e olfattiva comprese"
+   ],
+   "a": 3,
+   "e": "L'equilibrio riguarda la piacevolezza gustativa. Se non è significativo per la categoria, il vino difficilmente potrà essere definito armonico.",
+   "w": "5.2, Che cos'è; Il peso dell'equilibrio",
+   "u": [
+    "V2.5.2-001",
+    "V2.5.2-002",
+    "V2.5.2-015",
+    "V2.5.2-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la situazione al termine più adatto.",
+   "p": [
+    [
+     "Spumante all'inizio della maturazione sui lieviti, ancora spigoloso",
+     "Acerbo"
+    ],
+    [
+     "Vino all'apice, qualunque sia la sua età",
+     "Maturo"
+    ],
+    [
+     "Vino piacevole a cui gioverebbe un'attesa",
+     "Pronto"
+    ],
+    [
+     "Vino oltre il culmine espressivo",
+     "Vecchio"
+    ]
+   ],
+   "e": "La maggior parte dei vini in commercio si degusta nei due momenti centrali. Per questo di norma la scelta è tra pronto e maturo.",
+   "w": "5.1, Il vino acerbo; Perché due termini; Oltre il culmine: vecchio",
+   "u": [
+    "V2.5.1-041",
+    "V2.5.1-042",
+    "V2.5.1-043",
+    "V2.5.1-044",
+    "V2.5.1-045",
+    "V2.5.1-046",
+    "V2.5.1-057",
+    "V2.5.1-062",
+    "V2.5.1-064",
+    "V2.5.1-066",
+    "V2.5.1-067"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'indizio a ciò che suggerisce.",
+   "p": [
+    [
+     "Giallo verdolino netto",
+     "Alla vista, maturità da escludere"
+    ],
+    [
+     "Confetture e frutta essiccata",
+     "All'olfatto, di solito vendemmia non vicina"
+    ],
+    [
+     "Scomparsa degli antociani liberi",
+     "Alla vista, stadio evolutivo avanzato"
+    ],
+    [
+     "Spigolosità attenuate",
+     "Al gusto, vino divenuto più avvolgente"
+    ]
+   ],
+   "e": "Ogni fase aggiunge un elemento, che da solo non è esaustivo. Il quadro si completa procedendo nella degustazione.",
+   "w": "5.1, Il colore: i casi chiari; I profumi; La materia colorante nei rossi; Che cosa cambia al gusto; Un quadro che si completa per gradi",
+   "u": [
+    "V2.5.1-002",
+    "V2.5.1-003",
+    "V2.5.1-007",
+    "V2.5.1-018",
+    "V2.5.1-019",
+    "V2.5.1-026",
+    "V2.5.1-029"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine alla scala a cui appartiene.",
+   "p": [
+    [
+     "Mediamente armonico",
+     "Armonia"
+    ],
+    [
+     "Distinto",
+     "Qualità complessiva"
+    ],
+    [
+     "Pronto",
+     "Stato evolutivo"
+    ]
+   ],
+   "e": "L'armonia ha tre termini, la qualità complessiva cinque. Per lo stato evolutivo la scelta è tra pronto e maturo.",
+   "w": "5.1, Perché due termini - 5.2, La scala - 5.3, La scala",
+   "u": [
+    "V2.5.1-042",
+    "V2.5.2-017",
+    "V2.5.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Senza un luogo a temperatura costante e al buio, che cosa conviene fare con un vino di ottimo potenziale evolutivo?",
+   "o": [
+    "Non conservarlo a lungo",
+    "Conservarlo comunque per anni",
+    "Aspettare che diventi vecchio",
+    "Attendere la seconda maturità"
+   ],
+   "a": 0,
+   "e": "Anche un vino con un ottimo potenziale può deteriorarsi rapidamente. Una corretta conservazione è fondamentale per arrivare alla massima espressività.",
+   "w": "5.1, La conservazione",
+   "u": [
+    "V2.5.1-068",
+    "V2.5.1-069",
+    "V2.5.1-070"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Dopo le tre fasi della degustazione, che cosa si considera per arrivare al giudizio finale?",
+   "o": [
+    "Lo stato evolutivo e la coerenza di espressione",
+    "Il prezzo del vino e la reputazione del produttore",
+    "L'abbinamento con il cibo e la temperatura",
+    "Il metodo di produzione e la resa"
+   ],
+   "a": 0,
+   "e": "La valutazione tiene conto degli esami visivo, olfattivo e gusto-olfattivo. Si conclude con il giudizio sulla qualità complessiva.",
+   "w": "Intro, La fase conclusiva",
+   "u": [
+    "V2.5.0-001",
+    "V2.5.0-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune il giudizio di armonia e quello di qualità complessiva?",
+   "o": [
+    "Usano gli stessi termini",
+    "Riguardano solo la fase gusto-olfattiva",
+    "Si riferiscono alla categoria del vino",
+    "Dipendono dall'età del vino"
+   ],
+   "a": 2,
+   "e": "Entrambi nascono dall'insieme delle fasi. La qualità complessiva si riferisce anche alla tipologia e al modello.",
+   "w": "5.2, Come si valuta; Che cos'è - 5.3, I riferimenti e i termini; Che cos'è",
+   "u": [
+    "V2.5.2-001",
+    "V2.5.2-003",
+    "V2.5.3-001",
+    "V2.5.3-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Due vini sono giallo paglierino: un bianco d'acciaio da bere presto e una vendemmia tardiva da muffa nobile. Che cosa può indicare il colore?",
+   "o": [
+    "Maturità in entrambi",
+    "Maturità nel primo, immaturità nella seconda",
+    "Immaturità in entrambi",
+    "Immaturità nel primo, maturità nella seconda"
+   ],
+   "a": 1,
+   "e": "Nella vendemmia tardiva elevati livelli di anidride solforosa frenano ancora l'evoluzione cromatica. Lo stesso colore va quindi interpretato in base al vino.",
+   "w": "5.1, Il giallo paglierino: due letture",
+   "u": [
+    "V2.5.1-009",
+    "V2.5.1-010",
+    "V2.5.1-011",
+    "V2.5.1-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come risulta all'assaggio un rosso che evolve bene, rispetto a quando era giovane?",
+   "o": [
+    "Più spigoloso, più astringente, acidità più irruente",
+    "Più avvolgente, ma con un tannino più astringente",
+    "Meno avvolgente, meno astringente, più acido",
+    "Più avvolgente, meno astringente, acidità meno irruente"
+   ],
+   "a": 3,
+   "e": "Cambia soprattutto il rapporto tra le componenti, e quindi la percezione d'insieme. Il tannino non riesce più a interagire con le proteine salivari e le sostanze morbide mascherano l'acidità.",
+   "w": "5.1, Che cosa cambia al gusto; L'acidità; Il tannino",
+   "u": [
+    "V2.5.1-028",
+    "V2.5.1-029",
+    "V2.5.1-030",
+    "V2.5.1-033",
+    "V2.5.1-034",
+    "V2.5.1-035"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per definire lo stato evolutivo tutte le valutazioni della degustazione sono ugualmente utili.",
+   "a": false,
+   "e": "Alcune sono più utili di altre. In ogni caso, più dettagli si colgono, più la definizione è precisa.",
+   "w": "5.1, Un quadro che si completa per gradi",
+   "u": [
+    "V2.5.1-004",
+    "V2.5.1-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Alcuni vini si possono definire maturi già al momento dell'immissione al consumo.",
+   "a": true,
+   "e": "Hanno già raggiunto la loro massima espressività. Maturo, infatti, indica l'apice e non un'età.",
+   "w": "5.1, Quanto tempo serve; Perché due termini",
+   "u": [
+    "V2.5.1-046",
+    "V2.5.1-052"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tutti gli spumanti rifermentati in bottiglia arrivano, dopo la prima fase, a una maturità evolutiva.",
+   "a": false,
+   "e": "Solo alcune espressioni sanno evolvere ancora in positivo. I francesi chiamano questa fase deuxième plénitude.",
+   "w": "5.1, Riquadro - Gli spumanti rifermentati in bottiglia",
+   "u": [
+    "V2.5.1-079",
+    "V2.5.1-080",
+    "V2.5.1-081"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Le fasi sono coerenti tra loro e l'insieme è di buona gradevolezza, ma manca una spiccata distinzione. Come si definisce il vino?",
+   "o": [
+    "Poco armonico",
+    "Armonico",
+    "Mediamente armonico",
+    "Distinto"
+   ],
+   "a": 2,
+   "e": "Armonico richiederebbe perfetta corrispondenza e particolare piacevolezza. Distinto appartiene alla scala della qualità complessiva.",
+   "w": "5.2, La scala - 5.3, La scala",
+   "u": [
+    "V2.5.2-020",
+    "V2.5.2-021",
+    "V2.5.2-022",
+    "V2.5.2-023",
+    "V2.5.2-024",
+    "V2.5.3-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Tutti i parametri sono elevati e la personalità è spiccata, ma il vino non tocca i massimi livelli della sua categoria. Qual è la sua qualità?",
+   "o": [
+    "Distinto",
+    "Ottimo",
+    "Eccellente",
+    "Buono"
+   ],
+   "a": 1,
+   "e": "Eccellente è riservato ai massimi livelli della categoria produttiva. Quel massimo può non coincidere con quello di una categoria differente.",
+   "w": "5.3, La scala; Ogni categoria ha il suo massimo",
+   "u": [
+    "V2.5.3-015",
+    "V2.5.3-023",
+    "V2.5.3-024",
+    "V2.5.3-025"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la domanda del degustatore al giudizio che le risponde.",
+   "p": [
+    [
+     "In quale momento del suo percorso si trova il vino?",
+     "Stato evolutivo"
+    ],
+    [
+     "Le fasi si fondono senza dissonanze?",
+     "Armonia"
+    ],
+    [
+     "Quanto vale il vino nell'insieme delle fasi?",
+     "Qualità complessiva"
+    ],
+    [
+     "Quanto vale ciò che si percepisce nel sorso?",
+     "Qualità gusto-olfattiva"
+    ]
+   ],
+   "e": "I primi tre giudizi richiedono di guardare all'intera degustazione. L'ultimo riguarda una sola fase e contribuisce alla qualità complessiva.",
+   "w": "5.1, Il compito del degustatore - 5.2, Che cos'è - 5.3, Che cos'è; Le qualità già definite",
+   "u": [
+    "V2.5.1-001",
+    "V2.5.2-001",
+    "V2.5.2-002",
+    "V2.5.3-001",
+    "V2.5.3-003"
+   ]
+  }
+ ]
+}

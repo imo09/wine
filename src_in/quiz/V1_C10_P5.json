@@ -1,0 +1,401 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Whisky, vodka e gin",
+ "riga": "Il Sommelier - Cap. 10 I distillati - Parte 5 di 6 - Lezione L12 Distillati",
+ "argomenti": [
+  {
+   "ref": "10.10",
+   "titolo": "Distillati di origine cerealicola",
+   "pagine": "pp. 362-386",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "10. I distillati",
+   "link": "",
+   "priorita": "da sapere a memoria le regole; le regioni e i marchi sono fuori programma ma utili.",
+   "ricordare": "Il whisky viene da mosto di cereali maltati, con o senza altri cereali anche non maltati, si distilla a meno di 94,8% di alcol e invecchia almeno 3 anni in fusti di legno di capacità inferiore ai 700 litri; edulcorarlo è vietato. Si scrive whiskey per Irlanda e Stati Uniti, whisky per tutte le altre aree. Il Single Malt scozzese è fatto solo con acqua e malto d'orzo, in una singola distilleria e soltanto in alambicco discontinuo di rame; gli anni in etichetta, se indicati, sono sempre quelli della botte più giovane. La torba dà ben poco calore ma molto fumo, che usato al posto dell'aria calda per essiccare l'orzo dopo il germogliamento dà la fumosità torbata. Nell'Irish Whiskey la tripla distillazione è molto diffusa, soprattutto negli anni passati, e in Scozia è quasi del tutto assente. Il Bourbon ha almeno il 51% di mais, Corn e Rye Whiskey l'80% rispettivamente di mais e di segale. La vodka è un distillato neutro e incolore, qualunque ne siano l'origine e la materia prima, con titolo alcolometrico minimo di 37,5%; edulcorarla è possibile soltanto dal 2019. Il gin non è un distillato di ginepro, ma un'acquavite di base pressoché neutra, aromatizzata con bacche di ginepro e altri botanicals. Nella macerazione gli aromatizzanti stanno nell'alcol, direttamente o in sacchetti di cotone; nell'infusione stanno in sacchetti sospesi sopra l'alcol o su piani forati sovrastanti la caldaia, e i vapori idroalcolici ne liberano le parti aromatiche. Il Compound G è il solo caso in cui, per realizzare il gin, la ridistillazione non è necessaria. Il London Gin è un distilled gin senza aromatizzanti o coloranti di origine artificiale, con edulcorazione fino a 5 g/l al massimo. Lo Sloe Gin è un liquore, con almeno il 25% di alcol e almeno 100 g/l di edulcorazione."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quali condizioni di invecchiamento valgono per ogni whisky o whiskey?",
+   "o": [
+    "Almeno 2 anni in fusti sotto i 600 litri",
+    "Almeno 3 anni in fusti sotto i 700 litri",
+    "Almeno 5 anni in rovere americano",
+    "Almeno 3 anni in fusti oltre i 700 litri"
+   ],
+   "a": 1,
+   "e": "I fusti devono essere di legno. Prima, la distillazione deve restare sotto il 94,8% di alcol, perché si conservino aroma e gusto delle materie prime.",
+   "w": "10.10.1, La definizione; L'invecchiamento minimo",
+   "u": [
+    "V1.10.10.1-006",
+    "V1.10.10.1-007",
+    "V1.10.10.1-008",
+    "V1.10.10.1-047"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La grafia whiskey, con la «e», si usa per Irlanda e Stati Uniti.",
+   "a": true,
+   "e": "Per tutte le altre aree del mondo si scrive whisky. Cambiano anche le materie prime e le procedure operative.",
+   "w": "10.10.1, Whisky o whiskey",
+   "u": [
+    "V1.10.10.1-013",
+    "V1.10.10.1-014",
+    "V1.10.10.1-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel whisky è ammessa l'aggiunta di zucchero fino a 2 g/l.",
+   "a": false,
+   "e": "L'edulcorazione è vietata. Il massimo di 2 g/l riguarda il caramello semplice (150A), che con l'acqua è la sola aggiunta consentita e che il Bourbon non ammette.",
+   "w": "10.10.1, Zuccheri e colore; Aggiunte e distillazione",
+   "u": [
+    "V1.10.10.1-010",
+    "V1.10.10.1-011",
+    "V1.10.10.1-205"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la categoria di Scotch alla sua regola.",
+   "p": [
+    [
+     "Single Malt",
+     "Solo acqua e malto d'orzo, in pot still"
+    ],
+    [
+     "Single Grain",
+     "Una distilleria, ammessi altri cereali integrali"
+    ],
+    [
+     "Blended Malt",
+     "Uno o più Single Malt combinati"
+    ],
+    [
+     "Blended",
+     "Single Malt miscelati con Single Grain"
+    ]
+   ],
+   "e": "Anche il Single Malt nasce in una singola distilleria. Ogni Scotch va prodotto, affinato per almeno 3 anni e imbottigliato in Scozia.",
+   "w": "10.10.1, Quando si può scrivere single malt; Scotch Whisky: che cos'è; Scotch Whisky: le tipologie",
+   "u": [
+    "V1.10.10.1-009",
+    "V1.10.10.1-033",
+    "V1.10.10.1-036",
+    "V1.10.10.1-037",
+    "V1.10.10.1-039",
+    "V1.10.10.1-042"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale regione scozzese dà whisky decisi, con alghe, salsedine, iodio e torba?",
+   "o": [
+    "Speyside",
+    "Lowlands",
+    "Highlands",
+    "Islay"
+   ],
+   "a": 3,
+   "e": "È una piccolissima isola a ovest, battuta dai venti. Lo Speyside dà frutta e vaniglia, le Lowlands whisky gentili e morbidi, le Highlands sottili torbature.",
+   "w": "10.10.1, Le regioni dello Scotch",
+   "u": [
+    "V1.10.10.1-078",
+    "V1.10.10.1-082",
+    "V1.10.10.1-085",
+    "V1.10.10.1-086",
+    "V1.10.10.1-088",
+    "V1.10.10.1-105"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La torba si rigenera di circa un millimetro all'anno.",
+   "a": true,
+   "e": "Eppure forma distese profonde anche molti metri nel Nord e nell'Ovest della Scozia. Ce n'è anche in Irlanda, che però non produce whiskey torbati.",
+   "w": "10.10.1, Dove si trova",
+   "u": [
+    "V1.10.10.1-118",
+    "V1.10.10.1-119",
+    "V1.10.10.1-120"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa serve la torba nella produzione dello Scotch?",
+   "o": [
+    "A essiccare l'orzo germogliato, dando fumosità al malto",
+    "A filtrare il distillato prima della messa in botte",
+    "A scaldare a fuoco diretto la caldaia di rame del pot still",
+    "A tostare l'interno delle botti di rovere"
+   ],
+   "a": 0,
+   "e": "Bruciando dà ben poco calore ma molto fumo, per l'alto contenuto in acqua. Quel fumo si usa al posto dell'aria calda.",
+   "w": "10.10.1, Perché affumica",
+   "u": [
+    "V1.10.10.1-122",
+    "V1.10.10.1-123"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella doppia distillazione dei single malt, quale fase di solito caratterizza il risultato?",
+   "o": [
+    "La prima, nei wash still",
+    "La rettifica in colonna di acciaio",
+    "La seconda, negli spirit still",
+    "L'essiccazione con la torba"
+   ],
+   "a": 2,
+   "e": "I wash still, più grandi e larghi, danno il Low Wine, con circa il 20-24% di alcol. Gli spirit still sono più piccoli, sempre in rame.",
+   "w": "10.10.1, La doppia distillazione; Quale passaggio conta di più",
+   "u": [
+    "V1.10.10.1-133",
+    "V1.10.10.1-134",
+    "V1.10.10.1-135",
+    "V1.10.10.1-137"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La tripla distillazione è molto diffusa nell'Irish Whiskey e quasi del tutto assente in Scozia.",
+   "a": true,
+   "e": "La prima fase, lo stripping, dà il 22-35% di alcol, la seconda il 67-72%. Il terzo passaggio supera l'80%.",
+   "w": "10.10.1, La tripla distillazione; Le tre fasi della tripla distillazione",
+   "u": [
+    "V1.10.10.1-145",
+    "V1.10.10.1-146",
+    "V1.10.10.1-163",
+    "V1.10.10.1-164",
+    "V1.10.10.1-170"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il whiskey americano alla materia prima.",
+   "p": [
+    [
+     "Bourbon",
+     "Almeno il 51% di mais"
+    ],
+    [
+     "Corn Whiskey",
+     "80% di mais"
+    ],
+    [
+     "Rye Whiskey",
+     "80% di segale"
+    ]
+   ],
+   "e": "Bourbon è la denominazione generica e il Kentucky ne produce oggi il 95%. L'invecchiamento si fa in botti di rovere americano carbonizzate.",
+   "w": "10.10.1, Dove si produce; La classificazione per materia prima; I tempi di invecchiamento",
+   "u": [
+    "V1.10.10.1-188",
+    "V1.10.10.1-194",
+    "V1.10.10.1-195",
+    "V1.10.10.1-196",
+    "V1.10.10.1-197"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto deve invecchiare almeno un Bourbon con l'indicazione «Streight»?",
+   "o": [
+    "3 mesi",
+    "24 mesi",
+    "36 mesi",
+    "48 mesi"
+   ],
+   "a": 1,
+   "e": "Senza questa indicazione, che è facoltativa, il minimo è di 3 mesi. Per essere venduto come Bourbon in Europa ne servono 36.",
+   "w": "10.10.1, I tempi di invecchiamento; Il Bourbon in Europa",
+   "u": [
+    "V1.10.10.1-197",
+    "V1.10.10.1-198",
+    "V1.10.10.1-199",
+    "V1.10.10.1-204"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il whisky giapponese somiglia allo scozzese soprattutto per le torbature.",
+   "a": false,
+   "e": "Le torbature sono proprio ciò che lo distingue, insieme a delicatezza e lievi sfumature. In origine però i giapponesi torbati erano davvero molti.",
+   "w": "10.10.1, Il carattere; Dall'imitazione all'identità",
+   "u": [
+    "V1.10.10.1-243",
+    "V1.10.10.1-247",
+    "V1.10.10.1-249"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è il titolo alcolometrico minimo della vodka?",
+   "o": [
+    "35%",
+    "40%",
+    "45%",
+    "37,5%"
+   ],
+   "a": 3,
+   "e": "È un distillato incolore e di carattere neutro, qualunque sia la materia prima. Si può edulcorare soltanto dal 2019.",
+   "w": "10.10.2, Etichetta e gradazione; Che cos'è oggi; L'edulcorazione e l'affermazione in purezza",
+   "u": [
+    "V1.10.10.2-011",
+    "V1.10.10.2-016",
+    "V1.10.10.2-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il gin è un distillato di bacche di ginepro.",
+   "a": false,
+   "e": "È un'acquavite di base pressoché neutra, a cui le aromatizzazioni danno carattere. Si parte da una base alcolica di origine agricola e dalle bacche.",
+   "w": "10.10.3, Che cos'è il gin; Da che cosa si parte",
+   "u": [
+    "V1.10.10.3-025",
+    "V1.10.10.3-026",
+    "V1.10.10.3-038",
+    "V1.10.10.3-039"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina lo stile di gin alla sua caratteristica.",
+   "p": [
+    [
+     "London Gin",
+     "Niente aromi artificiali, massimo 5 g/l di zucchero"
+    ],
+    [
+     "Old Tom Gin",
+     "Epoca vittoriana, più dolce, verso l'estinzione"
+    ],
+    [
+     "Plymouth Gin",
+     "Una sola distilleria, nel Sud dell'Inghilterra"
+    ],
+    [
+     "Jenever",
+     "Antico progenitore, soprattutto olandese, belga e tedesco"
+    ]
+   ],
+   "e": "Il London è il gin per eccellenza e si riproduce in tutto il mondo. L'Old Tom ne è un antenato, il Plymouth sta a metà tra i due.",
+   "w": "10.10.3, Gli stili di produzione; London Gin (English Style - London Dry Gin); Old Tom Gin; Plymouth Gin; Jenever o Genever",
+   "u": [
+    "V1.10.10.3-070",
+    "V1.10.10.3-071",
+    "V1.10.10.3-072",
+    "V1.10.10.3-073",
+    "V1.10.10.3-074",
+    "V1.10.10.3-075",
+    "V1.10.10.3-077",
+    "V1.10.10.3-078",
+    "V1.10.10.3-079",
+    "V1.10.10.3-080",
+    "V1.10.10.3-087",
+    "V1.10.10.3-088"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il whisky a una sua regola di produzione.",
+   "p": [
+    [
+     "Irish",
+     "Almeno il 30% di orzo non maltato"
+    ],
+    [
+     "Canadian",
+     "Botti di rovere nuove e tostate per almeno 36 mesi"
+    ],
+    [
+     "Giapponese",
+     "Ogni elemento e fase in Giappone"
+    ],
+    [
+     "Tennessee",
+     "Filtrazione a carboni"
+    ]
+   ],
+   "e": "Il Canadian ha la segale come materia prima principale. La filtrazione distingue il Tennessee dal Kentucky, che segue lo stesso disciplinare.",
+   "w": "10.10.1, La quota di orzo non maltato; La segale; L'invecchiamento canadese; Dall'imitazione all'identità; Kentucky, Tennessee, Missouri",
+   "u": [
+    "V1.10.10.1-171",
+    "V1.10.10.1-211",
+    "V1.10.10.1-215",
+    "V1.10.10.1-251",
+    "V1.10.10.1-189",
+    "V1.10.10.1-190",
+    "V1.10.10.1-192"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nell'infusione del gin, dove stanno le sostanze aromatizzanti?",
+   "o": [
+    "Sopra l'alcol, attraversate dai vapori",
+    "Immerse nell'alcol diluito dentro la caldaia",
+    "Nella serpentina di raffreddamento",
+    "Nella botte, dopo la distillazione"
+   ],
+   "a": 0,
+   "e": "Sono in sacchetti sospesi o su piani forati sopra la caldaia. Nella macerazione stanno invece nell'alcol, direttamente o in sacchetti di cotone.",
+   "w": "10.10.3, L'infusione; La macerazione",
+   "u": [
+    "V1.10.10.3-056",
+    "V1.10.10.3-057",
+    "V1.10.10.3-059",
+    "V1.10.10.3-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché alcune distillerie «prestano» botti nuove a chi produce sherry o porto?",
+   "o": [
+    "Per ridurre l'evaporazione di alcol durante il successivo affinamento",
+    "Per rispettare il limite dei 700 litri",
+    "Perché il legno acquisisca caratteri da cedere poi al whisky",
+    "Per poter dichiarare in etichetta un'età maggiore"
+   ],
+   "a": 2,
+   "e": "Nei lunghi affinamenti quelle botti cedono elementi aromatici e di struttura che altrimenti mancherebbero. L'età in etichetta resta sempre quella della botte più giovane.",
+   "w": "10.10.1, Le botti prestate; L'età in etichetta",
+   "u": [
+    "V1.10.10.1-055",
+    "V1.10.10.1-056",
+    "V1.10.10.1-069"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel Jenever Jonge il distillato di malto d'orzo deve essere almeno il 15%.",
+   "a": false,
+   "e": "Nel Jonge non può superare il 15% e in genere è il 4 o 5%, il resto è alcol neutro. Il minimo del 15% vale per l'Oude.",
+   "w": "10.10.3, Le tipologie di Jenever",
+   "u": [
+    "V1.10.10.3-092",
+    "V1.10.10.3-093",
+    "V1.10.10.3-094",
+    "V1.10.10.3-095",
+    "V1.10.10.3-096"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La parola whisky viene dal gaelico uisce beata, cioè acqua vitae.",
+   "a": true,
+   "e": "Per gli inglesi era impronunciabile: uisce divenne prima fuisce, poi uiskie, infine whisky. La dizione gaelica è riportata nel 432 d.C. dai missionari di san Patrizio.",
+   "w": "10.10.1, Le prime tracce; Da uisce a whisky",
+   "u": [
+    "V1.10.10.1-017",
+    "V1.10.10.1-018",
+    "V1.10.10.1-020"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,791 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - Passiti, fortificati e aromatizzati",
+ "riga": "Il Sommelier, vol. 1 - Cap. 6 Passiti, fortificati e aromatizzati - Parti P1-P3 - Lezione L09 Altri vini",
+ "argomenti": [
+  {
+   "ref": "6.1",
+   "titolo": "I vini passiti",
+   "pagine": "pp. 175-176",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da capire la logica dell'appassimento; da sapere a memoria le coppie vino-vitigno; fuori programma ma utile la storia.",
+   "ricordare": "La disidratazione inibisce alcuni processi di deterioramento dei tessuti e concentra tutte le sostanze dell'acino. L'appassimento è naturale, su pianta e al sole, dove il clima lo consente, oppure forzato in fruttaio. Naturale: Passito di Pantelleria e Moscato di Saracena. Forzato: Caluso Passito (erbaluce), Torcolato di Breganze (vespaiola), Recioto di Soave (garganega), Recioto della Valpolicella (corvina), Albana di Romagna (uve omonime), Sagrantino di Montefalco nella storica versione passita. In genere si preferiscono uve aromatiche ricche di terpeni, moscato e malvasia su tutte. La dolcezza va adeguatamente bilanciata con acidità e sapidità."
+  },
+  {
+   "ref": "6.2",
+   "titolo": "Vendemmia tardiva",
+   "pagine": "p. 177",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Vendemmia tardiva, vendange tardive, late harvest: uve raccolte molto più tardi dell'epoca di maturazione standard, per produrre vini dolci. Condizioni meteorologiche e stato fitosanitario devono essere ottimali, perché i grappoli restano in pianta per settimane o mesi. L'appassimento parziale è spesso usato per Amarone della Valpolicella, Sforzato di Valtellina e altri vini secchi. Tra le zone più vocate c'è l'Alto Adige, con uve come gewürztraminer e moscato giallo. Il picolit, coltivato soprattutto nei Colli Orientali, è affetto da acinellatura: tra 4 e 10 acini per grappolo."
+  },
+  {
+   "ref": "6.3",
+   "titolo": "Ice wine, Eiswein, vini di ghiaccio",
+   "pagine": "pp. 177-179",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "L'acqua degli acini viene congelata e segue una pigiatura repentina. Il congelamento è naturale in pianta, nelle zone fredde, oppure artificiale con la crioestrazione, proibita dai disciplinari. Nomi: ice wine (regioni anglofone come il Canada), Eiswein (regioni tedesche o austriache), vin de glace (Francia e zone francofone), vini di ghiaccio (Italia). Il primo Eiswein è di Würzburg, 1794. Vendemmia a mano, di norma tra -7 e -14 °C. Per 37,5 cl servono circa 3,5 kg di mosto, con oltre 320 g/l di zuccheri."
+  },
+  {
+   "ref": "6.4",
+   "titolo": "I vini muffati",
+   "pagine": "pp. 180-183",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria; fuori programma ma utile la storia del Tokaj.",
+   "ricordare": "I muffati nascono da uve attaccate dalla Botrytis cinerea, che negli autunni più caldi disidrata le bacche e concentra zuccheri e acidi; produce acido gluconico, glicerina e safranale (aroma che rimanda allo zafferano). Si sviluppa con rapidità dove a nebbie fitte nel primo mattino seguono ore ventilate e assolate; se ottobre è molto piovoso si parla di marciume grigio. Zone: Tokaj-Hegyalia, Graves con Sauternes, Mosella, Orvietano."
+  },
+  {
+   "ref": "6.4.1",
+   "titolo": "Tokaj",
+   "pagine": "pp. 180-183",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni, puttonyos e regole; fuori programma ma utile la storia.",
+   "ricordare": "Tokaj: furmint e hárslevelű, insieme circa il 90% del vigneto. Puttonyos: ceste da 25 litri, da 3 (60-90 g/l) a 6 (150-180 g/l). Dal 2013 Tokaj Aszú solo se millesimato, con 5 o 6 puttonyos e almeno 120 g/l di residuo zuccherino. Invecchiamento in botte di almeno 18 mesi, commercializzazione non prima di 2 anni dalla vendemmia."
+  },
+  {
+   "ref": "6.5",
+   "titolo": "Vin santo",
+   "pagine": "pp. 183-184",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Il vin santo è tra i più importanti vini dolci da appassimento forzato in fruttaio. Uve a bacca bianca, per esempio trebbiano toscano, malvasia, grechetto; per l'Occhio di Pernice uve a bacca nera, su tutte sangiovese, canaiolo, malvasia nera. L'appassimento si protrae anche per 5 mesi. I caratelli sono piccole botti di legno di capacità media intorno a 50 litri, per tradizione in granai, essiccatoi del tabacco o soffitte. La fermentazione, lentissima, è opera di lieviti selvaggi («madre») e si interrompe nella stagione più fredda. L'ossidazione è attivata dai lieviti: sotto stress termico e osmotico producono sostanze volatili quali acido acetico e acetaldeide. Invecchiamento minimo ammesso per legge: 3 anni."
+  },
+  {
+   "ref": "6.6",
+   "titolo": "I vini fortificati",
+   "pagine": "pp. 184-200",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria la definizione e la fascia del sole.",
+   "ricordare": "Vini fortificati o liquorosi: vini base a cui si aggiunge alcol etilico in fase postfermentativa. Fascia del sole: tra i 32° e i 41° di latitudine nord, da Madeira a Porto."
+  },
+  {
+   "ref": "6.6.1",
+   "titolo": "Il Marsala",
+   "pagine": "pp. 185-188",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria uve, concia e tipologie; fuori programma ma utile la storia.",
+   "ricordare": "Marsala: concia, cioè alcolizzazione e affinamento, con alcol, mosto cotto o mistella; Oro e Ambra dalle bianche grillo, catarratto, inzolia e damaschino, per il Rubino è possibile usare le rosse pignatello, nero d'Avola e nerello mascalese. Invecchiamento: Fine 1 anno, Superiore almeno 2, Superiore Riserva minimo 4, Vergine 5, Vergine Riserva 10."
+  },
+  {
+   "ref": "6.6.2",
+   "titolo": "Il Madeira",
+   "pagine": "pp. 189-191",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vitigni e metodi.",
+   "ricordare": "Madeira: dolce da malvasia, semidolce da bual, semisecco da una base di verdelho, secco solo da sercial; la tinta negra è oggi alla base di quasi tutti quelli in commercio. Metodi: canteiro, minimo 2 anni in botte, i vini considerati più pregiati; estufagem, forzato, umidità e temperature elevate (45-50 °C) alternate al raffreddamento in cicli per 3 mesi. Da una singola vendemmia e dalle varietà storiche: Colheitas, in rovere almeno 4 anni, e Frasqueiras, almeno 20."
+  },
+  {
+   "ref": "6.6.3",
+   "titolo": "Il Porto",
+   "pagine": "pp. 192-195",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria zona, beneficio e tipologie.",
+   "ricordare": "Porto: valle del Douro, circa 250.000 ettari e tre sottoregioni (Baixo Corgo, Alto Corgo, Douro Superiore), viticoltura concentrata oggi nell'Alto Corgo. Benefício: si interrompe la fermentazione aggiungendo acquavite d'uva, per tradizione nel Ruby 1 parte di alcol ogni 4 di mosto a 6-7 gradi alcolici, per un vino finale tra 19 e 22% vol con zuccheri residui. LBV: Ruby di una singola annata di qualità superiore, 4-6 anni in legno; Vintage: singola annata, in bottiglia dopo due o tre anni; Colheita: singola vendemmia, almeno 7 anni in botte."
+  },
+  {
+   "ref": "6.6.4",
+   "titolo": "Lo Sherry",
+   "pagine": "pp. 196-199",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria solera, flor e tipologie.",
+   "ricordare": "Sherry: sistema piramidale di criaderas e solera, da un minimo di 2 anni a oltre 20 o 30. La flor, velo di lieviti indigeni, produce molecole di marcato impatto olfattivo e protegge dall'ossidazione; per i vini sotto velo (Fino, Manzanilla) si arriva al 15% di alcol, per gli Oloroso a 17 gradi, oltre i quali i lieviti non sopravvivono. Amontillado: prima sotto velo, poi ossidativo; Palo Cortado: profumi dell'Amontillado e struttura dell'Oloroso. Dolci naturali da pedro ximenez e moscatel, con soleo e fortificazione da 10 a 17% vol."
+  },
+  {
+   "ref": "6.7",
+   "titolo": "I vini aromatizzati",
+   "pagine": "pp. 201-202",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "6. Passiti, fortificati e aromatizzati",
+   "link": "",
+   "priorita": "da sapere a memoria vermouth e Barolo chinato; fuori programma ma utile la storia.",
+   "ricordare": "Vini aromatizzati: nati per esigenze non solo edonistiche, ma anche e soprattutto terapeutiche, con erbe e spezie che potevano allungare la conservazione di vini poco stabili. Primo vermouth moderno: Antonio Benedetto Carpano, Torino, 1786, con erbe, spezie e vino moscato. Il nome viene dal tedesco Wermut, artemisia, uno degli ingredienti principali obbligatori. Vermouth dry: nato in Francia nel Diciannovesimo secolo, per opera di alcuni produttori come Joseph e Louis Noilly. Regole: non meno di 16 e non più di 22% vol, artemisia sempre, base di vino bianco dolcificato e aromatizzato per almeno il 75%. Barolo chinato: Piemonte, fine dell'Ottocento, Giuseppe Cappellano con Mario Zabaldano; vino da nebbiolo con zucchero, erbe officinali, frutti e spezie quali la corteccia di china; digestivo o aperitivo."
+  }
+ ],
+ "domande": [
+  {
+   "t": "as",
+   "q": "Associa ogni via per ottenere un vino dolce a un suo esempio.",
+   "p": [
+    [
+     "Uve congelate in pianta",
+     "Eiswein"
+    ],
+    [
+     "Uve attaccate dalla Botrytis cinerea",
+     "Trockenbeerenauslese"
+    ],
+    [
+     "Uve appassite in fruttaio",
+     "Recioto di Soave"
+    ],
+    [
+     "Fermentazione fermata con acquavite",
+     "Porto"
+    ]
+   ],
+   "e": "Le prime tre tecniche agiscono sull'uva, che perde acqua o la separa sotto forma di ghiaccio. Nell'ultima lo zucchero resta nel vino perché l'alcol blocca la fermentazione prima della fine.",
+   "w": "6.1, I passiti da appassimento forzato - 6.3, Congelamento naturale o artificiale; Un nome per ogni paese - 6.4, Le uve botritizzate; Le zone da ricordare - 6.6.3, Il processo in breve; L'aggiunta di acquavite",
+   "u": [
+    "V1.6.1-037",
+    "V1.6.3-003",
+    "V1.6.3-007",
+    "V1.6.4-002",
+    "V1.6.4-014",
+    "V1.6.6.3-017",
+    "V1.6.6.3-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune appassimento, ice wine e muffa nobile?",
+   "o": [
+    "Portano alcol nel mosto prima della fermentazione",
+    "Riducono l'acqua e concentrano le sostanze dell'uva",
+    "Bloccano la fermentazione quando restano zuccheri",
+    "Richiedono uve a bacca nera ben mature"
+   ],
+   "a": 1,
+   "e": "Nell'appassimento gli acini si disidratano, nell'ice wine l'acqua si separa come ghiaccio durante la pressatura, nei muffati è il fungo a disidratare le bacche negli autunni più caldi.",
+   "w": "6.1, Che cosa fa la disidratazione - 6.3, Dalla vendemmia al mosto - 6.4, Che cosa succede nell'acino",
+   "u": [
+    "V1.6.1-012",
+    "V1.6.3-025",
+    "V1.6.3-027",
+    "V1.6.4-006",
+    "V1.6.4-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un passito molto dolce ma povero di acidità e sapidità rischia di essere stucchevole.",
+   "a": true,
+   "e": "La dolcezza è la prerogativa principale dei passiti e piace a ogni cultura, ma va bilanciata con acidità e sapidità. Lo stesso equilibrio vale per i vini da vendemmia tardiva, dove è l'acidità a bilanciare il gusto.",
+   "w": "6.1, Il fascino e l'equilibrio dei vini dolci - 6.2, A che cosa serve",
+   "u": [
+    "V1.6.1-023",
+    "V1.6.1-024",
+    "V1.6.1-025",
+    "V1.6.2-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A Sauternes ottobre è molto piovoso. Che cosa rischiano le uve lasciate per la muffa nobile?",
+   "o": [
+    "Un eccesso di safranale, che copre tutti gli altri aromi del vino",
+    "L'aborto spontaneo dei fiori, con pochi acini per grappolo",
+    "Un gelo precoce, che separa l'acqua dal succo",
+    "Il marciume grigio, che può rendere inutilizzabile il raccolto"
+   ],
+   "a": 3,
+   "e": "Con troppa pioggia la muffa nobile lascia il posto al marciume grigio, che inacidisce gli acini e richiama insetti e altri contaminanti. Se l'attacco è severo si perde tutto.",
+   "w": "6.4, Il rischio del marciume grigio; Le zone da ricordare",
+   "u": [
+    "V1.6.4-013",
+    "V1.6.4-017",
+    "V1.6.4-018",
+    "V1.6.4-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché i vigneti di Tokaj sono importanti nella storia della viticoltura?",
+   "o": [
+    "Sono il primo esempio assoluto di zonazione viticola",
+    "Sono i primi al mondo in cui si trovò la muffa nobile",
+    "Sono i primi ad aver ottenuto una denominazione di origine",
+    "Sono i primi in cui si usò la vendemmia tardiva"
+   ],
+   "a": 0,
+   "e": "I vini erano così celebrati dalle corti europee, dalla fine del Diciassettesimo secolo, da diventare oggetto di classificazione. I vigneti sono distribuiti in 28 paesi.",
+   "w": "6.4.1, La prima zonazione",
+   "u": [
+    "V1.6.4.1-006",
+    "V1.6.4.1-007",
+    "V1.6.4.1-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Per tradizione, come cambia un Tokaj passando da 3 a 6 puttonyos?",
+   "o": [
+    "Diventa più secco, perché la fermentazione dura più a lungo",
+    "Diventa più chiaro e più leggero",
+    "Diventa più dolce, denso, colorato e aromatico",
+    "Diventa più alcolico, con la stessa dolcezza"
+   ],
+   "a": 2,
+   "e": "Il numero indica quante ceste di uve botritizzate si aggiungono al vino base: 3 equivale a 60-90 g/l di zucchero, 6 a 150-180 g/l.",
+   "w": "6.4.1, I puttonyos",
+   "u": [
+    "V1.6.4.1-038",
+    "V1.6.4.1-039",
+    "V1.6.4.1-040",
+    "V1.6.4.1-041",
+    "V1.6.4.1-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nelle cantine di Tokaj il Cladosporium peggiora il profilo olfattivo dei vini.",
+   "a": false,
+   "e": "Al contrario, amplia il ventaglio olfattivo con note delicatamente ossidate e balsamiche. Inoltre consuma alcol e regola l'umidità della cantina.",
+   "w": "6.4.1, Il fungo delle cantine",
+   "u": [
+    "V1.6.4.1-030",
+    "V1.6.4.1-031",
+    "V1.6.4.1-032",
+    "V1.6.4.1-034"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni microrganismo a ciò che fa.",
+   "p": [
+    [
+     "Botrytis cinerea",
+     "disidrata gli acini in vigna"
+    ],
+    [
+     "Lieviti «madre»",
+     "fermentano per anni nei caratelli"
+    ],
+    [
+     "Flor",
+     "copre il vino e lo difende dall'ossidazione"
+    ],
+    [
+     "Lieviti osmofili",
+     "fermentano a bassa temperatura il mosto dell'ice wine"
+    ]
+   ],
+   "e": "In tutti e quattro i casi il microrganismo contribuisce al carattere del vino: muffati, vin santo, Sherry sotto velo e vini di ghiaccio.",
+   "w": "6.4, Che cosa succede nell'acino - 6.5, Fermentare e invecchiare insieme; Il mosto e la fermentazione - 6.6.4, Che cosa fa la flor; Nasce la flor - 6.3, La fermentazione",
+   "u": [
+    "V1.6.4-006",
+    "V1.6.5-020",
+    "V1.6.5-014",
+    "V1.6.6.4-039",
+    "V1.6.6.4-043",
+    "V1.6.3-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Partendo da uve bianche, perché un Fino resta chiaro e un Oloroso diventa scuro?",
+   "o": [
+    "Per il tipo di suolo su cui crescono le viti, albariza oppure arenas",
+    "Per il grado alcolico, che decide se la flor sopravvive",
+    "Per il numero di botti in ogni fila della solera",
+    "Per il contatto più o meno lungo del mosto con le bucce"
+   ],
+   "a": 1,
+   "e": "Lo Sherry è un vino liquoroso sotto velo. A 15% il velo vive e protegge il vino. A 17 gradi il vino non matura sotto velo e, senza flor, l'ossigeno lo porta verso tonalità scure. La durata dell'invecchiamento incide, ma non è l'unico fattore.",
+   "w": "6.6.4, Da che cosa dipende il colore; Le condizioni per la fioritura; Quando il velo si perde",
+   "u": [
+    "V1.6.6.4-032",
+    "V1.6.6.4-033",
+    "V1.6.6.4-034",
+    "V1.6.6.4-047",
+    "V1.6.6.4-048",
+    "V1.6.6.4-050"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I lieviti della flor si trovano in molte altre regioni viticole.",
+   "a": false,
+   "e": "Sono lieviti indigeni che altrove non si trovano. La loro fioritura dipende soprattutto da temperatura, umidità e ossigeno, e per questo i recipienti non si chiudono mai ermeticamente.",
+   "w": "6.6.4, Che cosa fa la flor; Le condizioni per la fioritura",
+   "u": [
+    "V1.6.6.4-040",
+    "V1.6.6.4-044",
+    "V1.6.6.4-045"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Qual è la differenza di processo tra Porto e Marsala?",
+   "o": [
+    "Il Porto non riceve alcol, il Marsala sì",
+    "Il Porto si fa solo con uve bianche, il Marsala con uve nere",
+    "Nel Porto l'alcol ferma la fermentazione, nel Marsala arriva a zuccheri finiti",
+    "Nel Porto l'alcol si aggiunge al mosto cotto, nel Marsala alle uve appena pigiate"
+   ],
+   "a": 2,
+   "e": "Nel Porto l'acquavite interrompe la fermentazione e restano zuccheri residui. Il mosto del Marsala invece fermenta fino alla completa degradazione dello zucchero e si concia dopo.",
+   "w": "6.6.1, Dal mosto alla conciatura - 6.6.3, Il processo in breve; L'aggiunta di acquavite",
+   "u": [
+    "V1.6.6.1-042",
+    "V1.6.6.1-043",
+    "V1.6.6.3-017",
+    "V1.6.6.3-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale bisogno pratico accomuna gli antichi passiti, i primi fortificati e gli antichi vini aromatizzati?",
+   "o": [
+    "Conservare più a lungo il vino",
+    "Abbassare il grado alcolico",
+    "Ridurre il costo delle uve",
+    "Imitare i vini di altri paesi"
+   ],
+   "a": 0,
+   "e": "I passiti dovevano resistere a lunghe spedizioni senza refrigerazione, i fortificati ai viaggi oceanici tra il Quindicesimo e il Sedicesimo secolo. Con erbe e spezie si allungava la durata di vini allora poco stabili.",
+   "w": "6.1, Il bisogno di vini stabili - 6.6, Perché si diffuse - 6.7, Perché nacquero",
+   "u": [
+    "V1.6.1-008",
+    "V1.6.1-009",
+    "V1.6.1-010",
+    "V1.6.6-008",
+    "V1.6.6-009",
+    "V1.6.6-010",
+    "V1.6.7-007"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il canteiro dà i Madeira ritenuti più pregiati perché caramellizzazione e ossidazione avvengono lentamente.",
+   "a": true,
+   "e": "Le botti stanno in stanze riscaldate, spesso soffitte, oppure all'esterno al sole, e il processo può durare decenni. L'estufagem forza gli stessi effetti in tempi ridotti.",
+   "w": "6.6.2, Il canteiro; L'estufagem",
+   "u": [
+    "V1.6.6.2-020",
+    "V1.6.6.2-021",
+    "V1.6.6.2-022",
+    "V1.6.6.2-023",
+    "V1.6.6.2-024",
+    "V1.6.6.2-028"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un Madeira con decenni di botte ha ancora una freschezza vibrante. A che cosa si deve?",
+   "o": [
+    "Al distillato usato per la fortificazione",
+    "Ai cicli di vapore dell'estufagem",
+    "Alla scelta di uve di annate diverse",
+    "All'acidità e alla salinità delle uve"
+   ],
+   "a": 3,
+   "e": "Il profilo è fortemente ossidativo, ma l'uva porta un'acidità sorprendente. Anche la longevità è unica: in cantina si conservano bottiglie di oltre un secolo.",
+   "w": "6.6.2, Il profilo",
+   "u": [
+    "V1.6.6.2-029",
+    "V1.6.6.2-030",
+    "V1.6.6.2-032"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni recipiente al vino che vi matura.",
+   "p": [
+    [
+     "Caratelli da circa 50 litri",
+     "vin santo"
+    ],
+    [
+     "Pipe da 550-650 litri",
+     "Porto"
+    ],
+    [
+     "Botti di rovere americano da 600 litri",
+     "Sherry"
+    ],
+    [
+     "Piccole botti di rovere da 136-250 litri",
+     "Tokaj"
+    ]
+   ],
+   "e": "La dimensione conta: a contatto con il legno e l'ossigeno il vino evolve più in fretta, e nel Porto l'effetto è maggiore nelle botti piccole che nei recipienti grandi.",
+   "w": "6.4.1, Botti e cantine - 6.5, I caratelli - 6.6.3, Il processo in breve; Il ruolo dell'ossigeno - 6.6.4, La sobretablas",
+   "u": [
+    "V1.6.4.1-027",
+    "V1.6.5-015",
+    "V1.6.6.3-019",
+    "V1.6.6.3-043",
+    "V1.6.6.3-045",
+    "V1.6.6.4-054"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale pratica di cantina accomuna vin santo, Marsala e Sherry?",
+   "o": [
+    "L'uso di uve lasciate ad appassire",
+    "Botti non riempite del tutto, cioè scolme",
+    "L'aggiunta di mosto cotto prima del riposo in botte",
+    "Il riscaldamento delle botti con il vapore"
+   ],
+   "a": 1,
+   "e": "Nel vin santo l'aria nei caratelli scolmi modifica profondamente il colore. Il Marsala, dopo la concia, invecchia in perpetuum in botti scolme. Nello Sherry lo spazio vuoto serve a far interagire flor e ossigeno.",
+   "w": "6.5, Fermentare e invecchiare insieme; Il colore - 6.6.1, L'invecchiamento in perpetuum - 6.6.4, La sobretablas",
+   "u": [
+    "V1.6.5-019",
+    "V1.6.5-026",
+    "V1.6.6.1-046",
+    "V1.6.6.4-055"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un Porto che matura in bottiglia evolve più in fretta di uno che matura in legno.",
+   "a": false,
+   "e": "È il contrario: in legno il vino è a contatto diretto con l'ossigeno, in bottiglia quasi per niente. Anche per questo un Vintage può maturare lentamente da 10 fino a 50 anni.",
+   "w": "6.6.3, Il ruolo dell'ossigeno; I Vintage",
+   "u": [
+    "V1.6.6.3-043",
+    "V1.6.6.3-044",
+    "V1.6.6.3-053"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nel calice un vino scurissimo come l'ebano sa di uva passa, fichi secchi, datteri e caffè. Che cosa può essere?",
+   "o": [
+    "Una Manzanilla giovane di Sanlúcar de Barrameda",
+    "Un Madeira da uve sercial",
+    "Uno Sherry dolce naturale da pedro ximenez",
+    "Un Porto White giovane"
+   ],
+   "a": 2,
+   "e": "Le uve, appassite al sole con il soleo, danno un mosto denso. L'invecchiamento con il metodo solera ossida il vino, ne scurisce il colore e concentra gli aromi. Acidità e alcol lo tengono in equilibrio.",
+   "w": "6.6.4, I vini dolci naturali; Fortificazione e invecchiamento",
+   "u": [
+    "V1.6.6.4-075",
+    "V1.6.6.4-077",
+    "V1.6.6.4-079",
+    "V1.6.6.4-082",
+    "V1.6.6.4-083",
+    "V1.6.6.4-084",
+    "V1.6.6.4-085"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa distingue un vino aromatizzato da un passito?",
+   "o": [
+    "Unisce al vino erbe e spezie, il passito concentra l'uva",
+    "Nasce solo da uve a bacca nera, il passito solo da uve bianche",
+    "Matura sotto un velo di lieviti, il passito in bottiglia",
+    "Si ottiene per congelamento, il passito per fermentazione interrotta"
+   ],
+   "a": 0,
+   "e": "Già nella Grecia classica al vino si univano spezie, foglie, bacche e miele. Nei passiti, invece, la disidratazione concentra tutte le sostanze dell'acino, e in genere si preferiscono uve aromatiche ricche di terpeni.",
+   "w": "6.7, Origini greche - 6.1, Che cosa fa la disidratazione; La scelta dei vitigni",
+   "u": [
+    "V1.6.7-002",
+    "V1.6.1-012",
+    "V1.6.1-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Almeno il 75% della base del vermouth è vino bianco, dolcificato e aromatizzato.",
+   "a": true,
+   "e": "Lo stabilisce la legge italiana. Il risultato può essere rosso o bianco, dolce, dry o extra-dry, e dal 2017 ha un'indicazione geografica registrata.",
+   "w": "6.7, Il vermouth oggi: stili e regole",
+   "u": [
+    "V1.6.7-032",
+    "V1.6.7-033",
+    "V1.6.7-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il Barolo chinato è apprezzato come digestivo?",
+   "o": [
+    "Perché il nebbiolo perde i tannini con l'infusione",
+    "Perché ha un titolo alcolometrico più alto di tutti gli altri vini",
+    "Perché l'acidità bilancia lo zucchero aggiunto",
+    "Perché i suoi principi attivi stimolano saliva e succo gastrico"
+   ],
+   "a": 3,
+   "e": "Lo sviluppo di questi principi attivi viene dall'incontro tra spezie e vino da nebbiolo, e dà anche un effetto tonico. Il gusto è equilibrato e delicatamente amaro, e lo si beve pure come aperitivo.",
+   "w": "6.7, L'intuizione; Il risultato",
+   "u": [
+    "V1.6.7-044",
+    "V1.6.7-045",
+    "V1.6.7-048",
+    "V1.6.7-049"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Picolit e ice wine sono entrambi dolci. In che cosa differisce la tecnica?",
+   "o": [
+    "Il picolit è fortificato, l'ice wine no",
+    "Il picolit surmatura in pianta, l'ice wine nasce da uve gelate",
+    "Il picolit appassisce in fruttaio, l'ice wine al sole",
+    "Il picolit viene da uve botritizzate, l'ice wine da uve appassite"
+   ],
+   "a": 1,
+   "e": "Nel picolit pochi acini superstiti continuano a maturare sulla pianta. Nell'ice wine serve il gelo, che trasforma l'acqua in ghiaccio e permette di separarla dal succo.",
+   "w": "6.2, Il picolit e l'acinellatura - 6.3, Il principio; Dalla vendemmia al mosto",
+   "u": [
+    "V1.6.2-021",
+    "V1.6.2-022",
+    "V1.6.3-001",
+    "V1.6.3-027"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni vitigno al suo vino.",
+   "p": [
+    [
+     "Furmint",
+     "Tokaj"
+    ],
+    [
+     "Palomino",
+     "Sherry"
+    ],
+    [
+     "Grillo",
+     "Marsala"
+    ],
+    [
+     "Garganega",
+     "Recioto di Soave"
+    ]
+   ],
+   "e": "Il palomino è la varietà più diffusa a Jerez, il furmint porta al Tokaj un'acidità altissima, il grillo entra nei Marsala Oro e Ambra.",
+   "w": "6.1, I passiti da appassimento forzato - 6.4.1, I vitigni - 6.6.1, Le uve - 6.6.4, I vitigni",
+   "u": [
+    "V1.6.1-037",
+    "V1.6.4.1-017",
+    "V1.6.4.1-020",
+    "V1.6.6.1-038",
+    "V1.6.6.4-012",
+    "V1.6.6.4-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Tutti gli Sherry, anche quelli scuri, nascono da uve a bacca bianca.",
+   "a": true,
+   "e": "I vitigni sono palomino, pedro ximenez e moscatel. La grande varietà di colori viene dal metodo di maturazione, non dall'uva.",
+   "w": "6.6.4, I vitigni; Che cosa si ottiene",
+   "u": [
+    "V1.6.6.4-012",
+    "V1.6.6.4-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "L'appassimento parziale si usa spesso per vini secchi come l'Amarone della Valpolicella e lo Sforzato di Valtellina.",
+   "a": true,
+   "e": "Solo una parte dei grappoli è destinata alla concentrazione in pianta. Crescono il contenuto di zuccheri residui e la complessità aromatica, ma il lavoro è laborioso e chiede attenzione costante.",
+   "w": "6.2, L'appassimento parziale",
+   "u": [
+    "V1.6.2-009",
+    "V1.6.2-010",
+    "V1.6.2-011",
+    "V1.6.2-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come nacque il primo Eiswein, a Würzburg nel 1794?",
+   "o": [
+    "Da una ricetta ritrovata negli scritti di Marziale",
+    "Da un esperimento con lieviti adatti al freddo",
+    "Da uve gelate, pigiate per salvare il raccolto",
+    "Da un carico di vino congelato durante il trasporto"
+   ],
+   "a": 2,
+   "e": "Una gelata inattesa colpì i vigneti della città della Franconia e il mosto risultò dolcissimo. L'idea era in realtà antica: già Marziale e Plinio parlavano di uve raccolte con il gelo.",
+   "w": "6.3, Würzburg, 1794; Le testimonianze antiche",
+   "u": [
+    "V1.6.3-012",
+    "V1.6.3-013",
+    "V1.6.3-015",
+    "V1.6.3-017",
+    "V1.6.3-018",
+    "V1.6.3-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale vitigno è adatto all'ice wine e può dare anche passiti complessi e longevi?",
+   "o": [
+    "Grüner veltliner",
+    "Pinot nero",
+    "Chardonnay",
+    "Cabernet franc"
+   ],
+   "a": 3,
+   "e": "Pinot nero e chardonnay sono citati solo per i passiti da varietà poco aromatiche di clima temperato-freddo, il grüner veltliner solo per i vini di ghiaccio. Il cabernet franc compare in entrambi i gruppi.",
+   "w": "6.1, La scelta dei vitigni - 6.3, I vitigni",
+   "u": [
+    "V1.6.1-043",
+    "V1.6.1-044",
+    "V1.6.1-045",
+    "V1.6.3-002"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali condizioni favoriscono la muffa nobile a Tokaj?",
+   "o": [
+    "Le nebbie mattutine dei fiumi e un autunno secco",
+    "Le piogge abbondanti d'autunno e i venti dei Carpazi",
+    "Le estati brevi e le gelate di ottobre",
+    "Le brezze del mare e i suoli bianchi di gesso"
+   ],
+   "a": 0,
+   "e": "Tisza e Bodrog si uniscono alle porte del paese e generano le nebbie del primo mattino. Il resto lo fa il clima continentale, con un'estate lunga e assolata.",
+   "w": "6.4.1, Dove si trova; Suolo e clima",
+   "u": [
+    "V1.6.4.1-010",
+    "V1.6.4.1-013",
+    "V1.6.4.1-014",
+    "V1.6.4.1-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il termine greco xanthos, legato al nome del vin santo, significa «dolce».",
+   "a": false,
+   "e": "Significa «giallo». Il nome rimanda anche all'isola di Santorini, mentre altre ipotesi lo collegano alla liturgia cristiano-cattolica. In Italia il vin santo si fa oggi in alcune regioni, tra cui Toscana, Umbria, Emilia-Romagna, Veneto e Trentino.",
+   "w": "6.5, L'origine e il nome; Dove si fa oggi",
+   "u": [
+    "V1.6.5-006",
+    "V1.6.5-003",
+    "V1.6.5-004",
+    "V1.6.5-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché il Blocco Continentale rafforzò la presenza inglese a Marsala?",
+   "o": [
+    "Perché i Florio cedettero agli inglesi i loro opifici",
+    "Perché chiudeva agli inglesi i porti di Portogallo e Spagna",
+    "Perché la Sicilia abolì le tasse sugli alcolici diretti in Inghilterra",
+    "Perché la fillossera aveva distrutto i vigneti di Madeira"
+   ],
+   "a": 1,
+   "e": "I porti sotto il dominio francese erano chiusi agli inglesi, che si insediarono in via definitiva a Marsala, divenuta un vero protettorato. Già nel 1800 Nelson aveva proposto ai Woodhouse un contratto per rifornire la flotta.",
+   "w": "6.6.1, Nelson e il Blocco Continentale",
+   "u": [
+    "V1.6.6.1-015",
+    "V1.6.6.1-016",
+    "V1.6.6.1-017",
+    "V1.6.6.1-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali fatti segnarono il declino del Marsala dopo l'Unità d'Italia?",
+   "o": [
+    "La concorrenza del Tokaj e la fine del commercio di soda",
+    "La perdita della DOC e il divieto della mistella",
+    "L'arrivo dei mercanti inglesi e la fine dei vigneti ad alberello",
+    "Le tasse sugli alcolici, la fillossera e le due guerre mondiali"
+   ],
+   "a": 3,
+   "e": "L'inasprimento delle tasse ne fece un prodotto di lusso, la fillossera a fine Ottocento fece crollare la produzione, i conflitti chiusero l'epoca delle grandi dinastie. La ripresa è dell'ultimo decennio.",
+   "w": "6.6.1, Il declino; La ripresa",
+   "u": [
+    "V1.6.6.1-028",
+    "V1.6.6.1-029",
+    "V1.6.6.1-030",
+    "V1.6.6.1-031",
+    "V1.6.6.1-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché a Madeira la vendemmia va dalla metà di agosto fino a novembre?",
+   "o": [
+    "Perché le uve devono prima appassire a lungo sulla pianta",
+    "Perché le 7 aziende raccolgono una alla volta",
+    "Perché vicino al mare l'uva matura prima che in alto",
+    "Perché si attende l'arrivo della muffa nobile"
+   ],
+   "a": 2,
+   "e": "L'epoca di maturazione dipende dall'altitudine: sul livello del mare i grappoli sono pronti presto, più in alto tendono a maturare più tardi. La tradizione vuole la raccolta a mano.",
+   "w": "6.6.2, La vendemmia",
+   "u": [
+    "V1.6.6.2-005",
+    "V1.6.6.2-006"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un Madeira giallo paglierino profuma di nocciola, mandorla e mela croccante. Che cosa aspettarsi all'assaggio?",
+   "o": [
+    "Un vino secco, da uva sercial",
+    "Un vino dolce, da uva malvasia",
+    "Un vino semidolce, da uva bual",
+    "Un vino semisecco, da uva verdelho"
+   ],
+   "a": 0,
+   "e": "Il colore aiuta: il paglierino è del sercial, l'oro profondo del verdelho, il rame lucente del bual, mentre la malvasia dà un vino scurissimo, denso e vellutato.",
+   "w": "6.6.2, Le quattro categorie",
+   "u": [
+    "V1.6.6.2-035",
+    "V1.6.6.2-037",
+    "V1.6.6.2-039",
+    "V1.6.6.2-041",
+    "V1.6.6.2-042"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La touriga nacional e la tinta roriz sono vitigni del Porto White.",
+   "a": false,
+   "e": "Sono uve a bacca nera, usate per il Porto Ruby con tinta amarela, tinta barroca, touriga francesa e tinto cão. Al White servono le bianche malvasia fina, viosinho, donzelinho e gouveio.",
+   "w": "6.6.3, I vitigni",
+   "u": [
+    "V1.6.6.3-014",
+    "V1.6.6.3-015"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale Sherry ha i profumi dell'Amontillado e la struttura dell'Oloroso?",
+   "o": [
+    "Il Fino",
+    "Il Palo Cortado",
+    "Il Pale Cream",
+    "La Manzanilla"
+   ],
+   "a": 1,
+   "e": "Unisce la maturazione sotto velo e quella ossidativa. Il colore è vicino al marrone castagna, al naso si aggiungono arancia amara e burro fermentato.",
+   "w": "6.6.4, Il Palo Cortado",
+   "u": [
+    "V1.6.6.4-071",
+    "V1.6.6.4-072",
+    "V1.6.6.4-073"
+   ]
+  }
+ ]
+}

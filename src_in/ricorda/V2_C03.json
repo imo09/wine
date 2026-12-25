@@ -1,0 +1,67 @@
+{
+ "v2-c03-s4": [
+  {"k": "Olfatto", "da": 0, "a": 131, "etichetta": false},
+  {"k": "Regione olfattiva", "da": 132, "a": 254, "etichetta": false},
+  {"k": "Epitelio e neuroni", "da": 255, "a": 411, "etichetta": false},
+  {"k": "Percorso dello stimolo", "da": 412, "a": 536, "etichetta": false}
+ ],
+ "v2-p3-1": [
+  {"k": "Molecole odorose", "da": 0, "a": 163, "etichetta": false},
+  {"k": "Riconoscibilità", "da": 164, "a": 381, "etichetta": false},
+  {"k": "Soglia di percezione", "da": 382, "a": 433, "etichetta": false},
+  {"k": "Concentrazione", "da": 434, "a": 486, "etichetta": false},
+  {"k": "Memoria", "da": 487, "a": 547, "etichetta": false}
+ ],
+ "v2-p3-2": [
+  {"k": "Spazio di testa", "da": 0, "a": 160, "etichetta": false},
+  {"k": "Tempi", "da": 161, "a": 296, "etichetta": false},
+  {"k": "Inspirazioni", "da": 297, "a": 454, "etichetta": false},
+  {"k": "Esteri e fenoli", "da": 455, "a": 564, "etichetta": false}
+ ],
+ "v2-p3-3": [
+  {"k": "Ortonasale e retronasale", "da": 0, "a": 169, "etichetta": false},
+  {"k": "Molecole osmofore", "da": 170, "a": 348, "etichetta": false},
+  {"k": "Altre fonti", "da": 349, "a": 464, "etichetta": false},
+  {"k": "Origine fermentativa", "da": 465, "a": 531, "etichetta": false},
+  {"k": "Ordine", "da": 532, "a": 664, "etichetta": false}
+ ],
+ "v2-p3-4": [
+  {"k": "Intensità", "da": 0, "a": 79, "etichetta": false},
+  {"k": "Valutazione", "da": 80, "a": 189, "etichetta": false},
+  {"k": "Espressioni", "da": 190, "a": 254, "etichetta": false},
+  {"k": "Tre livelli", "da": 255, "a": 416, "etichetta": false}
+ ],
+ "v2-p3-5": [
+  {"k": "Famiglie e descrittori", "da": 0, "a": 178, "etichetta": false},
+  {"k": "Aromatico e varietale", "da": 179, "a": 315, "etichetta": false},
+  {"k": "Fragrante", "da": 316, "a": 368, "etichetta": false},
+  {"k": "Fruttato, floreale, empireumatico", "da": 369, "a": 547, "etichetta": false},
+  {"k": "Eccezione", "da": 548, "a": 612, "etichetta": false}
+ ],
+ "v2-p3-6": [
+  {"k": "Epoca di formazione", "da": 0, "a": 224, "etichetta": false},
+  {"k": "Secondari", "da": 225, "a": 291, "etichetta": false},
+  {"k": "Pepe e idrocarburi", "da": 292, "a": 431, "etichetta": false},
+  {"k": "Scheda dell'AIS", "da": 432, "a": 532, "etichetta": false}
+ ],
+ "v2-p3-7": [
+  {"k": "Complessità", "da": 0, "a": 129, "etichetta": false},
+  {"k": "Valutazione", "da": 130, "a": 197, "etichetta": false},
+  {"k": "Varietà", "da": 198, "a": 363, "etichetta": false},
+  {"k": "Livelli", "da": 364, "a": 616, "etichetta": false}
+ ],
+ "v2-p3-8": [
+  {"k": "Qualità olfattiva", "da": 0, "a": 204, "etichetta": false},
+  {"k": "Valore", "da": 205, "a": 320, "etichetta": false},
+  {"k": "Scala", "da": 321, "a": 381, "etichetta": false},
+  {"k": "Buono e accettabile", "da": 382, "a": 456, "etichetta": false},
+  {"k": "Sotto la soglia", "da": 457, "a": 544, "etichetta": false}
+ ],
+ "v2-p3-9": [
+  {"k": "Sei parametri", "da": 0, "a": 253, "etichetta": false},
+  {"k": "Purezza", "da": 254, "a": 314, "etichetta": false},
+  {"k": "Tipicità", "da": 315, "a": 387, "etichetta": false},
+  {"k": "Espressività", "da": 388, "a": 509, "etichetta": false},
+  {"k": "Eleganza", "da": 510, "a": 647, "etichetta": false}
+ ]
+}

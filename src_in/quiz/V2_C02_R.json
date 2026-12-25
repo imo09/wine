@@ -1,0 +1,734 @@
+{
+ "data": "23/12/2026",
+ "tipo": "recap",
+ "titolo": "Recap - La vista",
+ "riga": "La Degustazione, vol. 2 - Cap. 2 La vista - Parti P1-P3 - Lezione L05 Vista",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: come vediamo",
+   "pagine": "pp. 25-27",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": "Si stima che oltre l'85% delle informazioni dall'ambiente esterno giunga al cervello attraverso la vista. I coni, circa 6-7 milioni per occhio, stanno soprattutto al centro della retina e riconoscono i colori; i bastoncelli, 120 milioni, stanno in gran parte nella retina equatoriale e periferica, non sono recettivi ai colori e sono quattrocento volte più sensibili alla luce rispetto ai coni. I coni S, M e L hanno la massima sensibilità rispettivamente per blu violetto, verde e rosso. I colori visibili corrispondono alle radiazioni tra 380 e 700 nanometri circa. La percezione visiva è la sintesi complessa di stimoli periferici, di una forte componente cognitiva e dell'elaborato di esperienze vissute e ricordi: anche nella fase visiva la soggettività, intesa come esperienza e formazione del degustatore, è determinante."
+  },
+  {
+   "ref": "2.1",
+   "titolo": "L'esame visivo",
+   "pagine": "p. 29",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "La fase visiva si riassume nell'aspetto del vino: è il racconto cromatico e fisico di ciò che si vede nel calice. L'ideale sarebbe la luce del giorno, pancromatica, con temperatura di colore a 6500 Kelvin e senza frequenze UV. Il raggio luminoso dovrebbe attraversare il campione in linea retta e giungere all'occhio senza alcuna angolazione, perché l'acutezza visiva per trasparenza o trasmissione è nettamente superiore a quella per riflessione. La visione ottimale si ottiene con l'enoscopio; in sua assenza è fondamentale un ambiente con caratteristiche luminose omogenee, pareti e piani di appoggio bianchi. Uno sfondo color panna riflette solo il 60% delle radiazioni luminose, uno bianco l'80%."
+  },
+  {
+   "ref": "2.2",
+   "titolo": "Limpidezza",
+   "pagine": "pp. 30-33",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Valutare la limpidezza è constatare la pulizia e la luminosità del vino, senza la pretesa di definire un eventuale valore. La scala comprende: velato, abbastanza limpido, limpido, cristallino, brillante. Per impurità si intendono solo le presenze originate nell'evoluzione del vino. La velatura, se è dovuta a fenomeni non desiderati, è un indice negativo, in tal caso confermato da riscontri anomali anche all'olfatto o al gusto. La luminosità è normalmente accentuata con un pH basso; la trasparenza è inversamente proporzionale alla saturazione delle sostanze pigmentanti. La brillantezza presuppone un'eccellente trasparenza e, contemporaneamente, un'adeguata quantità di materia colorante."
+  },
+  {
+   "ref": "2.3",
+   "titolo": "Colore",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento i punti su rosé, mogano e tinte insolite.",
+   "ricordare": "Le sostanze che definiscono il colore del vino sono polifenoli, concentrati nell'uva soprattutto nella buccia. Con il calice inclinato in avanti, nel cuore si colgono la tonalità dominante e la quantità o saturazione, nel bordo si apprezzano meglio riflessi e sfumature. L'ordine dell'analisi è: tonalità di base o dominante, quantità o saturazione, eventuali sfumature, vivacità. I gialli sono verdolino, paglierino, dorato, ambrato, mogano; i rosa fiore di pesco, ramato, salmone, corallo, peonia; i rossi amaranto, rubino, carminio, granato, aranciato. La mancanza di vivacità potrebbe indicare un precario stato di salute o segnalare qualche anomalia. La lettura del colore non è mai esaustiva e fine a sé stessa: deve essere avvalorata dagli altri passaggi della degustazione."
+  },
+  {
+   "ref": "2.3.1",
+   "titolo": "Le tonalità del giallo",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.2",
+   "titolo": "Le tonalità del rosa",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.3.3",
+   "titolo": "Le tonalità del rosso",
+   "pagine": "pp. 34-43",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "",
+   "ricordare": ""
+  },
+  {
+   "ref": "2.4",
+   "titolo": "Consistenza",
+   "pagine": "pp. 44-46",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria; approfondimento l'effetto Marangoni.",
+   "ricordare": "La consistenza definisce la fluidità/viscosità del vino e si coglie con una delicata roteazione del calice, fermando poi il movimento. I termini sono scorrevole (vini di delicata struttura), consistente (maggiore ricchezza di struttura, oppure chiara presenza zuccherina), viscoso (solamente vini particolarmente ricchi di zucchero). Più un liquido è viscoso, più è frenato nel roteare e rapido ad arrestarsi. È soprattutto l'eventuale presenza degli zuccheri a caratterizzare una particolare consistenza. L'effetto Marangoni, dovuto alla diversa tensione superficiale di acqua e alcol, porta ad archetti e lacrime: è ininfluente per la qualità del vino, non è obbligatorio farne riferimento ed è inaffidabile se il bicchiere non è impeccabile per forma e pulizia."
+  },
+  {
+   "ref": "2.5",
+   "titolo": "Effervescenza",
+   "pagine": "pp. 48-53",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "2. La vista",
+   "link": "",
+   "priorita": "da sapere a memoria.",
+   "ricordare": "Nei vini frizzanti e spumanti non si valuta la consistenza: roteare il calice accentuerebbe la dispersione di anidride carbonica e comprometterebbe la corretta percezione organolettica. Vanno descritte invece bollicine e catenelle, solo quando nel vino c'è una trasparenza sufficiente per vederle, e la degustazione dovrà iniziare dall'analisi delle bollicine, prima di limpidezza e colore. Numero delle catenelle: scarse, mediamente numerose, numerose. Velocità di ascesa: rapida, media, lenta. Grana: grossolane, mediamente fini, fini. Persistenza: evanescenti, mediamente persistenti (almeno 20-30 secondi), persistenti. La descrizione dell'effervescenza non può definire il valore assoluto di un vino spumante o frizzante."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Perché siamo particolarmente abili a distinguere le sfumature del rosso?",
+   "o": [
+    "I bastoncelli sono recettivi al rosso",
+    "I coni sensibili al rosso stanno nella fovea",
+    "Il rosso ha la lunghezza d'onda più corta",
+    "Il cervello trascura gli altri colori"
+   ],
+   "a": 1,
+   "e": "Sono i coni L. La fovea è la retina centrale, la parte più sensibile ed evoluta.",
+   "w": "Intro, I tre tipi di coni; Perché distinguiamo bene i rossi",
+   "u": [
+    "V2.2.0-026",
+    "V2.2.0-027",
+    "V2.2.0-028",
+    "V2.2.0-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Limpidezza e consistenza si percepiscono grazie alla collaborazione tra coni e bastoncelli.",
+   "a": true,
+   "e": "La collaborazione serve anche per trasparenza, luminosità, intensità cromatica ed effervescenza. Tonalità e sfumature sono invece riservate ai coni.",
+   "w": "Intro, Coni e bastoncelli nella degustazione",
+   "u": [
+    "V2.2.0-034",
+    "V2.2.0-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un degustatore osserva il vino per riflessione, con un panno color panna sotto il calice. Che cosa dovrebbe cambiare?",
+   "o": [
+    "Nulla, il metodo è corretto",
+    "Solo lo sfondo, la riflessione va bene",
+    "Guardare per trasparenza su uno sfondo bianco",
+    "Usare una luce ultravioletta"
+   ],
+   "a": 2,
+   "e": "Per trasparenza l'acutezza visiva è nettamente superiore. Il bianco riflette l'80% delle radiazioni luminose, il panna solo il 60%.",
+   "w": "2.1, La direzione della luce; L'effetto dello sfondo",
+   "u": [
+    "V2.2.1-011",
+    "V2.2.1-015",
+    "V2.2.1-016"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso non filtrato mostra lievi impurità, senza anomalie all'olfatto e al gusto. Come si leggono?",
+   "o": [
+    "Come effetto di una scelta produttiva",
+    "Come velatura dovuta a un'alterazione",
+    "Come intervento indesiderato di batteri",
+    "Come corpi estranei al vino"
+   ],
+   "a": 0,
+   "e": "Il termine adatto è abbastanza limpido. Una velatura da alterazione o da agenti biologici sarebbe confermata da riscontri anomali all'olfatto o al gusto.",
+   "w": "2.2, La pulizia; Le velature; Abbastanza limpido",
+   "u": [
+    "V2.2.2-005",
+    "V2.2.2-018",
+    "V2.2.2-019",
+    "V2.2.2-035",
+    "V2.2.2-037"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un vino ricco di pigmenti è in genere più luminoso.",
+   "a": false,
+   "e": "Più pigmenti significano meno riflessione, meno rifrazione e meno trasparenza. La luminosità è normalmente accentuata con un pH basso.",
+   "w": "2.2, La luminosità; La trasparenza",
+   "u": [
+    "V2.2.2-020",
+    "V2.2.2-022",
+    "V2.2.2-023",
+    "V2.2.2-025"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché un rosso con viva acidità e poca materia colorante può risultare cristallino?",
+   "o": [
+    "Perché è stato decantato con cura",
+    "Perché la sua viscosità è elevata",
+    "Perché è ricco di polifenoli",
+    "Perché unisce luminosità e trasparenza"
+   ],
+   "a": 3,
+   "e": "Il cristallino è perfettamente pulito, luminoso e di ottima trasparenza. Acidità vivace e pochi pigmenti favoriscono queste qualità.",
+   "w": "2.2, La luminosità; La trasparenza; Cristallino",
+   "u": [
+    "V2.2.2-021",
+    "V2.2.2-022",
+    "V2.2.2-025",
+    "V2.2.2-041",
+    "V2.2.2-042",
+    "V2.2.2-044"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il punto o il modo di osservazione a ciò che permette di cogliere.",
+   "p": [
+    [
+     "Cuore del calice inclinato",
+     "Tonalità dominante e quantità di colore"
+    ],
+    [
+     "Bordo del calice inclinato",
+     "Riflessi e sfumature"
+    ],
+    [
+     "Calice a 45 gradi su un foglio stampato",
+     "Pulizia di un vino molto colorato"
+    ],
+    [
+     "Roteazione e arresto",
+     "Consistenza"
+    ]
+   ],
+   "e": "Nel cuore lo spessore del vino è maggiore, nel bordo diminuisce. Se il vino è pulito, i caratteri sul foglio appaiono ben definiti.",
+   "w": "2.2, Come si osserva la limpidezza - 2.3, Il cuore; Il bordo - 2.4, Che cos'è",
+   "u": [
+    "V2.2.2-028",
+    "V2.2.2-029",
+    "V2.2.3-016",
+    "V2.2.3-017",
+    "V2.2.3-018",
+    "V2.2.3-019",
+    "V2.2.4-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Lo stesso vino, in un altro punto della sala, sembra di tonalità diversa. Perché?",
+   "o": [
+    "Il vino si è ossidato",
+    "L'ambiente influenza chi osserva",
+    "I coni si sono stancati",
+    "La temperatura del vino è cambiata"
+   ],
+   "a": 1,
+   "e": "Contano la luminosità, la posizione rispetto alla fonte luminosa, l'inclinazione del calice e la presenza di vestiti e quaderni colorati.",
+   "w": "2.1, La luce dell'ambiente; L'effetto dello sfondo - 2.3, Perché è difficile identificarlo",
+   "u": [
+    "V2.2.1-003",
+    "V2.2.1-017",
+    "V2.2.3-012",
+    "V2.2.3-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La vivacità è un carattere positivo anche nelle lunghe evoluzioni con tonalità calde.",
+   "a": true,
+   "e": "Il mogano, per esempio, deve avere sempre vivacità e luminosità. Altrimenti potrebbe segnalare anomalie o situazioni non ottimali di ossidazione.",
+   "w": "2.3, La vivacità - 2.3.1, La condizione del mogano",
+   "u": [
+    "V2.2.3-029",
+    "V2.2.3.1-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un bianco giovane da bere presto si presenta ambrato e spento. Che cosa suggerisce?",
+   "o": [
+    "Una lunga sosta sui lieviti",
+    "Uve con maturità appena raggiunta",
+    "Una possibile anomalia",
+    "Una scarsa fittezza"
+   ],
+   "a": 2,
+   "e": "L'ambrato è legato ad appassimento, maturazione ossidativa o uve botritizzate: negli altri casi è anomalo. La mancanza di vivacità è un altro campanello d'allarme.",
+   "w": "2.3, Se la vivacità manca - 2.3.1, Ambrato",
+   "u": [
+    "V2.2.3-031",
+    "V2.2.3.1-014",
+    "V2.2.3.1-015",
+    "V2.2.3.1-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il passaggio da verdolino a paglierino e poi a oro descrive l'evoluzione di tutti i bianchi.",
+   "a": false,
+   "e": "Vale solo per i grandi vini bianchi, strutturati e longevi. Il paglierino è di solito la tonalità dei bianchi da rapido consumo o breve-moderata evoluzione.",
+   "w": "2.3.1, Paglierino; L'evoluzione dei vini bianchi",
+   "u": [
+    "V2.2.3.1-007",
+    "V2.2.3.1-021",
+    "V2.2.3.1-022"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il colore ai vini che lo spiegano.",
+   "p": [
+    [
+     "Salmone",
+     "Rosé che privilegiano estrazione e maturazione in legno"
+    ],
+    [
+     "Dorato",
+     "Bianchi da uve a piena maturazione o leggero appassimento"
+    ],
+    [
+     "Granato",
+     "Rossi maturati in legno o evoluti"
+    ],
+    [
+     "Mogano",
+     "Fortificati da uve bianche dopo lunghe maturazioni ossidative"
+    ]
+   ],
+   "e": "Il colore può dare molte indicazioni, ma non è mai esaustivo. Deve essere avvalorato dagli altri passaggi della degustazione.",
+   "w": "2.3, Il colore non basta - 2.3.1, Dorato; Mogano - 2.3.2, Salmone - 2.3.3, Granato",
+   "u": [
+    "V2.2.3-035",
+    "V2.2.3-036",
+    "V2.2.3.1-010",
+    "V2.2.3.1-018",
+    "V2.2.3.2-009",
+    "V2.2.3.3-012"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa incide soprattutto sulla tinta di un rosé?",
+   "o": [
+    "La durata della macerazione",
+    "Il vitigno utilizzato",
+    "L'ambito produttivo",
+    "La maturazione in bottiglia"
+   ],
+   "a": 0,
+   "e": "È il contatto con le bucce: bastano poche ore per cambiare completamente l'aspetto. Anche dalla stessa uva le scelte tecnologiche danno infinite variabili.",
+   "w": "2.3.2, Le infinite variabili dei rosé; Il peso della macerazione",
+   "u": [
+    "V2.2.3.2-016",
+    "V2.2.3.2-018",
+    "V2.2.3.2-019",
+    "V2.2.3.2-020"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La tonalità che caratterizza gli Orange wine è l'ambra.",
+   "a": false,
+   "e": "All'ambra si fa spesso riferimento, ma li caratterizzano cromatismi arancio/ramati. Nascono da uve bianche con macerazioni fermentative e post fermentative.",
+   "w": "2.3, Gli Orange wine",
+   "u": [
+    "V2.2.3-044",
+    "V2.2.3-045",
+    "V2.2.3-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino stenta a muoversi nel calice, si arresta rapidamente e ricorda uno sciroppo. Che cosa ci si aspetta?",
+   "o": [
+    "Un vino di delicata struttura",
+    "Uno spumante dal gas elevato",
+    "Un rosso appena vinificato",
+    "Un vino particolarmente ricco di zucchero"
+   ],
+   "a": 3,
+   "e": "Il termine è viscoso e riguarda solamente questi vini. Un vino di delicata struttura è invece scorrevole.",
+   "w": "2.4, Come si sceglie il termine",
+   "u": [
+    "V2.2.4-014",
+    "V2.2.4-017",
+    "V2.2.4-018",
+    "V2.2.4-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Archetti stretti e lacrime lente in un calice impeccabile: che cosa possono anticipare?",
+   "o": [
+    "Una qualità superiore del vino",
+    "Percezioni pseudo-caloriche all'assaggio",
+    "Un'acidità molto viva",
+    "Un'alterazione da ossidazione"
+   ],
+   "a": 1,
+   "e": "Sono il segno di un vino ricco di alcol. L'effetto Marangoni non influisce però sulla qualità.",
+   "w": "2.4, L'effetto Marangoni; Quanto vale nella degustazione",
+   "u": [
+    "V2.2.4-022",
+    "V2.2.4-023",
+    "V2.2.4-024",
+    "V2.2.4-025"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I tensioattivi usati nel lavaggio del calice annullano l'effetto Marangoni.",
+   "a": true,
+   "e": "Per questo, e per il peso della pulizia del calice, la valutazione di archetti e lacrime è secondaria.",
+   "w": "2.4, Una valutazione secondaria",
+   "u": [
+    "V2.2.4-040"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché la consistenza è utile nei vini fermi e non negli spumanti?",
+   "o": [
+    "Perché gli spumanti non contengono glicerolo",
+    "Perché nei fermi rivela l'età del vino",
+    "Perché nei fermi indica ricchezza di struttura o di zuccheri",
+    "Perché negli spumanti la consistenza è sempre scorrevole e leggera"
+   ],
+   "a": 2,
+   "e": "Nei fermi segnala bianchi e rossi strutturati oppure passiti, vendemmie tardive e fortificati. Negli spumanti non dà informazioni di rilievo e la roteazione accentua la perdita di gas.",
+   "w": "2.5, La consistenza nei vini fermi; Perché non si valuta in frizzanti e spumanti; Il motivo ancora più importante",
+   "u": [
+    "V2.2.5-001",
+    "V2.2.5-002",
+    "V2.2.5-003",
+    "V2.2.5-006"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina l'osservazione sulle bollicine alla sua possibile causa.",
+   "p": [
+    [
+     "Bollicine grossolane",
+     "Temperatura di servizio errata o calice non adatto"
+    ],
+    [
+     "Ascesa lenta e ordinata",
+     "Lunga sosta sui lieviti o ricchezza strutturale"
+    ],
+    [
+     "Ascesa rapida e disordinata",
+     "Impurità sulla parete interna del bevante"
+    ],
+    [
+     "Bollicine che restano fini",
+     "Presenza di sostanze tensioattive nel vino"
+    ]
+   ],
+   "e": "Le impurità del vetro creano punti di nucleazione da cui esce il gas. I tensioattivi del vino ostacolano la crescita della bollicina.",
+   "w": "2.5, Velocità di ascesa: come si descrive; Perché alcune restano fini; Grana delle bollicine: come si descrive",
+   "u": [
+    "V2.2.5-035",
+    "V2.2.5-036",
+    "V2.2.5-039",
+    "V2.2.5-042",
+    "V2.2.5-047",
+    "V2.2.5-054"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La descrizione dell'effervescenza può definire il valore assoluto di uno spumante.",
+   "a": false,
+   "e": "Evidenzia solo un aspetto attrattivo. Il valore è legato più a complessità, eleganza, piacevolezza e lunghezza del sorso.",
+   "w": "2.5, Perché non si valuta in frizzanti e spumanti; Che cosa l'effervescenza non dice",
+   "u": [
+    "V2.2.5-004",
+    "V2.2.5-073"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché, stabilizzato il vino nel calice, non bisogna attendere troppo prima di valutare le bollicine?",
+   "o": [
+    "L'anidride carbonica disciolta diminuisce",
+    "Le bollicine diventano sempre più grosse",
+    "La trasparenza del vino si riduce",
+    "La consistenza del vino aumenta"
+   ],
+   "a": 0,
+   "e": "Più tempo passa dal servizio, minore è il gas presente. Si evita solo l'esuberanza iniziale dovuta al servizio.",
+   "w": "2.5, Il momento giusto; Velocità di ascesa: che cosa la determina",
+   "u": [
+    "V2.2.5-016",
+    "V2.2.5-017",
+    "V2.2.5-029",
+    "V2.2.5-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In uno spumante da uve scure, molto ricco di pigmenti, che cosa si tralascia nell'esame visivo?",
+   "o": [
+    "Il colore",
+    "La limpidezza",
+    "La vivacità",
+    "L'effervescenza"
+   ],
+   "a": 3,
+   "e": "La trasparenza diminuisce con la saturazione dei pigmenti. Se non basta per vedere bollicine e catenelle, non si descrivono.",
+   "w": "2.2, La trasparenza - 2.5, Quando si descrive",
+   "u": [
+    "V2.2.2-025",
+    "V2.2.5-014",
+    "V2.2.5-015"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nei vini frizzanti l'analisi delle bollicine precede quella di limpidezza e colore.",
+   "a": true,
+   "e": "I fenomeni dell'effervescenza sono delicati e fugaci. Per questo la degustazione di frizzanti e spumanti inizia da lì.",
+   "w": "2.5, La sequenza",
+   "u": [
+    "V2.2.5-018",
+    "V2.2.5-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa hanno in comune limpidezza, colore ed effervescenza?",
+   "o": [
+    "Bastano da sole per il giudizio finale",
+    "Da sole non stabiliscono il valore del vino",
+    "Si misurano solo con la spettrofotometria",
+    "Dipendono soltanto dal vitigno"
+   ],
+   "a": 1,
+   "e": "La limpidezza è una constatazione, il colore non è mai esaustivo, l'effervescenza è solo un aspetto attrattivo.",
+   "w": "2.2, Che cosa si valuta - 2.3, Il colore non basta - 2.5, Che cosa l'effervescenza non dice",
+   "u": [
+    "V2.2.2-001",
+    "V2.2.2-002",
+    "V2.2.3-036",
+    "V2.2.5-073"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa racconta la fase visiva della degustazione?",
+   "o": [
+    "Solo la tonalità del vino",
+    "Il valore del vino",
+    "L'origine del vino",
+    "L'aspetto del vino, cromatico e fisico"
+   ],
+   "a": 3,
+   "e": "Comprende limpidezza, trasparenza, tonalità, saturazione, sfumature e consistenza. In alcune occasioni si aggiunge l'effervescenza.",
+   "w": "2.1, Che cos'è la fase visiva; La luce dell'ambiente",
+   "u": [
+    "V2.2.1-001",
+    "V2.2.1-002",
+    "V2.2.1-004",
+    "V2.2.1-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un rosso ricco di polifenoli, imbottigliato senza stabilizzazione, si apre dopo un lungo affinamento. Che cosa conviene fare?",
+   "o": [
+    "Roteare il calice per sciogliere i depositi",
+    "Decantarlo per trattenere i sedimenti",
+    "Scartarlo perché certamente alterato",
+    "Descriverlo come brillante"
+   ],
+   "a": 1,
+   "e": "Senza stabilizzazione e con molti polifenoli il vino può spogliarsi di alcune componenti. La decantazione evita che le impurità arrivino nel calice.",
+   "w": "2.2, Perché si formano i sedimenti; Come evitarle; Abbastanza limpido",
+   "u": [
+    "V2.2.2-007",
+    "V2.2.2-008",
+    "V2.2.2-009",
+    "V2.2.2-014",
+    "V2.2.2-036"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Un vino ha eccellente trasparenza ma pochissima materia colorante. Perché è difficile definirlo brillante?",
+   "o": [
+    "Manca il colore necessario al riverbero",
+    "La trasparenza riduce la lucentezza",
+    "Il termine è riservato ai vini rossi",
+    "Il pH basso spegne la luminosità"
+   ],
+   "a": 0,
+   "e": "Il brillante riflette la luce, quindi richiede anche un'adeguata quantità di materia colorante. Talvolta le bollicine favoriscono l'effetto.",
+   "w": "2.2, Brillante",
+   "u": [
+    "V2.2.2-045",
+    "V2.2.2-046",
+    "V2.2.2-047",
+    "V2.2.2-048"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Una tonalità del rosa può descrivere anche un vino che per disciplinare è un rosso.",
+   "a": true,
+   "e": "Accade se le tonalità dei rossi non sono attinenti o se la saturazione corrisponde a quella dei rosé. Raramente avviene anche il contrario.",
+   "w": "2.3.2, Tonalità del rosa per vini rossi",
+   "u": [
+    "V2.2.3.2-022",
+    "V2.2.3.2-023",
+    "V2.2.3.2-024"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale coppia unisce la tonalità iniziale di un grande bianco longevo e quella di un rosso appena vinificato?",
+   "o": [
+    "Dorato e granato",
+    "Paglierino e aranciato",
+    "Verdolino e amaranto",
+    "Ambrato e carminio"
+   ],
+   "a": 2,
+   "e": "Il grande bianco passa poi al paglierino e all'oro. L'amaranto, dominato dal viola, si coglie nei novelli e nei rossi frizzanti all'inizio del percorso.",
+   "w": "2.3.1, L'evoluzione dei vini bianchi - 2.3.3, Amaranto",
+   "u": [
+    "V2.2.3.1-021",
+    "V2.2.3.3-001",
+    "V2.2.3.3-002",
+    "V2.2.3.3-003"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché l'aranciato è un rosso di media fittezza?",
+   "o": [
+    "Perché le uve erano poco mature",
+    "Perché la macerazione è durata poche ore",
+    "Perché il vino è stato filtrato",
+    "Perché ha perso materia colorante"
+   ],
+   "a": 3,
+   "e": "È la tonalità dei rossi con un lungo percorso evolutivo, con marcata presenza di giallo. Ricorda i vecchi coppi.",
+   "w": "2.3.3, Aranciato",
+   "u": [
+    "V2.2.3.3-013",
+    "V2.2.3.3-014",
+    "V2.2.3.3-015",
+    "V2.2.3.3-016"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la tonalità a ciò che richiama.",
+   "p": [
+    [
+     "Paglierino",
+     "Lo stelo del grano in mietitura"
+    ],
+    [
+     "Ambrato",
+     "Una resina fossile di origine vegetale"
+    ],
+    [
+     "Carminio",
+     "Il colore ricavato dalla cocciniglia"
+    ],
+    [
+     "Corallo",
+     "Un rosa scuro con la dominante più accesa del rosso"
+    ]
+   ],
+   "e": "Il paglierino e l'ambrato sono gialli, il carminio è il rosso emblematico per eccellenza, il corallo è una tonalità del rosa.",
+   "w": "2.3.1, Paglierino; Ambrato - 2.3.2, Corallo - 2.3.3, Carminio",
+   "u": [
+    "V2.2.3.1-005",
+    "V2.2.3.1-012",
+    "V2.2.3.2-010",
+    "V2.2.3.3-008"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Uno spumante ha solo due catenelle, con bollicine che salgono pacate e ancora regolari dopo dieci minuti. Quale descrizione è corretta?",
+   "o": [
+    "Mediamente numerose, media, persistenti",
+    "Numerose, lenta, evanescenti",
+    "Scarse, lenta, persistenti",
+    "Scarse, rapida, mediamente persistenti"
+   ],
+   "a": 2,
+   "e": "Scarse indica due o tre catenelle al massimo, lenta un'ascesa pacata e ordinata. Le persistenti danno l'idea di non cambiare nel tempo.",
+   "w": "2.5, Numero delle catenelle; Velocità di ascesa: come si descrive; Il ruolo dell'esperienza; Persistenza delle bollicine: come si descrive",
+   "u": [
+    "V2.2.5-024",
+    "V2.2.5-039",
+    "V2.2.5-065",
+    "V2.2.5-071",
+    "V2.2.5-072"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come cambia il colore di un vino da uve botritizzate con il progredire della maturità?",
+   "o": [
+    "Da ambrato a mogano",
+    "Da mogano a dorato",
+    "Da verdolino a paglierino",
+    "Da ambrato a carminio"
+   ],
+   "a": 0,
+   "e": "L'ambrato si riconosce spesso all'inizio della maturità evolutiva. Il mogano compare nella massima maturità, normalmente dopo affinamenti decennali.",
+   "w": "2.3.1, Ambrato; Mogano",
+   "u": [
+    "V2.2.3.1-015",
+    "V2.2.3.1-019"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La perfetta pulizia dei vini moderni, specialmente bianchi e rosé, è dovuta all'aiuto della filtrazione.",
+   "a": true,
+   "e": "È un ausilio tecnologico. I vini col fondo e quelli non filtrati possono invece presentare qualche impurità per scelta produttiva.",
+   "w": "2.2, La pulizia",
+   "u": [
+    "V2.2.2-003",
+    "V2.2.2-004",
+    "V2.2.2-005"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le scelte di cantina possono influire solo sul colore del vino.",
+   "a": false,
+   "e": "Fermentazione, macerazione, anidride solforosa, legno e controllo dell'ossigeno possono influire sul colore e anche sugli altri parametri organolettici.",
+   "w": "2.3, In cantina",
+   "u": [
+    "V2.2.3-007",
+    "V2.2.3-008"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Come funziona l'olfatto, calice, modalità e percezione",
+ "riga": "La Degustazione, vol. 2 - Cap. 3 L'olfatto - Parte 1 di 3 - Lezione L06 Olfatto",
+ "argomenti": [
+  {
+   "ref": "Intro",
+   "titolo": "Introduzione: come funziona l'olfatto",
+   "pagine": "pp. 57-58",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "approfondimento.",
+   "ricordare": "L'olfatto è un senso chimico, come il gusto, e il suo contributo all'insieme delle sensazioni gusto-olfattive è stimato nel 70-75%. La regione olfattiva sta nella parte alta della fossa nasale: due piccole aree di circa 2,5 cm², sotto la lamina cribrosa. L'epitelio ha cellule di sostegno, basali e recettoriali. I neuroni recettori sono 10 milioni, ognuno con un bottone olfattivo che possiede oltre 20 ciglia. Lo stimolo, da chimico, diventa segnale nervoso bioelettrico, arriva al bulbo olfattivo e poi alle aree corticali superiori."
+  },
+  {
+   "ref": "3.1",
+   "titolo": "L'esame olfattivo",
+   "pagine": "pp. 60-61",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Nel vino sono state identificate in modo scientifico quasi un migliaio di molecole odorose, ma solo una piccola parte è individuabile e descrivibile con l'olfatto. La riconoscibilità del profumo è legata in primo luogo a volatilità, leggerezza (fra 30 e 350 p.m., Dalton) e solubilità, e poi alla quantità presente nel vino, nello spazio di testa e soprattutto nella cavità nasale. Sotto la soglia di percezione non si avverte nulla. Se varia la concentrazione cambia il riconoscimento. Si riconosce solo ciò che si è già conosciuto e memorizzato."
+  },
+  {
+   "ref": "3.2",
+   "titolo": "Il calice, le modalità, la temperatura",
+   "pagine": "pp. 63-64",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da sapere a memoria (gesti e tempi).",
+   "ricordare": "Lo spazio di testa è la fonte di tutti i descrittori olfattivi. Inclinando il calice la superficie di evaporazione aumenta, roteandolo si rinnova continuamente. Tra i vari passaggi si lasciano almeno quindici/venti secondi, e serve più tempo quanto più grandi sono bevante e diametro di apertura. Le inspirazioni è opportuno che siano brevi e sufficientemente distanziate, allontanando ripetutamente il calice. Adattamento e assuefazione sono da evitare. Gli esteri possono volatilizzare anche a 10 °C, mentre per i fenoli volatili occorrono temperature superiori."
+  },
+  {
+   "ref": "3.3",
+   "titolo": "Le vie della percezione",
+   "pagine": "pp. 67-71",
+   "libro": "La Degustazione, vol. 2",
+   "scheda": "3. L'olfatto",
+   "link": "",
+   "priorita": "da capire.",
+   "ricordare": "Odore e profumo si percepiscono per via nasale diretta (ortonasale), l'aroma per via retronasale. Molte particelle sono rilevabili, come aromi, solo per via retronasale. Le molecole osmofore sono in buona parte già nell'acino, libere o sotto forma di precursori aromatici, che generano sostanze odorose solo in seguito a una trasformazione chimica. L'acino può contenere anche altre fonti odorose, ad esempio i carotenoidi, la cui presenza non è legata al vitigno. La maggior parte dei profumi di un vino è di origine fermentativa. La valutazione segue un ordine: forza del profumo, descrittori, varietà dei profumi riconoscibili e, solo dopo, giudizio sul valore."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Quanto si stima che pesi l'olfatto nell'insieme delle sensazioni gusto-olfattive?",
+   "o": [
+    "Il 10-15%",
+    "Il 40%",
+    "Il 70-75%",
+    "L'85%"
+   ],
+   "a": 2,
+   "e": "L'olfatto arricchisce le percezioni saporifere, che da sole sono meno sfaccettate. Nella degustazione permette, per esempio, di cogliere il tratto vegetale di un Sauvignon.",
+   "w": "Intro, Il peso nell'alimentazione; Il protagonista della degustazione",
+   "u": [
+    "V2.3.0-013",
+    "V2.3.0-014",
+    "V2.3.0-017"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Le cellule attive dell'epitelio olfattivo si rigenerano circa ogni due mesi, ma con l'età il processo si riduce.",
+   "a": true,
+   "e": "La rigenerazione è fondamentale e continua nel tempo. L'epitelio è fatto di tre tipi di cellule: di sostegno, basali e recettoriali.",
+   "w": "Intro, Le cellule dell'epitelio olfattivo",
+   "u": [
+    "V2.3.0-028",
+    "V2.3.0-031"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "A che cosa servono le ghiandole di Bowman?",
+   "o": [
+    "A secernere il muco che avvolge e protegge le ciglia olfattive",
+    "A trasmettere gli impulsi dalle ciglia al bulbo olfattivo",
+    "A filtrare, riscaldare e umidificare l'aria che entra dalle narici",
+    "A rigenerare circa ogni due mesi i neuroni recettori"
+   ],
+   "a": 0,
+   "e": "Il muco tiene la superficie umida e pulita e facilita la solubilizzazione delle molecole. Con il raffreddore diventa più spesso e viscoso e ostacola il contatto con i recettori.",
+   "w": "Intro, Il muco e il raffreddore",
+   "u": [
+    "V2.3.0-041",
+    "V2.3.0-042",
+    "V2.3.0-043",
+    "V2.3.0-044"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina la caratteristica della molecola odorosa al suo significato.",
+   "p": [
+    [
+     "Volatilità",
+     "Capacità di passare dallo stato solido o liquido a quello gassoso"
+    ],
+    [
+     "Leggerezza",
+     "Dimensione fra 30 e 350 p.m. (Dalton)"
+    ],
+    [
+     "Solubilità",
+     "Capacità di sciogliersi in acqua e nei grassi"
+    ]
+   ],
+   "e": "Insieme permettono alle molecole di interagire con i recettori. Le sostanze più solubili nei grassi lo fanno meglio, perché la membrana dei recettori è lipidica.",
+   "w": "3.1, Che cosa rende riconoscibile un profumo; Perché conta la solubilità nei grassi",
+   "u": [
+    "V2.3.1-009",
+    "V2.3.1-010",
+    "V2.3.1-012",
+    "V2.3.1-013",
+    "V2.3.1-014",
+    "V2.3.1-016"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Anidride solforosa e alcol etilico possono risultare irritanti e provocare bruciore, lacrimazione o starnuti.",
+   "a": true,
+   "e": "Nella mucosa olfattiva si diramano terminazioni del nervo trigemino. Agisce come allerta e difesa verso sostanze potenzialmente pericolose.",
+   "w": "3.1, Le molecole irritanti; Il nervo trigemino",
+   "u": [
+    "V2.3.1-017",
+    "V2.3.1-019",
+    "V2.3.1-020",
+    "V2.3.1-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Se cambia la concentrazione di una molecola, l'odore riconosciuto resta sempre lo stesso.",
+   "a": false,
+   "e": "I recettori hanno una bassa specificità, quindi con la concentrazione cambia anche il riconoscimento. Si può passare dal fruttato allo speziato, o dal gradevole al nauseante.",
+   "w": "3.1, Se cambia la concentrazione, cambia il riconoscimento",
+   "u": [
+    "V2.3.1-026",
+    "V2.3.1-027"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cos'è lo spazio di testa?",
+   "o": [
+    "Il vino che aderisce alla parete interna dopo la roteazione",
+    "La parte alta della fossa nasale, dove si trova la mucosa",
+    "L'intervallo di tempo da lasciare tra due olfazioni",
+    "Lo spazio gassoso sopra il vino, nel bevante"
+   ],
+   "a": 3,
+   "e": "È la fonte di tutti i descrittori olfattivi. Cambia con la forma e la capacità del calice, la quantità di vino e l'ampiezza della superficie libera.",
+   "w": "3.1, La quantità e lo spazio di testa - 3.2, Lo spazio di testa del calice",
+   "u": [
+    "V2.3.1-024",
+    "V2.3.2-004",
+    "V2.3.2-005"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quanto tempo bisogna lasciare tra un'olfazione e l'altra?",
+   "o": [
+    "Nessuna pausa, conviene annusare di continuo",
+    "Almeno quindici/venti secondi",
+    "Almeno cinque minuti, a calice fermo",
+    "Uno o due secondi, il tempo di un respiro"
+   ],
+   "a": 1,
+   "e": "L'aria nello spazio di testa deve recuperare la concentrazione di profumi. Più sono grandi il bevante e il diametro di apertura, più tempo occorre.",
+   "w": "3.2, I tempi dell'olfazione",
+   "u": [
+    "V2.3.2-019",
+    "V2.3.2-020",
+    "V2.3.2-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli esteri possono volatilizzare anche a 10 °C, mentre i fenoli volatili richiedono temperature superiori.",
+   "a": true,
+   "e": "Agli esteri si devono le note di frutta fresca dei vini giovani, mentre i fenoli volatili sono presenti in vini maturati in legno. Anche per questo cambiano le temperature di servizio.",
+   "w": "3.2, La temperatura",
+   "u": [
+    "V2.3.2-024",
+    "V2.3.2-025",
+    "V2.3.2-026",
+    "V2.3.2-027"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "In alta montagna lo stesso vino può risultare meno profumato che a livello del mare.",
+   "a": false,
+   "e": "Può risultare più profumato, o comunque diverso, perché la pressione atmosferica si riduce. A livello del mare la pressione è maggiore e rallenta la volatilità delle molecole.",
+   "w": "3.2, La pressione atmosferica",
+   "u": [
+    "V2.3.2-028",
+    "V2.3.2-029"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come conviene annusare il vino per evitare adattamento e assuefazione?",
+   "o": [
+    "Con inspirazioni lunghe, profonde e ripetute senza pause",
+    "Tenendo il naso sempre nel calice mentre lo si rotea",
+    "Con inspirazioni brevi e distanziate, allontanando il calice",
+    "Aumentando via via la forza e la durata di ogni inspirazione"
+   ],
+   "a": 2,
+   "e": "Un recettore stimolato da molte molecole si affatica e perde via via sensibilità. Se lo stimolo continua nel tempo si arriva all'assuefazione.",
+   "w": "3.2, Adattamento e assuefazione; Come annusare",
+   "u": [
+    "V2.3.2-030",
+    "V2.3.2-031",
+    "V2.3.2-032",
+    "V2.3.2-034"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine alla sua descrizione.",
+   "p": [
+    [
+     "Via ortonasale",
+     "Percorso dalla superficie del vino al naso, inspirando"
+    ],
+    [
+     "Via retronasale",
+     "Percorso dalla faringe all'epitelio, con masticazione o espirazione"
+    ],
+    [
+     "Odore e profumo",
+     "Ciò che si percepisce per via nasale diretta"
+    ],
+    [
+     "Aroma",
+     "Ciò che si percepisce dal passaggio dietro il cavo orale"
+    ]
+   ],
+   "e": "Non tutte le particelle odorose sono abbastanza volatili per la via diretta. Molte si rilevano, come aromi, solo per via retronasale.",
+   "w": "3.3, La via ortonasale; La via retronasale; Il percorso retronasale; Perché la via retronasale conta nel vino; Odore, profumo, aroma",
+   "u": [
+    "V2.3.3-001",
+    "V2.3.3-003",
+    "V2.3.3-006",
+    "V2.3.3-007",
+    "V2.3.3-008",
+    "V2.3.3-009",
+    "V2.3.3-013",
+    "V2.3.3-014",
+    "V2.3.3-017",
+    "V2.3.3-018"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa sono i precursori aromatici?",
+   "o": [
+    "Molecole legate a zucchero o aminoacidi, non ancora odorose",
+    "Molecole libere, già in grado di stimolare i recettori nell'acino",
+    "Pigmenti antiossidanti che proteggono i semi fino alla maturazione",
+    "Sostanze aromatizzanti aggiunte al vino dopo la fermentazione"
+   ],
+   "a": 0,
+   "e": "Diventano odorose dopo una trasformazione chimica: di norma gli enzimi scindono il legame durante la fermentazione. Nell'evoluzione del vino lo indeboliscono via via diversi acidi, con tempi molto più lunghi.",
+   "w": "3.3, I precursori aromatici; Come si liberano le molecole dei precursori",
+   "u": [
+    "V2.3.3-028",
+    "V2.3.3-029",
+    "V2.3.3-030",
+    "V2.3.3-031",
+    "V2.3.3-032",
+    "V2.3.3-033"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "La presenza di carotenoidi negli acini è legata al vitigno.",
+   "a": false,
+   "e": "Dipende dall'irradiazione solare, dal grado di maturazione o surmaturazione e dallo stato sanitario dell'uva. Per questo è fondamentale la conduzione del vigneto.",
+   "w": "3.3, Da che cosa dipendono i carotenoidi; Il lavoro in vigneto",
+   "u": [
+    "V2.3.3-045",
+    "V2.3.3-046"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "In quale ordine si svolge la valutazione olfattiva?",
+   "o": [
+    "Giudizio di valore, descrittori, forza, varietà",
+    "Descrittori, giudizio di valore, varietà, forza",
+    "Varietà, forza, giudizio di valore, descrittori",
+    "Forza, descrittori, varietà, giudizio di valore"
+   ],
+   "a": 3,
+   "e": "Il giudizio sul valore arriva solo dopo gli altri passi. Si basa sull'esperienza e fa riferimento a tipologia, modello e categoria del vino.",
+   "w": "3.3, L'ordine della valutazione",
+   "u": [
+    "V2.3.3-061",
+    "V2.3.3-062",
+    "V2.3.3-064",
+    "V2.3.3-065",
+    "V2.3.3-066"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Abbina il termine dell'apparato olfattivo alla sua descrizione.",
+   "p": [
+    [
+     "Regione olfattiva",
+     "Due aree di circa 2,5 cm², sotto la lamina cribrosa"
+    ],
+    [
+     "Bottone olfattivo",
+     "Espansione del neurone recettore, con oltre 20 ciglia"
+    ],
+    [
+     "Osmofore",
+     "Molecole odorose, componenti volatili di una sostanza"
+    ]
+   ],
+   "e": "La regione olfattiva sta nella parte alta della fossa nasale. I neuroni recettori sono 10 milioni e le loro ciglia aumentano la superficie di contatto con gli odoranti.",
+   "w": "Intro, Un senso chimico; La regione olfattiva; I neuroni recettori",
+   "u": [
+    "V2.3.0-020",
+    "V2.3.0-023",
+    "V2.3.0-025",
+    "V2.3.0-026",
+    "V2.3.0-027",
+    "V2.3.0-032",
+    "V2.3.0-033",
+    "V2.3.0-034",
+    "V2.3.0-035"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale percorso segue l'informazione olfattiva?",
+   "o": [
+    "Bulbo olfattivo, stimolo chimico, aree corticali, segnale bioelettrico",
+    "Stimolo chimico, segnale bioelettrico, bulbo olfattivo, aree corticali",
+    "Segnale bioelettrico, aree corticali, stimolo chimico, bulbo olfattivo",
+    "Stimolo chimico, aree corticali, bulbo olfattivo, segnale bioelettrico"
+   ],
+   "a": 1,
+   "e": "Il segnale arriva al bulbo attraverso assoni e glomeruli. Nelle aree corticali superiori viene riconosciuto e diventa percezione.",
+   "w": "Intro, Dallo stimolo alla percezione",
+   "u": [
+    "V2.3.0-037",
+    "V2.3.0-038",
+    "V2.3.0-039"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Un degustatore può identificare e descrivere un profumo che non ha mai conosciuto prima.",
+   "a": false,
+   "e": "Il cervello collega lo stimolo al descrittore solo se lo ha già memorizzato. Contano quindi sensibilità, capacità e memoria olfattiva di chi degusta.",
+   "w": "3.1, Il ruolo del degustatore",
+   "u": [
+    "V2.3.1-030",
+    "V2.3.1-031",
+    "V2.3.1-032"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché si preferiscono calici che, roteando, danno al vino un'ampia superficie di contatto con l'aria?",
+   "o": [
+    "Il vino si mantiene più freddo e conserva più a lungo i suoi esteri",
+    "L'ossigeno penetra più in fretta e cresce la volatilizzazione",
+    "Le molecole irritanti restano nel liquido e non si avvertono",
+    "Si può annusare più volte senza lasciare pause tra le olfazioni"
+   ],
+   "a": 1,
+   "e": "Il calice ha un'influenza determinante sulla valutazione olfattiva. Aiuta anche la sottile pellicola di vino trattenuta sul bevante, che evapora velocemente.",
+   "w": "3.2, Il ruolo del calice; La pellicola di vino sul bevante; Quali calici si preferiscono",
+   "u": [
+    "V2.3.2-001",
+    "V2.3.2-009",
+    "V2.3.2-010",
+    "V2.3.2-011",
+    "V2.3.2-012",
+    "V2.3.2-013"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Assaggiando gli acini di moscato si riconoscono già alcune molecole odorose, perché sono libere.",
+   "a": true,
+   "e": "Le molecole libere sono già in grado di stimolare i recettori. Lo stesso si può verificare con l'uva fragola.",
+   "w": "3.3, Le molecole libere",
+   "u": [
+    "V2.3.3-025",
+    "V2.3.3-026",
+    "V2.3.3-027"
+   ]
+  }
+ ]
+}

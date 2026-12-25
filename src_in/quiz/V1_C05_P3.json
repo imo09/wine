@@ -1,0 +1,447 @@
+{
+ "data": "23/12/2026",
+ "tipo": "giorno",
+ "titolo": "Metodo ancestrale, Crémant, Charmat-Martinotti e frizzanti",
+ "riga": "Il Sommelier, vol. 1 - Cap. 5 I vini spumanti - Parte 3 di 3 - Lezione L08 Spumanti",
+ "argomenti": [
+  {
+   "ref": "5.5",
+   "titolo": "Il metodo ancestrale",
+   "pagine": "pp. 163-165",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la tecnica; fuori programma ma utile le denominazioni.",
+   "ricordare": "Tecnica: mosto in fermentazione raffreddato e travasato dai tini alle bottiglie, tappo a corona, bottiglie coricate, lieve aumento della temperatura, fermentazione che riparte e dura circa 2 mesi. Unica fermentazione primaria: per questo di solito meno alcol, intorno all'11-12%. Nessuna filtrazione e nessuno sciroppo di dosaggio. I lieviti restano in bottiglia: per questo il vino può presentare sottili velature e una naturale torbidità. Pét-nat sta per pétillant-naturel. Prime testimonianze scritte: dal 1531, a Limoux. Italia: Colfondo o Prosecco sui lieviti."
+  },
+  {
+   "ref": "5.6",
+   "titolo": "Crémant",
+   "pagine": "p. 166",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria le regole.",
+   "ricordare": "Fino agli anni Novanta: metodo classico di alcune regioni della Francia, eccetto la Champagne, e del Lussemburgo. 18 maggio 1994: il termine indica un metodo di produzione, non un'origine. Norma: regolamento UE 607/09. Regole: raccolta a mano, pressatura del grappolo intero, 100 litri di mosto ogni 150 kg di uva, anidride solforosa al massimo 150 mg/l, residuo zuccherino sempre inferiore a 50 g/l, almeno 9 mesi sui lieviti, commercio dopo almeno un anno dall'imbottigliamento. Più della metà della produzione viene dall'Alsazia."
+  },
+  {
+   "ref": "5.7",
+   "titolo": "Il metodo Charmat-Martinotti",
+   "pagine": "pp. 166-171",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria la sequenza e i dati di Asti e Moscato d'Asti; fuori programma ma utile la storia del consorzio.",
+   "ricordare": "Metodo: seconda fermentazione in autoclave, contenitore pressurizzato di grandi dimensioni. Tempi: rifermentazione in genere tra 20 e 30 giorni, sosta sui lieviti circa 90 giorni; Charmat «lunghi» più di 12 mesi sur lie. Dopo la presa di spuma travaso, filtrazioni e imbottigliamento sono isobarici. Date: 1895 brevetto di Martinotti; nel 1910 è invece Charmat che perfeziona le attrezzature e ne registra il brevetto. Moscato d'Asti: fermentazione interrotta a 5,5% vol, circa 2,5 atmosfere, frizzante. Asti: circa 30 giorni, intorno a 7,5% vol, circa 3,5 atmosfere, spumante."
+  },
+  {
+   "ref": "5.8",
+   "titolo": "Vini frizzanti",
+   "pagine": "p. 171",
+   "libro": "Il Sommelier, vol. 1",
+   "scheda": "5. I vini spumanti",
+   "link": "",
+   "priorita": "da sapere a memoria i limiti di pressione e di alcol.",
+   "ricordare": "Frizzanti naturali: titolo alcolometrico effettivo non inferiore a 7% vol, sovrappressione non inferiore a 1 bar e non superiore a 2,5 bar, anidride carbonica endogena, soltanto dalla fermentazione. Gassificati: anidride carbonica aggiunta in modo artificiale, a bassa temperatura e pressione elevata; bollicine grossolane e di limitata persistenza."
+  }
+ ],
+ "domande": [
+  {
+   "t": "mc",
+   "q": "Come si ottiene l'effervescenza nel metodo ancestrale?",
+   "o": [
+    "Con una seconda fermentazione in autoclave, a temperatura controllata",
+    "Con una sola fermentazione, bloccata dal freddo e ripresa in bottiglia",
+    "Con un'aggiunta di anidride carbonica a bassa temperatura",
+    "Con zuccheri e lieviti aggiunti al vino base prima dell'imbottigliamento"
+   ],
+   "a": 1,
+   "e": "Il mosto in fermentazione si raffredda e passa in bottiglia, con tappo a corona. Un lieve aumento della temperatura rimette in moto la fermentazione e l'anidride carbonica resta intrappolata nel vino.",
+   "w": "5.5, La tecnica; L'effervescenza",
+   "u": [
+    "V1.5.5-003",
+    "V1.5.5-004",
+    "V1.5.5-005",
+    "V1.5.5-006",
+    "V1.5.5-008"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "I vini del metodo ancestrale hanno di solito meno alcol perché subiscono un'unica fermentazione primaria.",
+   "a": true,
+   "e": "Il tenore alcolico è intorno all'11-12%. Il processo esclude inoltre la filtrazione ed eventuali aggiunte di sciroppo di dosaggio.",
+   "w": "5.5, L'alcol; I pét-nat",
+   "u": [
+    "V1.5.5-009",
+    "V1.5.5-010",
+    "V1.5.5-011"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Il pét-nat è sempre limpido, perché i lieviti vengono tolti prima della vendita.",
+   "a": false,
+   "e": "I lieviti restano in bottiglia e si depositano sul fondo: il vino può mostrare sottili velature e una naturale torbidità. Il consumatore decide se agitare la bottiglia o versare senza muovere il deposito.",
+   "w": "5.5, I lieviti in bottiglia",
+   "u": [
+    "V1.5.5-018",
+    "V1.5.5-019"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Nella seconda ipotesi sull'origine del Colfondo, perché era obbligatorio aggiungere zucchero?",
+   "o": [
+    "Per attivare la rifermentazione e riequilibrare vini amarognoli e poco eleganti",
+    "Per bloccare la fermentazione all'arrivo delle basse temperature e conservare la dolcezza",
+    "Per ottenere uno spumante dolce da servire con il dessert",
+    "Per rispettare le regole del consorzio di tutela"
+   ],
+   "a": 0,
+   "e": "Per aumentare la resa in mosto le uve subivano una parziale macerazione. La torchiatura spinta e le fermentazioni successive davano però un risultato qualitativo scadente.",
+   "w": "5.5, Seconda ipotesi: la resa",
+   "u": [
+    "V1.5.5-041",
+    "V1.5.5-042",
+    "V1.5.5-043"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni vino a metodo ancestrale alle sue uve o alla sua zona.",
+   "p": [
+    [
+     "Blanquette de Limoux",
+     "soprattutto mauzac, chardonnay e chenin blanc"
+    ],
+    [
+     "Bugey Cerdon",
+     "gamay e poulsard, in Savoia"
+    ],
+    [
+     "Clairette de Die",
+     "muscat blanc à petit grains e clairette"
+    ],
+    [
+     "Colfondo",
+     "Marca Trevigiana"
+    ]
+   ],
+   "e": "Da Limoux vengono i primi esempi del metodo, con testimonianze scritte dal 1531: delle tre AOC, oggi solo la Blanquette Méthode Ancestrale lo segue. Il Colfondo è detto anche Prosecco sui lieviti.",
+   "w": "5.5, Le origini; Una storia antica; Il Colfondo",
+   "u": [
+    "V1.5.5-001",
+    "V1.5.5-025",
+    "V1.5.5-026",
+    "V1.5.5-027",
+    "V1.5.5-028",
+    "V1.5.5-031",
+    "V1.5.5-034"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa fu stabilito il 18 maggio 1994 sul termine crémant?",
+   "o": [
+    "Che spetta soltanto ai vini dell'Alsazia",
+    "Che indica soltanto i vini della Champagne",
+    "Che si riferisce a un metodo di produzione, non a un'origine",
+    "Che si può usare solo per vini prodotti in Francia e in Lussemburgo"
+   ],
+   "a": 2,
+   "e": "Fino agli anni Novanta indicava i metodo classico di alcune regioni francesi, eccetto la Champagne, e del Lussemburgo. La decisione seguì il ricorso vinto alla Corte di Giustizia Europea dal produttore spagnolo Codorníu.",
+   "w": "5.6, Che cosa indicava; Il caso Codorníu; La decisione del 1994",
+   "u": [
+    "V1.5.6-001",
+    "V1.5.6-007",
+    "V1.5.6-009",
+    "V1.5.6-010",
+    "V1.5.6-012",
+    "V1.5.6-022"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per il crémant la raccolta delle uve può essere meccanica.",
+   "a": false,
+   "e": "Il regolamento UE 607/09 vuole la raccolta a mano, e la pressatura riguarda il grappolo intero. La disciplina è stringente per mantenere alto lo standard qualitativo.",
+   "w": "5.6, La disciplina",
+   "u": [
+    "V1.5.6-013",
+    "V1.5.6-015",
+    "V1.5.6-017"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni data alla tappa del Charmat-Martinotti o dell'Asti.",
+   "p": [
+    [
+     "1854",
+     "la refrigerazione entra per la prima volta in campo enologico"
+    ],
+    [
+     "1895",
+     "Martinotti deposita il brevetto a Torino"
+    ],
+    [
+     "1910",
+     "Charmat perfeziona le attrezzature e ne registra il brevetto"
+    ],
+    [
+     "1932",
+     "nasce il consorzio dei vini tipici di Asti"
+    ]
+   ],
+   "e": "A chi tocchi la primogenitura tra Martinotti e Charmat si discute da oltre un secolo. Il consorzio, uno dei primi enti enologici di tutela in Italia, ebbe il riconoscimento dello Stato nel 1934.",
+   "w": "5.7, La disputa; Federico Martinotti; Il brevetto del 1895; Eugène Charmat; Il consorzio; Il nome attuale",
+   "u": [
+    "V1.5.7-006",
+    "V1.5.7-009",
+    "V1.5.7-011",
+    "V1.5.7-014",
+    "V1.5.7-093",
+    "V1.5.7-051",
+    "V1.5.7-054",
+    "V1.5.7-055"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni fase alla sua durata.",
+   "p": [
+    [
+     "Fermentazione in bottiglia dell'ancestrale",
+     "circa 2 mesi"
+    ],
+    [
+     "Sosta sui lieviti del Charmat-Martinotti",
+     "circa 90 giorni"
+    ],
+    [
+     "Sosta sui lieviti del crémant",
+     "almeno 9 mesi"
+    ],
+    [
+     "Sosta sui lieviti degli Charmat «lunghi»",
+     "più di 12 mesi"
+    ]
+   ],
+   "e": "In autoclave la sosta può allungarsi secondo l'obiettivo che ci si pone. La rifermentazione, invece, è rapida: in genere tra 20 e 30 giorni.",
+   "w": "5.5, La tecnica - 5.6, La disciplina - 5.7, La rifermentazione; La sosta sui lieviti",
+   "u": [
+    "V1.5.5-007",
+    "V1.5.6-020",
+    "V1.5.7-025",
+    "V1.5.7-027",
+    "V1.5.7-028",
+    "V1.5.7-029"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nel metodo Martinotti, dopo la presa di spuma, travaso, filtrazioni e imbottigliamento sono isobarici.",
+   "a": true,
+   "e": "Tra le due filtrazioni isobariche c'è la refrigerazione. Le bottiglie vanno riempite sotto pressione, mentre confezionamento e habillage sono sovrapponibili a quelli del metodo classico.",
+   "w": "5.7, L'imbottigliamento; La sequenza",
+   "u": [
+    "V1.5.7-034",
+    "V1.5.7-038",
+    "V1.5.7-039",
+    "V1.5.7-040",
+    "V1.5.7-041",
+    "V1.5.7-042",
+    "V1.5.7-043"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Gli Charmat «lunghi» hanno bollicine più grosse degli altri Charmat.",
+   "a": false,
+   "e": "La lunga permanenza sur lie dà catenelle di bollicine più piccole e sottili e una maggiore profondità olfattiva e gusto-olfattiva.",
+   "w": "5.7, La sosta sui lieviti",
+   "u": [
+    "V1.5.7-029",
+    "V1.5.7-030"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si conserva nell'Asti il residuo zuccherino desiderato?",
+   "o": [
+    "Con lo sciroppo di dosaggio, aggiunto dopo la sboccatura",
+    "Con un'aggiunta di mosto dopo l'imbottigliamento",
+    "Con una seconda fermentazione in bottiglia",
+    "Con il freddo, che blocca la fermentazione in autoclave"
+   ],
+   "a": 3,
+   "e": "La fermentazione alcolica, avviata da lieviti selezionati, si ferma a temperature inferiori a 0 °C, quando residuo zuccherino e grado alcolico sono quelli voluti.",
+   "w": "5.7, La fermentazione in autoclave",
+   "u": [
+    "V1.5.7-066",
+    "V1.5.7-067"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quali dati corrispondono al Moscato d'Asti?",
+   "o": [
+    "7,5% vol, circa 3,5 atmosfere, spumante",
+    "5,5% vol, circa 2,5 atmosfere, frizzante",
+    "11-12% vol, senza dosaggio, frizzante",
+    "9% vol, almeno 3,5 bar, spumante"
+   ],
+   "a": 1,
+   "e": "A 5,5% vol la fermentazione si interrompe. Nell'Asti va avanti per circa 30 giorni, fino a circa 7,5% vol: i lieviti producono più anidride carbonica e la pressione arriva a circa 3,5 atmosfere.",
+   "w": "5.7, Il Moscato d'Asti; L'Asti spumante",
+   "u": [
+    "V1.5.7-068",
+    "V1.5.7-069",
+    "V1.5.7-070",
+    "V1.5.7-071",
+    "V1.5.7-072",
+    "V1.5.7-073"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Per la spuma leggera e la freschezza al palato i vini frizzanti naturali sono adatti all'aperitivo.",
+   "a": true,
+   "e": "Hanno colori tenui e vivaci, con profumi e gusto che rimandano alla gioventù e al vitigno. La sovrappressione, da 1 a 2,5 bar, è data da anidride carbonica endogena e l'alcol effettivo è di almeno 7% vol.",
+   "w": "5.8, I frizzanti naturali; Nel calice",
+   "u": [
+    "V1.5.8-001",
+    "V1.5.8-002",
+    "V1.5.8-003",
+    "V1.5.8-004",
+    "V1.5.8-005",
+    "V1.5.8-006",
+    "V1.5.8-007"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Come si eliminano le fecce residue nel metodo Charmat-Martinotti?",
+   "o": [
+    "Con la rotazione delle bottiglie sulle pupitre",
+    "Con la sboccatura, dopo il congelamento del collo della bottiglia",
+    "Non si eliminano: restano sul fondo della bottiglia",
+    "Con una filtrazione, finite rifermentazione e sosta"
+   ],
+   "a": 3,
+   "e": "Lo spumante passa poi in una seconda autoclave, in sovrappressione, per conservare l'anidride carbonica. Qui è refrigerato, per togliere eventuali cristalli di tartrato con un'altra filtrazione isobarica.",
+   "w": "5.7, La filtrazione e la seconda autoclave",
+   "u": [
+    "V1.5.7-031",
+    "V1.5.7-032",
+    "V1.5.7-033"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Quale area di produzione ha l'Asti?",
+   "o": [
+    "52 comuni tra le province di Cuneo, Asti e Alessandria",
+    "52 comuni, tutti nella provincia di Asti",
+    "Le intere province di Asti e di Alessandria",
+    "150 comuni divisi tra le province di Asti, Cuneo e Torino"
+   ],
+   "a": 0,
+   "e": "L'area era già definita nel 1931 ed era in pratica quella di oggi. Per il marchio si scelse l'effigie equestre di san Secondo, patrono di Asti.",
+   "w": "5.7, L'area e il marchio; Il consorzio",
+   "u": [
+    "V1.5.7-058",
+    "V1.5.7-059",
+    "V1.5.7-060"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Perché Asti e Moscato d'Asti subiscono una filtrazione sterilizzante prima dell'imbottigliamento?",
+   "o": [
+    "Per abbassare il grado alcolico e la pressione raggiunti durante la fermentazione",
+    "Per aumentare la pressione all'interno della bottiglia",
+    "Per non lasciare microrganismi capaci di fermentare lo zucchero residuo",
+    "Per togliere le bucce rimaste dopo la pressatura soffice"
+   ],
+   "a": 2,
+   "e": "Prima filtrazioni e centrifugazioni isobariche portano via i lieviti residui, poi si usano filtri a cartuccia dalla porosità molto ridotta. Il vino va in bottiglia solo a stabilità microbiologica completa.",
+   "w": "5.7, Stabilità e imbottigliamento",
+   "u": [
+    "V1.5.7-074",
+    "V1.5.7-075",
+    "V1.5.7-076",
+    "V1.5.7-077"
+   ]
+  },
+  {
+   "t": "as",
+   "q": "Associa ogni regola del crémant al suo valore.",
+   "p": [
+    [
+     "Pressatura",
+     "100 litri di mosto ogni 150 kg di uva"
+    ],
+    [
+     "Anidride solforosa",
+     "al massimo 150 mg/l"
+    ],
+    [
+     "Residuo zuccherino",
+     "sempre inferiore a 50 g/l"
+    ],
+    [
+     "Immissione in commercio",
+     "almeno un anno dopo l'imbottigliamento"
+    ]
+   ],
+   "e": "La categoria comprende vini bianchi o rosati a marchio, per circa 85 milioni di bottiglie per anno: più della metà viene dall'Alsazia. Le uve ammesse sono chardonnay, pinot nero, pinot grigio, pinot bianco e auxerrois.",
+   "w": "5.6, Quanto e dove; La disciplina",
+   "u": [
+    "V1.5.6-002",
+    "V1.5.6-003",
+    "V1.5.6-014",
+    "V1.5.6-016",
+    "V1.5.6-017",
+    "V1.5.6-018",
+    "V1.5.6-019",
+    "V1.5.6-021"
+   ]
+  },
+  {
+   "t": "vf",
+   "q": "Nella produzione dello spumante dolce il raffreddamento a -4 °C viene prima della presa di spuma.",
+   "a": false,
+   "e": "Viene subito dopo, e lo seguono la filtrazione sterilizzante e l'imbottigliamento, entrambi isobarici. A monte c'è la pressatura soffice, con ripetute filtrazioni del mosto per evitare fermentazioni spontanee non volute.",
+   "w": "5.7, Il mosto di moscato; La sequenza dello spumante dolce",
+   "u": [
+    "V1.5.7-062",
+    "V1.5.7-065",
+    "V1.5.7-087",
+    "V1.5.7-088",
+    "V1.5.7-089",
+    "V1.5.7-090"
+   ]
+  },
+  {
+   "t": "mc",
+   "q": "Che cosa si aggiunge al vino base travasato in autoclave perché compia la seconda fermentazione?",
+   "o": [
+    "Lieviti selezionati, zuccheri e sali minerali",
+    "Anidride carbonica a pressione elevata",
+    "Vino di invecchiamento, zucchero e, a volte, distillato",
+    "Bentonite ed enzimi chiarificanti"
+   ],
+   "a": 0,
+   "e": "L'autoclave è un contenitore pressurizzato di grandi dimensioni. Prima del travaso il vino base è stabilizzato in ambiente refrigerato, con filtrazioni e chiarifiche.",
+   "w": "5.7, Che cosa è il metodo; Dalle uve al vino base; La sequenza",
+   "u": [
+    "V1.5.7-016",
+    "V1.5.7-023",
+    "V1.5.7-024",
+    "V1.5.7-037"
+   ]
+  }
+ ]
+}
