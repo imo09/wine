@@ -259,8 +259,8 @@ def service_worker(b, base, root):
     for _ in range(40):
         if p.evaluate("caches.keys()") == ["ais-studio-4"]: break
         p.wait_for_timeout(200)
-    assert p.evaluate("caches.keys()") == ["ais-studio-3"]
-    assert "/data/ch-V1_C01.js" in p.evaluate(keys % "3")
+    assert p.evaluate("caches.keys()") == ["ais-studio-4"]
+    assert "/data/ch-V1_C01.js" in p.evaluate(keys % "4")
 
 
 def main():
