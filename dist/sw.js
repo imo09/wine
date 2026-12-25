@@ -1,6 +1,6 @@
 /* Service worker: fa funzionare l'app senza rete.
    A ogni nuova pubblicazione cambia VERSION: l'ossatura viene riscaricata e le cache vecchie eliminate. */
-var VERSION = '2';
+var VERSION = '3';
 var PREFIX = 'ais-studio-';
 var CACHE = PREFIX + VERSION;
 

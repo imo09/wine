@@ -236,7 +236,7 @@ def service_worker(b, base, root):
     chap = "new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'data/ch-%s.js'; s.onload = () => ok(1); s.onerror = () => ok(0); document.head.append(s); })"
     assert p.evaluate(chap % "V1_C01") == 1
     keys = "caches.open('ais-studio-%s').then(c => c.keys()).then(k => k.map(r => new URL(r.url).pathname))"
-    k = p.evaluate(keys % "2")
+    k = p.evaluate(keys % "3")
     assert "/" in k and "/js/sync.js" in k and "/icons/icon-512.png" in k and "/data/ch-V1_C01.js" in k and "/js/quiz.js" not in k, k
     # senza rete: pagina (anche con parametri) e capitolo già aperto sì, capitolo mai aperto no
     ctx.set_offline(True)
@@ -253,11 +253,11 @@ def service_worker(b, base, root):
     assert p.evaluate("window.CAP") == 2
     print("       file aggiornato visibile alla visita", giro)
     # nuova versione: cache vecchia eliminata, capitoli conservati
-    sw = os.path.join(root, "sw.js"); t = open(sw).read(); assert "VERSION = '2'" in t
-    open(sw, "w").write(t.replace("VERSION = '2'", "VERSION = '3'"))
+    sw = os.path.join(root, "sw.js"); t = open(sw).read(); assert "VERSION = '3'" in t
+    open(sw, "w").write(t.replace("VERSION = '3'", "VERSION = '4'"))
     p.evaluate("navigator.serviceWorker.getRegistration().then(r => r.update()).then(() => 0)")
     for _ in range(40):
-        if p.evaluate("caches.keys()") == ["ais-studio-3"]: break
+        if p.evaluate("caches.keys()") == ["ais-studio-4"]: break
         p.wait_for_timeout(200)
     assert p.evaluate("caches.keys()") == ["ais-studio-3"]
     assert "/data/ch-V1_C01.js" in p.evaluate(keys % "3")
