@@ -83,7 +83,15 @@
   function svg(d, cls) {
     return '<svg xmlns="http://www.w3.org/2000/svg" class="' + cls + '" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="' + d + '"/></svg>';
   }
+  /* sincronizzazione: due frecce in cerchio e un bollo che dice lo stato con un segno, mai solo con il colore.
+     spenta (+), giro (gira, tre punti), ok (spunta), attesa (anello vuoto), rete (trattino), errore (punto esclamativo) */
+  var CICLO = { spenta: 'M18.5 16.300v4.400M16.300 18.500h4.400', giro: 'M16.400 18.500v.010M18.500 18.500v.010M20.600 18.500v.010', ok: 'M16.400 18.700l1.500 1.500 2.700-3.200', attesa: '', rete: 'M16.400 18.500h4.200', errore: 'M18.500 15.900v3M18.500 21v.010' };
+  function ciclo(st) {
+    return '<svg class="ic ciclo" viewBox="0 0 24 24" aria-hidden="true" data-ciclo="' + st + '"><path class="ciclo-giro" d="M4.500 9.300A8 8 0 0 1 18.900 8M19 3.800V8h-4.200M19.500 14.700A8 8 0 0 1 5.100 16M5 20.200V16h4.200"/><circle class="ciclo-bollo" cx="18.500" cy="18.500" r="5.200"/><path class="ciclo-segno" d="' + CICLO[st] + '"/></svg>';
+  }
+
   window.Icons = {
+    ciclo: ciclo,
     get: function (name, cls) { return Object.prototype.hasOwnProperty.call(UI, name) ? svg(UI[name], 'ic ic-' + name + (cls ? ' ' + cls : '')) : ''; },
     chapter: function (id, cls) { var ok = Object.prototype.hasOwnProperty.call(CH, id); return svg(ok ? CH[id] : UI.studio, 'ic ic-ch' + (cls ? ' ' + cls : '')); },
     names: function () { return Object.keys(UI); },

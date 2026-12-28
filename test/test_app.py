@@ -302,9 +302,9 @@ def run(p, name, w, h, touch, base):
     t = ev('Store.exportText()'); tool('impostazioni')
     press(pg.get_by_role('button', name='Azzera i progressi')); press(pg.locator('.dialog .btn-danger')); pg.wait_for_timeout(200)
     ok(ev("Progress.overall().done + Progress.overall().read") == 0, 'azzeramento con conferma')
-    press(pg.get_by_role('button', name='Importa')); pg.locator('.sheet textarea').fill('x'); press(pg.locator('.sheet .btn-main'))
+    press(pg.get_by_role('button', name='Importa')); pg.locator('.sheet textarea').fill('x'); press(pg.locator('.sheet:not(:has(#sync-text)) .btn-main'))
     ok(pg.locator('.sheet .err').inner_text() != '', 'importazione: errore spiegato')
-    pg.locator('.sheet textarea').fill(t); press(pg.locator('.sheet .btn-main')); pg.wait_for_timeout(200)
+    pg.locator('.sheet textarea').fill(t); press(pg.locator('.sheet:not(:has(#sync-text)) .btn-main')); pg.wait_for_timeout(200)
     ok(ev("Progress.overall().done") == 2, 'importazione riuscita')
 
     ev("Sync.connected=()=>true"); press(pg.get_by_role('button', name='Azzera i progressi'))
@@ -370,7 +370,7 @@ def barra(pg, ev, ok, shot, tool, press, wide, nav):
     press(pg.locator('.sheet [data-v=scheda]')); ok(ev('App.view') == 'scheda' and pg.locator('.sheet').count() == 0, 'Studia: terza voce Scheda di degustazione')
     nav('studia')
     if not wide:
-        press(pg.locator('#top [data-act=altro]')); ok(pg.locator('.rows-i li').count() == 7, 'telefono: menu Altro con i comandi che non entrano'); shot('altro'); pg.keyboard.press('Escape')
+        press(pg.locator('#top [data-act=altro]')); ok(pg.locator('.rows-i li').count() == 8, 'telefono: menu Altro con i comandi che non entrano'); shot('altro'); pg.keyboard.press('Escape')
     nav('progressi'); tool('scheda'); ok(ev('App.view') == 'scheda', 'icona della scheda nella barra')
     # Guida, tema, stato
     tool('guida'); ok(pg.locator('.gd').count() >= 10 and pg.locator('.gd[open]').count() == 1, 'Guida')

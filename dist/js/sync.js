@@ -10,8 +10,10 @@
      Sync.status()          -> { state, text, lastSync, error }
           state:    "non-disponibile" | "scollegato" | "collegato" | "in-corso" | "offline" | "errore"
           text:     frase pronta da mostrare
+          pending:  true se ci sono modifiche non ancora inviate
           lastSync: ms dell'ultima sincronizzazione riuscita, oppure null
           error:    frase in italiano, oppure null
+     Sync.opening           "ritorno" se si torna da Dropbox, "apertura" se all'avvio parte un giro, altrimenti null
      Sync.onStatus(fn)      -> annulla(): fn(status) a ogni cambiamento
 
    Unione: scarica il file, Store.merge(remoto), ricarica il risultato se contiene novità.
@@ -79,6 +81,7 @@
   var dirty = false;
   var timer = null, timerIsRetry = false;
   var retryWait = 0;
+  var opening = null;
   var own = false;                     /* true mentre è Sync a toccare lo Store */
 
   function saveInfo() { lsSet(K_STATE, info); }
@@ -104,7 +107,7 @@
     else if (phase === 'offline') { st = phase; tx = 'Sei senza rete: i progressi sono salvati qui e saranno inviati al ritorno della connessione.'; }
     else if (phase === 'errore') { st = phase; tx = error; }
     else { st = 'collegato'; tx = last ? 'Collegato a Dropbox. Ultima sincronizzazione: ' + when(last) + '.' : 'Collegato a Dropbox.'; }
-    return { state: st, text: tx, lastSync: last, error: st === 'errore' ? error : null };
+    return { state: st, text: tx, pending: connected() && dirty, lastSync: last, error: st === 'errore' ? error : null };
   }
   function set(p, err) {
     phase = p; error = err || null;
@@ -403,6 +406,7 @@
       if (own || !connected()) return;
       if (why === 'reset') { info.reset = Date.now(); saveInfo(); }
       dirty = true;
+      if (!running) set(phase, error); /* l'icona dice che c'è qualcosa da inviare */
       if (running) return;             /* alla fine del giro in corso ne parte un altro */
       if (timerIsRetry) return;        /* c'è già un nuovo tentativo in programma */
       plan(DELAY);
@@ -414,7 +418,8 @@
       if (document.visibilityState === 'hidden') { if (dirty && !timerIsRetry) syncNow(); }
       else if (!timerIsRetry && Date.now() - (+info.lastSync || 0) > STALE) syncNow();
     });
-    if (!handleReturn()) syncNow();
+    if (handleReturn()) opening = 'ritorno';
+    else if (connected()) { opening = 'apertura'; syncNow(); }
   }
 
   /* ---------- service worker ---------- */
@@ -439,6 +444,7 @@
     disconnect: disconnect,
     syncNow: syncNow,
     status: status,
+    get opening() { return opening; },
     onStatus: onStatus
   };
 

@@ -14,12 +14,13 @@
    App.h(tag, attrs, ...figli)   crea un elemento
    App.icon(nome), App.chIcon(chId)   icone (js/icons.js) come elementi
    App.bar.set(id, {pressed, icon, label}), App.bar.fit()   comandi della barra in alto
+   App.syncAsk()                 un giro con Dropbox chiesto da chi usa l'app: dice com'è andata
    App.openGuide(voce), App.openState()   Guida e stato del salvataggio
    App.hasScheda()               true se il modulo della scheda di degustazione è presente
    App.view                      sezione corrente */
 (function () {
   'use strict';
-  var VERSION = '3';      /* uguale a VERSION in sw.js (lo controlla test_app.py) */
+  var VERSION = '4';      /* uguale a VERSION in sw.js (lo controlla test_app.py) */
   var VIEWS = ['progressi', 'studia', 'quiz', 'scheda'];
   var TITLES = { progressi: 'Progressi', studia: 'Studia', quiz: 'Quiz', scheda: 'Scheda di degustazione' };
   var cur = null, scrolls = {}, stack = [], panelOpen = false, quizOn = false, backBtn = null, toastTimer = null;
@@ -126,7 +127,7 @@
     t.classList.toggle('act', !!a);
     t.classList.add('on');
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(function () { t.classList.remove('on'); }, a ? 6000 : 3200);
+    toastTimer = setTimeout(function () { t.classList.remove('on'); }, a || (opt && opt.long) ? 6000 : 3200);
   }
 
   function svgEl(txt) { var d = document.createElement('div'); d.innerHTML = txt; return d.firstChild; }
@@ -146,6 +147,7 @@
     { id: 'stato', icon: 'salvato', label: 'Salvataggio', pr: 9 },
     { id: 'tema', icon: 'luna', label: 'Passa al tema scuro', pr: 10 },
     { id: 'guida', icon: 'info', label: 'Guida', pr: 8 },
+    { id: 'sincro', ciclo: 'spenta', label: 'Sincronizzazione', pr: 1.2 },
     { id: 'altro', icon: 'altro', label: 'Altro', pr: 0 },
     { id: 'impostazioni', icon: 'ingranaggio', label: 'Impostazioni', pr: 1 }
   ];
@@ -156,6 +158,7 @@
     else if (id === 'guida') openGuide();
     else if (id === 'tema') Store.setPref('theme', isDark() ? 'light' : 'dark');
     else if (id === 'stato') openState();
+    else if (id === 'sincro') tapSync();
     else if (id === 'segnalibri') Reader.openBookmarks();
     else if (id === 'scheda') go('scheda');
     else if (id === 'altro') openMore();
@@ -170,9 +173,10 @@
     });
     Array.prototype.forEach.call(document.querySelectorAll('#nav [data-ic]'), function (i) { i.parentNode.replaceChild(icon(i.getAttribute('data-ic')), i); });
   }
+  function toolIcon(t) { return t.ciclo ? svgEl(Icons.ciclo(t.ciclo)) : icon(t.icon); }
   function paint(t) {
     t.el.textContent = '';
-    t.el.appendChild(icon(t.icon));
+    t.el.appendChild(toolIcon(t));
     t.el.setAttribute('aria-label', t.label);
     t.el.title = t.label;
     if (t.pressed !== undefined) t.el.setAttribute('aria-pressed', String(!!t.pressed));
@@ -190,20 +194,21 @@
     if (!row.clientWidth) return;
     if (cur === 'studia') free -= wide1 ? $('tb-mode').offsetWidth + 24 + 170 : 150;
     else free -= Math.min(free * 0.55, $('tb-h').firstChild.getBoundingClientRect().width + 8);
-    var list = TOOLS.filter(function (t) { return t.id !== 'altro' && (!t.view || t.view === cur) && (t.id !== 'scheda' || hasScheda()); });
-    var bw = $('tb-tools').lastChild.offsetWidth || 44, n = Math.max(2, Math.floor((free - 9) / bw));
-    var ord = list.slice().sort(function (a, b) { return (a.bad ? 1.5 : a.pr) - (b.bad ? 1.5 : b.pr); });
+    var list = TOOLS.filter(function (t) { return t.id !== 'altro' && (!t.view || t.view === cur) && (t.id !== 'scheda' || hasScheda()) && (t.id !== 'sincro' || canSync()); });
+    var bw = $('tb-tools').lastChild.offsetWidth || 44, n = Math.max(3, Math.floor((free - 9) / bw));
+    var ord = list.slice().sort(function (a, b) { return (a.bad ? 0.5 : a.pr) - (b.bad ? 0.5 : b.pr); });
     var keep = list.length <= n ? ord : ord.slice(0, n - 1);
     hiddenTools = list.filter(function (t) { return keep.indexOf(t) < 0; });
     TOOLS.forEach(function (t) { t.el.hidden = t.id === 'altro' ? !hiddenTools.length : keep.indexOf(t) < 0; });
     var sep = document.querySelector('.tb-sep');
     sep.hidden = cur !== 'studia' || !keep.some(function (t) { return !t.view && t.id !== 'impostazioni'; });
   }
+  function canSync() { try { return !!(window.Sync && Sync.available()); } catch (e) { return false; } }
   function openMore() {
     var close, list = hiddenTools.slice();
     close = sheet('Altro', h('ul', { 'class': 'rows rows-i' }, list.map(function (t) {
       return h('li', null, h('button', { type: 'button', 'data-act': t.id, 'aria-pressed': t.pressed === undefined ? null : String(!!t.pressed), on: { click: function () { close(); runTool(t.id); } } },
-        icon(t.icon), h('span', { text: t.label }), t.pressed ? h('small', { text: 'attivo' }) : null));
+        toolIcon(t), h('span', { text: t.label }), t.pressed ? h('small', { text: 'attivo' }) : null));
     })));
   }
 
@@ -214,16 +219,56 @@
     var s = null, here = 'I progressi sono salvati su questo dispositivo.';
     try { s = window.Sync ? Sync.status() : null; } catch (e) { s = null; }
     var k = s ? s.state : '';
-    if (k === 'collegato') return { icon: 'nuvola-ok', label: 'Salvato e collegato a Dropbox', text: here + ' ' + s.text };
-    if (k === 'in-corso') return { icon: 'nuvola-giro', label: 'Sincronizzazione in corso', text: here + ' ' + s.text };
-    if (k === 'offline') return { icon: 'nuvola-no', label: 'Salvato qui, senza rete', text: s.text };
-    if (k === 'errore') return { icon: 'errore', bad: true, label: 'Salvato qui, errore di Dropbox', text: here + ' ' + s.text };
+    if (k === 'offline') return { icon: 'salvato', label: 'Salvato su questo dispositivo', text: s.text };
+    if (k === 'collegato' || k === 'in-corso' || k === 'errore') return { icon: 'salvato', label: 'Salvato su questo dispositivo', text: here + ' ' + s.text };
     return { icon: 'salvato', label: 'Salvato su questo dispositivo', text: here + (k === 'scollegato' ? ' Dropbox non è collegato: puoi collegarlo dalle Impostazioni.' : ' La sincronizzazione con Dropbox non è disponibile qui.') };
+  }
+  /* ---------- icona della sincronizzazione ---------- */
+  function syncIcon() {
+    var s = Sync.status(), k = s.state;
+    if (k === 'collegato') return s.pending ? ['attesa', 'modifiche in partenza fra poco'] : ['ok', s.text];
+    return [{ 'in-corso': 'giro', offline: 'rete', errore: 'errore' }[k] || 'spenta', s.text];
+  }
+  function refreshSync() {
+    if (!canSync()) return false;
+    var s = syncIcon();
+    return setTool('sincro', { ciclo: s[0], label: 'Sincronizzazione: ' + s[1] });
+  }
+  function tapSync() {
+    if (Sync.connected()) { syncAsk(); return; }
+    ProgressView.openSettings();
+    var p = $('sync-text');
+    if (p) p.parentNode.scrollIntoView({ block: 'center' });
+    toast(Sync.status().state === 'errore' ? Sync.status().text : 'Dropbox non è ancora collegato: puoi collegarlo da qui.');
+  }
+  function tellSync(s) {
+    if (s.state === 'collegato') toast('Progressi allineati con Dropbox.');
+    else if (s.state === 'offline') toast('Sei senza rete: i progressi partono quando torna.');
+    else if (s.state === 'errore') toast(s.text, { long: true });
+  }
+  function syncAsk() {
+    if (navigator.onLine !== false) toast('Allineo i progressi con Dropbox...', { long: true });
+    return Sync.syncNow().then(function (s) { tellSync(s); return s; });
+  }
+  /* All'apertura si dice una volta com'è andato il primo giro; tornando da Dropbox anche che il collegamento è fatto. */
+  function firstSync() {
+    var how = Sync.opening, off = null;
+    if (!how) return;
+    function look(s) {
+      if (!how || s.state === 'in-corso' || s.state === 'scollegato') return;
+      var h0 = how; how = null;
+      if (off) off();
+      if (s.state === 'collegato') toast(h0 === 'ritorno' ? 'Dropbox collegato: progressi allineati.' : 'Progressi allineati con Dropbox.');
+      else if (h0 === 'ritorno' || s.state === 'errore') tellSync(s);
+    }
+    off = Sync.onStatus(look);
+    look(Sync.status());
   }
   var stripOff = false;
   function retrySave() { Store.update(function () {}, 'salva'); toast(Store.persistent ? 'Salvato.' : 'Salvataggio ancora non riuscito.'); }
   function refreshState() {
     var s = saveState(), diff = setTool('stato', { icon: s.icon, label: s.label, bad: !!s.bad });
+    if (refreshSync()) diff = true;
     var on = !Store.persistent && !stripOff, x = $('tb-strip');
     if (Store.persistent) stripOff = false;
     if (on !== !x.hidden) {
@@ -248,7 +293,7 @@
       up && Store.persistent ? h('p', { 'class': 'muted', text: 'Ultima modifica salvata: ' + two(d.getDate()) + '/' + two(d.getMonth() + 1) + '/' + d.getFullYear() + ' alle ' + two(d.getHours()) + ':' + two(d.getMinutes()) + '.' }) : null,
       h('div', { 'class': 'row' },
         Store.persistent ? null : h('button', { type: 'button', 'class': 'btn btn-main', text: 'Riprova', on: { click: function () { close(); retrySave(); } } }),
-        on ? h('button', { type: 'button', 'class': 'btn', text: 'Sincronizza ora', on: { click: function () { close(); try { Sync.syncNow(); } catch (e) { toast('Operazione non riuscita.'); } } } }) : null,
+        on ? h('button', { type: 'button', 'class': 'btn', text: 'Sincronizza ora', on: { click: function () { close(); syncAsk(); } } }) : null,
         h('button', { type: 'button', 'class': 'btn', text: 'Esporta una copia', on: { click: function () { close(); ProgressView.openExport(); } } }),
         h('button', { type: 'button', 'class': 'btn', text: 'Impostazioni', on: { click: function () { close(); ProgressView.openSettings(); } } }))]);
   }
@@ -265,7 +310,7 @@
     ['quiz', 'quiz', 'Quiz', ['Per capitolo trovi i quiz di ogni parte, il recap e la scelta dei singoli paragrafi. Il test casuale pesca dalle domande che vuoi, nel numero che vuoi.', 'Dopo ogni risposta puoi aprire il passaggio nel testo. Per ogni domanda conta l\'ultimo esito.']],
     ['ripasso', 'quiz', 'Ripasso errori', ['Raccoglie le domande sbagliate e quelle segnate "Da rivedere". Una domanda esce quando rispondi bene durante un ripasso, o se la togli dall\'elenco.']],
     ['scheda', 'scheda', 'Scheda di degustazione', ['È una sezione a parte rispetto ai due volumi: mostra la scheda e spiega le sue voci quando le tocchi.']],
-    ['salvataggio', 'salvato', 'Salvataggio e Dropbox', ['Ogni modifica si salva subito su questo dispositivo. L\'icona nella barra dice l\'esito: salvato qui, collegato a Dropbox, errore.', 'Con Dropbox collegato i progressi si uniscono tra i dispositivi: per ogni voce vale la più recente. Senza, puoi spostarli con Esporta e Importa.', 'Se un salvataggio non riesce compare un avviso sotto la barra: esporta una copia prima di chiudere.']],
+    ['salvataggio', 'salvato', 'Salvataggio e Dropbox', ['Ogni modifica si salva subito su questo dispositivo. L\'icona del telefono con la spunta dice che è salvato.', 'Le due frecce in cerchio dicono lo stato di Dropbox: spunta se tutto è allineato, anello se ci sono modifiche in partenza, trattino senza rete, punto esclamativo se qualcosa non va, più se non è collegato. Un tocco allinea subito.', 'Con Dropbox collegato i progressi si uniscono tra i dispositivi: per ogni voce vale la più recente. Senza, puoi spostarli con Esporta e Importa.', 'Se un salvataggio non riesce compare un avviso sotto la barra: esporta una copia prima di chiudere.']],
     ['rete', 'nuvola-no', 'Uso senza rete', ['Se l\'app ha un indirizzo proprio, i capitoli già aperti si leggono anche senza rete. Dalle Impostazioni puoi scaricarli tutti.']]
   ];
   function openGuide(key) {
@@ -403,7 +448,7 @@
     h: h, icon: icon, chIcon: chIcon, version: VERSION, hasScheda: hasScheda, openGuide: openGuide, openState: openState,
     bar: { set: setTool, fit: fit }, volSeg: function (v, fn) { return ProgressView.volSeg(v, fn); }, go: go, openText: openText, quizOnPar: quizOnPar, closePanel: closePanel, setTest: setTest,
     setBack: setBack, clearBack: clearBack,
-    isWide: isWide, toast: toast, confirm: confirmBox, layer: layer, sheet: sheet, applyTheme: applyTheme,
+    isWide: isWide, toast: toast, syncAsk: syncAsk, confirm: confirmBox, layer: layer, sheet: sheet, applyTheme: applyTheme,
     get view() { return cur; }, get panelOpen() { return panelOpen; }, get hasLayer() { return stack.length > 0; }
   };
   window.App = App;
@@ -426,4 +471,5 @@
   window.addEventListener('hashchange', function () { var v = fromHash(); if (v && v !== cur) go(v); });
   if ('scrollRestoration' in window.history) { try { window.history.scrollRestoration = 'manual'; } catch (e) { /* niente */ } }
   go(fromHash() || 'progressi');
+  if (canSync()) firstSync();
 })();

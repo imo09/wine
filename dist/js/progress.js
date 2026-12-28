@@ -177,7 +177,7 @@
       };
     }
     if (S && av) box.appendChild(h('div', { 'class': 'row' }, on
-      ? [h('button', { type: 'button', 'class': 'btn', text: 'Sincronizza ora', on: { click: act('syncNow') } }), h('button', { type: 'button', 'class': 'btn', text: 'Scollega', on: { click: act('disconnect') } })]
+      ? [h('button', { type: 'button', 'class': 'btn', text: 'Sincronizza ora', on: { click: function () { App.syncAsk(); } } }), h('button', { type: 'button', 'class': 'btn', text: 'Scollega', on: { click: function () { act('disconnect')(); App.toast('Dropbox scollegato da questo dispositivo.'); } } })]
       : h('button', { type: 'button', 'class': 'btn btn-main', text: 'Collega Dropbox', on: { click: act('connect') } })));
     return box;
   }

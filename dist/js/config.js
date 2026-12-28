@@ -3,6 +3,6 @@
                   Se resta vuota, la sincronizzazione è spenta e i progressi restano sul dispositivo.
    syncFile:      nome del file dei progressi dentro la cartella dell'app su Dropbox. */
 window.AIS_CONFIG = {
-  dropboxAppKey: "",
+  dropboxAppKey: "my7eb854oodsfpx",
   syncFile: "/ais-studio-progressi.json"
 };
