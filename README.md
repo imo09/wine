@@ -38,5 +38,5 @@ Servono Python 3 con Playwright e Chrome in `/usr/bin/google-chrome`.
 ## Pubblicazione
 
 1. A ogni pubblicazione aumentare `VERSION` in `dist/sw.js` e in `dist/js/app.js` (devono coincidere).
-2. Dropbox: registrare l'app e incollare la chiave in `dist/js/config.js`; URI di reindirizzamento = indirizzo esatto dell'app (con `dist/` finale). Dettagli in `docs-sviluppo/HOSTING.md`.
+2. Dropbox: acceso dalla versione 4, con la chiave in `dist/js/config.js`; l'icona con le due frecce in barra ne dice lo stato (prova: `test/test_ciclo.py`). Per rifare la chiave: registrare l'app e incollare la chiave in `dist/js/config.js`; URI di reindirizzamento = indirizzo esatto dell'app (con `dist/` finale). Dettagli in `docs-sviluppo/HOSTING.md`.
 3. I testi sono per uso personale: l'indirizzo andrebbe protetto da accesso.
