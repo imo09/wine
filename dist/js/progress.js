@@ -290,7 +290,7 @@
             if (y) { Store.reset(); App.toast('Progressi azzerati.'); }
           });
         } } }))),
-      h('p', { 'class': 'set-foot' }, 'AIS Studio - versione ' + App.version, h('button', { type: 'button', 'class': 'link-btn', text: 'Apri la Guida', on: { click: function () { App.openGuide(); } } })));
+      h('p', { 'class': 'set-foot' }, 'wine - versione ' + App.version, h('button', { type: 'button', 'class': 'link-btn', text: 'Apri la Guida', on: { click: function () { App.openGuide(); } } })));
     return det;
   }
 

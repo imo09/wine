@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "AIS Studio",
-  "short_name": "AIS Studio",
+  "name": "wine",
+  "short_name": "wine",
   "description": "Testi, schemi e quiz per lo studio del corso da sommelier.",
   "lang": "it",
   "start_url": "./",
@@ -10,8 +10,8 @@
   "background_color": "#faf8f5",
   "theme_color": "#7a1f3d",
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    { "src": "icons/calice-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/calice-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/calice-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
