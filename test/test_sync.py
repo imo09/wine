@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Prove di sync.js e sw.js con un Dropbox simulato. Uso: python3 test/test_sync.py"""
-import base64, hashlib, json, os, shutil, socket, subprocess, sys, tempfile, time, traceback, urllib.request
+import re, base64, hashlib, json, os, shutil, socket, subprocess, sys, tempfile, time, traceback, urllib.request
 from urllib.parse import parse_qs, urlparse
 from playwright.sync_api import sync_playwright
 
@@ -236,8 +236,9 @@ def service_worker(b, base, root):
     chap = "new Promise((ok, no) => { const s = document.createElement('script'); s.src = 'data/ch-%s.js'; s.onload = () => ok(1); s.onerror = () => ok(0); document.head.append(s); })"
     assert p.evaluate(chap % "V1_C01") == 1
     keys = "caches.open('ais-studio-%s').then(c => c.keys()).then(k => k.map(r => new URL(r.url).pathname))"
-    k = p.evaluate(keys % "4")
-    assert "/" in k and "/js/sync.js" in k and "/icons/icon-512.png" in k and "/data/ch-V1_C01.js" in k and "/js/quiz.js" not in k, k
+    sw = os.path.join(root, "sw.js"); t = open(sw).read(); ora = re.search(r"VERSION = '(\d+)'", t).group(1); poi = str(int(ora) + 1)
+    k = p.evaluate(keys % ora)
+    assert "/" in k and "/js/sync.js" in k and "/icons/calice-512.png" in k and "/data/ch-V1_C01.js" in k and "/js/quiz.js" not in k, k
     # senza rete: pagina (anche con parametri) e capitolo già aperto sì, capitolo mai aperto no
     ctx.set_offline(True)
     p.goto(base + "?code=x")
@@ -253,14 +254,13 @@ def service_worker(b, base, root):
     assert p.evaluate("window.CAP") == 2
     print("       file aggiornato visibile alla visita", giro)
     # nuova versione: cache vecchia eliminata, capitoli conservati
-    sw = os.path.join(root, "sw.js"); t = open(sw).read(); assert "VERSION = '4'" in t
-    open(sw, "w").write(t.replace("VERSION = '4'", "VERSION = '5'"))
+    open(sw, "w").write(t.replace("VERSION = '%s'" % ora, "VERSION = '%s'" % poi))
     p.evaluate("navigator.serviceWorker.getRegistration().then(r => r.update()).then(() => 0)")
     for _ in range(40):
-        if p.evaluate("caches.keys()") == ["ais-studio-5"]: break
+        if p.evaluate("caches.keys()") == ["ais-studio-" + poi]: break
         p.wait_for_timeout(200)
-    assert p.evaluate("caches.keys()") == ["ais-studio-5"]
-    assert "/data/ch-V1_C01.js" in p.evaluate(keys % "5")
+    assert p.evaluate("caches.keys()") == ["ais-studio-" + poi]
+    assert "/data/ch-V1_C01.js" in p.evaluate(keys % poi)
 
 
 def main():

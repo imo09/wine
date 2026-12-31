@@ -1,8 +1,8 @@
 # wine
 
-AIS Studio: app di studio per telefono e tablet sui testi dei due volumi del corso (Il Sommelier, La Degustazione), con quiz, progressi, note, segnalibri e scheda di degustazione interattiva.
+App di studio per telefono e tablet sui testi dei due volumi del corso (Il Sommelier, La Degustazione), con quiz, progressi, note, segnalibri e scheda di degustazione interattiva.
 
-Versione 2 - 25/12/2026.
+Versione 5 - 31/12/2026.
 
 ## Cosa c'è
 

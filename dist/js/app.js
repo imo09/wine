@@ -20,7 +20,7 @@
    App.view                      sezione corrente */
 (function () {
   'use strict';
-  var VERSION = '4';      /* uguale a VERSION in sw.js (lo controlla test_app.py) */
+  var VERSION = '5';      /* uguale a VERSION in sw.js (lo controlla test_app.py) */
   var VIEWS = ['progressi', 'studia', 'quiz', 'scheda'];
   var TITLES = { progressi: 'Progressi', studia: 'Studia', quiz: 'Quiz', scheda: 'Scheda di degustazione' };
   var cur = null, scrolls = {}, stack = [], panelOpen = false, quizOn = false, backBtn = null, toastTimer = null;

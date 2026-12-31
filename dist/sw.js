@@ -1,6 +1,6 @@
 /* Service worker: fa funzionare l'app senza rete.
    A ogni nuova pubblicazione cambia VERSION: l'ossatura viene riscaricata e le cache vecchie eliminate. */
-var VERSION = '4';
+var VERSION = '5';
 var PREFIX = 'ais-studio-';
 var CACHE = PREFIX + VERSION;
 
@@ -10,7 +10,7 @@ var SHELL = [
   'js/config.js', 'js/store.js', 'js/data.js', 'js/icons.js', 'js/reader.js', 'js/progress.js', 'js/quiz.js', 'js/scheda.js', 'js/sync.js', 'js/app.js',
   'data/index.js', 'data/questions.js', 'data/scheda.js',
   'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'
+  'icons/calice-192.png', 'icons/calice-512.png', 'icons/calice-maskable-512.png', 'icons/calice-180.png'
 ];
 
 /* Si conservano solo risposte buone: mai pagine di accesso o di errore al posto di uno script. */
